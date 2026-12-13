@@ -262,6 +262,7 @@ input.name:focus{border-color:var(--ice)}
 .crs button.on{background:rgba(255,255,255,.22);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 6px 16px -8px rgba(0,0,0,.5)}
 .crs .ce{font-size:22px;flex:none}.crs .ct{min-width:0}.crs b{display:block;font-size:15px;font-weight:800;letter-spacing:-.2px}
 .crs small{display:block;font-size:11.5px;font-weight:700;opacity:.85;white-space:nowrap}
+.hsw{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:22px;margin-bottom:12px;color:inherit;font:inherit;border:0;cursor:pointer}.hsw .hi{font-size:24px;filter:grayscale(1);opacity:.6}.hsw.on .hi{filter:none;opacity:1}.hsw .ht{flex:1;display:flex;flex-direction:column}.hsw .ht small{opacity:.75;font-size:12.5px}.hsw .tg{width:44px;height:26px;border-radius:13px;background:rgba(10,40,70,.25);position:relative;flex:none;transition:background .2s}.hsw .tg::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}.hsw.on .tg{background:#ff7a3d}.hsw.on .tg::after{transform:translateX(18px)}.hchip{display:inline-block;background:#ff7a3d;color:#fff;font-weight:700;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:4px}
 .modebar{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:22px;margin-bottom:12px}
 .modebar .mi{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:rgba(255,255,255,.18);flex:none}
 .modebar .mt{flex:1}.modebar .mt small{display:block;font-size:11.5px;color:var(--ice);font-weight:700}
@@ -1016,6 +1017,7 @@ html,body{overscroll-behavior-y:none}
 <script src="data.js"></script>
 <script src="course.js"></script>
 <script src="data3.js"></script>
+<script src="hard.js"></script>
 <script src="course3.js"></script>
 <script src="figs.js"></script>
 <script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="pod.js"></script><script src="train.js"></script>
@@ -1025,7 +1027,12 @@ html,body{overscroll-behavior-y:none}
 const CRS={
  aida2:{k:"aida2",name:"Freediver",full:"Freediver course",sub:"The basics · max 20 m",icon:"🤿",CH:window.CHAPTERS||[],CO:window.COURSE||{},maxd:20,req:"STA 2:00 · DYNB 40 m · CWTB 12 m",src:"the AIDA2 Freediver Manual v2.0 (2025)",acr:[]},
  aida3:{k:"aida3",name:"Advanced",full:"Advanced course",sub:"Train & progress · max 30 m",icon:"🚀",CH:window.CHAPTERS3||[],CO:window.COURSE3||{},maxd:30,req:"STA 2:45 · DYNB 55 m · CWTB 24 m",src:"the AIDA3 Advanced Freediver Manual v2.0 (2026)",acr:[["RV · VC · TLC","Residual volume · Vital capacity · Total lung capacity"],["TV · FRC","Tidal volume · Functional residual capacity"],["NB","Neutral buoyancy"],["MDR","Mammalian dive response"],["AV","Alternobaric vertigo"],["ppO₂","Partial pressure of oxygen"],["AGE","Arterial gas embolism"],["ENT","Ear, nose & throat doctor"]]}};
-Object.values(CRS).forEach(c=>{c.ALLQ=[];c.CH.forEach((ch,ci)=>ch.qs.forEach((q,qi)=>{q.id=ch.id+":"+qi;q.ch=ch.id;q.ci=ci;c.ALLQ.push(q);}));});
+Object.values(CRS).forEach(c=>{const H=(window.HARD||{})[c.k]||{};c.ALLQ=[];c.CH.forEach((ch,ci)=>ch.qs.forEach((q,qi)=>{q.id=ch.id+":"+qi;q.ch=ch.id;q.ci=ci;q.ae=q.a;const h=(H[ch.id]||[])[qi];if(h&&h[0]===q.a[0])q.ah=h;c.ALLQ.push(q);}));});
+/* Hard mode: same questions and correct answer, wrong answers that are close and the same length */
+let HARDON=localStorage.getItem("dd.hard")==="1";
+function setHard(on){HARDON=!!on;try{localStorage.setItem("dd.hard",HARDON?"1":"0");}catch(e){}Object.values(CRS).forEach(c=>c.ALLQ.forEach(q=>{q.a=HARDON&&q.ah?q.ah:q.ae;}));}
+setHard(HARDON);
+function hardSw(){return `<button class="hsw g press ${HARDON?"on":""}" data-act="hard" aria-pressed="${HARDON}"><span class="hi">🔥</span><span class="ht"><b>Hard answers</b><small>${HARDON?"On: every wrong answer looks right":"Off: tap for tricky wrong answers"}</small></span><i class="tg"></i></button>`;}
 let CUR=CRS.aida2, CH, COURSE, MAXD, ALLQ;
 function useCourse(k){CUR=CRS[k]||CRS.aida2;CH=CUR.CH;COURSE=CUR.CO;MAXD=CUR.maxd;ALLQ=CUR.ALLQ;}
 useCourse("aida2");
@@ -1214,6 +1221,7 @@ function dive(){
     <button class="qb g press" data-go="sheet"><img class="ui" src="img/ui/sheet.webp" alt="">Cheat sheet</button>
     <button class="qb g press" data-go="pods"><img class="ui" src="img/ui/podcast.webp" alt="">Listen</button>
   </div>
+  ${hardSw()}
   <div class="dph2"><b>Dive path</b><span>${MAXD} m · ${CH.length} stops</span></div>
   <ol class="dpl2">${rows}
     <li><button class="dr dexam" data-tab="exam"><span class="dd im"><img class="chi" src="img/ui/exam.webp" alt=""></span><span class="dt"><small>Bottom plate · ${MAXD} m</small><b>Mock exam</b><span class="ds">${EXAM_N} questions · pass at 75%</span></span><span class="dx">›</span></button></li></ol>
@@ -1343,7 +1351,7 @@ function quiz(arg){
   const it=Q.list[Q.i], q=it.q, c=CH[q.ci], ans=it.pick!==null, f=(Q.i+(ans?1:0))/Q.list.length;
   return `<div class="fh"><button class="x g" data-act="quitq" aria-label="Close">✕</button><div class="prog"><i style="width:${f*100}%"></i></div><span class="meta">${Q.streak>=2?`<span class="combo">🔥${Q.streak}</span> · `:""}${Q.i+1}/${Q.list.length}</span></div>
   <div class="qwrap"><div class="dline"><i style="height:${f*100}%"></i><b style="top:${f*100}%">🤿</b></div>
-  <div class="cat">Question ${Q.i+1} of ${Q.list.length} • ${Q.i+(ans?1:0)} answered · ${esc(c.title)}</div>
+  <div class="cat">${HARDON?'<span class="hchip">🔥 Hard</span> ':""}Question ${Q.i+1} of ${Q.list.length} • ${Q.i+(ans?1:0)} answered · ${esc(c.title)}</div>
   <div class="q">${esc(q.q)}</div>
   ${ans?(()=>{const ok=it.order[it.pick]===0;return `<div class="opts result" id="qc">
     ${it.order.map((oi,k)=>oi===0?`<div class="opt g ok pop"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])} <b class="okt">• Correct ✓</b></span></div>`:k===it.pick?`<div class="opt g bad yours"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></div>`:`<div class="opt g dimo"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></div>`).join("")}
@@ -1404,7 +1412,7 @@ function exam(){
     <div class="g hero" style="flex-direction:column;align-items:stretch;gap:14px">
       <div class="grid4" style="margin:0"><div class="st g"><small>Questions</small><b>${EXAM_N}</b></div><div class="st g"><small>Time</small><b>${EXAM_MIN} min</b></div><div class="st g"><small>Pass mark</small><b>75%</b></div><div class="st g"><small>Your best</small><b>${be==null?"–":be+"%"}</b></div></div>
       <p class="sub" style="font-size:14px">Questions from every chapter. You can go back and change answers. Pass = +100 XP, plus +5 XP per correct answer.</p>
-      <button class="btn y" data-act="startexam">Start the exam</button></div>
+      ${hardSw()}<button class="btn y" data-act="startexam">Start the exam${HARDON?" 🔥":""}</button></div>
     ${p.exams.length?`<h2 class="sec">History</h2><div class="g brk">${p.exams.slice(-6).reverse().map(e=>{const v=Math.round(100*e.s/e.t);return `<div class="r"><span>${new Date(e.d).toLocaleDateString()}</span><b class="${v>=75?"pass":"fail"}">${v}%</b><div class="b"><i style="width:${v}%;background:${v>=75?"var(--green)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>`:""}`;}
   const it=E.list[E.i], q=it.q, left=Math.max(0,E.end-Date.now()), an=E.list.filter(x=>x.pick!==null).length;
   return `<div class="exh"><button class="x g" data-act="quitexam" aria-label="Close">‹</button><b>Mock Exam</b><span class="ept ${left<120000?"low":""}">⏱ <span id="tm">${fmt(left)}</span></span><span class="ept">${an}/${E.list.length}</span></div>
@@ -1438,7 +1446,7 @@ function blitz(){const p=me();
   if(!B||(B.done&&B.shown)) return `<div class="meh"><span></span><b>Blitz</b><span></span></div><h2 class="sec" style="margin-top:4px">60-Second Numbers Blitz</h2>
     <div class="g blz"><div class="bt"><span><small>60-second blitz</small><b>Rapid-Fire Numbers<br>&amp; Rules Game</b></span><img src="img/hd/blitz-duck.webp" alt=""></div>
     <div class="bb"><span><small>Personal best:</small><b>${p.blitz} answer${p.blitz===1?"":"s"}</b></span><button class="btn gl" data-act="startblitz">Play Blitz (${BLITZ_S}s) ⚡</button></div>
-    <div class="bch"><span>Depths</span><span>Times</span><span>Pressures</span><span>Safety rules</span></div><p class="sub" style="font-size:13px;margin-top:10px">+3 XP per correct answer · badges at 10 and 20</p></div>`;
+    <div class="bch"><span>Depths</span><span>Times</span><span>Pressures</span><span>Safety rules</span></div><div style="margin-top:12px">${hardSw()}</div><p class="sub" style="font-size:13px;margin-top:10px">+3 XP per correct answer · badges at 10 and 20</p></div>`;
   if(B.done){B.shown=true;const nb=B.score>B.prev;if(nb&&B.score)setTimeout(confetti,150);
     return `<div class="g res"><div class="sub">Score</div><div class="big ${nb?"pass":""}">${B.score}</div><div class="verdict">${nb&&B.score?"New personal best ⚡":"Time!"}</div><div class="xpwin">✦ +${B.score*3} XP</div>
     <div style="display:grid;gap:10px"><button class="btn y" data-act="startblitz">Again</button><button class="btn gl" data-tab="dive">Dive map</button></div></div>${B.miss.length?`<h2 class="sec">Missed</h2>`+B.miss.map(missCard).join(""):""}`;}
@@ -1471,7 +1479,7 @@ function meView(){
   <div class="mst"><div class="g"><em>✍️</em><b>${na}</b><small>Answered</small></div><div class="g"><em>🎯</em><b>${na?Math.round(100*nok/na)+"%":"–"}</b><small>Accuracy</small></div><div class="g"><em>🫧</em><b>${totalM(p)}/${ALLQ.length}</b><small>Mastered</small></div></div>
   <h2 class="sec">Course Progress</h2>
   ${Object.values(CRS).map(c=>c.k===CUR.k?`<div class="mcp g on"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="t"><b>${c.name} Course (${c.maxd} m)</b><small>${p.mode==="full"?`${allPartsDone(p)} / ${nParts()} parts completed`:`${totalM(p)} / ${ALLQ.length} questions mastered`}</small><i><u style="width:${Math.max(2,100*(p.mode==="full"?allPartsDone(p)/Math.max(1,nParts()):totalM(p)/ALLQ.length))}%"></u></i><small>${done}/${CH.length} stops done</small></span></div>`:`<button class="mcp g press" data-act="setcourse" data-arg="${c.k}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="t"><b>${c.name} Course (${c.maxd} m)</b><small>${c.CH.length} stops · its own XP and badges</small><small class="sw">Switch to this course ›</small></span></button>`).join("")}
-  <div style="margin-top:12px">${modeBar(p)}</div>
+  <div style="margin-top:12px">${modeBar(p)}${hardSw()}</div>
   <button class="g lbtn press" style="width:100%;margin-top:12px;flex-direction:row;align-items:center;gap:12px" data-go="pods"><span class="e">🎧</span><span style="flex:1"><b style="display:block;margin:0;color:var(--ink)">Podcast · ${CUR.name}</b><span>Every chapter as audio + oral quizzes</span></span><span style="color:var(--mute);font-size:22px">›</span></button>
   ${installCard()}${remCard()}
   <div class="g troom"><span><b>Your Trophy Room</b><small>${nb} of ${BADGES.length} unlocked</small></span><img src="img/tro/book.webp" alt=""></div>
@@ -1626,6 +1634,7 @@ function act(a,arg){const p=me();switch(a){
   case "pick":mem.cur=arg;useCourse(me().course);save();go("dive");break;
   case "reset":if(confirm2("reset","Tap reset again to confirm")){Object.assign(p,{q:{},exams:[],blitz:0,xp:0,badges:{},mast:{},parts:{}});save();toast("Back to the surface");go("dive");}break;
   case "startexam":startExam();go("exam");break;
+  case "hard":setHard(!HARDON);Q=null;toast(HARDON?"🔥 Hard answers <b>on</b>":"Hard answers <b>off</b>");render();break;
   case "eans":E.list[E.i].pick=+arg;haptic(10);render();setTimeout(()=>{if(E&&!E.done&&E.i+1<E.list.length){E.i++;render();}},220);break;
   case "enext":if(E.i+1<E.list.length){E.i++;render();}break;
   case "eprev":if(E.i>0){E.i--;render();}break;
