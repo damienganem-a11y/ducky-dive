@@ -11,6 +11,9 @@
 //   ANTHROPIC_API_KEY  (secret, required)
 //   ALLOWED_ORIGINS    (optional, comma separated; default below)
 //   DAILY_LIMIT        (optional, max feedbacks per visitor per day; default 60)
+// Workers AI binding "AI" (set in wrangler.toml) powers:
+//   POST /stt  raw audio body (iPhone m4a or webm)  -> {text}   (Whisper)
+//   POST /tts  {text}                                -> audio/mpeg (Deepgram Aura voice)
 
 const MODEL = "claude-opus-5-5";
 const DEFAULT_ORIGINS = "https://damienganem-a11y.github.io,capacitor://localhost,http://localhost:8765";
@@ -37,7 +40,22 @@ const SCHEMA = {
   }
 };
 
+const STT_MODEL = "@cf/openai/whisper-large-v3-turbo";
+const TTS_MODEL = "@cf/deepgram/aura-1";
+const TTS_VOICE = "asteria";
+
 const hits = new Map(); // best-effort per-visitor counter (per worker instance)
+function over(kind, ip, max) {
+  const k = kind + ip + new Date().toISOString().slice(0, 10), n = (hits.get(k) || 0) + 1;
+  hits.set(k, n);
+  if (hits.size > 5000) hits.clear();
+  return n > max;
+}
+function b64(buf) {
+  const u = new Uint8Array(buf); let s = "";
+  for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+  return btoa(s);
+}
 
 function cors(origin, env) {
   const allowed = (env.ALLOWED_ORIGINS || DEFAULT_ORIGINS).split(",").map(s => s.trim());
@@ -46,6 +64,7 @@ function cors(origin, env) {
     "Access-Control-Allow-Origin": ok ? origin : allowed[0],
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Expose-Headers": "Content-Type",
     "Access-Control-Max-Age": "86400",
     "Vary": "Origin",
     ok
@@ -64,18 +83,49 @@ export default {
     const origin = request.headers.get("Origin") || "";
     const h = cors(origin, env);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: (({ ok, ...x }) => x)(h) });
-    if (request.method === "GET") return json({ ok: true, service: "ducky-dive-feedback", key: !!env.ANTHROPIC_API_KEY }, 200, h);
+    if (request.method === "GET") return json({ ok: true, service: "ducky-dive-feedback", key: !!env.ANTHROPIC_API_KEY, ai: !!env.AI }, 200, h);
     if (request.method !== "POST") return json({ error: "method" }, 405, h);
     if (!h.ok) return json({ error: "origin not allowed" }, 403, h);
-    if (!env.ANTHROPIC_API_KEY) return json({ error: "The server has no API key yet." }, 503, h);
+    
+    const ip = request.headers.get("CF-Connecting-IP") || "?";
+    const path = new URL(request.url).pathname.replace(/\/+$/, "");
+
+    if (path === "/stt") {
+      if (!env.AI) return json({ error: "Speech recognition isn't enabled on the server." }, 503, h);
+      if (over("stt", ip, 400)) return json({ error: "Daily limit reached, try again tomorrow." }, 429, h);
+      const buf = await request.arrayBuffer();
+      if (buf.byteLength < 800) return json({ error: "I didn't hear anything, try again." }, 400, h);
+      if (buf.byteLength > 8e6) return json({ error: "That recording is too long." }, 413, h);
+      const lang = (new URL(request.url).searchParams.get("lang") || "en").slice(0, 2);
+      try {
+        const r = await env.AI.run(STT_MODEL, { audio: b64(buf), language: lang, vad_filter: true,
+          initial_prompt: "Freediving theory: apnea, equalization, Frenzel, Valsalva, CO2, O2, hypoxia, blackout, LMC, buddy, lanyard, residual volume, AIDA." });
+        return json({ text: (r && r.text || "").trim() }, 200, h);
+      } catch (e) { return json({ error: "Couldn't understand the recording." }, 502, h); }
+    }
+
+    if (path === "/tts") {
+      if (!env.AI) return json({ error: "Voice isn't enabled on the server." }, 503, h);
+      if (over("tts", ip, 600)) return json({ error: "Daily limit reached." }, 429, h);
+      let t; try { t = clip((await request.json()).text, 900).trim(); } catch { t = ""; }
+      if (!t) return json({ error: "no text" }, 400, h);
+      const cache = caches.default, key = new Request("https://tts.cache/" + TTS_VOICE + "/" + encodeURIComponent(t));
+      let res = await cache.match(key);
+      if (!res) {
+        try {
+          const r = await env.AI.run(TTS_MODEL, { text: t, speaker: TTS_VOICE, encoding: "mp3" }, { returnRawResponse: true });
+          const audio = await r.arrayBuffer();
+          res = new Response(audio, { headers: { "Content-Type": "audio/mpeg", "Cache-Control": "public, max-age=2592000" } });
+          await cache.put(key, res.clone());
+        } catch (e) { return json({ error: "Voice unavailable." }, 502, h); }
+      }
+      const { ok, ...hh } = h;
+      return new Response(res.body, { headers: { ...hh, "Content-Type": "audio/mpeg", "Cache-Control": "private, max-age=86400" } });
+    }
 
     // Simple daily limit per visitor, to protect the prepaid credit.
-    const ip = request.headers.get("CF-Connecting-IP") || "?";
-    const day = new Date().toISOString().slice(0, 10);
-    const k = ip + day, n = (hits.get(k) || 0) + 1;
-    hits.set(k, n);
-    if (hits.size > 5000) hits.clear();
-    if (n > (+env.DAILY_LIMIT || 60)) return json({ error: "Daily limit reached, try again tomorrow." }, 429, h);
+    if (!env.ANTHROPIC_API_KEY) return json({ error: "The server has no API key yet." }, 503, h);
+    if (over("fb", ip, +env.DAILY_LIMIT || 60)) return json({ error: "Daily limit reached, try again tomorrow." }, 429, h);
 
     let b;
     try { b = await request.json(); } catch { return json({ error: "bad json" }, 400, h); }
