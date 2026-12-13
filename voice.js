@@ -21,37 +21,80 @@ function pick(){const P=pool();if(!P.length)return null;const recent=st().recent
   let c=P.filter(q=>!recent.includes(q.id));if(!c.length)c=P;return c[Math.floor(Math.random()*c.length)];}
 function lang(){const t=st();return t.lang||(/^fr/i.test(navigator.language)?"fr-FR":"en-US");}
 
-function speak(text){if(!canTTS||!st().tts)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=1;speechSynthesis.speak(u);}catch(e){}}
+/* ---- Voice out: natural voice from the server (Deepgram Aura via Workers AI), device voice as fallback ---- */
+const player=new Audio();player.preload="auto";let unlocked=false;const ttsCache=new Map();let speakId=0;
+function unlock(){if(unlocked)return;unlocked=true;try{player.src="data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAEluZm8AAAAPAAAABgAAAykAWlpaWlpaWlpaWlpaWlpaWnt7e3t7e3t7e3t7e3t7e3t7nJycnJycnJycnJycnJycnL29vb29vb29vb29vb29vb293t7e3t7e3t7e3t7e3t7e3t7/////////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQCowAAAAAAAAMpso+sIAAAAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NCxKMAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NAxKQAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80LEowAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU=";player.play().catch(()=>{});}catch(e){}}
+function stopSpeak(){speakId++;try{player.pause();}catch(e){}if(canTTS)try{speechSynthesis.cancel();}catch(e){}}
+function deviceSpeak(text){if(!canTTS)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="en-US";
+  const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));const best=vs.find(v=>/premium|enhanced|natural|neural/i.test(v.name))||vs.find(v=>/samantha|ava|allison|serena|daniel/i.test(v.name));if(best)u.voice=best;
+  u.rate=.95;speechSynthesis.speak(u);}catch(e){}}
+async function speak(text){if(!st().tts||!text)return;stopSpeak();const id=speakId;
+  try{let url=ttsCache.get(text);
+    if(!url){const r=await fetch(base()+"/tts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text})});
+      if(!r.ok)throw 0;const b=await r.blob();if(b.size<200)throw 0;url=URL.createObjectURL(b);ttsCache.set(text,url);}
+    if(id!==speakId)return;player.src=url;await player.play();
+  }catch(e){if(id===speakId)deviceSpeak(text);}}
+function base(){return (st().url||DEFAULT_URL).replace(/\/+$/,"");}
 
-function startNew(){stopRec();const q=pick();S={q,said:"",fb:null,err:null,showRef:false};finalTxt="";
+function startNew(){stopRec(true);stopSpeak();const q=pick();S={q,said:"",fb:null,err:null,showRef:false};finalTxt="";
   if(q){const t=st();t.recent=[q.id,...(t.recent||[])].slice(0,25);H.save();}
-  H.go("explain");if(q)setTimeout(()=>speak(q.q),350);}
+  H.go("explain");if(q)speak(q.q);}
 
-function stopRec(){if(rec){try{rec.onend=null;rec.stop();}catch(e){}}rec=null;listening=false;}
-function startRec(){
-  if(!SR){H.toast("Voice typing isn't available here: use the 🎤 on your keyboard");const ta=$("#vxt");if(ta)ta.focus();return;}
-  if(canTTS)try{speechSynthesis.cancel();}catch(e){}
+/* ---- Voice in: record with the microphone, transcribe on the server (Whisper). Works in iPhone home-screen apps. ---- */
+let mr=null,chunks=[],stream=null,transcribing=false,recT0=0,recTimer=null;
+const canRec=!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+function mime(){for(const m of["audio/mp4","audio/webm;codecs=opus","audio/webm","audio/ogg"])if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m))return m;return "";}
+function stopRec(silent){clearInterval(recTimer);
+  if(mr&&mr.state!=="inactive"){if(silent)mr.onstop=()=>stopStream();try{mr.stop();}catch(e){}}else stopStream();
+  if(rec){try{rec.onend=null;rec.stop();}catch(e){}rec=null;}
+  listening=false;}
+function stopStream(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}}
+async function startRec(){
+  stopSpeak();
+  if(!canRec)return startBrowserRec();
+  try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});}
+  catch(e){H.toast("Microphone blocked: allow it for this app in Settings, or type your answer");return;}
+  const m=mime();chunks=[];
+  try{mr=new MediaRecorder(stream,m?{mimeType:m}:undefined);}catch(e){mr=new MediaRecorder(stream);}
+  mr.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
+  mr.onstop=()=>{stopStream();const blob=new Blob(chunks,{type:mr.mimeType||m||"audio/mp4"});mr=null;transcribe(blob);};
+  mr.start();listening=true;recT0=Date.now();H.haptic(15);paintMic();
+  recTimer=setInterval(()=>{const sec=Math.floor((Date.now()-recT0)/1000);const b=$("#vxmic b");if(b&&listening)b.textContent=`Listening… ${sec}s · tap to stop`;if(sec>=120)stopRec();},500);}
+async function transcribe(blob){
+  if(blob.size<1500){H.toast("I didn't hear anything, try again");paintMic();return;}
+  transcribing=true;paintMic();
+  try{const r=await fetch(base()+"/stt?lang="+lang().slice(0,2),{method:"POST",headers:{"Content-Type":blob.type||"application/octet-stream"},body:blob});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||j.error)H.toast(H.esc(j.error||"Couldn't transcribe, try again"));
+    else if(j.text){const ta=$("#vxt");const prev=ta?ta.value.trim():"";const v=(prev?prev+" ":"")+j.text;if(ta)ta.value=v;if(S)S.said=v;}
+    else H.toast("I didn't catch that, try again");
+  }catch(e){H.toast(navigator.onLine===false?"You're offline: type your answer":"Couldn't reach the server");}
+  transcribing=false;paintMic();}
+/* old browsers without MediaRecorder: built-in speech recognition */
+function startBrowserRec(){
+  if(!SR){H.toast("Voice isn't available here: use the 🎤 on your keyboard");const ta=$("#vxt");if(ta)ta.focus();return;}
   const ta=$("#vxt");finalTxt=ta?ta.value.trim():"";if(finalTxt)finalTxt+=" ";
   rec=new SR();rec.lang=lang();rec.continuous=true;rec.interimResults=true;
   rec.onresult=e=>{let interim="";for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)finalTxt+=r[0].transcript+" ";else interim+=r[0].transcript;}
     const t=$("#vxt");if(t)t.value=(finalTxt+interim).trimStart();};
-  rec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed")H.toast("Microphone blocked: allow it in Settings, or type your answer");else if(e.error!=="no-speech"&&e.error!=="aborted")H.toast("Voice stopped ("+H.esc(e.error)+")");};
+  rec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed")H.toast("Microphone blocked: allow it in Settings, or type your answer");};
   rec.onend=()=>{listening=false;rec=null;paintMic();};
-  try{rec.start();listening=true;H.haptic(15);}catch(e){listening=false;}
+  try{rec.start();listening=true;}catch(e){listening=false;}
   paintMic();}
-function paintMic(){const b=$("#vxmic");if(!b)return;b.classList.toggle("on",listening);b.querySelector("b").textContent=listening?"Listening… tap to stop":"Tap and explain out loud";}
+function paintMic(){const b=$("#vxmic");if(!b)return;b.classList.toggle("on",listening);b.classList.toggle("busy",transcribing);b.disabled=transcribing;
+  b.querySelector("b").textContent=transcribing?"Writing down what you said…":listening?"Listening… tap to stop":"Tap and explain out loud";}
 
 async function send(){
-  stopRec();const ta=$("#vxt");const said=(ta?ta.value:"").trim();S.said=said;
+  if(listening)return H.toast("Tap the mic to stop recording first");if(transcribing)return H.toast("Still writing down your answer…");const ta=$("#vxt");const said=(ta?ta.value:"").trim();S.said=said;
   if(said.split(/\s+/).length<3)return H.toast("Say a bit more first 🙂");
-  const t=st();const url=t.url||DEFAULT_URL;
+  const t=st();const url=base();
   busy=true;S.err=null;H.render();
   const q=S.q;
   try{const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q.q,ref:(q.ae||q.a)[0],e:q.e||"",said})});
     const j=await r.json().catch(()=>({error:"Unreadable answer from the server"}));
     if(!r.ok||j.error){S.err=j.error||("Server error "+r.status);}
     else{S.fb=j;t.n++;t.sum+=j.score|0;t.best=Math.max(t.best,j.score|0);H.save();H.addXP(j.score>=80?10:j.score>=50?6:3);
-      if(t.tts&&j.tip)speak(j.tip);}
+      if(j.tip&&!lang().startsWith("fr"))speak(j.tip);}
   }catch(e){S.err=navigator.onLine===false?"You're offline: feedback needs a connection.":"Couldn't reach the feedback server.";}
   busy=false;H.render();}
 
@@ -88,22 +131,22 @@ function view(){const t=st();
   <h1 class="vxq">${H.esc(q.q)} <button class="vxsay" data-vact="say" aria-label="Read the question">🔊</button></h1>
   <p class="sub" style="margin:-4px 0 14px">Explain it in your own words, like you would to your buddy.</p>${body}`;}
 
-function act(a){const t=st();
+function act(a){const t=st();unlock();
   switch(a){
-  case "mic":listening?stopRec():startRec();paintMic();break;
+  case "mic":if(transcribing)break;listening?stopRec():startRec();paintMic();break;
   case "send":send();break;
   case "setup":{const ta=$("#vxt");if(ta)S.said=ta.value;S.fb=null;S.showRef=false;S.err="nourl";H.render();break;}
   case "say":S&&S.q&&speak(S.q.q);break;
   case "next":startNew();break;
   case "retry":S.fb=null;S.err=null;H.render();break;
-  case "ref":{stopRec();const ta=$("#vxt");S.said=ta?ta.value.trim():S.said;S.showRef=true;S.err=null;H.render();break;}
-  case "close":stopRec();if(canTTS)try{speechSynthesis.cancel();}catch(e){}S=null;H.go("exam");break;
+  case "ref":{stopRec(true);const ta=$("#vxt");S.said=ta?ta.value.trim():S.said;S.showRef=true;S.err=null;H.render();break;}
+  case "close":stopRec(true);stopSpeak();S=null;H.go("exam");break;
   case "lang":t.lang=lang().startsWith("fr")?"en-US":"fr-FR";H.save();H.toast("Answer language: "+(t.lang==="fr-FR"?"French":"English"));{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
-  case "tts":t.tts=!t.tts;H.save();if(!t.tts&&canTTS)speechSynthesis.cancel();{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
+  case "tts":t.tts=!t.tts;H.save();if(!t.tts)stopSpeak();{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
   case "saveurl":{const v=($("#vxurl")||{}).value||"";const u=v.trim().replace(/\/+$/,"");if(!/^https:\/\/[^\s]+$/.test(u))return H.toast("That doesn't look like an https address");t.url=u;H.save();S.err=null;H.toast("Feedback server saved ✓");{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;}
   }}
 
 function bind(){const s=$("#vxch");if(s)s.onchange=()=>{st().ch=s.value;H.save();startNew();};}
 
-window.Voice={init:h=>{H=h;},view,act,bind,start:startNew,settings:()=>st(),stop:stopRec};
+window.Voice={init:h=>{H=h;},view,act,bind,start:startNew,settings:()=>st(),stop:()=>{stopRec(true);stopSpeak();}};
 })();
