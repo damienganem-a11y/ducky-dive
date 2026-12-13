@@ -48,10 +48,12 @@ function stopRec(silent){clearInterval(recTimer);
   if(mr&&mr.state!=="inactive"){if(silent)mr.onstop=()=>stopStream();try{mr.stop();}catch(e){}}else stopStream();
   if(rec){try{rec.onend=null;rec.stop();}catch(e){}rec=null;}
   listening=false;}
-function stopStream(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}}
+function setSession(t){try{if(navigator.audioSession)navigator.audioSession.type=t;}catch(e){}}
+function stopStream(){if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}setSession("playback");}
 async function startRec(){
   stopSpeak();
   if(!canRec)return startBrowserRec();
+  setSession("play-and-record"); // the podcast player sets "playback", which blocks the mic on iOS
   try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});}
   catch(e){const ta=$("#vxt");if(ta)S.said=ta.value;S.err="mic:"+(e&&e.name||"Error");H.render();return;}
   const m=mime();chunks=[];
