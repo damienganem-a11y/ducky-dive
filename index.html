@@ -10,6 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ducky Dive"><meta name="application-name" content="Ducky Dive">
+<script src="i18n.js"></script>
 <link rel="manifest" href="manifest.json?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=2"><link rel="apple-touch-icon" href="icon-180.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=2">
@@ -1070,10 +1071,11 @@ html,body{overscroll-behavior-y:none}
 <script src="hard.js"></script>
 <script src="course3.js"></script>
 <script src="figs.js"></script>
-<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="pod.js"></script><script src="train.js"></script><script src="voice.js"></script>
+<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="voice.js"></script>
 <script>
 {
 "use strict";
+L10N.apply();
 const CRS={
  aida2:{k:"aida2",name:"Freediver",full:"Freediver course",sub:"The basics · max 20 m",icon:"🤿",CH:window.CHAPTERS||[],CO:window.COURSE||{},maxd:20,req:"STA 2:00 · DYNB 40 m · CWTB 12 m",src:"the AIDA2 Freediver Manual v2.0 (2025)",acr:[]},
  aida3:{k:"aida3",name:"Advanced",full:"Advanced course",sub:"Train & progress · max 30 m",icon:"🚀",CH:window.CHAPTERS3||[],CO:window.COURSE3||{},maxd:30,req:"STA 2:45 · DYNB 55 m · CWTB 24 m",src:"the AIDA3 Advanced Freediver Manual v2.0 (2026)",acr:[["RV · VC · TLC","Residual volume · Vital capacity · Total lung capacity"],["TV · FRC","Tidal volume · Functional residual capacity"],["NB","Neutral buoyancy"],["MDR","Mammalian dive response"],["AV","Alternobaric vertigo"],["ppO₂","Partial pressure of oxygen"],["AGE","Arterial gas embolism"],["ENT","Ear, nose & throat doctor"]]}};
