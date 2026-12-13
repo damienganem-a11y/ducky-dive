@@ -1000,6 +1000,11 @@ body.haspod #app{padding-bottom:calc(env(safe-area-inset-bottom) + 260px)!import
 html,body{overscroll-behavior-y:none}
 .btn.mq{background:linear-gradient(180deg,#2f9fcb,#1a7aa8)!important}.btn.mq small{color:rgba(255,255,255,.92)!important}
 .dpl2 .dgo{background:linear-gradient(180deg,#3aa8d3,#1f84b3)!important}
+/* v43 battery: no endless decorative animation on full-screen blurred layers, no per-card backdrop blur */
+.rays{animation:none!important}
+.bubbles i{animation:none!important;display:none!important}
+.node.cur,.dr.cur .dd{animation-iteration-count:3!important}
+.g{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 </style>
 <canvas id="fx"></canvas>
 <div id="app"></div>

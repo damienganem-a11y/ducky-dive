@@ -169,7 +169,7 @@ const PILL={breathe:"Breathe-up",in:"Inhale",out:"Exhale",hold:"Hold",empty:"Emp
 const pill=p=>EX[R.id].g==="hold"&&p.k==="breathe"?"Pre-breathe":(PILL[p.k]||p.k);
 const SQ=["in","hold","out","empty"],isSq=()=>R&&R.id==="box";
 const hUI=p=>R&&isHold(p)&&!EX[R.id].noApnea;
-function start(id){const ph=phasesOf(id);R={id,ph,i:0,t0:Date.now(),off:0,paused:false,holds:[],contr:[],start:Date.now(),early:false,surf:false,lv:.25,lv0:.25};
+function start(id){const ph=phasesOf(id);R={id,ph,i:0,t0:Date.now(),off:0,paused:false,holds:[],contr:[],start:Date.now(),early:false,surf:false,lv:.25,lv0:.25};loop();
   awake(true);
   if(NA()){Native.notifState(true);Native.live.start(Object.assign({exercise:EX[id].n,emoji:EX[id].e},natState()));}
   H.go("trun");enter();}
@@ -253,7 +253,9 @@ function tick(){if(!R||R.done||R.paused)return;const p=R.ph[R.i],t=el();
     if(left<-1.5){catchUp();return;}
     if(left<=0){if(isHold(p)&&!EX[R.id].noApnea)R.holds.push(p.d);if(isHold(p)&&R.c1!=null&&p.d-R.c1>=30)R.surf=true;next(R.t0+(p.d-R.off)*1000);return;}}
   else if(isHold(p)){const m=Math.floor(t/30);if(m>0&&!R.cue["m"+m]){R.cue["m"+m]=1;beep(520,70);}}}
-function frame(){requestAnimationFrame(frame);if(!R||R.done)return;
+let rafOn=false,loopId=null;
+function loop(){if(loopId)return;loopId=setInterval(()=>{if(!R||R.done){clearInterval(loopId);loopId=null;return;}tick();},100);if(!rafOn){rafOn=true;requestAnimationFrame(frame);}}
+function frame(){if(!R||R.done||document.hidden){rafOn=false;return;}requestAnimationFrame(frame);
   const sq=document.getElementById("sqp");if(sq){const p=R.ph[R.i],t=R.paused?R.off:el(),side=Math.max(0,SQ.indexOf(p.k)),f=p.d?Math.min(1,t/p.d):0,L=sq.getTotalLength(),pt=sq.getPointAtLength(L*((side+f)/4)),o=document.getElementById("sqo");
     o.setAttribute("x",pt.x-22);o.setAttribute("y",pt.y-22);sq.style.strokeDashoffset=L*(1-(side+f)/4);sq.style.strokeDasharray=L;document.getElementById("ttm").textContent=String(Math.max(0,Math.ceil(p.d-t))).padStart(2,"0")+"s";
     const done=totalOf(R.ph.slice(0,R.i))+Math.min(t,p.d||0),tot=totalOf(R.ph),bt=document.getElementById("bxt"),br=document.getElementById("bxr");if(bt)bt.textContent=`${mmss(done)} of ${mmss(tot)}`;if(br)br.setAttribute("stroke-dashoffset",88*(1-done/tot));
@@ -264,7 +266,7 @@ function frame(){requestAnimationFrame(frame);if(!R||R.done)return;
   const tm=document.getElementById("ttm"),bar=document.getElementById("tbar");
   if(p.d){tm.textContent=fmt(Math.ceil(p.d-t));bar.style.transform=`scaleX(${Math.min(1,t/p.d)})`;}else{tm.textContent=fmt(t);bar.style.transform=`scaleX(${(t%60)/60})`;}
   const cur=document.querySelector("#ttrack .seg.on .sf");if(cur)cur.style.transform=`scaleX(${p.d?Math.min(1,t/p.d):Math.min(1,t/120)})`;}
-requestAnimationFrame(frame);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&R&&!R.done&&!rafOn){rafOn=true;requestAnimationFrame(frame);}});
 function next(at){if(R.i+1>=R.ph.length)return finish(!R.early);R.i++;enter(at);}
 function finish(full){const t=S(),x=EX[R.id],dur=Math.round((Date.now()-R.start)/1000),hold=x.noApnea?0:Math.round(R.holds.reduce((a,b)=>a+b,0)),mx=R.holds.length?Math.round(Math.max(...R.holds)):0;
   awake(false);natEnd();
@@ -296,6 +298,6 @@ function act(a,arg){const t=S();switch(a){
   case "pause":if(R.paused){R.t0=Date.now();R.paused=false;}else{R.off=el();R.paused=true;}{const c=document.getElementById("tctl");if(c)c.innerHTML=ctl();}nat();break;
   case "skip":next();break;
   case "quit":if(R&&!R.done){const p=R.ph[R.i];if(isHold(p))R.holds.push(el());finish(false);}else H.go("train");break;}}
-setInterval(()=>{if(R&&!R.done)tick();},100);
+
 window.Train={voiceList,init(h){H=h;},home,setup,runView,doneView,act,trophies:TRO,running:()=>!!(R&&!R.done),stats:()=>({pb:S().pb,streak:streak(),week:holdSum(weekStart()),trainedToday:S().log.some(x=>day(x.t)===today())})};
 })();
