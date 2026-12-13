@@ -1,0 +1,158 @@
+{
+ "ladder": {
+  "t": "La scala AIDA",
+  "c": "Ogni livello scende più in profondità e richiede apnee più lunghe. AIDA4 aggiunge il primo soccorso."
+ },
+ "airway": {
+  "t": "Il percorso dell'aria",
+  "c": "Dal naso o dalla bocca fino agli alveoli, dove avvengono gli scambi gassosi."
+ },
+ "alveolus": {
+  "t": "Scambi gassosi in un alveolo",
+  "c": "Pareti spesse una sola cellula. I gas diffondono dall'alta alla bassa concentrazione."
+ },
+ "circulation": {
+  "t": "Due circuiti in serie",
+  "c": "Le arterie partono dal cuore, le vene vi ritornano. I polmoni sono l'eccezione per i colori."
+ },
+ "diaphragm": {
+  "t": "Respirare: lavora il diaframma",
+  "c": "Inspirazione = il diaframma si contrae e si appiattisce. Espirazione = si rilassa e l'aria esce passivamente."
+ },
+ "hypervent": {
+  "t": "Perché l'iperventilazione è una trappola",
+  "c": "Aggiunge pochissimo O₂. Abbassa la CO₂, così lo stimolo a respirare arriva troppo tardi."
+ },
+ "cycle": {
+  "t": "Il ciclo respiratorio dell'apnea",
+  "c": "Nessun breath-up speciale: le stesse 4 fasi ogni volta."
+ },
+ "fullbreath": {
+  "t": "Un respiro completo, in due tempi",
+  "c": "Prima la pancia, poi il petto. Spalle morbide, poi chiudi la glottide."
+ },
+ "boyle": {
+  "t": "Legge di Boyle: profondità e volume d'aria",
+  "c": "La pressione aumenta di 1 bar ogni 10 m. L'aria si riduce più in fretta vicino alla superficie."
+ },
+ "ear": {
+  "t": "Anatomia dell'orecchio",
+  "c": "Orecchio esterno: pieno d'acqua. Orecchio medio: aria, lo compensi. Orecchio interno: liquido, non devi fare nulla."
+ },
+ "middleear": {
+  "t": "Perché compensi",
+  "c": "Scendere senza compensare spinge il timpano verso l'interno. Compensare manda aria lungo la tromba di Eustachio."
+ },
+ "sinuses": {
+  "t": "I seni paranasali: spazi d'aria nel cranio",
+  "c": "Un viso visto di fronte. Come l'orecchio medio, quest'aria viene compressa quando scendi. I seni si compensano da soli insieme alle orecchie, attraverso piccoli canali verso il naso. Bloccati da un raffreddore, fanno male: non immergerti mai congestionato."
+ },
+ "valfren": {
+  "t": "Valsalva o Frenzel",
+  "c": "Stesso obiettivo, motore diverso: polmoni e pancia, oppure lingua con la gola chiusa."
+ },
+ "duckdive": {
+  "t": "La capovolta in 5 passi",
+  "c": "Distenditi, piegati in vita, bracciata, compensa, pinneggia una volta in verticale."
+ },
+ "tumble": {
+  "t": "La virata a capriola in avanti",
+  "c": "Afferra con il pollice in su, raccogliti e rotola in avanti, poi una trazione decisa e pinneggia verso l'alto."
+ },
+ "safety": {
+  "t": "Dove ti incontra l'apneista di sicurezza",
+  "c": "Gli ultimi 10 m sono i più critici. Incontra l'apneista lì, davanti a lui e circa 1 m più in basso."
+ },
+ "safebtt": {
+  "t": "Soccorso in sincope: SAFE, poi BTT",
+  "c": "Prenditi il tuo tempo. Soffiare sul viso è il passo più efficace, quindi togli prima tutta l'attrezzatura facciale."
+ },
+ "line": {
+  "t": "L'allestimento del cavo",
+  "c": "Ogni pezzo ha un ruolo di sicurezza: il fermo evita che la longe si impigli sulla zavorra."
+ },
+ "disciplines": {
+  "t": "Le discipline dell'apnea",
+  "c": "Discipline in piscina a sinistra, discipline di profondità a destra. AIDA riconosce i record di VWT ma non organizza gare con la slitta, e ha abbandonato l'assetto No Limits per motivi di sicurezza."
+ },
+ "blood": {
+  "t": "Di cosa è fatto il sangue",
+  "c": "Circa l'8 % del peso corporeo. L'emoglobina dei globuli rossi trasporta la maggior parte dell'ossigeno."
+ },
+ "lungvol": {
+  "t": "I volumi polmonari",
+  "c": "CV = VRI + VC + VRE · CFR = VRE + VR · CPT = CV + VR"
+ },
+ "mdrmap": {
+  "t": "La risposta di immersione dei mammiferi",
+  "c": "Più fattori scatenanti (apnea, acqua fredda sul viso, pressione), più adattamenti: cuore più lento, blood shift, effetto milza, meno sangue agli arti e metabolismo più basso. Una risposta, non un singolo riflesso."
+ },
+ "orange": {
+  "t": "Il blood shift: l'arancia",
+  "c": "L'aria (la polpa) si riduce, i vasi sanguigni (la buccia) si riempiono: l'insieme si riduce molto meno della sola aria."
+ },
+ "freefall": {
+  "t": "Lo sforzo in un tuffo CWTB a 30 m",
+  "c": "Assetto neutro a 10 m. Solo circa 20 m di pinneggiata decisa."
+ },
+ "wetsuit": {
+  "t": "Lo spessore della muta cambia tutto il tuffo",
+  "c": "Stessa profondità neutra, ma una muta spessa galleggia di più in alto e pesa di più in profondità."
+ },
+ "steer": {
+  "t": "Guidare la caduta libera",
+  "c": "Tieni sempre gli occhi sul cavo. Inclinarti in avanti o indietro dipende dalla distribuzione del peso o da tensione nelle gambe: correggi con piccoli movimenti della testa. Derivare di lato dipende da peso o tensione diseguali: correggi presto la causa, e in FIM o CNF ruota un piede verso l'esterno come un timone."
+ },
+ "eardrum": {
+  "t": "Lesioni del timpano",
+  "c": "Una perforazione è un forellino, una rottura è uno strappo grande. Resta all'asciutto, vai dal medico."
+ },
+ "swb": {
+  "t": "Sincope in acque basse: perché gli ultimi 10 m",
+  "c": "Modello illustrativo di un tuffo a 30 m. L'O₂ rimasto nei polmoni cala costantemente, ma la pressione si dimezza negli ultimi 10 m: 0,18 bar a 10 m possono scendere sotto 0,1 bar intorno ai 4 m."
+ },
+ "surfint": {
+  "t": "Regole pratiche per l'intervallo in superficie",
+  "c": "Riposa in superficie prima del tuffo successivo. Dipende anche da numero di tuffi, forma fisica e salute."
+ },
+ "wu_sta": {
+  "t": "Tabella di riscaldamento: statica (STA)",
+  "c": "Usa la prima contrazione come riferimento, non l'orologio."
+ },
+ "wu_more": {
+  "t": "Riscaldamenti per DYNB e profondità",
+  "c": "In DYNB quasi tutto il rilassamento si fa a secco. In profondità, risparmia le gambe con discese in FIM."
+ },
+ "co2_sta": {
+  "t": "Tabella CO₂: statica, a tempo",
+  "c": "Apnea fissa a circa il 50 % della tua STA massima. Il recupero cala di 15 s a ogni giro. Da soli = solo a secco."
+ },
+ "co2_dyn": {
+  "t": "Tabella CO₂: dinamica",
+  "c": "Sforzi più brevi, più ripetizioni: 20 vasche da 25 m in totale."
+ },
+ "contractions": {
+  "t": "Cosa scatena le contrazioni",
+  "c": "Non solo la CO₂: il tronco encefalico combina segnali chimici e meccanici."
+ },
+ "foodweb": {
+  "t": "Togliere i grandi predatori rompe la scogliera",
+  "c": "Una reazione a catena che finisce con le alghe che soffocano il corallo."
+ },
+ "toxins": {
+  "t": "Le tossine risalgono la catena alimentare",
+  "c": "Ogni passaggio le concentra di più. L'uomo ingerisce circa 50.000 particelle di microplastica all'anno."
+ },
+ "lmcbo": {
+  "t": "LMC o sincope",
+  "c": "Entrambe derivano dalla carenza di ossigeno, verso la fine di un tuffo o subito dopo. Entrambe significano che è stato commesso un errore."
+ },
+ "warnsigns": {
+  "t": "Riconoscere un apneista in difficoltà",
+  "c": "L'ipossia si sviluppa gradualmente: un compagno attento può vederla arrivare. Se pensi di dover intervenire, intervieni."
+ },
+ "squeezeflow": {
+  "t": "Sospetto squeeze polmonare: cosa fare",
+  "c": "Una lesione grave, da non trattare mai come uno strappo muscolare. Segni dopo la riemersione: oppressione al petto, sibili, fiato corto persistente, tosse, liquido rosato e schiumoso. Ritorno in acqua: almeno 1 settimana, e solo con il nulla osta medico."
+ }
+}
