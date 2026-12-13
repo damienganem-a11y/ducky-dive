@@ -1,0 +1,7 @@
+# Lets Cloudflare deploy the feedback server straight from this repo
+# (Workers > Create > Import a repository, root directory: worker).
+name = "ducky-feedback"
+main = "feedback-worker.js"
+compatibility_date = "2026-12-01"
+# Keep variables set in the Cloudflare dashboard (DAILY_LIMIT, ALLOWED_ORIGINS) on each deploy.
+keep_vars = true
