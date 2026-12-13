@@ -1233,7 +1233,6 @@ function dive(){
     <button class="qb g press" data-go="pods"><img class="ui" src="img/ui/podcast.webp" alt="">Listen</button>
   </div>
   ${hardSw()}
-  <button class="vxgo g press" data-vact="next"><span class="hi">🎙️</span><span class="ht"><b>Explain it out loud</b><small>Answer in your own words, Claude coaches you</small></span><span class="ch">›</span></button>
   <div class="dph2"><b>Dive path</b><span>${MAXD} m · ${CH.length} stops</span></div>
   <ol class="dpl2">${rows}
     <li><button class="dr dexam" data-tab="exam"><span class="dd im"><img class="chi" src="img/ui/exam.webp" alt=""></span><span class="dt"><small>Bottom plate · ${MAXD} m</small><b>Mock exam</b><span class="ds">${EXAM_N} questions · pass at 75%</span></span><span class="dx">›</span></button></li></ol>
@@ -1425,6 +1424,8 @@ function exam(){
       <div class="grid4" style="margin:0"><div class="st g"><small>Questions</small><b>${EXAM_N}</b></div><div class="st g"><small>Time</small><b>${EXAM_MIN} min</b></div><div class="st g"><small>Pass mark</small><b>75%</b></div><div class="st g"><small>Your best</small><b>${be==null?"–":be+"%"}</b></div></div>
       <p class="sub" style="font-size:14px">Questions from every chapter. You can go back and change answers. Pass = +100 XP, plus +5 XP per correct answer.</p>
       ${hardSw()}<button class="btn y" data-act="startexam">Start the exam${HARDON?" 🔥":""}</button></div>
+    <h2 class="sec">Oral exam</h2>
+    <button class="vxgo g press" data-vact="next"><span class="hi">🎙️</span><span class="ht"><b>Explain it out loud</b><small>A question is read to you, you answer in your own words, Claude gives you feedback</small></span><span class="ch">›</span></button>
     ${p.exams.length?`<h2 class="sec">History</h2><div class="g brk">${p.exams.slice(-6).reverse().map(e=>{const v=Math.round(100*e.s/e.t);return `<div class="r"><span>${new Date(e.d).toLocaleDateString()}</span><b class="${v>=75?"pass":"fail"}">${v}%</b><div class="b"><i style="width:${v}%;background:${v>=75?"var(--green)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>`:""}`;}
   const it=E.list[E.i], q=it.q, left=Math.max(0,E.end-Date.now()), an=E.list.filter(x=>x.pick!==null).length;
   return `<div class="exh"><button class="x g" data-act="quitexam" aria-label="Close">‹</button><b>Mock Exam</b><span class="ept ${left<120000?"low":""}">⏱ <span id="tm">${fmt(left)}</span></span><span class="ept">${an}/${E.list.length}</span></div>

@@ -97,7 +97,7 @@ function act(a){const t=st();
   case "next":startNew();break;
   case "retry":S.fb=null;S.err=null;H.render();break;
   case "ref":{stopRec();const ta=$("#vxt");S.said=ta?ta.value.trim():S.said;S.showRef=true;S.err=null;H.render();break;}
-  case "close":stopRec();if(canTTS)try{speechSynthesis.cancel();}catch(e){}S=null;H.go("dive");break;
+  case "close":stopRec();if(canTTS)try{speechSynthesis.cancel();}catch(e){}S=null;H.go("exam");break;
   case "lang":t.lang=lang().startsWith("fr")?"en-US":"fr-FR";H.save();H.toast("Answer language: "+(t.lang==="fr-FR"?"French":"English"));{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
   case "tts":t.tts=!t.tts;H.save();if(!t.tts&&canTTS)speechSynthesis.cancel();{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
   case "saveurl":{const v=($("#vxurl")||{}).value||"";const u=v.trim().replace(/\/+$/,"");if(!/^https:\/\/[^\s]+$/.test(u))return H.toast("That doesn't look like an https address");t.url=u;H.save();S.err=null;H.toast("Feedback server saved ✓");{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;}
