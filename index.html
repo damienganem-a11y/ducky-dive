@@ -1059,6 +1059,12 @@ html,body{overscroll-behavior-y:none}
 .dpi p{margin:10px 0 2px;font-size:13.5px;color:var(--mute)}.dn{display:block;font-size:30px;font-weight:800;letter-spacing:-.5px;font-family:Georgia,serif;color:var(--ink)}.dc{display:block;font-size:19px;color:var(--ink)}.dpi em{display:block;font-style:normal;font-size:12.5px;color:var(--goldt);font-weight:700;margin-top:2px}
 .dr2{display:flex;justify-content:center;gap:18px;margin:16px 0 12px;font-weight:700;font-size:14px}.dr2 small{display:block;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--mute);font-weight:800}
 .dpi i{display:block;font-size:11px;color:var(--dim)}
+/* language picker (Me page + first screen) */
+.langc{padding:14px 16px;margin-top:10px}.langc>b{display:block;font-size:15px;font-weight:800}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.langs button{flex:1 1 calc(50% - 8px);min-width:0;min-height:44px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid rgba(15,42,68,.12);font:inherit;font-weight:700;font-size:14.5px;display:flex;align-items:center;justify-content:center;gap:7px;color:var(--ink)}
+.langs button.on{background:var(--cyan);border-color:transparent;color:#fff}
+.langw{margin-top:16px}
 </style>
 <canvas id="fx"></canvas>
 <div id="app"></div>
@@ -1076,15 +1082,16 @@ html,body{overscroll-behavior-y:none}
 {
 "use strict";
 L10N.apply();
+const tr=window.t,tp=window.tp;
 const CRS={
- aida2:{k:"aida2",name:"Freediver",full:"Freediver course",sub:"The basics · max 20 m",icon:"🤿",CH:window.CHAPTERS||[],CO:window.COURSE||{},maxd:20,req:"STA 2:00 · DYNB 40 m · CWTB 12 m",src:"the AIDA2 Freediver Manual v2.0 (2025)",acr:[]},
- aida3:{k:"aida3",name:"Advanced",full:"Advanced course",sub:"Train & progress · max 30 m",icon:"🚀",CH:window.CHAPTERS3||[],CO:window.COURSE3||{},maxd:30,req:"STA 2:45 · DYNB 55 m · CWTB 24 m",src:"the AIDA3 Advanced Freediver Manual v2.0 (2026)",acr:[["RV · VC · TLC","Residual volume · Vital capacity · Total lung capacity"],["TV · FRC","Tidal volume · Functional residual capacity"],["NB","Neutral buoyancy"],["MDR","Mammalian dive response"],["AV","Alternobaric vertigo"],["ppO₂","Partial pressure of oxygen"],["AGE","Arterial gas embolism"],["ENT","Ear, nose & throat doctor"]]}};
+ aida2:{k:"aida2",name:tr("Freediver"),full:tr("Freediver course"),sub:tr("The basics · max 20 m"),icon:"🤿",CH:window.CHAPTERS||[],CO:window.COURSE||{},maxd:20,req:"STA 2:00 · DYNB 40 m · CWTB 12 m",src:tr("the AIDA2 Freediver Manual v2.0 (2025)"),acr:[]},
+ aida3:{k:"aida3",name:tr("Advanced"),full:tr("Advanced course"),sub:tr("Train & progress · max 30 m"),icon:"🚀",CH:window.CHAPTERS3||[],CO:window.COURSE3||{},maxd:30,req:"STA 2:45 · DYNB 55 m · CWTB 24 m",src:tr("the AIDA3 Advanced Freediver Manual v2.0 (2026)"),acr:[["RV · VC · TLC",tr("Residual volume · Vital capacity · Total lung capacity")],["TV · FRC",tr("Tidal volume · Functional residual capacity")],["NB",tr("Neutral buoyancy")],["MDR",tr("Mammalian dive response")],["AV",tr("Alternobaric vertigo")],["ppO₂",tr("Partial pressure of oxygen")],["AGE",tr("Arterial gas embolism")],["ENT",tr("Ear, nose & throat doctor")]]}};
 Object.values(CRS).forEach(c=>{const H=(window.HARD||{})[c.k]||{};c.ALLQ=[];c.CH.forEach((ch,ci)=>ch.qs.forEach((q,qi)=>{q.id=ch.id+":"+qi;q.ch=ch.id;q.ci=ci;q.ae=q.a;const h=(H[ch.id]||[])[qi];if(h&&h[0]===q.a[0])q.ah=h;c.ALLQ.push(q);}));});
 /* Hard mode: same questions and correct answer, wrong answers that are close and the same length */
 let HARDON=localStorage.getItem("dd.hard")==="1";
 function setHard(on){HARDON=!!on;try{localStorage.setItem("dd.hard",HARDON?"1":"0");}catch(e){}Object.values(CRS).forEach(c=>c.ALLQ.forEach(q=>{q.a=HARDON&&q.ah?q.ah:q.ae;}));}
 setHard(HARDON);
-function hardSw(){return `<button class="hsw g press ${HARDON?"on":""}" data-act="hard" aria-pressed="${HARDON}"><span class="hi">🔥</span><span class="ht"><b>Hard answers</b><small>${HARDON?"On: every wrong answer looks right":"Off: tap for tricky wrong answers"}</small></span><i class="tg"></i></button>`;}
+function hardSw(){return `<button class="hsw g press ${HARDON?"on":""}" data-act="hard" aria-pressed="${HARDON}"><span class="hi">🔥</span><span class="ht"><b>${tr("Hard answers")}</b><small>${HARDON?tr("On: every wrong answer looks right"):tr("Off: tap for tricky wrong answers")}</small></span><i class="tg"></i></button>`;}
 let CUR=CRS.aida2, CH, COURSE, MAXD, ALLQ;
 function useCourse(k){CUR=CRS[k]||CRS.aida2;CH=CUR.CH;COURSE=CUR.CO;MAXD=CUR.maxd;ALLQ=CUR.ALLQ;}
 useCourse("aida2");
@@ -1092,9 +1099,9 @@ const EXAM_N=30, EXAM_MIN=25, PASS=.75, BLITZ_S=60, GOAL=20;
 const COLORS=["#9ff3ff","#ffd84a","#ff9fc3","#8ff5c4","#c6b4ff","#ffb37a"];
 /* Levels come from course milestones, never from XP: complete stops (chapters) on the dive path, then pass the mock exam.
    need: 0 = start, 1 = first stop, a fraction = that share of the stops (rounded up), "all" = every stop, "exam" = every stop + a passed mock exam. */
-const RANKS=[["Snorkeler","🫧",0],["Duck Diver","🦆",1],["Reef Explorer","🐠",.25],["Blue Diver","🐬",.5],["Deep Diver","🐋",.75],["Freediver","🤿","all"],["Ocean Master","🔱","exam"]];
+const RANKS=[[tr("Snorkeler"),"🫧",0],[tr("Duck Diver"),"🦆",1],[tr("Reef Explorer"),"🐠",.25],[tr("Blue Diver"),"🐬",.5],[tr("Deep Diver"),"🐋",.75],[tr("Freediver"),"🤿","all"],[tr("Ocean Master"),"🔱","exam"]];
 /* AIDA3 continues the same ladder: levels 8 to 14, same milestones */
-const RANKS3=[["Kelp Ranger","🌿"],["Wreck Explorer","⚓"],["Manta Glider","🌊"],["Twilight Diver","🌒"],["Abyss Walker","🦑"],["Trench Diver","🐳"],["Deep Legend","👑"]].map((x,i)=>[x[0],x[1],RANKS[i][2]]);
+const RANKS3=[[tr("Kelp Ranger"),"🌿"],[tr("Wreck Explorer"),"⚓"],[tr("Manta Glider"),"🌊"],[tr("Twilight Diver"),"🌒"],[tr("Abyss Walker"),"🦑"],[tr("Trench Diver"),"🐳"],[tr("Deep Legend"),"👑"]].map((x,i)=>[x[0],x[1],RANKS[i][2]]);
 const RK=crs=>crs.k==="aida3"?RANKS3:RANKS, LBASE=crs=>crs.k==="aida3"?RANKS.length:0;
 /* rank medal: img/tro/r<global index>.webp (r0–r6 AIDA2, r7–r13 AIDA3); a bubble with the emoji until the art exists */
 const rImg=(crs,i)=>`<img src="img/tro/r${LBASE(crs)+i}.webp" alt="" onerror="this.outerHTML='<span class=remo>'+this.dataset.e+'</span>'" data-e="${RK(crs)[i][1]}">`;
@@ -1102,29 +1109,29 @@ const rImg=(crs,i)=>`<img src="img/tro/r${LBASE(crs)+i}.webp" alt="" onerror="th
 const unlocked=(p,k)=>k!=="aida3"||!!(p.grad&&p.grad.aida2);
 const LEGACY_XP=[0,150,400,800,1400,2200,3200]; /* the old XP thresholds: only used once, so nobody drops a level when they update */
 const BADGES=[
- ["first","🫧","First breath","First correct answer"],
- ["combo5","🔥","On fire","5 correct in a row"],
- ["combo15","☄️","Unstoppable","15 correct in a row"],
- ["perfect","💎","Perfect dive","100% on a full chapter quiz"],
- ["pearl1","🦪","First pearl","Complete your first stop"],
- ["pearl5","🐚","Pearl diver","Complete 5 stops"],
- ["pearl11","👑","All the pearls","Complete every stop"],
- ["comeback","🔁","Comeback","Fix a question you got wrong"],
- ["exam","🎓","Mock certified","Pass a mock exam"],
- ["exam90","🏆","Top of the class","90%+ on a mock exam"],
- ["blitz10","⚡","Speed demon","10+ in a blitz"],
- ["blitz20","🌩️","Lightning","20+ in a blitz"],
- ["streak3","📅","3-day streak","Train 3 days in a row"],
- ["streak7","🗓️","Week warrior","Train 7 days in a row"],
- ["goal","🎯","Daily goal","Answer 20 in one day"],
- ["plate","🏁","Bottom plate","Become an Ocean Master"],
- ["buddy","🤝","Challenger","Send a buddy challenge"],
- ["rank4","🐬","Halfway down","Reach level 4: Blue Diver"],
- ["book","📚","Bookworm","Finish every part of a chapter (Full course)"]];
-const BGROUPS=[["Course journey",["pearl1","pearl5","rank4","pearl11","book","plate"]],["Getting started",["first","goal","streak3","streak7","comeback","buddy"]],["Skill & speed",["perfect","combo5","combo15","blitz10","blitz20","exam","exam90"]]];
-const MODES={full:["🎓","Full course","Every chapter split into parts: read a part, mini-quiz, next part… then the full chapter test. The complete course theory.","≈ 15 min / chapter",["Every detail of the manual, in plain words","Learn step by step, quiz as you go"]],
- standard:["📘","Standard","Each chapter explained topic by topic in short paragraphs, plus key numbers and traps, then the chapter quiz.","≈ 5 min / chapter",["Understand the why, not just the what","Good balance of depth and speed"]],
- speed:["⚡","Speedrun","The essentials only: TL;DR, key numbers, exam traps, then the chapter quiz.","≈ 2 min / chapter",["Fastest way to exam-ready","Best if you've done a course before"]]};
+ ["first","🫧",tr("First breath"),tr("First correct answer")],
+ ["combo5","🔥",tr("On fire"),tr("5 correct in a row")],
+ ["combo15","☄️",tr("Unstoppable"),tr("15 correct in a row")],
+ ["perfect","💎",tr("Perfect dive"),tr("100% on a full chapter quiz")],
+ ["pearl1","🦪",tr("First pearl"),tr("Complete your first stop")],
+ ["pearl5","🐚",tr("Pearl diver"),tr("Complete 5 stops")],
+ ["pearl11","👑",tr("All the pearls"),tr("Complete every stop")],
+ ["comeback","🔁",tr("Comeback"),tr("Fix a question you got wrong")],
+ ["exam","🎓",tr("Mock certified"),tr("Pass a mock exam")],
+ ["exam90","🏆",tr("Top of the class"),tr("90%+ on a mock exam")],
+ ["blitz10","⚡",tr("Speed demon"),tr("10+ in a blitz")],
+ ["blitz20","🌩️",tr("Lightning"),tr("20+ in a blitz")],
+ ["streak3","📅",tr("3-day streak"),tr("Train 3 days in a row")],
+ ["streak7","🗓️",tr("Week warrior"),tr("Train 7 days in a row")],
+ ["goal","🎯",tr("Daily goal"),tr("Answer 20 in one day")],
+ ["plate","🏁",tr("Bottom plate"),tr("Become an Ocean Master")],
+ ["buddy","🤝",tr("Challenger"),tr("Send a buddy challenge")],
+ ["rank4","🐬",tr("Halfway down"),tr("Reach level 4: Blue Diver")],
+ ["book","📚",tr("Bookworm"),tr("Finish every part of a chapter (Full course)")]];
+const BGROUPS=[[tr("Course journey"),["pearl1","pearl5","rank4","pearl11","book","plate"]],[tr("Getting started"),["first","goal","streak3","streak7","comeback","buddy"]],[tr("Skill & speed"),["perfect","combo5","combo15","blitz10","blitz20","exam","exam90"]]];
+const MODES={full:["🎓",tr("Full course"),tr("Every chapter split into parts: read a part, mini-quiz, next part… then the full chapter test. The complete course theory."),tr("≈ 15 min / chapter"),[tr("Every detail of the manual, in plain words"),tr("Learn step by step, quiz as you go")]],
+ standard:["📘",tr("Standard"),tr("Each chapter explained topic by topic in short paragraphs, plus key numbers and traps, then the chapter quiz."),tr("≈ 5 min / chapter"),[tr("Understand the why, not just the what"),tr("Good balance of depth and speed")]],
+ speed:["⚡",tr("Speedrun"),tr("The essentials only: TL;DR, key numbers, exam traps, then the chapter quiz."),tr("≈ 2 min / chapter"),[tr("Fastest way to exam-ready"),tr("Best if you've done a course before")]]};
 const nParts=()=>CH.reduce((a,c)=>a+(COURSE[c.id]||[]).length,0);
 const partsDone=(p,c)=>(COURSE[c.id]||[]).filter((x,k)=>p.parts[c.id+":"+k]).length;
 const allPartsDone=p=>CH.reduce((a,c)=>a+partsDone(p,c),0);
@@ -1149,19 +1156,19 @@ const cOf=x=>x.cs[CUR.k];
 const REMK="dd.rem"; let REM={on:false,h:19,m:0}; try{Object.assign(REM,JSON.parse(localStorage.getItem(REMK)||"{}"));}catch(e){}
 let remT=null;
 const remSave=()=>{try{localStorage.setItem(REMK,JSON.stringify(REM));}catch(e){}};
-const REMTX=[["🦆 Time for a quick dive","5 questions or one lesson: 3 minutes is enough."],["🫁 Breath training today?","A CO₂ table, or a calm breathing session to unwind."],["🤿 Your rope is waiting","Every question you master takes you a little deeper."],["🎯 Close your daily goal","A few questions and today's ring is full."]];
+const REMTX=[[tr("🦆 Time for a quick dive"),tr("5 questions or one lesson: 3 minutes is enough.")],[tr("🫁 Breath training today?"),tr("A CO₂ table, or a calm breathing session to unwind.")],[tr("🤿 Your rope is waiting"),tr("Every question you master takes you a little deeper.")],[tr("🎯 Close your daily goal"),tr("A few questions and today's ring is full.")]];
 function remSoon(){clearTimeout(remT);remT=setTimeout(remRefresh,1500);}
 /* the next 7 days at REM.h:REM.m, skipping today once you've practised; rebuilt after every save */
 function remRefresh(){ if(!window.Native||!Native.ok) return; if(!REM.on){Native.cancel("rem");return;}
   const p=me(), now=new Date(), ts=p?Train.stats():{streak:0}, done=!!p&&(p.streak.d===today()||ts.trainedToday), st=p?Math.max(liveStreak(p),ts.streak):0, items=[];
   for(let i=0;i<7;i++){ const d=new Date(); d.setDate(d.getDate()+i); d.setHours(REM.h,REM.m,0,0); if(d<=now||(i===0&&done)) continue;
     const keep=st>=2&&(i===0||(i===1&&done)), tx=REMTX[d.getDate()%REMTX.length];
-    items.push({id:"d"+i,title:keep?`🔥 Your ${st}-day streak ends tonight`:tx[0],body:keep?"Two minutes keeps it alive: a quick quiz or a breathing session.":tx[1],at:d.getTime()}); }
+    items.push({id:"d"+i,title:keep?"🔥 "+tr("Your {n}-day streak ends tonight",{n:st}):tx[0],body:keep?tr("Two minutes keeps it alive: a quick quiz or a breathing session."):tx[1],at:d.getTime()}); }
   Native.schedule("rem",items); }
 function remCard(){ if(!window.Native||!Native.ok) return "";
   const hm=String(REM.h).padStart(2,"0")+":"+String(REM.m).padStart(2,"0");
-  return `<div class="g pl" style="margin-top:10px"><span style="font-size:26px">🔔</span><span class="tx"><b>Daily reminder</b><span>${REM.on?`Every day at <input type="time" id="remtime" value="${hm}" style="font:inherit;font-weight:800;color:inherit;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:2px 6px">, skipped once you've practised`:"A nudge each day, plus a warning before you lose your streak"}</span></span><button style="font-weight:800;color:inherit" data-act="remtoggle">${REM.on?"Turn off":"Turn on"}</button></div>`; }
-document.addEventListener("change",e=>{ if(e.target&&e.target.id==="remtime"&&e.target.value){ const [h,m]=e.target.value.split(":").map(Number); REM.h=h; REM.m=m; remSave(); remRefresh(); toast(`🔔 Reminder set for ${e.target.value}`); } });
+  return `<div class="g pl" style="margin-top:10px"><span style="font-size:26px">🔔</span><span class="tx"><b>${tr("Daily reminder")}</b><span>${REM.on?`${tr("Every day at")} <input type="time" id="remtime" value="${hm}" style="font:inherit;font-weight:800;color:inherit;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:2px 6px">, ${tr("skipped once you've practised")}`:tr("A nudge each day, plus a warning before you lose your streak")}</span></span><button style="font-weight:800;color:inherit" data-act="remtoggle">${REM.on?tr("Turn off"):tr("Turn on")}</button></div>`; }
+document.addEventListener("change",e=>{ if(e.target&&e.target.id==="remtime"&&e.target.value){ const [h,m]=e.target.value.split(":").map(Number); REM.h=h; REM.m=m; remSave(); remRefresh(); toast("🔔 "+tr("Reminder set for {t}",{t:e.target.value})); } });
 document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") remSoon(); });
 function save(){ try{localStorage.setItem(KEY,JSON.stringify(mem));}catch(e){} remSoon(); }
 load();
@@ -1193,13 +1200,13 @@ const TIMG=id=>`<img class="bimg" src="img/tro/${id}.webp" alt="" onerror="this.
 function stopsDone(s,crs=CUR){return crs.CH.filter(c=>s.mast[c.id]).length;}
 function examPassed(s){return s.exams.some(e=>e.s/e.t>=PASS);}
 function stopsNeed(k,N){const n=RANKS[k][2];return typeof n==="number"?(n<1&&n>0?Math.ceil(N*n):n):N;}
-function needTxt(k,N){const n=RANKS[k][2];return k===0?"Start the course":n===1?"Complete your first stop":n==="all"?`Complete all ${N} stops`:n==="exam"?"All stops + pass the mock exam":`Complete ${stopsNeed(k,N)} of ${N} stops`;}
+function needTxt(k,N){const n=RANKS[k][2];return k===0?tr("Start the course"):n===1?tr("Complete your first stop"):n==="all"?tr("Complete all {n} stops",{n:N}):n==="exam"?tr("All stops + pass the mock exam"):tr("Complete {k} of {n} stops",{k:stopsNeed(k,N),n:N});}
 function earnedLvl(s,crs=CUR){const n=stopsDone(s,crs),N=crs.CH.length;let i=0;for(let k=1;k<RANKS.length;k++){if(n>=stopsNeed(k,N)&&(RANKS[k][2]!=="exam"||examPassed(s)))i=k;else break;}return i;}
 function rankOf(s,crs=CUR){const RS=RK(crs),b=LBASE(crs),i=Math.min(RS.length-1,s.lvl||0),N=crs.CH.length,n=stopsDone(s,crs),nx=i+1<RS.length?i+1:null;
   const need=nx==null?N:stopsNeed(nx,N), exam=nx!=null&&RS[nx][2]==="exam"&&n>=N;
   const left=Math.max(0,need-n);
   return{i,b,RS,crs,lv:b+i+1,name:RS[i][0],e:RS[i][1],n,N,nx,need,exam,left,pct:nx==null?1:exam?0:Math.min(1,n/need),
-    next:nx==null?(crs.k==="aida2"?"AIDA2 complete. Keep going in AIDA3!":"Every level done. Legend of the deep!"):exam?`Pass the mock exam to become ${RS[nx][1]} ${RS[nx][0]}`:`${left} more stop${left===1?"":"s"} to ${RS[nx][1]} ${RS[nx][0]}`};}
+    next:nx==null?(crs.k==="aida2"?tr("AIDA2 complete. Keep going in AIDA3!"):tr("Every level done. Legend of the deep!")):exam?tr("Pass the mock exam to become {r}",{r:RS[nx][1]+" "+RS[nx][0]}):tp(left,"{n} more stop to {r}","{n} more stops to {r}",{r:RS[nx][1]+" "+RS[nx][0]})};}
 function av(p,s){return `<span class="av" style="background:${p.color};${s?`width:${s}px;height:${s}px;font-size:${s*.4}px`:""}">${esc((p.name||"?").charAt(0).toUpperCase())}</span>`;}
 function haptic(ms){ if(window.Native&&Native.ok){ Native.haptic(Array.isArray(ms)?(ms[0]>=60?"heavy":ms[0]===40?"error":"success"):ms>=30?"medium":"light"); return; }
   try{navigator.vibrate&&navigator.vibrate(ms);}catch(e){}}
@@ -1212,7 +1219,7 @@ function confetti(){const cv=$("#fx"),x=cv.getContext("2d");cv.width=innerWidth;
   const P=Array.from({length:150},()=>({x:cv.width/2,y:cv.height*.35,vx:(Math.random()-.5)*15,vy:-Math.random()*15-4,s:4+Math.random()*7,c:COLORS[Math.floor(Math.random()*COLORS.length)],r:Math.random()*6}));
   let f=0;(function t(){x.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.vy+=.36;p.x+=p.vx;p.y+=p.vy;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore();});if(++f<170)requestAnimationFrame(t);else x.clearRect(0,0,cv.width,cv.height);})();}
 /* ---------- gamification core ---------- */
-function award(id){const p=me(); if(!p||p.badges[id]) return false; const b=BADGES.find(x=>x[0]===id); if(!b) return false; p.badges[id]=Date.now(); save(); toast(`${b[1]} Badge unlocked · <b>${b[2]}</b>`); haptic([20,40,20]); return true;}
+function award(id){const p=me(); if(!p||p.badges[id]) return false; const b=BADGES.find(x=>x[0]===id); if(!b) return false; p.badges[id]=Date.now(); save(); toast(`${b[1]} ${tr("Badge unlocked")} · <b>${b[2]}</b>`); haptic([20,40,20]); return true;}
 /* XP = points (buddy leaderboard, daily fun). It never changes your level. */
 function addXP(n){const p=me(); if(!p||!n) return; p.xp+=n; save();}
 /* stops completed during a quiz/blitz/exam wait here and are celebrated at the end, with any level-up */
@@ -1222,15 +1229,15 @@ function milestones(){const p=me(); if(!p) return null; const s=cOf(p), stops=PE
   const e=earnedLvl(s); let lv=null; if(e>s.lvl){ lv={from:s.lvl,to:e}; s.lvl=e; save(); if(e>=3) award("rank4"); if(e>=RANKS.length-1) award("plate"); }
   return (stops.length||lv)?{stops,lv}:null;}
 function msCard(ms){ if(!ms) return ""; const r=rankOf(cOf(me()));
-  return `${ms.lv?`<div class="lvup"><div class="lvi">${rImg(CUR,ms.lv.to)}</div><small>Level up!</small><b>Level ${r.b+ms.lv.to+1} · ${r.RS[ms.lv.to][0]}</b><span>${r.next}</span></div>`:""}
-  ${ms.stops.map(c=>`<div class="stopok"><span>🦪</span><span><b>Stop complete</b>${esc(c.title)}</span><em>+50 XP</em></div>`).join("")}`;}
+  return `${ms.lv?`<div class="lvup"><div class="lvi">${rImg(CUR,ms.lv.to)}</div><small>${tr("Level up!")}</small><b>${tr("Level")} ${r.b+ms.lv.to+1} · ${r.RS[ms.lv.to][0]}</b><span>${r.next}</span></div>`:""}
+  ${ms.stops.map(c=>`<div class="stopok"><span>🦪</span><span><b>${tr("Stop complete")}</b>${esc(c.title)}</span><em>+50 XP</em></div>`).join("")}`;}
 /* any other moment (leaving a quiz half way, a lesson…): announce with a toast */
-function msToast(){const ms=milestones(); if(!ms) return; ms.stops.forEach(c=>toast(`🦪 Stop complete · <b>${esc(c.title)}</b>`)); if(ms.lv){ const RS=RK(CUR); toast(`${RS[ms.lv.to][1]} Level ${LBASE(CUR)+ms.lv.to+1} · <b>${RS[ms.lv.to][0]}</b>`); setTimeout(confetti,200); }}
+function msToast(){const ms=milestones(); if(!ms) return; ms.stops.forEach(c=>toast(`🦪 ${tr("Stop complete")} · <b>${esc(c.title)}</b>`)); if(ms.lv){ const RS=RK(CUR); toast(`${RS[ms.lv.to][1]} ${tr("Level")} ${LBASE(CUR)+ms.lv.to+1} · <b>${RS[ms.lv.to][0]}</b>`); setTimeout(confetti,200); }}
 function activity(){const p=me(), t=today();
   if(p.day.d!==t) p.day={d:t,n:0}; p.day.n++;
-  if(p.streak.d!==t){ p.streak.n = p.streak.d===yday()? p.streak.n+1 : 1; p.streak.d=t; if(p.streak.n>1) toast(`🔥 ${p.streak.n}-day streak!`); }
+  if(p.streak.d!==t){ p.streak.n = p.streak.d===yday()? p.streak.n+1 : 1; p.streak.d=t; if(p.streak.n>1) toast("🔥 "+tr("{n}-day streak!",{n:p.streak.n})); }
   if(p.streak.n>=3) award("streak3"); if(p.streak.n>=7) award("streak7");
-  if(p.day.n===GOAL){ toast("🎯 Daily goal reached · <b>+50 XP</b>"); addXP(50); award("goal"); }
+  if(p.day.n===GOAL){ toast("🎯 "+tr("Daily goal reached")+" · <b>+50 XP</b>"); addXP(50); award("goal"); }
   save(); }
 function liveStreak(p){ return (p.streak.d===today()||p.streak.d===yday())?p.streak.n:0; }
 function todayN(p){ return p.day.d===today()?p.day.n:0; }
@@ -1261,7 +1268,7 @@ const I={
 const TI=k=>I[k];
 function tabs(){const cur={dive:"dive",train:"train",exam:"exam",blitz:"blitz",meView:"me",who:"me",results:view.arg&&view.arg.mode==="exam"?"exam":"dive"}[view.name]||"dive";
   const nb=Object.keys(me().badges).length;
-  return `<nav class="tabs tabs2">${[["dive","Dive"],["train","Train"],["exam","Exam"],["blitz","Blitz"],["me","Me"]].map(([k,l])=>`<button class="tab ${cur===k?"on":""}" data-tab="${k}">${TI(k)}${l}${k==="dive"&&mistakes(me()).length?'<span class="dot"></span>':""}</button>`).join("")}</nav>`;}
+  return `<nav class="tabs tabs2">${[["dive",tr("Dive")],["train",tr("Train")],["exam",tr("Exam")],["blitz",tr("Blitz")],["me",tr("Me")]].map(([k,l])=>`<button class="tab ${cur===k?"on":""}" data-tab="${k}">${TI(k)}${l}${k==="dive"&&mistakes(me()).length?'<span class="dot"></span>':""}</button>`).join("")}</nav>`;}
 /* ---------- challenge links ---------- */
 function readChal(){const m=location.hash.match(/c=([^&]+)/);if(!m)return null;try{const o=JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")))));if(o&&o.seed&&o.t)return o;}catch(e){}return null;}
 function chalURL(o){return location.href.split("#")[0]+"#c="+btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
@@ -1271,102 +1278,102 @@ let deferred=null; addEventListener("beforeinstallprompt",e=>{e.preventDefault()
 const standalone=()=>(matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
 const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 function installCard(){ if(standalone()) return "";
-  if(deferred) return `<button class="g pl press" data-act="install" style="margin-top:10px"><span style="font-size:26px">📲</span><span class="tx"><b>Install the app</b><span>Full screen, offline, one tap away</span></span><span style="font-weight:800">Install</span></button>`;
-  if(isIOS&&location.protocol==="https:"&&!/claude/.test(location.hostname)) return `<div class="g pl" style="margin-top:10px"><span style="font-size:26px">📲</span><span class="tx"><b>Make it an app</b><span>Tap Share, then “Add to Home Screen”. Full screen + offline.</span></span></div>`;
+  if(deferred) return `<button class="g pl press" data-act="install" style="margin-top:10px"><span style="font-size:26px">📲</span><span class="tx"><b>${tr("Install the app")}</b><span>${tr("Full screen, offline, one tap away")}</span></span><span style="font-weight:800">${tr("Install")}</span></button>`;
+  if(isIOS&&location.protocol==="https:"&&!/claude/.test(location.hostname)) return `<div class="g pl" style="margin-top:10px"><span style="font-size:26px">📲</span><span class="tx"><b>${tr("Make it an app")}</b><span>${tr("Tap Share, then “Add to Home Screen”. Full screen + offline.")}</span></span></div>`;
   return ""; }
 /* ---------- DIVE (home map) ---------- */
 function dive(){
   const p=me(), d=depthOf(p), pct=d/MAXD, rk=rankOf(cOf(p)), st=liveStreak(p), tn=todayN(p), mk=mistakes(p).length;
   const curI=CH.findIndex(c=>chPct(p,c)<100);
-  const msg= totalM(p)===0?"Tap the glowing stop to start your first dive." : pct<.35?"Nice start. Keep descending." : pct<.7?"Halfway down. Try a mock exam?" : pct<1?"Almost at the plate." : "Bottom plate reached. Exam-ready.";
+  const msg= totalM(p)===0?tr("Tap the glowing stop to start your first dive.") : pct<.35?tr("Nice start. Keep descending.") : pct<.7?tr("Halfway down. Try a mock exam?") : pct<1?tr("Almost at the plate.") : tr("Bottom plate reached. Exam-ready.");
   const R=84, C=2*Math.PI*R, ticks=Array.from({length:60},(_,k)=>{const a=k/60*2*Math.PI-Math.PI/2, mj=k%5===0, r1=mj?62:66, r2=71;return `<line x1="${(100+r1*Math.cos(a)).toFixed(1)}" y1="${(100+r1*Math.sin(a)).toFixed(1)}" x2="${(100+r2*Math.cos(a)).toFixed(1)}" y2="${(100+r2*Math.sin(a)).toFixed(1)}" stroke="rgba(15,42,68,${mj?.32:.16})" stroke-width="${mj?2:1.2}" stroke-linecap="round"/>`;}).join("");
   const ea=pct*2*Math.PI-Math.PI/2, ex=100+R*Math.cos(ea), ey=100+R*Math.sin(ea);
   const doneUpTo=(()=>{let k=0;while(k<CH.length&&chPct(p,CH[k])===100)k++;return k;})();
   const QI={pod:'<svg class="i" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></svg>',quick:'<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4M12 2v3"/></svg>',fix:'<svg class="i" viewBox="0 0 24 24"><path d="M4 20l10-10M14 4l1 2.5L17.5 7.5 15 8.5 14 11l-1-2.5L10.5 7.5 13 6.5z"/><path d="M19 13l.6 1.4L21 15l-1.4.6L19 17l-.6-1.4L17 15l1.4-.6z"/></svg>',sheet:'<svg class="i" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg>'};
   const rows=CH.map((c,i)=>{const v=chPct(p,c), s=stars(v), cls=v===100?"done":i===curI?"cur":v>0?"part":"todo", np=(COURSE[c.id]||[]).length;
-    const sub=v===100?"Stop complete ✓":p.mode==="full"?`${partsDone(p,c)}/${np} parts completed`:v>0?`${v}% mastered`:`${c.qs.length} questions`;
-    return `<li><button class="dr ${cls}" data-go="lesson" data-arg="${c.id}"><span class="dd">${chIcon(c)}${v===100?'<i class="dck">✓</i>':""}</span><span class="dt"><small>Stop ${i+1}${i===curI?" · Next dive":""}</small><b>${esc(c.title)}</b><span class="ds">${sub}</span></span><span class="dx">${i===curI?`<span class="dgo">${v?"Continue":"Dive"} →</span>`:v>0?`<span class="stars">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span>`:"›"}</span></button></li>`;}).join("");
-  const nxt=curI>=0?CH[curI].title:"Mock exam";
+    const sub=v===100?tr("Stop complete")+" ✓":p.mode==="full"?tr("{a}/{b} parts completed",{a:partsDone(p,c),b:np}):v>0?tr("{n}% mastered",{n:v}):tp(c.qs.length,"{n} question","{n} questions");
+    return `<li><button class="dr ${cls}" data-go="lesson" data-arg="${c.id}"><span class="dd">${chIcon(c)}${v===100?'<i class="dck">✓</i>':""}</span><span class="dt"><small>${tr("Stop {n}",{n:i+1})}${i===curI?" · "+tr("Next dive"):""}</small><b>${esc(c.title)}</b><span class="ds">${sub}</span></span><span class="dx">${i===curI?`<span class="dgo">${v?tr("Continue"):tr("Dive")} →</span>`:v>0?`<span class="stars">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span>`:"›"}</span></button></li>`;}).join("");
+  const nxt=curI>=0?CH[curI].title:tr("Mock exam");
   const lab=[[-58,0],[0,.25],[58,.5],[122,.75],[180,1]].map(([deg,f])=>{const a=deg*Math.PI/180;return `<span class="ol" style="left:${(50+54*Math.cos(a)).toFixed(1)}%;top:${(50+54*Math.sin(a)).toFixed(1)}%">${Math.round(MAXD*f)}m</span>`;}).join("");
   const tk=Array.from({length:8},(_,k)=>{const a=(k/8+1/16)*2*Math.PI-Math.PI/2,r1=96,r2=103;return `<line x1="${(100+r1*Math.cos(a)).toFixed(1)}" y1="${(100+r1*Math.sin(a)).toFixed(1)}" x2="${(100+r2*Math.cos(a)).toFixed(1)}" y2="${(100+r2*Math.sin(a)).toFixed(1)}"/>`;}).join("");
   const RR=88,CC=2*Math.PI*RR;
   return `
-  ${CHAL?`<div class="g banner"><b>🏁 ${esc(CHAL.n)}</b> scored <b>${CHAL.s}/${CHAL.t}</b> and challenged you to the same ${(CRS[CHAL.k]||CRS.aida2).name} mock exam.<div class="row" style="margin-top:12px"><button class="btn" style="min-height:48px" data-act="takechal">Accept</button><button class="btn gl" style="min-height:48px" data-act="dropchal">Later</button></div></div>`:""}
+  ${CHAL?`<div class="g banner">${tr("<b>🏁 {n}</b> scored <b>{s}</b> and challenged you to the same {c} mock exam.",{n:esc(CHAL.n),s:CHAL.s+"/"+CHAL.t,c:(CRS[CHAL.k]||CRS.aida2).name})}<div class="row" style="margin-top:12px"><button class="btn" style="min-height:48px" data-act="takechal">${tr("Accept")}</button><button class="btn gl" style="min-height:48px" data-act="dropchal">${tr("Later")}</button></div></div>`:""}
   <div class="hd2"><div class="br2"><img src="icon-192.png" alt=""><b>Ducky Dive</b></div>
-    <button class="who2 g press" data-tab="me"><span class="wt"><b>Hi ${esc(p.name)}</b><small>Lv ${rk.lv} · ${rk.name}</small><i class="wbar"><u style="width:${Math.max(4,rk.pct*100)}%"></u></i></span>${rImg(CUR,rk.i)}</button></div>
-  <div class="sw2 g"><button class="press" data-act="crsmenu" aria-label="Change course"><span class="se">${CUR.icon}</span><b>${CUR.name} · ${MAXD}m</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><i></i><button class="press" data-go="modes" aria-label="Change speed"><span class="se">${MODES[p.mode][0]}</span><b>${MODES[p.mode][1]}</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button></div>
+    <button class="who2 g press" data-tab="me"><span class="wt"><b>${tr("Hi {n}",{n:esc(p.name)})}</b><small>${tr("Lv")} ${rk.lv} · ${rk.name}</small><i class="wbar"><u style="width:${Math.max(4,rk.pct*100)}%"></u></i></span>${rImg(CUR,rk.i)}</button></div>
+  <div class="sw2 g"><button class="press" data-act="crsmenu" aria-label="${tr("Change course")}"><span class="se">${CUR.icon}</span><b>${CUR.name} · ${MAXD}m</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><i></i><button class="press" data-go="modes" aria-label="${tr("Change speed")}"><span class="se">${MODES[p.mode][0]}</span><b>${MODES[p.mode][1]}</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button></div>
   <div class="orb2"><div class="ow"><img class="orbimg" src="img/hd/orb.webp" alt="">
     <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="o-ring" cx="100" cy="100" r="${RR}"/><g class="o-tk">${tk}</g>
       <circle class="o-arc" cx="100" cy="100" r="${RR}" stroke-dasharray="${CC}" stroke-dashoffset="${CC*(1-Math.max(pct,.002))}" transform="rotate(-90 100 100)"/></svg>
     ${lab}
-    <div class="ob"><b>${d}m</b><em>of ${MAXD}m</em><small>Next stop:<br>${esc(nxt)}</small></div>
+    <div class="ob"><b>${num(d)}m</b><em>${tr("of {m}m",{m:MAXD})}</em><small>${tr("Next stop:")}<br>${esc(nxt)}</small></div>
     <img class="oduck" src="img/hd/duck.webp" alt="" style="left:${(50+44*Math.sin(pct*2*Math.PI)).toFixed(1)}%;top:${(50-44*Math.cos(pct*2*Math.PI)).toFixed(1)}%"></div></div>
-  <div class="gpills"><span>✓ ${totalM(p)}/${ALLQ.length} mastered</span><span class="t" title="Questions answered today (daily goal)">◎ Today ${tn}/${GOAL} answers</span><span class="s">🔥 ${st} day${st===1?"":"s"}</span></div>
+  <div class="gpills"><span>✓ ${tr("{a}/{b} mastered",{a:totalM(p),b:ALLQ.length})}</span><span class="t" title="${tr("Questions answered today (daily goal)")}">◎ ${tr("Today {a}/{b} answers",{a:tn,b:GOAL})}</span><span class="s">🔥 ${tp(st,"{n} day","{n} days")}</span></div>
   <p class="gm2">${msg}</p>
   <div class="qgrid">
-    <button class="qb g press" data-go="quiz" data-arg="random"><img class="ui" src="img/ui/quick.webp" alt="">Quick 10</button>
-    <button class="qb g press" data-go="quiz" data-arg="mistakes" ${mk?"":"disabled"}><img class="ui" src="img/ui/fix.webp" alt="">Fix mistakes${mk?`<span class="n">${mk}</span>`:""}</button>
-    <button class="qb g press" data-go="sheet"><img class="ui" src="img/ui/sheet.webp" alt="">Cheat sheet</button>
-    <button class="qb g press" data-go="pods"><img class="ui" src="img/ui/podcast.webp" alt="">Listen</button>
+    <button class="qb g press" data-go="quiz" data-arg="random"><img class="ui" src="img/ui/quick.webp" alt="">${tr("Quick 10")}</button>
+    <button class="qb g press" data-go="quiz" data-arg="mistakes" ${mk?"":"disabled"}><img class="ui" src="img/ui/fix.webp" alt="">${tr("Fix mistakes")}${mk?`<span class="n">${mk}</span>`:""}</button>
+    <button class="qb g press" data-go="sheet"><img class="ui" src="img/ui/sheet.webp" alt="">${tr("Cheat sheet")}</button>
+    <button class="qb g press" data-go="pods"><img class="ui" src="img/ui/podcast.webp" alt="">${tr("Listen")}</button>
   </div>
   ${hardSw()}
-  <div class="dph2"><b>Dive path</b><span>${MAXD} m · ${CH.length} stops</span></div>
+  <div class="dph2"><b>${tr("Dive path")}</b><span>${MAXD} m · ${tp(CH.length,"{n} stop","{n} stops")}</span></div>
   <ol class="dpl2">${rows}
-    <li><button class="dr dexam" data-tab="exam"><span class="dd im"><img class="chi" src="img/ui/exam.webp" alt=""></span><span class="dt"><small>Bottom plate · ${MAXD} m</small><b>Mock exam</b><span class="ds">${EXAM_N} questions · pass at 75%</span></span><span class="dx">›</span></button></li></ol>
-  <p class="note">Unofficial study companion built from ${CUR.src}. Not affiliated with or endorsed by AIDA International. The official manual and your instructor are the reference.</p>`;
+    <li><button class="dr dexam" data-tab="exam"><span class="dd im"><img class="chi" src="img/ui/exam.webp" alt=""></span><span class="dt"><small>${tr("Bottom plate")} · ${MAXD} m</small><b>${tr("Mock exam")}</b><span class="ds">${tr("{n} questions · pass at 75%",{n:EXAM_N})}</span></span><span class="dx">›</span></button></li></ol>
+  <p class="note">${tr("Unofficial study companion built from {src}. Not affiliated with or endorsed by AIDA International. The official manual and your instructor are the reference.",{src:CUR.src})}</p>`;
 }
-function courseBar(p){return `<div class="crs g">${Object.values(CRS).map(c=>`<button class="${p.course===c.k?"on":""}" data-act="setcourse" data-arg="${c.k}"><span class="ce">${c.icon}</span><span class="ct"><b>${c.name}</b><small>${c.maxd} m · ${c.CH.length} stops</small></span></button>`).join("")}</div>`;}
+function courseBar(p){return `<div class="crs g">${Object.values(CRS).map(c=>`<button class="${p.course===c.k?"on":""}" data-act="setcourse" data-arg="${c.k}"><span class="ce">${c.icon}</span><span class="ct"><b>${c.name}</b><small>${c.maxd} m · ${tp(c.CH.length,"{n} stop","{n} stops")}</small></span></button>`).join("")}</div>`;}
 function courses(a){const p=me(), first=a&&a.first;
-  return `${first?`<div class="obh"><span></span><b><img src="icon-192.png" alt="">Ducky Dive</b><span></span></div>`:`<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t">Each course keeps its own progress</span></div>`}
-  <span class="spill">🎓 ${first?"Select your level":"Your course"}</span>
-  <h1 class="h1 obt">${first?`Welcome aboard,<br>${esc(p.name)}`:"Choose your course"}</h1>
-  <p class="sub obs">Which course are you doing?</p>
-  ${Object.values(CRS).map(c=>{const on=p.course===c.k&&!first||first&&c.k==="aida2";return `<button class="occ g press ${on?"on":""}" data-act="pickcourse" data-arg="${c.k}${first?":first":""}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="oct"><b>${c.name} course • ${c.maxd} m</b><span>${c.CH.length} chapters • ${c.ALLQ.length} questions • ${c.k==="aida2"?"AIDA 2":"AIDA 3"} theory</span><em>${on?"Select ✓":unlocked(p,c.k)?"Choose":"🔒 Unlock with the AIDA2 exam"}</em></span></button>`;}).join("")}
-  <p class="sub obn">Each course has its own dive map, XP, badges and exam. Switch any time from the top of the dive map.</p>`;}
-function modeBar(p){const m=MODES[p.mode];const sub=p.mode==="full"?`${allPartsDone(p)}/${nParts()} parts done`:p.mode==="standard"?"Explained chapters + quizzes":"Essentials + quizzes";
-  return `<button class="modebar g press" data-go="modes"><span class="mi">${m[0]}</span><span class="mt"><small>Your level</small><b>${m[1]}</b><span>${sub}</span></span><span class="ch">Change ›</span></button>`;}
+  return `${first?`<div class="obh"><span></span><b><img src="icon-192.png" alt="">Ducky Dive</b><span></span></div>`:`<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t">${tr("Each course keeps its own progress")}</span></div>`}
+  <span class="spill">🎓 ${first?tr("Select your level"):tr("Your course")}</span>
+  <h1 class="h1 obt">${first?`${tr("Welcome aboard,")}<br>${esc(p.name)}`:tr("Choose your course")}</h1>
+  <p class="sub obs">${tr("Which course are you doing?")}</p>
+  ${Object.values(CRS).map(c=>{const on=p.course===c.k&&!first||first&&c.k==="aida2";return `<button class="occ g press ${on?"on":""}" data-act="pickcourse" data-arg="${c.k}${first?":first":""}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="oct"><b>${c.full} • ${c.maxd} m</b><span>${tp(c.CH.length,"{n} chapter","{n} chapters")} • ${tp(c.ALLQ.length,"{n} question","{n} questions")} • ${tr("{k} theory",{k:c.k==="aida2"?"AIDA 2":"AIDA 3"})}</span><em>${on?tr("Select")+" ✓":unlocked(p,c.k)?tr("Choose"):"🔒 "+tr("Unlock with the AIDA2 exam")}</em></span></button>`;}).join("")}
+  <p class="sub obn">${tr("Each course has its own dive map, XP, badges and exam. Switch any time from the top of the dive map.")}</p>`;}
+function modeBar(p){const m=MODES[p.mode];const sub=p.mode==="full"?tr("{a}/{b} parts done",{a:allPartsDone(p),b:nParts()}):p.mode==="standard"?tr("Explained chapters + quizzes"):tr("Essentials + quizzes");
+  return `<button class="modebar g press" data-go="modes"><span class="mi">${m[0]}</span><span class="mt"><small>${tr("Your level")}</small><b>${m[1]}</b><span>${sub}</span></span><span class="ch">${tr("Change")} ›</span></button>`;}
 /* ---------- MODES ---------- */
 const MODE_ART={full:"img/tro/book.webp",standard:"img/tro/goal.webp",speed:"img/tro/blitz10.webp"};
 function modes(a){const p=me(), first=a&&a.first;
-  return `${first?`<div class="obh"><span></span><span></span><span></span></div>`:`<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t">Switch any time, progress is kept</span></div>`}
-  <span class="spill">🎓 ${first?"Step 2 of 2":"Study pace"}</span>
-  <h1 class="h1 obt">How fast do you want to learn?</h1>
-  <p class="sub obs">Choose your study pace (change anytime)</p>
-  ${Object.entries(MODES).map(([k,m])=>`<button class="ocm g press ${p.mode===k?"on":""}" data-act="setmode" data-arg="${k}"><img src="${MODE_ART[k]}" alt=""><span class="oct"><b>${m[1]}${k==="full"?' <i class="rec">Recommended</i>':""}</b><span>${{full:"All theory, detailed parts, mini-quizzes and chapter tests",standard:"Key concepts, essential facts and quizzes",speed:"Quick summary, key numbers, exam traps"}[k]} • ${m[3]}</span></span></button>`).join("")}
-  <p class="sub obn" style="text-align:center">Tap a pace to start diving. You can change it anytime from the dive map.</p>`;}
+  return `${first?`<div class="obh"><span></span><span></span><span></span></div>`:`<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t">${tr("Switch any time, progress is kept")}</span></div>`}
+  <span class="spill">🎓 ${first?tr("Step 2 of 2"):tr("Study pace")}</span>
+  <h1 class="h1 obt">${tr("How fast do you want to learn?")}</h1>
+  <p class="sub obs">${tr("Choose your study pace (change anytime)")}</p>
+  ${Object.entries(MODES).map(([k,m])=>`<button class="ocm g press ${p.mode===k?"on":""}" data-act="setmode" data-arg="${k}"><img src="${MODE_ART[k]}" alt=""><span class="oct"><b>${m[1]}${k==="full"?` <i class="rec">${tr("Recommended")}</i>`:""}</b><span>${{full:tr("All theory, detailed parts, mini-quizzes and chapter tests"),standard:tr("Key concepts, essential facts and quizzes"),speed:tr("Quick summary, key numbers, exam traps")}[k]} • ${m[3]}</span></span></button>`).join("")}
+  <p class="sub obn" style="text-align:center">${tr("Tap a pace to start diving. You can change it anytime from the dive map.")}</p>`;}
 /* ---------- PART (Full course) ---------- */
 function part(arg){const [cid,ks]=String(arg).split(":"), k=+ks, c=CH.find(x=>x.id===cid), P=COURSE[cid], pt=P[k], p=me(), done=p.parts[cid+":"+k];
-  return `<div class="fh"><button class="x g" data-go="lesson" data-arg="${cid}" aria-label="Back">‹</button><div class="prog"><i style="width:${(k+1)/P.length*100}%"></i></div><span class="meta">Part ${k+1}/${P.length}</span>${AA}</div>
-  <div class="lhd2 sm"><div class="lt"><span class="spill">🎓 Stop ${CH.indexOf(c)+1}/${CH.length} • Part ${k+1}/${P.length}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>
-  <div class="pkick">Part ${k+1} of ${P.length} • Read &amp; learn</div><h2 class="ptitle">${esc(pt.t)}</h2>
+  return `<div class="fh"><button class="x g" data-go="lesson" data-arg="${cid}" aria-label="${tr("Back")}">‹</button><div class="prog"><i style="width:${(k+1)/P.length*100}%"></i></div><span class="meta">${tr("Part")} ${k+1}/${P.length}</span>${AA}</div>
+  <div class="lhd2 sm"><div class="lt"><span class="spill">🎓 ${tr("Stop {a}/{b}",{a:CH.indexOf(c)+1,b:CH.length})} • ${tr("Part")} ${k+1}/${P.length}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>
+  <div class="pkick">${tr("Part {a} of {b}",{a:k+1,b:P.length})} • ${tr("Read &amp; learn")}</div><h2 class="ptitle">${esc(pt.t)}</h2>
   <div class="body g">${pt.body}${figsFor(cid,k)}</div>
-  <div class="endcta"><div><button class="btn stack2 mq" data-go="quiz" data-arg="pt:${cid}:${k}"><span>${done?"Redo Mini-Quiz":"Start Mini-Quiz"} (${pt.q.length} question${pt.q.length>1?"s":""}) →</span><small>${done?`best ${done}% · `:""}75% to complete the part</small></button></div></div>`;}
+  <div class="endcta"><div><button class="btn stack2 mq" data-go="quiz" data-arg="pt:${cid}:${k}"><span>${done?tr("Redo Mini-Quiz"):tr("Start Mini-Quiz")} (${tp(pt.q.length,"{n} question","{n} questions")}) →</span><small>${done?`${tr("best {n}%",{n:done})} · `:""}${tr("75% to complete the part")}</small></button></div></div>`;}
 /* ---------- WHO (onboarding / players) ---------- */
 function who(){
   const ps=Object.entries(mem.players);
   return `<div style="min-height:70vh;display:flex;flex-direction:column;justify-content:center">
    <div style="font-size:56px">🤿</div>
-   <h1 class="h1" style="margin:10px 0 8px">${ps.length?"Who's diving?":"Freediving theory,<br>minus the 250 pages."}</h1>
-   <p class="sub" style="margin-bottom:22px">${ps.length?"Pick a profile or add your buddy.":"Dive chapter by chapter, earn XP and badges, pass the mock exam. What's your name?"}</p>
-   ${ps.length?`<div class="plist" style="margin-bottom:16px">${ps.map(([id,p])=>`<button class="g pl press ${id===mem.cur?"me":""}" data-act="pick" data-arg="${id}">${av(p)}<span class="tx"><b>${esc(p.name)}</b><span>${CRS[p.course].name} · ${(r=>`${r.e} Lv ${r.lv} ${r.name}`)(rankOf(p.cs[p.course],CRS[p.course]))} · ${p.cs[p.course].xp} XP</span></span>${id===mem.cur?"✓":""}</button>`).join("")}</div>`:""}
-   <form id="nf" style="display:grid;gap:10px"><input class="name" id="nm" placeholder="${ps.length?"Add a buddy's name":"Your name"}" maxlength="20" autocomplete="off"><button class="btn y" type="submit">${ps.length?"Add diver":"Start diving"}</button></form>
-   ${me()?`<button class="btn gl" style="margin-top:10px" data-tab="me">Back to my profile</button>`:""}
+   <h1 class="h1" style="margin:10px 0 8px">${ps.length?tr("Who's diving?"):tr("Freediving theory,<br>minus the 250 pages.")}</h1>
+   <p class="sub" style="margin-bottom:22px">${ps.length?tr("Pick a profile or add your buddy."):tr("Dive chapter by chapter, earn XP and badges, pass the mock exam. What's your name?")}</p>
+   ${ps.length?`<div class="plist" style="margin-bottom:16px">${ps.map(([id,p])=>`<button class="g pl press ${id===mem.cur?"me":""}" data-act="pick" data-arg="${id}">${av(p)}<span class="tx"><b>${esc(p.name)}</b><span>${CRS[p.course].name} · ${(r=>`${r.e} ${tr("Lv")} ${r.lv} ${r.name}`)(rankOf(p.cs[p.course],CRS[p.course]))} · ${p.cs[p.course].xp} XP</span></span>${id===mem.cur?"✓":""}</button>`).join("")}</div>`:""}
+   <form id="nf" style="display:grid;gap:10px"><input class="name" id="nm" placeholder="${ps.length?tr("Add a buddy's name"):tr("Your name")}" maxlength="20" autocomplete="off"><button class="btn y" type="submit">${ps.length?tr("Add diver"):tr("Start diving")}</button></form>${langRow()}
+   ${me()?`<button class="btn gl" style="margin-top:10px" data-tab="me">${tr("Back to my profile")}</button>`:""}
   </div>`;
 }
 /* ---------- FIGURES ---------- */
 const FM=()=>(window.FIGMAP||{})[CUR.k]||{};
 const figIds=(cid,k)=>{const m=FM()[cid]||{};return k==null?[...new Set(Object.keys(m).sort((a,b)=>a-b).flatMap(x=>m[x]))]:(m[k]||[]);};
 const heroIds=cid=>(((window.FIGHERO||{})[CUR.k]||{})[cid])||figIds(cid).slice(0,2);
-const figHTML=id=>{const fi=(window.IFIGS||{})[id];if(fi)return `<figure class="fig g ifig" data-ifig="${id}"><span class="itag">TRY IT</span><figcaption><b>${esc(fi.t)}</b>${esc(fi.c)}</figcaption><div class="ifb"></div></figure>`;
+const figHTML=id=>{const fi=(window.IFIGS||{})[id];if(fi)return `<figure class="fig g ifig" data-ifig="${id}"><span class="itag">${tr("TRY IT")}</span><figcaption><b>${esc(fi.t)}</b>${esc(fi.c)}</figcaption><div class="ifb"></div></figure>`;
   const f=(window.FIGS||{})[id];if(!f)return "";const im=(window.FIGIMG||{})[id];
-  if(im)return `<figure class="fig g figimg" data-fig="${id}" role="button" aria-label="Enlarge diagram: ${esc(f.t)}"><span class="zi">⤢</span><img src="img/${id}.webp" width="${im[0]}" height="${im[1]}" loading="lazy" decoding="async" alt="${esc(f.t)}"><figcaption>${(window.FIGNEW||{})[id]?`<b>${esc(f.t)}</b>`:""}${esc(f.c)}</figcaption></figure>`;
-  return `<figure class="fig g" data-fig="${id}" role="button" aria-label="Enlarge diagram: ${esc(f.t)}"><span class="zi">⤢</span>${f.s}<figcaption><b>${esc(f.t)}</b>${esc(f.c)}</figcaption></figure>`;};
+  if(im)return `<figure class="fig g figimg" data-fig="${id}" role="button" aria-label="${tr("Enlarge diagram:")} ${esc(f.t)}"><span class="zi">⤢</span><img src="img/${id}.webp" width="${im[0]}" height="${im[1]}" loading="lazy" decoding="async" alt="${esc(f.t)}"><figcaption>${(window.FIGNEW||{})[id]?`<b>${esc(f.t)}</b>`:""}${esc(f.c)}</figcaption></figure>`;
+  return `<figure class="fig g" data-fig="${id}" role="button" aria-label="${tr("Enlarge diagram:")} ${esc(f.t)}"><span class="zi">⤢</span>${f.s}<figcaption><b>${esc(f.t)}</b>${esc(f.c)}</figcaption></figure>`;};
 const figsFor=(cid,k)=>figIds(cid,k).map(figHTML).join("");
 function zoomFig(id){const f=(window.FIGS||{})[id];if(!f)return;const d=document.createElement("div");d.className="zoom";
-  const im=(window.FIGIMG||{})[id];d.innerHTML=`<button class="zx" aria-label="Close">✕</button>${im?`<img class="zimg" src="img/${id}.webp" alt="${esc(f.t)}">`:f.s}<figcaption><b>${esc(f.t)}</b>${esc(f.c)}</figcaption>${(window.FIGDESC||{})[id]?`<button class="zl press" data-say="${id}"><span class="zli">🔊</span><span>Listen to this diagram</span></button>`:""}<p class="zh">Tip: turn your phone sideways or pinch to zoom.</p>`;
+  const im=(window.FIGIMG||{})[id];d.innerHTML=`<button class="zx" aria-label="${tr("Close")}">✕</button>${im?`<img class="zimg" src="img/${id}.webp" alt="${esc(f.t)}">`:f.s}<figcaption><b>${esc(f.t)}</b>${esc(f.c)}</figcaption>${(window.FIGDESC||{})[id]?`<button class="zl press" data-say="${id}"><span class="zli">🔊</span><span>${tr("Listen to this diagram")}</span></button>`:""}<p class="zh">${tr("Tip: turn your phone sideways or pinch to zoom.")}</p>`;
   d.onclick=e=>{if(e.target===d||e.target.closest(".zx")){sayStop();d.remove();return;}const b=e.target.closest("[data-say]");if(b)sayFig(b.dataset.say,b);};document.body.appendChild(d);haptic(8);}
 const SAY={on:false,resume:false,btn:null};
-function sayUI(on){if(!SAY.btn)return;SAY.btn.classList.toggle("on",on);SAY.btn.querySelector("span:last-child").textContent=on?"Stop":"Listen to this diagram";SAY.btn.querySelector(".zli").textContent=on?"■":"🔊";}
+function sayUI(on){if(!SAY.btn)return;SAY.btn.classList.toggle("on",on);SAY.btn.querySelector("span:last-child").textContent=on?tr("Stop"):tr("Listen to this diagram");SAY.btn.querySelector(".zli").textContent=on?"■":"🔊";}
 function sayStop(){try{FA.pause();}catch(e){}if(SAY.on){SAY.on=false;sayUI(false);if(SAY.resume){SAY.resume=false;AU().play().catch(()=>{});}}}
 const FA=new Audio();FA.preload="none";
 function sayFig(id,btn){if(SAY.on){sayStop();return;}
@@ -1386,36 +1393,36 @@ function hlNums(root){if(!root)return;root.querySelectorAll(".body,.expl2 p,.pts
 const FS=[1,1.12,1.25];let fsI=+(localStorage.getItem("dd.fs")||0)||0;
 function applyFS(){document.documentElement.style.setProperty("--rs",FS[fsI]);}
 applyFS();
-const AA=`<button class="aa g" data-act="fs" aria-label="Text size"><span>A</span><span>A</span></button>`;
+const AA=`<button class="aa g" data-act="fs" aria-label="${tr("Text size")}"><span>A</span><span>A</span></button>`;
 /* ---------- LESSON ---------- */
 function lesson(id){
   const c=CH.find(x=>x.id===id)||CH[0], i=CH.indexOf(c), p0=me(), v=chPct(p0,c), s=stars(v), P=COURSE[c.id]||[];
-  const head=`<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t"></span><span class="hr">${podHdr(c)}${AA}<span class="stars" style="font-size:16px">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span></span></div>
-  <div class="lhd2"><div class="lt"><span class="spill">🎓 Stop ${i+1} / ${CH.length}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>`;
-  const nums=`<h2 class="sec">Numbers to know</h2><div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`;
-  const traps=`<h2 class="sec">Exam traps</h2>${c.traps.map(t=>`<div class="trap g"><small>⚠ TRAP</small>${esc(t)}</div>`).join("")}`;
+  const head=`<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t"></span><span class="hr">${podHdr(c)}${AA}<span class="stars" style="font-size:16px">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span></span></div>
+  <div class="lhd2"><div class="lt"><span class="spill">🎓 ${tr("Stop {a}/{b}",{a:i+1,b:CH.length})}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>`;
+  const nums=`<h2 class="sec">${tr("Numbers to know")}</h2><div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`;
+  const traps=`<h2 class="sec">${tr("Exam traps")}</h2>${c.traps.map(t=>`<div class="trap g"><small>⚠ ${tr("TRAP")}</small>${esc(t)}</div>`).join("")}`;
   const lis="";
-  const quizBtn=`<div class="endcta"><div><button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>Dive in · ${c.qs.length} questions</span><small>up to +${c.qs.length*10} XP</small></button></div></div>`;
-  if(p0.mode==="standard"&&P.length) return head+`<div class="tldr g"><small>TL;DR</small>${esc(c.tldr)}</div>${lis}
-    <h2 class="sec">Explained</h2>${P.map((x,k)=>`<div class="expl2 g"><b class="t">${k+1}. ${esc(x.t)}</b><p>${boldSum(x)}</p>${figsFor(c.id,k)}</div>`).join("")}${nums}<h2 class="sec">Must-know checklist</h2><ul class="pts">${c.points.map(x=>`<li class="g">${x}</li>`).join("")}</ul>${traps}${quizBtn}`;
+  const quizBtn=`<div class="endcta"><div><button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>${tr("Dive in")} · ${tp(c.qs.length,"{n} question","{n} questions")}</span><small>${tr("up to +{n} XP",{n:c.qs.length*10})}</small></button></div></div>`;
+  if(p0.mode==="standard"&&P.length) return head+`<div class="tldr g"><small>${tr("TL;DR")}</small>${esc(c.tldr)}</div>${lis}
+    <h2 class="sec">${tr("Explained")}</h2>${P.map((x,k)=>`<div class="expl2 g"><b class="t">${k+1}. ${esc(x.t)}</b><p>${boldSum(x)}</p>${figsFor(c.id,k)}</div>`).join("")}${nums}<h2 class="sec">${tr("Must-know checklist")}</h2><ul class="pts">${c.points.map(x=>`<li class="g">${x}</li>`).join("")}</ul>${traps}${quizBtn}`;
   if(p0.mode==="full"&&P.length){const nd=partsDone(p0,c), nx=P.findIndex((x,k)=>!p0.parts[c.id+":"+k]);
-    return head+`<div class="tldr g"><small>IN THIS CHAPTER</small>${esc(c.tldr)}</div>${lis}
-    <h2 class="sec">Your path · ${nd}/${P.length} parts</h2>
-    <div class="steps">${P.map((x,k)=>{const d=p0.parts[c.id+":"+k], cls=d?"done":k===nx?"next":"";const nx2=P.findIndex((y,j)=>j>nx&&!p0.parts[c.id+":"+j]), pill=d?`<span class="spill ok">✓ ${d}%</span>`:k===nx?`<span class="spill go">${nd?"CONTINUE":"START"}</span>`:k===nx2?`<span class="spill nx">UP NEXT</span>`:`<span class="spill lt">LATER</span>`;return `<button class="step g press ${cls}" data-go="part" data-arg="${c.id}:${k}"><span class="n">${d?"✓":k+1}</span><span class="tx"><b>${esc(x.t)}</b><span>${d?`Done · best ${d}%`:`Read + mini-quiz · ${x.q.length} q.`}</span></span>${pill}</button>`;}).join("")}
-    <button class="step g press final" data-go="quiz" data-arg="ch:${c.id}"><span class="n">🏁</span><span class="tx"><b>Chapter test</b><span>All ${c.qs.length} questions · ${v}% mastered</span></span>${nx<0?`<span class="spill go">READY</span>`:`<span class="spill lt">AFTER PARTS</span>`}</button></div>
+    return head+`<div class="tldr g"><small>${tr("IN THIS CHAPTER")}</small>${esc(c.tldr)}</div>${lis}
+    <h2 class="sec">${tr("Your path")} · ${tr("{a}/{b} parts",{a:nd,b:P.length})}</h2>
+    <div class="steps">${P.map((x,k)=>{const d=p0.parts[c.id+":"+k], cls=d?"done":k===nx?"next":"";const nx2=P.findIndex((y,j)=>j>nx&&!p0.parts[c.id+":"+j]), pill=d?`<span class="spill ok">✓ ${d}%</span>`:k===nx?`<span class="spill go">${nd?tr("CONTINUE"):tr("START")}</span>`:k===nx2?`<span class="spill nx">${tr("UP NEXT")}</span>`:`<span class="spill lt">${tr("LATER")}</span>`;return `<button class="step g press ${cls}" data-go="part" data-arg="${c.id}:${k}"><span class="n">${d?"✓":k+1}</span><span class="tx"><b>${esc(x.t)}</b><span>${d?tr("Done · best {n}%",{n:d}):tr("Read + mini-quiz · {n} q.",{n:x.q.length})}</span></span>${pill}</button>`;}).join("")}
+    <button class="step g press final" data-go="quiz" data-arg="ch:${c.id}"><span class="n">🏁</span><span class="tx"><b>${tr("Chapter test")}</b><span>${tr("All {n} questions",{n:c.qs.length})} · ${tr("{n}% mastered",{n:v})}</span></span>${nx<0?`<span class="spill go">${tr("READY")}</span>`:`<span class="spill lt">${tr("AFTER PARTS")}</span>`}</button></div>
     ${nums}${traps}
-    <div class="endcta"><div>${nx>=0?`<button class="btn y stack2" data-go="part" data-arg="${c.id}:${nx}"><span>${nd?"Continue":"Start"} · Part ${nx+1} of ${P.length}</span><small>${esc(P[nx].t)}</small></button>`:`<button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>Chapter test · ${c.qs.length} questions</span><small>all parts done 📚</small></button>`}</div></div>`;}
-  return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t"></span><span class="hr">${podHdr(c)}${AA}<span class="stars" style="font-size:16px">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span></span></div>
-  <div class="lhd2"><div class="lt"><span class="spill">🎓 Stop ${i+1} / ${CH.length}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>
-  <div class="tldr g"><small>TL;DR</small>${esc(c.tldr)}</div>${lis}
-  <h2 class="sec">Numbers to know</h2>
+    <div class="endcta"><div>${nx>=0?`<button class="btn y stack2" data-go="part" data-arg="${c.id}:${nx}"><span>${nd?tr("Continue"):tr("Start")} · ${tr("Part {a} of {b}",{a:nx+1,b:P.length})}</span><small>${esc(P[nx].t)}</small></button>`:`<button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>${tr("Chapter test")} · ${tp(c.qs.length,"{n} question","{n} questions")}</span><small>${tr("all parts done")} 📚</small></button>`}</div></div>`;}
+  return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t"></span><span class="hr">${podHdr(c)}${AA}<span class="stars" style="font-size:16px">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span></span></div>
+  <div class="lhd2"><div class="lt"><span class="spill">🎓 ${tr("Stop {a}/{b}",{a:i+1,b:CH.length})}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>
+  <div class="tldr g"><small>${tr("TL;DR")}</small>${esc(c.tldr)}</div>${lis}
+  <h2 class="sec">${tr("Numbers to know")}</h2>
   <div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>
-  <h2 class="sec">Must-know</h2>
+  <h2 class="sec">${tr("Must-know")}</h2>
   ${(()=>{const H=heroIds(c.id),M=figPlace(c,H),more=figIds(c.id).length-H.length;
-    return `<ul class="pts">${c.points.map((x,i)=>`<li class="g">${x}</li>${(M[i]||[]).map(id=>`<li class="figli">${figHTML(id)}</li>`).join("")}`).join("")}${(M[-1]||[]).map(id=>`<li class="figli">${figHTML(id)}</li>`).join("")}</ul>${more>0?`<p class="note" style="margin-top:10px">${more} more diagram${more>1?"s":""} in the Standard and Full course levels.</p>`:""}`;})()}
-  <h2 class="sec">Exam traps</h2>
-  ${c.traps.map(t=>`<div class="trap g"><small>⚠ TRAP</small>${esc(t)}</div>`).join("")}
-  <div class="endcta"><div><button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>Dive in · ${c.qs.length} questions</span><small>up to +${c.qs.length*10} XP</small></button></div></div>`;
+    return `<ul class="pts">${c.points.map((x,i)=>`<li class="g">${x}</li>${(M[i]||[]).map(id=>`<li class="figli">${figHTML(id)}</li>`).join("")}`).join("")}${(M[-1]||[]).map(id=>`<li class="figli">${figHTML(id)}</li>`).join("")}</ul>${more>0?`<p class="note" style="margin-top:10px">${tp(more,"{n} more diagram in the Standard and Full course levels.","{n} more diagrams in the Standard and Full course levels.")}</p>`:""}`;})()}
+  <h2 class="sec">${tr("Exam traps")}</h2>
+  ${c.traps.map(t=>`<div class="trap g"><small>⚠ ${tr("TRAP")}</small>${esc(t)}</div>`).join("")}
+  <div class="endcta"><div><button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>${tr("Dive in")} · ${tp(c.qs.length,"{n} question","{n} questions")}</span><small>${tr("up to +{n} XP",{n:c.qs.length*10})}</small></button></div></div>`;
 }
 const FIGPIN={aida2:{breath:{holdsim:4,recovery:7}},aida3:{physio:{holdsim:15},lungs:{boylei:9}}};
 function figPlace(c,ids){const SW=new Set("with that this from your when then them they their have more less into only than what will just over each very also some much does about which there here after before being because while where these those dont cant".split(" "));
@@ -1427,48 +1434,48 @@ function figPlace(c,ids){const SW=new Set("with that this from your when then th
 /* ---------- QUIZ ---------- */
 let Q=null;
 function buildSet(arg){const p=me();
-  if(arg==="mistakes") return {title:"Fix mistakes",items:shuffle(mistakes(p))};
-  if(arg==="random") return {title:"Quick 10",items:shuffle(ALLQ).slice(0,10)};
+  if(arg==="mistakes") return {title:tr("Fix mistakes"),items:shuffle(mistakes(p))};
+  if(arg==="random") return {title:tr("Quick 10"),items:shuffle(ALLQ).slice(0,10)};
   if(String(arg).startsWith("pt:")){const [,cid,k]=arg.split(":"),c=CH.find(x=>x.id===cid),pt=COURSE[cid][+k];return {title:pt.t,items:shuffle(pt.q.map(i=>c.qs[i])),part:{cid,k:+k}};}
   const c=CH.find(x=>x.id===String(arg).slice(3))||CH[0];
   return {title:c.title,items:shuffle(c.qs.filter(q=>!mastered(p,q.id))).concat(shuffle(c.qs.filter(q=>mastered(p,q.id)))),ch:c.id};}
 const prep=(q,r)=>({q,order:shuffle([0,1,2,3],r),pick:null});
 function quiz(arg){
   if(!Q||Q.arg!==arg||Q.done){const s=buildSet(arg);Q={arg,...s,list:s.items.map(q=>prep(q)),i:0,score:0,streak:0,best:0,xp:0,rk0:me().xp,done:false};}
-  if(!Q.list.length) return `<div class="g res"><div style="font-size:44px">🫧</div><p class="sub" style="margin:10px 0 16px">Nothing here yet.</p><button class="btn" data-tab="dive">Back to the dive</button></div>`;
+  if(!Q.list.length) return `<div class="g res"><div style="font-size:44px">🫧</div><p class="sub" style="margin:10px 0 16px">${tr("Nothing here yet.")}</p><button class="btn" data-tab="dive">${tr("Back to the dive")}</button></div>`;
   const it=Q.list[Q.i], q=it.q, c=CH[q.ci], ans=it.pick!==null, f=(Q.i+(ans?1:0))/Q.list.length;
-  return `<div class="fh"><button class="x g" data-act="quitq" aria-label="Close">✕</button><div class="prog"><i style="width:${f*100}%"></i></div><span class="meta">${Q.streak>=2?`<span class="combo">🔥${Q.streak}</span> · `:""}${Q.i+1}/${Q.list.length}</span></div>
+  return `<div class="fh"><button class="x g" data-act="quitq" aria-label="${tr("Close")}">✕</button><div class="prog"><i style="width:${f*100}%"></i></div><span class="meta">${Q.streak>=2?`<span class="combo">🔥${Q.streak}</span> · `:""}${Q.i+1}/${Q.list.length}</span></div>
   <div class="qwrap"><div class="dline"><i style="height:${f*100}%"></i><b style="top:${f*100}%">🤿</b></div>
-  <div class="cat">${HARDON?'<span class="hchip">🔥 Hard</span> ':""}Question ${Q.i+1} of ${Q.list.length} • ${Q.i+(ans?1:0)} answered · ${esc(c.title)}</div>
+  <div class="cat">${HARDON?`<span class="hchip">🔥 ${tr("Hard")}</span> `:""}${tr("Question {a} of {b}",{a:Q.i+1,b:Q.list.length})} • ${tr("{n} answered",{n:Q.i+(ans?1:0)})} · ${esc(c.title)}</div>
   <div class="q">${esc(q.q)}</div>
   ${ans?(()=>{const ok=it.order[it.pick]===0;return `<div class="opts result" id="qc">
-    ${it.order.map((oi,k)=>oi===0?`<div class="opt g ok pop"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])} <b class="okt">• Correct ✓</b></span></div>`:k===it.pick?`<div class="opt g bad yours"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></div>`:`<div class="opt g dimo"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></div>`).join("")}
-    <div class="expl g why"><b>💡 ${ok?`Why? <span class="xpb">+${it.gain} XP</span>`:"Not quite. Why?"}</b>${esc(q.e)}</div></div>`;})()
+    ${it.order.map((oi,k)=>oi===0?`<div class="opt g ok pop"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])} <b class="okt">• ${tr("Correct")} ✓</b></span></div>`:k===it.pick?`<div class="opt g bad yours"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></div>`:`<div class="opt g dimo"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></div>`).join("")}
+    <div class="expl g why"><b>💡 ${ok?`${tr("Why?")} <span class="xpb">+${it.gain} XP</span>`:tr("Not quite. Why?")}</b>${esc(q.e)}</div></div>`;})()
   :`<div class="opts" id="qc">${it.order.map((oi,k)=>`<button class="opt g" data-act="ans" data-arg="${k}"><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></button>`).join("")}</div>`}
-  <div class="kb">1–4 or A–D to answer · Enter for next</div></div>
-  ${ans?`<div class="bottom"><div><button class="btn" data-act="nextq">${Q.i+1<Q.list.length?"Next Question →":"See results →"}</button></div></div>`:""}`;
+  <div class="kb">${tr("1–4 or A–D to answer · Enter for next")}</div></div>
+  ${ans?`<div class="bottom"><div><button class="btn" data-act="nextq">${Q.i+1<Q.list.length?tr("Next Question")+" →":tr("See results")+" →"}</button></div></div>`:""}`;
 }
 function answer(k){const it=Q.list[Q.i]; if(it.pick!==null) return; it.pick=k; const ok=it.order[k]===0; const btn=document.querySelectorAll(".opt")[k];
   let gain=1; if(ok){Q.score++;Q.streak++;Q.best=Math.max(Q.best,Q.streak);gain=10+(Q.streak>=3?5:0);} else Q.streak=0;
   record(it.q,ok); Q.xp+=gain; addXP(gain);
   if(Q.streak===5) award("combo5"); if(Q.streak===15) award("combo15");
-  it.gain=gain; it.v=pick(["Nailed it 🎯","Clean dive 🐬","Spot on ✨","Yes! 🔥","Perfect 💎"]);
+  it.gain=gain; it.v=pick([tr("Nailed it 🎯"),tr("Clean dive 🐬"),tr("Spot on ✨"),tr("Yes! 🔥"),tr("Perfect 💎")]);
   render(); window.scrollTo({top:0,behavior:"smooth"}); if(ok){haptic(15);} else {const y=$(".yours");y&&y.classList.add("shake");haptic([40,40,40]);}}
 function nextQ(){ if(Q.i+1<Q.list.length){Q.i++;render();window.scrollTo(0,0);} else { Q.done=true;
   if(Q.ch&&Q.score===Q.list.length&&Q.list.length===CH.find(c=>c.id===Q.ch).qs.length) award("perfect");
   Q.ms=milestones(); go("results",{mode:"practice"}); } }
 function partResults(){const p=me(), {cid,k}=Q.part, c=CH.find(x=>x.id===cid), P=COURSE[cid], t=Q.list.length, s=Q.score, pc=Math.round(100*s/t), ok=pc>=75, miss=Q.list.filter(x=>x.order[x.pick]!==0), key=cid+":"+k;
-  if(ok&&!Q.saved){Q.saved=1; const first=!p.parts[key]; Q.firstDone=first; p.parts[key]=Math.max(pc,p.parts[key]||0); save(); if(first){addXP(20); toast("✅ Part complete · <b>+20 XP</b>"); if(partsDone(p,c)===P.length) award("book");} if(pc===100) setTimeout(confetti,200);}
+  if(ok&&!Q.saved){Q.saved=1; const first=!p.parts[key]; Q.firstDone=first; p.parts[key]=Math.max(pc,p.parts[key]||0); save(); if(first){addXP(20); toast("✅ "+tr("Part complete")+" · <b>+20 XP</b>"); if(partsDone(p,c)===P.length) award("book");} if(pc===100) setTimeout(confetti,200);}
   const nx=P.findIndex((x,j)=>!p.parts[cid+":"+j]);
-  return `<div class="g res"><div class="sub">${c.icon} Part ${k+1}/${P.length} · ${esc(P[k].t)}</div>
-    <div class="big ${ok?"pass":"fail"}">${s}/${t}</div><div class="verdict">${ok?(pc===100?"Perfect. Part complete ✅":"Part complete ✅"):"Not yet: 75% completes the part"}</div>
+  return `<div class="g res"><div class="sub">${c.icon} ${tr("Part")} ${k+1}/${P.length} · ${esc(P[k].t)}</div>
+    <div class="big ${ok?"pass":"fail"}">${s}/${t}</div><div class="verdict">${ok?(pc===100?tr("Perfect. Part complete ✅"):tr("Part complete")+" ✅"):tr("Not yet: 75% completes the part")}</div>
     <div class="xpwin">✦ +${Q.xp+(ok&&Q.firstDone?20:0)} XP</div>${msCard(Q.ms)}${Q.ms&&Q.ms.lv?"":lvlBlock(p)}
     <div style="display:grid;gap:10px">
-      ${ok?(nx>=0?`<button class="btn y stack2" data-go="part" data-arg="${cid}:${nx}"><span>Next · Part ${nx+1} of ${P.length}</span><small>${esc(P[nx].t)}</small></button>`:`<button class="btn y" data-go="quiz" data-arg="ch:${cid}">🏁 Chapter test · ${c.qs.length} q</button>`):`<button class="btn y" data-go="part" data-arg="${cid}:${k}">Reread the part</button>`}
-      <div class="row">${ok?"":`<button class="btn gl" data-go="quiz" data-arg="pt:${cid}:${k}">Retry</button>`}<button class="btn gl" data-go="lesson" data-arg="${cid}">Chapter path</button></div>
-    </div></div>${miss.length?`<h2 class="sec">What you missed</h2>`+miss.map(missCard).join(""):""}`;}
-function lvlBlock(p){const r=rankOf(cOf(p));return `<div class="lvl"><div class="top"><span>${r.e} Level ${r.lv} · ${r.name}</span><span>${r.nx==null?"Top level":r.exam?"Exam next":`${r.n}/${r.need} stops`}</span></div><div class="bar"><i style="width:${Math.max(2,r.pct*100)}%"></i></div><div class="nx">${r.next}</div></div>`;}
-function missCard(x){const q=x.q;return `<div class="miss g"><div class="mq">${esc(q.q)}</div>${x.pick!=null?`<div class="my">${esc(q.a[x.order[x.pick]])}</div>`:`<div class="my">No answer</div>`}<div class="ma">✓ ${esc(q.a[0])}</div><div class="me">${esc(q.e)}</div></div>`;}
+      ${ok?(nx>=0?`<button class="btn y stack2" data-go="part" data-arg="${cid}:${nx}"><span>${tr("Next")} · ${tr("Part {a} of {b}",{a:nx+1,b:P.length})}</span><small>${esc(P[nx].t)}</small></button>`:`<button class="btn y" data-go="quiz" data-arg="ch:${cid}">🏁 ${tr("Chapter test")} · ${c.qs.length} q</button>`):`<button class="btn y" data-go="part" data-arg="${cid}:${k}">${tr("Reread the part")}</button>`}
+      <div class="row">${ok?"":`<button class="btn gl" data-go="quiz" data-arg="pt:${cid}:${k}">${tr("Retry")}</button>`}<button class="btn gl" data-go="lesson" data-arg="${cid}">${tr("Chapter path")}</button></div>
+    </div></div>${miss.length?`<h2 class="sec">${tr("What you missed")}</h2>`+miss.map(missCard).join(""):""}`;}
+function lvlBlock(p){const r=rankOf(cOf(p));return `<div class="lvl"><div class="top"><span>${r.e} ${tr("Level")} ${r.lv} · ${r.name}</span><span>${r.nx==null?tr("Top level"):r.exam?tr("Exam next"):tr("{a}/{b} stops",{a:r.n,b:r.need})}</span></div><div class="bar"><i style="width:${Math.max(2,r.pct*100)}%"></i></div><div class="nx">${r.next}</div></div>`;}
+function missCard(x){const q=x.q;return `<div class="miss g"><div class="mq">${esc(q.q)}</div>${x.pick!=null?`<div class="my">${esc(q.a[x.order[x.pick]])}</div>`:`<div class="my">${tr("No answer")}</div>`}<div class="ma">✓ ${esc(q.a[0])}</div><div class="me">${esc(q.e)}</div></div>`;}
 function results(r){
   if(r.mode==="exam") return examResults();
   if(Q.part) return partResults();
@@ -1479,14 +1486,14 @@ function results(r){
   return `<div class="g res">
     ${c?`<div class="rstars">${[0,1,2].map(k=>`<span class="${k<st?"":"off"}" style="animation-delay:${.2+k*.18}s">⭐</span>`).join("")}</div>`:""}
     <div class="big ${pc>=75?"pass":"fail"}">${s}/${t}</div>
-    <div class="verdict">${pc===100?"Perfect dive 🐬":pc>=75?"Solid. Exam level.":pc>=50?"Getting there.":"Resurface, reread, retry."}</div>
-    <div class="xpwin">✦ +${Q.xp} XP · best combo 🔥${Q.best}</div>
+    <div class="verdict">${pc===100?tr("Perfect dive 🐬"):pc>=75?tr("Solid. Exam level."):pc>=50?tr("Getting there."):tr("Resurface, reread, retry.")}</div>
+    <div class="xpwin">✦ +${Q.xp} XP · ${tr("best combo")} 🔥${Q.best}</div>
     ${msCard(Q.ms)}${Q.ms&&Q.ms.lv?"":lvlBlock(p)}
     <div style="display:grid;gap:10px">
-      ${miss.length?`<button class="btn y" data-act="retrymiss">Retry ${miss.length} missed</button>`:nxt?`<button class="btn y" data-go="lesson" data-arg="${nxt.id}">Next stop: ${nxt.icon} ${esc(nxt.title)}</button>`:""}
-      <div class="row">${c?`<button class="btn gl" data-go="lesson" data-arg="${c.id}">Reread</button>`:""}<button class="btn gl" data-tab="dive">Dive map</button></div>
+      ${miss.length?`<button class="btn y" data-act="retrymiss">${tr("Retry {n} missed",{n:miss.length})}</button>`:nxt?`<button class="btn y" data-go="lesson" data-arg="${nxt.id}">${tr("Next stop:")} ${nxt.icon} ${esc(nxt.title)}</button>`:""}
+      <div class="row">${c?`<button class="btn gl" data-go="lesson" data-arg="${c.id}">${tr("Reread")}</button>`:""}<button class="btn gl" data-tab="dive">${tr("Dive map")}</button></div>
     </div></div>
-  ${miss.length?`<h2 class="sec">What you missed</h2>`+miss.map(missCard).join(""):""}`;
+  ${miss.length?`<h2 class="sec">${tr("What you missed")}</h2>`+miss.map(missCard).join(""):""}`;
 }
 /* ---------- EXAM ---------- */
 let E=null;
@@ -1496,25 +1503,25 @@ function startExam(seed,chal){seed=seed||Math.floor(Math.random()*1e9)+1;const r
 const fmt=ms=>{const s=Math.ceil(ms/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");};
 function exam(){
   const p=me();
-  if(!E||E.done){const be=bestExam(p);return `<h1 class="h1" style="margin:10px 0 6px">Bottom plate</h1><p class="sub" style="margin-bottom:18px">The mock theory exam. Like the real one: no feedback until the end.</p>
+  if(!E||E.done){const be=bestExam(p);return `<h1 class="h1" style="margin:10px 0 6px">${tr("Bottom plate")}</h1><p class="sub" style="margin-bottom:18px">${tr("The mock theory exam. Like the real one: no feedback until the end.")}</p>
     <div class="g hero" style="flex-direction:column;align-items:stretch;gap:14px">
-      <div class="grid4" style="margin:0"><div class="st g"><small>Questions</small><b>${EXAM_N}</b></div><div class="st g"><small>Time</small><b>${EXAM_MIN} min</b></div><div class="st g"><small>Pass mark</small><b>75%</b></div><div class="st g"><small>Your best</small><b>${be==null?"–":be+"%"}</b></div></div>
-      <p class="sub" style="font-size:14px">Questions from every chapter. You can go back and change answers. Pass = +100 XP, plus +5 XP per correct answer.${CUR.k==="aida2"?` <b>Passing it is your AIDA2 graduation: you get your diploma and AIDA3 unlocks.</b>`:` Passing it earns your AIDA3 diploma.`} Once every stop is complete, passing makes you an 🔱 Ocean Master.</p>
-      ${hardSw()}<button class="btn y" data-act="startexam">Start the exam${HARDON?" 🔥":""}</button></div>
-    <h2 class="sec">Oral exam</h2>
-    <button class="vxgo g press" data-vact="next"><span class="hi">🎙️</span><span class="ht"><b>Explain it out loud</b><small>A question is read to you, you answer in your own words, Claude gives you feedback</small></span><span class="ch">›</span></button>
-    ${p.exams.length?`<h2 class="sec">History</h2><div class="g brk">${p.exams.slice(-6).reverse().map(e=>{const v=Math.round(100*e.s/e.t);return `<div class="r"><span>${new Date(e.d).toLocaleDateString()}</span><b class="${v>=75?"pass":"fail"}">${v}%</b><div class="b"><i style="width:${v}%;background:${v>=75?"var(--green)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>`:""}`;}
+      <div class="grid4" style="margin:0"><div class="st g"><small>${tr("Questions")}</small><b>${EXAM_N}</b></div><div class="st g"><small>${tr("Time")}</small><b>${EXAM_MIN} min</b></div><div class="st g"><small>${tr("Pass mark")}</small><b>75%</b></div><div class="st g"><small>${tr("Your best")}</small><b>${be==null?"–":be+"%"}</b></div></div>
+      <p class="sub" style="font-size:14px">${tr("Questions from every chapter. You can go back and change answers. Pass = +100 XP, plus +5 XP per correct answer.")}${CUR.k==="aida2"?` <b>${tr("Passing it is your AIDA2 graduation: you get your diploma and AIDA3 unlocks.")}</b>`:" "+tr("Passing it earns your AIDA3 diploma.")} ${tr("Once every stop is complete, passing makes you an 🔱 Ocean Master.")}</p>
+      ${hardSw()}<button class="btn y" data-act="startexam">${tr("Start the exam")}${HARDON?" 🔥":""}</button></div>
+    <h2 class="sec">${tr("Oral exam")}</h2>
+    <button class="vxgo g press" data-vact="next"><span class="hi">🎙️</span><span class="ht"><b>${tr("Explain it out loud")}</b><small>${tr("A question is read to you, you answer in your own words, Claude gives you feedback")}</small></span><span class="ch">›</span></button>
+    ${p.exams.length?`<h2 class="sec">${tr("History")}</h2><div class="g brk">${p.exams.slice(-6).reverse().map(e=>{const v=Math.round(100*e.s/e.t);return `<div class="r"><span>${new Date(e.d).toLocaleDateString(LANG)}</span><b class="${v>=75?"pass":"fail"}">${v}%</b><div class="b"><i style="width:${v}%;background:${v>=75?"var(--green)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>`:""}`;}
   const it=E.list[E.i], q=it.q, left=Math.max(0,E.end-Date.now()), an=E.list.filter(x=>x.pick!==null).length;
-  return `<div class="exh"><button class="x g" data-act="quitexam" aria-label="Close">‹</button><b>Mock Exam</b><span class="ept ${left<120000?"low":""}">⏱ <span id="tm">${fmt(left)}</span></span><span class="ept">${an}/${E.list.length}</span></div>
+  return `<div class="exh"><button class="x g" data-act="quitexam" aria-label="${tr("Close")}">‹</button><b>${tr("Mock Exam")}</b><span class="ept ${left<120000?"low":""}">⏱ <span id="tm">${fmt(left)}</span></span><span class="ept">${an}/${E.list.length}</span></div>
   <div class="jump strip exs" id="ejs">${E.list.map((x,k)=>`<button class="${k===E.i?"c":x.pick!==null?"a":""}" data-act="ejump" data-arg="${k}">${k+1}</button>`).join("")}</div>
-  <div class="exq g"><div class="cat"><span style="white-space:nowrap">Question ${E.i+1} of ${E.list.length} • ${an} answered</span> <span class="etag">${CUR.k.toUpperCase()} certification</span></div>
+  <div class="exq g"><div class="cat"><span style="white-space:nowrap">${tr("Question {a} of {b}",{a:E.i+1,b:E.list.length})} • ${tr("{n} answered",{n:an})}</span> <span class="etag">${tr("{k} certification",{k:CUR.k.toUpperCase()})}</span></div>
   <div class="q">${esc(q.q)}</div>
   <div class="opts">${it.order.map((oi,k)=>`<button class="opt ${it.pick===k?"sel":""}" data-act="eans" data-arg="${k}"><span class="rad"></span><span>${"ABCD"[k]}. ${esc(q.a[oi])}</span></button>`).join("")}</div></div>
-  <div class="bottom exb"><div><button class="btn gl" data-act="eprev" ${E.i?"":"style='opacity:.45'"}>Previous</button>${E.i+1<E.list.length?`<button class="btn y" data-act="enext">Next Question →</button>`:`<button class="btn y" data-act="esubmit">Submit exam →</button>`}</div></div>`;}
+  <div class="bottom exb"><div><button class="btn gl" data-act="eprev" ${E.i?"":"style='opacity:.45'"}>${tr("Previous")}</button>${E.i+1<E.list.length?`<button class="btn y" data-act="enext">${tr("Next Question")} →</button>`:`<button class="btn y" data-act="esubmit">${tr("Submit exam")} →</button>`}</div></div>`;}
 let armed={};
 function confirm2(k,msg){if(Date.now()-(armed[k]||0)<4000){armed[k]=0;return true;}armed[k]=Date.now();toast(msg);return false;}
 function submitExam(force){ if(!E||E.done) return; const un=E.list.filter(x=>x.pick===null).length;
-  if(un&&!force&&!confirm2("sub",`${un} unanswered · tap Submit again`)) return;
+  if(un&&!force&&!confirm2("sub",tr("{n} unanswered · tap Submit again",{n:un}))) return;
   E.done=true; let s=0; E.list.forEach(x=>{const ok=x.pick!==null&&x.order[x.pick]===0; if(ok)s++; if(x.pick!==null) record(x.q,ok);});
   E.score=s; const p=me(); p.exams.push({s,t:E.list.length,d:Date.now(),seed:E.seed}); save();
   const pc=s/E.list.length; let xp=s*5; if(pc>=PASS){xp+=100;award("exam");} if(pc>=.9) award("exam90"); E.xp=xp; addXP(xp); E.ms=milestones();
@@ -1524,25 +1531,25 @@ function examResults(){
   const t=E.list.length,s=E.score,pc=Math.round(100*s/t),ok=pc>=PASS*100,p=me(); if(ok||(E.ms&&E.ms.lv)) setTimeout(confetti,200);
   const by=CH.map(c=>{const xs=E.list.filter(x=>x.q.ch===c.id);return{c,n:xs.length,g:xs.filter(x=>x.pick!==null&&x.order[x.pick]===0).length};}).filter(o=>o.n);
   const miss=E.list.filter(x=>x.pick===null||x.order[x.pick]!==0), ch=E.chal;
-  const vs=ch?(s>ch.s?`You beat <b>${esc(ch.n)}</b> (${ch.s}/${ch.t}) 🏆`:s===ch.s?`Tied with <b>${esc(ch.n)}</b> 🤝`:`<b>${esc(ch.n)}</b> wins this round (${ch.s}/${ch.t})`):"";
-  return `<div class="g res"><div class="big ${ok?"pass":"fail"}">${pc}%</div><div class="verdict ${ok?"pass":"fail"}">${ok?"PASS ✅":"Not yet ❌"}</div>
-    <p class="sub">${s}/${t} correct · pass mark ${Math.ceil(t*PASS)}/${t}${vs?`<br>${vs}`:""}</p>
+  const vs=ch?(s>ch.s?tr("You beat <b>{n}</b> ({s})",{n:esc(ch.n),s:ch.s+"/"+ch.t})+" 🏆":s===ch.s?tr("Tied with <b>{n}</b>",{n:esc(ch.n)})+" 🤝":tr("<b>{n}</b> wins this round ({s})",{n:esc(ch.n),s:ch.s+"/"+ch.t})):"";
+  return `<div class="g res"><div class="big ${ok?"pass":"fail"}">${pc}%</div><div class="verdict ${ok?"pass":"fail"}">${ok?tr("PASS")+" ✅":tr("Not yet")+" ❌"}</div>
+    <p class="sub">${tr("{s}/{t} correct · pass mark {p}/{t}",{s,t,p:Math.ceil(t*PASS)})}${vs?`<br>${vs}`:""}</p>
     <div class="xpwin">✦ +${E.xp} XP</div>${E.grad?gradCard(E.grad):""}${msCard(E.ms)}${E.ms&&E.ms.lv?"":lvlBlock(p)}
-    <div style="display:grid;gap:10px"><button class="btn y" data-act="sharechal">Challenge a buddy</button><div class="row"><button class="btn gl" data-act="startexam">New exam</button><button class="btn gl" data-tab="dive">Dive map</button></div></div></div>
-  <h2 class="sec">By chapter</h2><div class="g brk">${by.map(o=>{const v=o.g/o.n;return `<div class="r"><span>${o.c.icon} ${esc(o.c.title)}</span><b>${o.g}/${o.n}</b><div class="b"><i style="width:${v*100}%;background:${v>=.75?"var(--green)":v>=.5?"var(--gold)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>
-  ${miss.length?`<h2 class="sec">Review (${miss.length})</h2>`+miss.map(missCard).join(""):""}`;}
+    <div style="display:grid;gap:10px"><button class="btn y" data-act="sharechal">${tr("Challenge a buddy")}</button><div class="row"><button class="btn gl" data-act="startexam">${tr("New exam")}</button><button class="btn gl" data-tab="dive">${tr("Dive map")}</button></div></div></div>
+  <h2 class="sec">${tr("By chapter")}</h2><div class="g brk">${by.map(o=>{const v=o.g/o.n;return `<div class="r"><span>${o.c.icon} ${esc(o.c.title)}</span><b>${o.g}/${o.n}</b><div class="b"><i style="width:${v*100}%;background:${v>=.75?"var(--green)":v>=.5?"var(--gold)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>
+  ${miss.length?`<h2 class="sec">${tr("Review")} (${miss.length})</h2>`+miss.map(missCard).join(""):""}`;}
 /* ---------- BLITZ ---------- */
 let B=null;
 function blitz(){const p=me();
-  if(!B||(B.done&&B.shown)) return `<div class="meh"><span></span><b>Blitz</b><span></span></div><h2 class="sec" style="margin-top:4px">60-Second Numbers Blitz</h2>
-    <div class="g blz"><div class="bt"><span><small>60-second blitz</small><b>Rapid-Fire Numbers<br>&amp; Rules Game</b></span><img src="img/hd/blitz-duck.webp" alt=""></div>
-    <div class="bb"><span><small>Personal best:</small><b>${p.blitz} answer${p.blitz===1?"":"s"}</b></span><button class="btn gl" data-act="startblitz">Play Blitz (${BLITZ_S}s) ⚡</button></div>
-    <div class="bch"><span>Depths</span><span>Times</span><span>Pressures</span><span>Safety rules</span></div><div style="margin-top:12px">${hardSw()}</div><p class="sub" style="font-size:13px;margin-top:10px">+3 XP per correct answer · badges at 10 and 20</p></div>`;
+  if(!B||(B.done&&B.shown)) return `<div class="meh"><span></span><b>${tr("Blitz")}</b><span></span></div><h2 class="sec" style="margin-top:4px">${tr("60-Second Numbers Blitz")}</h2>
+    <div class="g blz"><div class="bt"><span><small>${tr("60-second blitz")}</small><b>${tr("Rapid-Fire Numbers<br>&amp; Rules Game")}</b></span><img src="img/hd/blitz-duck.webp" alt=""></div>
+    <div class="bb"><span><small>${tr("Personal best:")}</small><b>${tp(p.blitz,"{n} answer","{n} answers")}</b></span><button class="btn gl" data-act="startblitz">${tr("Play Blitz ({s}s)",{s:BLITZ_S})} ⚡</button></div>
+    <div class="bch"><span>${tr("Depths")}</span><span>${tr("Times")}</span><span>${tr("Pressures")}</span><span>${tr("Safety rules")}</span></div><div style="margin-top:12px">${hardSw()}</div><p class="sub" style="font-size:13px;margin-top:10px">${tr("+3 XP per correct answer · badges at 10 and 20")}</p></div>`;
   if(B.done){B.shown=true;const nb=B.score>B.prev;if((nb&&B.score)||(B.ms&&B.ms.lv))setTimeout(confetti,150);
-    return `<div class="g res"><div class="sub">Score</div><div class="big ${nb?"pass":""}">${B.score}</div><div class="verdict">${nb&&B.score?"New personal best ⚡":"Time!"}</div><div class="xpwin">✦ +${B.score*3} XP</div>${msCard(B.ms)}
-    <div style="display:grid;gap:10px"><button class="btn y" data-act="startblitz">Again</button><button class="btn gl" data-tab="dive">Dive map</button></div></div>${B.miss.length?`<h2 class="sec">Missed</h2>`+B.miss.map(missCard).join(""):""}`;}
+    return `<div class="g res"><div class="sub">${tr("Score")}</div><div class="big ${nb?"pass":""}">${B.score}</div><div class="verdict">${nb&&B.score?tr("New personal best ⚡"):tr("Time!")}</div><div class="xpwin">✦ +${B.score*3} XP</div>${msCard(B.ms)}
+    <div style="display:grid;gap:10px"><button class="btn y" data-act="startblitz">${tr("Again")}</button><button class="btn gl" data-tab="dive">${tr("Dive map")}</button></div></div>${B.miss.length?`<h2 class="sec">${tr("Missed")}</h2>`+B.miss.map(missCard).join(""):""}`;}
   const it=B.cur,q=it.q,left=Math.max(0,B.end-Date.now());
-  return `<div class="fh"><button class="x g" data-act="quitblitz" aria-label="Close">✕</button><div class="prog"><i id="bb" style="width:${left/(BLITZ_S*1000)*100}%;transition:none"></i></div><span class="meta"><span class="combo">⚡${B.score}</span> · <span class="timer ${left<10000?"low":""}" id="tm">${Math.ceil(left/1000)}s</span></span></div>
+  return `<div class="fh"><button class="x g" data-act="quitblitz" aria-label="${tr("Close")}">✕</button><div class="prog"><i id="bb" style="width:${left/(BLITZ_S*1000)*100}%;transition:none"></i></div><span class="meta"><span class="combo">⚡${B.score}</span> · <span class="timer ${left<10000?"low":""}" id="tm">${Math.ceil(left/1000)}s</span></span></div>
   <div class="q">${esc(q.q)}</div>
   <div class="opts" id="qc">${it.order.map((oi,k)=>`<button class="opt g ${it.pick!==null?(oi===0?"ok":k===it.pick?"bad":""):""}" data-act="bans" data-arg="${k}" ${it.pick!==null?"disabled":""}><span class="k">${"ABCD"[k]}</span><span>${esc(q.a[oi])}</span></button>`).join("")}</div>`;}
 function startBlitz(){const pool=shuffle(ALLQ.filter(q=>q.n));B={pool,pi:0,score:0,miss:[],end:Date.now()+BLITZ_S*1000,done:false,prev:me().blitz};B.cur=prep(pool[0]);go("blitz");runTimer();}
@@ -1551,60 +1558,66 @@ function blitzAns(k){const it=B.cur;if(it.pick!==null||B.done)return;it.pick=k;c
   setTimeout(()=>{if(B.done)return;B.pi=(B.pi+1)%B.pool.length;if(!B.pi)B.pool=shuffle(B.pool);B.cur=prep(B.pool[B.pi]);render();runTimer();},ok?350:900);}
 function endBlitz(){B.done=true;B.ms=milestones();const p=me();if(B.score>p.blitz){p.blitz=B.score;save();}if(B.score>=10)award("blitz10");if(B.score>=20)award("blitz20");go("blitz");}
 /* ---------- CHEAT SHEET ---------- */
-function sheet(){return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t">Every key number, one scroll</span></div><h1 class="h1">${CUR.name} cheat sheet</h1>
+function sheet(){return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t">${tr("Every key number, one scroll")}</span></div><h1 class="h1">${tr("{c} cheat sheet",{c:CUR.name})}</h1>
   <div class="sheetg">${CH.map(c=>`<h3>${c.icon} ${esc(c.title)}</h3><div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`).join("")}
-  <h3>🔤 Acronyms</h3><div class="nums">${[["LMC","Loss of Motor Control ('samba')"],["BO","Blackout"],["SAFE","Surface · Airways · Facial Equipment off"],["BTT","Blow · Tap · Talk"],["STA","Static apnea"],["DYN · DYNB · DNF","Dynamic: monofin · bifins · no fins"],["FIM","Free immersion"],["CWT · CWTB · CNF","Constant weight: monofin · bifins · no fins"],["VWT · NLT","Variable weight · No limits"],["BTV · VTO","Hands-free equalization"],["DCI · DCS","Decompression illness · sickness"]].concat(CUR.acr).map(n=>`<div class="num g"><b style="font-size:16px">${n[0]}</b><span>${n[1]}</span></div>`).join("")}</div></div>`;}
+  <h3>🔤 ${tr("Acronyms")}</h3><div class="nums">${[["LMC",tr("Loss of Motor Control ('samba')")],["BO",tr("Blackout")],["SAFE",tr("Surface · Airways · Facial Equipment off")],["BTT",tr("Blow · Tap · Talk")],["STA",tr("Static apnea")],["DYN · DYNB · DNF",tr("Dynamic: monofin · bifins · no fins")],["FIM",tr("Free immersion")],["CWT · CWTB · CNF",tr("Constant weight: monofin · bifins · no fins")],["VWT · NLT",tr("Variable weight · No limits")],["BTV · VTO",tr("Hands-free equalization")],["DCI · DCS",tr("Decompression illness · sickness")]].concat(CUR.acr).map(n=>`<div class="num g"><b style="font-size:16px">${n[0]}</b><span>${n[1]}</span></div>`).join("")}</div></div>`;}
+/* ---------- language ---------- */
+function langBtns(){return Lang.list.map(l=>`<button class="press ${l===LANG?"on":""}" data-act="lang" data-arg="${l}" aria-pressed="${l===LANG}"><span>${Lang.flags[l]}</span>${Lang.names[l]}</button>`).join("");}
+function langCard(){return `<div class="g langc"><b>🌐 ${tr("Language")}</b><div class="langs">${langBtns()}</div></div>`;}
+function langRow(){return `<div class="langs langw">${langBtns()}</div>`;}
+/* the podcast episodes exist in English only for now */
+function podLangNote(){return LANG==="en"?"":`<p class="note" style="margin:0 2px 12px">🇬🇧 ${tr("The podcast episodes are in English for now.")}</p>`;}
 /* ---------- ME ---------- */
 function meView(){
   const p=me(), r=rankOf(cOf(p)), be=bestExam(p), nb=Object.keys(p.badges).length;
   const ps=Object.entries(mem.players).map(([id,x])=>({id,x})).sort((a,b)=>(cOf(b.x).lvl-cOf(a.x).lvl)||(cOf(b.x).xp-cOf(a.x).xp));
   const qv=Object.values(p.q||{}), na=qv.reduce((a,x)=>a+x.n,0), nok=qv.reduce((a,x)=>a+x.ok,0);
   const done=CH.filter(c=>chPct(p,c)===100).length;
-  return `<div class="meh"><span></span><b>Me</b><span></span></div>
-  <div class="mep"><span class="mav">${av(p,64)}</span><span class="mpn"><b>${esc(p.name)}</b><small>${nb} badge${nb===1?"":"s"} · ${CUR.name} course</small></span><img class="mduck" src="img/duck.webp" alt=""></div>
-  <div class="lvc"><div class="lvi">${rImg(CUR,r.i)}</div><div class="lt"><small>Level ${r.lv} of ${RANKS.length+RANKS3.length} · ${CUR.k.toUpperCase()}</small><b>${r.name}</b>
+  return `<div class="meh"><span></span><b>${tr("Me")}</b><span></span></div>
+  <div class="mep"><span class="mav">${av(p,64)}</span><span class="mpn"><b>${esc(p.name)}</b><small>${tp(nb,"{n} badge","{n} badges")} · ${CUR.full}</small></span><img class="mduck" src="img/duck.webp" alt=""></div>
+  <div class="lvc"><div class="lvi">${rImg(CUR,r.i)}</div><div class="lt"><small>${tr("Level {a} of {b}",{a:r.lv,b:RANKS.length+RANKS3.length})} · ${CUR.k.toUpperCase()}</small><b>${r.name}</b>
     ${r.nx==null?"":r.exam?`<div class="pips ex"><i class="on"></i></div>`:`<div class="pips">${Array.from({length:r.need},(_,k)=>`<i class="${k<r.n?"on":""}"></i>`).join("")}</div>`}
     <span>${r.next}</span></div></div>
-  <div class="xpl"><span>✦ <b>${p.xp.toLocaleString("en")} XP</b> earned</span><span>${r.n}/${r.N} stops complete</span></div>
-  <h2 class="sec">Your levels</h2>
-  <ol class="lad g">${r.RS.map((x,k)=>`<li class="${k<r.i?"done":k===r.i?"on":"lock"}">${rImg(CUR,k)}<span class="lt2"><b>Level ${r.b+k+1} · ${x[0]}</b><small>${needTxt(k,r.N)}</small></span><em>${k<r.i?"✓":k===r.i?"You":"🔒"}</em></li>`).join("")}</ol>
-  <p class="note lnote">A stop is complete once every question of that chapter has been answered right: retry the ones you miss. XP keeps counting for the buddy board, but only stops and the exam raise your level.</p>
-  <h2 class="sec">Stats</h2>
-  <div class="mst"><div class="g"><em>🔥</em><b>${liveStreak(p)} day${liveStreak(p)===1?"":"s"}</b><small>Day streak</small></div><div class="g"><em>⭐</em><b>${be==null?"–":be+"%"}</b><small>Best exam</small></div><div class="g"><em>⚡</em><b>${p.blitz}</b><small>Blitz best</small></div></div>
-  <div class="mst"><div class="g"><em>✍️</em><b>${na}</b><small>Answered</small></div><div class="g"><em>🎯</em><b>${na?Math.round(100*nok/na)+"%":"–"}</b><small>Accuracy</small></div><div class="g"><em>🫧</em><b>${totalM(p)}/${ALLQ.length}</b><small>Mastered</small></div></div>
-  <h2 class="sec">Your journey</h2>${journey(p)}
+  <div class="xpl"><span>✦ ${tr("<b>{n} XP</b> earned",{n:p.xp.toLocaleString(LANG)})}</span><span>${tr("{a}/{b} stops complete",{a:r.n,b:r.N})}</span></div>
+  <h2 class="sec">${tr("Your levels")}</h2>
+  <ol class="lad g">${r.RS.map((x,k)=>`<li class="${k<r.i?"done":k===r.i?"on":"lock"}">${rImg(CUR,k)}<span class="lt2"><b>${tr("Level")} ${r.b+k+1} · ${x[0]}</b><small>${needTxt(k,r.N)}</small></span><em>${k<r.i?"✓":k===r.i?tr("You"):"🔒"}</em></li>`).join("")}</ol>
+  <p class="note lnote">${tr("A stop is complete once every question of that chapter has been answered right: retry the ones you miss. XP keeps counting for the buddy board, but only stops and the exam raise your level.")}</p>
+  <h2 class="sec">${tr("Stats")}</h2>
+  <div class="mst"><div class="g"><em>🔥</em><b>${tp(liveStreak(p),"{n} day","{n} days")}</b><small>${tr("Day streak")}</small></div><div class="g"><em>⭐</em><b>${be==null?"–":be+"%"}</b><small>${tr("Best exam")}</small></div><div class="g"><em>⚡</em><b>${p.blitz}</b><small>${tr("Blitz best")}</small></div></div>
+  <div class="mst"><div class="g"><em>✍️</em><b>${na}</b><small>${tr("Answered")}</small></div><div class="g"><em>🎯</em><b>${na?Math.round(100*nok/na)+"%":"–"}</b><small>${tr("Accuracy")}</small></div><div class="g"><em>🫧</em><b>${totalM(p)}/${ALLQ.length}</b><small>${tr("Mastered")}</small></div></div>
+  <h2 class="sec">${tr("Your journey")}</h2>${journey(p)}
   <div style="margin-top:12px">${modeBar(p)}${hardSw()}</div>
-  <button class="g lbtn press" style="width:100%;margin-top:12px;flex-direction:row;align-items:center;gap:12px" data-go="pods"><span class="e">🎧</span><span style="flex:1"><b style="display:block;margin:0;color:var(--ink)">Podcast · ${CUR.name}</b><span>Every chapter as audio + oral quizzes</span></span><span style="color:var(--mute);font-size:22px">›</span></button>
-  ${installCard()}${remCard()}
-  <div class="g troom"><span><b>Your Trophy Room</b><small>${nb} of ${BADGES.length} unlocked</small></span><img src="img/tro/book.webp" alt=""></div>
+  <button class="g lbtn press" style="width:100%;margin-top:12px;flex-direction:row;align-items:center;gap:12px" data-go="pods"><span class="e">🎧</span><span style="flex:1"><b style="display:block;margin:0;color:var(--ink)">${tr("Podcast")} · ${CUR.name}</b><span>${tr("Every chapter as audio + oral quizzes")}</span></span><span style="color:var(--mute);font-size:22px">›</span></button>
+  ${langCard()}${installCard()}${remCard()}
+  <div class="g troom"><span><b>${tr("Your Trophy Room")}</b><small>${tr("{a} of {b} unlocked",{a:nb,b:BADGES.length})}</small></span><img src="img/tro/book.webp" alt=""></div>
   ${BGROUPS.map(([gt,ids])=>`<h3 class="bgh">${gt} · ${ids.filter(id=>p.badges[id]).length}/${ids.length}</h3><div class="badges">${BADGES.filter(b=>ids.includes(b[0])).map(([id,e,n,d])=>`<div class="bd g ${p.badges[id]?"":"lock"}">${TIMG(id).replace('data-e=""',`data-e="${e}"`)}<b>${n}</b><span>${d}</span></div>`).join("")}</div>`).join("")}
-  <h2 class="sec">Buddies · ${CUR.name}</h2>
-  <div class="plist">${ps.map((o,i)=>`<button class="g pl press ${o.id===mem.cur?"me":""}" data-act="pick" data-arg="${o.id}"><span class="rkn">${["🥇","🥈","🥉"][i]||i+1}</span>${av(o.x)}<span class="tx"><b>${esc(o.x.name)}</b><span>${(r=>`${r.e} Lv ${r.lv}`)(rankOf(cOf(o.x)))} · ${cOf(o.x).xp} XP · ${depthOf(o.x)} m · 🔥${liveStreak(o.x)}</span></span></button>`).join("")}</div>
-  <div class="g" style="padding:18px;margin-top:12px"><b>Buddy on another phone?</b><p class="sub" style="font-size:14px;margin:4px 0 14px">Finish a mock exam and tap “Challenge a buddy”. They get the exact same 30 questions and see your score at the end.</p>
-  <button class="btn gl" data-go="who">+ Add a diver on this phone</button></div>
-  <button class="btn gl" style="margin-top:12px;min-height:50px;font-size:15px" data-act="reset">Reset my progress</button>
-  <p class="note">Progress, XP and badges are saved on this device only, separately for each course. Reset only clears your ${CUR.name} progress.</p>`;
+  <h2 class="sec">${tr("Buddies")} · ${CUR.name}</h2>
+  <div class="plist">${ps.map((o,i)=>`<button class="g pl press ${o.id===mem.cur?"me":""}" data-act="pick" data-arg="${o.id}"><span class="rkn">${["🥇","🥈","🥉"][i]||i+1}</span>${av(o.x)}<span class="tx"><b>${esc(o.x.name)}</b><span>${(r=>`${r.e} ${tr("Lv")} ${r.lv}`)(rankOf(cOf(o.x)))} · ${cOf(o.x).xp} XP · ${num(depthOf(o.x))} m · 🔥${liveStreak(o.x)}</span></span></button>`).join("")}</div>
+  <div class="g" style="padding:18px;margin-top:12px"><b>${tr("Buddy on another phone?")}</b><p class="sub" style="font-size:14px;margin:4px 0 14px">${tr("Finish a mock exam and tap “Challenge a buddy”. They get the exact same 30 questions and see your score at the end.")}</p>
+  <button class="btn gl" data-go="who">+ ${tr("Add a diver on this phone")}</button></div>
+  <button class="btn gl" style="margin-top:12px;min-height:50px;font-size:15px" data-act="reset">${tr("Reset my progress")}</button>
+  <p class="note">${tr("Progress, XP and badges are saved on this device only, separately for each course. Reset only clears your {c} progress.",{c:CUR.name})}</p>`;
 }
 
 /* ---------- journey: AIDA2 → graduation → AIDA3 → diploma ---------- */
 function journey(p){const c2=CRS.aida2,c3=CRS.aida3,r2=rankOf(p.cs.aida2,c2),r3=rankOf(p.cs.aida3,c3),g2=p.grad.aida2,g3=p.grad.aida3,u3=unlocked(p,"aida3");
-  const crs=(c,r,on,lock)=>`<button class="jc g press ${on?"on":""} ${lock?"lock":""}" data-act="setcourse" data-arg="${c.k}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="t"><small>${c.k.toUpperCase()} · levels ${r.b+1}–${r.b+r.RS.length}</small><b>${c.full}</b>${lock?`<span>🔒 Pass the AIDA2 exam to unlock</span>`:`<span>${r.e} Level ${r.lv} · ${r.name} · ${r.n}/${r.N} stops</span><i><u style="width:${Math.max(3,100*r.n/r.N)}%"></u></i>`}</span><em>${on?"Now":lock?"":"Switch ›"}</em></button>`;
-  const grad=(k,g,label)=>g?`<button class="jg done press" data-go="diploma" data-arg="${k}"><span class="jd">🎓</span><span class="t"><b>${label}</b><small>${g.legacy?"Unlocked":new Date(g.d).toLocaleDateString()}${g.s?` · ${Math.round(100*g.s/g.t)}%`:""} · see your diploma ›</small></span></button>`:`<div class="jg"><span class="jd">🎓</span><span class="t"><b>${label}</b><small>${k==="aida2"?"Pass the AIDA2 mock exam: diploma + AIDA3 unlocks":"Pass the AIDA3 mock exam: your second diploma"}</small></span></div>`;
-  return `<div class="jny">${crs(c2,r2,CUR.k==="aida2",false)}${grad("aida2",g2,"AIDA2 graduation")}${crs(c3,r3,CUR.k==="aida3",!u3)}${grad("aida3",g3,"AIDA3 graduation")}</div>`;}
-function gradCard(k){const c=CRS[k];return `<div class="gradc"><span class="cap">🎓</span><small>Graduated!</small><b>${c.full} complete</b><span>${k==="aida2"?"AIDA3 is now unlocked: levels 8 to 14 await.":"Your second diploma. Legend!"}</span><button class="btn y" data-go="diploma" data-arg="${k}">See your diploma</button></div>`;}
+  const crs=(c,r,on,lock)=>`<button class="jc g press ${on?"on":""} ${lock?"lock":""}" data-act="setcourse" data-arg="${c.k}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="t"><small>${c.k.toUpperCase()} · ${tr("levels {a}–{b}",{a:r.b+1,b:r.b+r.RS.length})}</small><b>${c.full}</b>${lock?`<span>🔒 ${tr("Pass the AIDA2 exam to unlock")}</span>`:`<span>${r.e} ${tr("Level")} ${r.lv} · ${r.name} · ${tr("{a}/{b} stops",{a:r.n,b:r.N})}</span><i><u style="width:${Math.max(3,100*r.n/r.N)}%"></u></i>`}</span><em>${on?tr("Now"):lock?"":tr("Switch")+" ›"}</em></button>`;
+  const grad=(k,g,label)=>g?`<button class="jg done press" data-go="diploma" data-arg="${k}"><span class="jd">🎓</span><span class="t"><b>${label}</b><small>${g.legacy?tr("Unlocked"):new Date(g.d).toLocaleDateString(LANG)}${g.s?` · ${Math.round(100*g.s/g.t)}%`:""} · ${tr("see your diploma")} ›</small></span></button>`:`<div class="jg"><span class="jd">🎓</span><span class="t"><b>${label}</b><small>${k==="aida2"?tr("Pass the AIDA2 mock exam: diploma + AIDA3 unlocks"):tr("Pass the AIDA3 mock exam: your second diploma")}</small></span></div>`;
+  return `<div class="jny">${crs(c2,r2,CUR.k==="aida2",false)}${grad("aida2",g2,tr("AIDA2 graduation"))}${crs(c3,r3,CUR.k==="aida3",!u3)}${grad("aida3",g3,tr("AIDA3 graduation"))}</div>`;}
+function gradCard(k){const c=CRS[k];return `<div class="gradc"><span class="cap">🎓</span><small>${tr("Graduated!")}</small><b>${tr("{c} complete",{c:c.full})}</b><span>${k==="aida2"?tr("AIDA3 is now unlocked: levels 8 to 14 await."):tr("Your second diploma. Legend!")}</span><button class="btn y" data-go="diploma" data-arg="${k}">${tr("See your diploma")}</button></div>`;}
 function unlock(a){const p=me(),first=a&&a.first;
-  return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t">AIDA3 Advanced</span></div>
-  <div class="unl g"><img src="img/ch/art/aida3-intro.webp" alt=""><span class="spill">🔒 Locked</span><h1 class="h1">Graduate AIDA2 first</h1>
-  <p class="sub">AIDA3 builds on everything in AIDA2. Pass the AIDA2 mock exam (${EXAM_N} questions, ${EXAM_MIN} min, 75% to pass) to graduate: you get your diploma and AIDA3 opens, starting at level 8.</p>
-  <p class="sub" style="font-size:14px">Already AIDA2 certified? Take the exam right now and skip ahead.</p>
-  <div style="display:grid;gap:10px;margin-top:14px"><button class="btn y" data-act="gradexam">🎓 Take the graduation exam</button><button class="btn gl" data-act="pickcourse" data-arg="aida2${first?":first":""}">Start with AIDA2</button></div></div>`;}
+  return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t">${tr("AIDA3 Advanced")}</span></div>
+  <div class="unl g"><img src="img/ch/art/aida3-intro.webp" alt=""><span class="spill">🔒 ${tr("Locked")}</span><h1 class="h1">${tr("Graduate AIDA2 first")}</h1>
+  <p class="sub">${tr("AIDA3 builds on everything in AIDA2. Pass the AIDA2 mock exam ({n} questions, {m} min, 75% to pass) to graduate: you get your diploma and AIDA3 opens, starting at level 8.",{n:EXAM_N,m:EXAM_MIN})}</p>
+  <p class="sub" style="font-size:14px">${tr("Already AIDA2 certified? Take the exam right now and skip ahead.")}</p>
+  <div style="display:grid;gap:10px;margin-top:14px"><button class="btn y" data-act="gradexam">🎓 ${tr("Take the graduation exam")}</button><button class="btn gl" data-act="pickcourse" data-arg="aida2${first?":first":""}">${tr("Start with AIDA2")}</button></div></div>`;}
 function diploma(k){const p=me(),c=CRS[k]||CRS.aida2,g=p.grad[c.k];if(!g)return unlock();const r=rankOf(p.cs[c.k],c);
-  return `<div class="ltop"><button class="x g" data-tab="me" aria-label="Back">‹</button><span class="t">Diploma</span></div>
+  return `<div class="ltop"><button class="x g" data-tab="me" aria-label="${tr("Back")}">‹</button><span class="t">${tr("Diploma")}</span></div>
   <div class="dip"><div class="dpi"><img src="img/hd/duck.webp" alt=""><small>Ducky Dive</small><span class="dcap">🎓</span>
-    <p>This certifies that</p><b class="dn">${esc(p.name)}</b><p>graduated the theory of the</p><b class="dc">${c.full}</b><em>${k.toUpperCase()} · ${c.maxd} m</em>
-    <div class="dr2"><span><small>Date</small>${new Date(g.d).toLocaleDateString()}</span>${g.s?`<span><small>Exam</small>${Math.round(100*g.s/g.t)}%</span>`:""}<span><small>Level</small>${r.lv} · ${r.name}</span></div>
-    <i>Study companion diploma. Not an AIDA certification.</i></div></div>
-  <div style="display:grid;gap:10px;margin-top:16px"><button class="btn y" data-act="sharedip" data-arg="${c.k}">Share</button>${k==="aida2"?`<button class="btn gl" data-act="setcourse" data-arg="aida3">Go to AIDA3 ›</button>`:""}</div>`;}
+    <p>${tr("This certifies that")}</p><b class="dn">${esc(p.name)}</b><p>${tr("graduated the theory of the")}</p><b class="dc">${c.full}</b><em>${k.toUpperCase()} · ${c.maxd} m</em>
+    <div class="dr2"><span><small>${tr("Date")}</small>${new Date(g.d).toLocaleDateString(LANG)}</span>${g.s?`<span><small>${tr("Exam")}</small>${Math.round(100*g.s/g.t)}%</span>`:""}<span><small>${tr("Level")}</small>${r.lv} · ${r.name}</span></div>
+    <i>${tr("Study companion diploma. Not an AIDA certification.")}</i></div></div>
+  <div style="display:grid;gap:10px;margin-top:16px"><button class="btn y" data-act="sharedip" data-arg="${c.k}">${tr("Share")}</button>${k==="aida2"?`<button class="btn gl" data-act="setcourse" data-arg="aida3">${tr("Go to AIDA3")} ›</button>`:""}</div>`;}
 /* ---------- podcast ---------- */
 const PODK="aida-pod";let PS={};try{PS=JSON.parse(localStorage.getItem(PODK)||"{}")||{};}catch(e){PS={};}
 const podSave=()=>{try{localStorage.setItem(PODK,JSON.stringify(PS));}catch(e){}};
@@ -1614,28 +1627,28 @@ const mins=s=>Math.max(1,Math.round(s/60))+" min";
 const mmss=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");};
 function podList(k){const c=CRS[k];return c.CH.flatMap(ch=>["lesson","quiz"].map(t=>podId(k,ch.id,t))).filter(id=>PD()[id]);}
 function podInfo(id){const m=id.match(/^(aida\d)-(.+)-(lesson|quiz)$/);if(!m)return null;const c=CRS[m[1]],i=c.CH.findIndex(x=>x.id===m[2]),ch=c.CH[i];
-  return {k:m[1],ch,i,t:m[3],title:(m[3]==="quiz"?"Oral quiz · ":"")+ch.title,sub:`${c.name} · Chapter ${i+1}`+(m[3]==="quiz"?` · ${ch.qs.length} questions`:"")};}
+  return {k:m[1],ch,i,t:m[3],title:(m[3]==="quiz"?tr("Oral quiz")+" · ":"")+ch.title,sub:`${c.name} · ${tr("Chapter {n}",{n:i+1})}`+(m[3]==="quiz"?` · ${tp(ch.qs.length,"{n} question","{n} questions")}`:"")};}
 function podBtn(id,emo,lab,sub){const d=PD()[id];if(!d)return "";const st=PS[id]||{},pct=st.done?100:Math.round(100*(st.t||0)/d);
-  return `<button class="g lbtn press ${PO.id===id?"on":""}" data-act="pod" data-arg="${id}"><span class="e">${emo}</span><b>${lab}</b><span>${st.done?"✓ listened · ":pct>2?mmss(st.t)+" / ":""}${mins(d)}${sub?" · "+sub:""}</span><span class="bar"><i style="width:${pct}%"></i></span></button>`;}
+  return `<button class="g lbtn press ${PO.id===id?"on":""}" data-act="pod" data-arg="${id}"><span class="e">${emo}</span><b>${lab}</b><span>${st.done?"✓ "+tr("listened")+" · ":pct>2?mmss(st.t)+" / ":""}${mins(d)}${sub?" · "+sub:""}</span><span class="bar"><i style="width:${pct}%"></i></span></button>`;}
 function listenCard(c,i){const L=podId(CUR.k,c.id,"lesson"),Qz=podId(CUR.k,c.id,"quiz");if(!PD()[L]&&!PD()[Qz])return "";
-  return `<h2 class="sec">Listen</h2><div class="listen">${podBtn(L,"🎧","Audio lesson","")}${podBtn(Qz,"🗣️","Oral quiz",c.qs.length+" q")}</div><button class="podall" data-go="pods">All episodes ›</button>`;}
+  return `<h2 class="sec">${tr("Listen")}</h2><div class="listen">${podBtn(L,"🎧",tr("Audio lesson"),"")}${podBtn(Qz,"🗣️",tr("Oral quiz"),c.qs.length+" q")}</div><button class="podall" data-go="pods">${tr("All episodes")} ›</button>`;}
 function podHdr(c){const L=podId(CUR.k,c.id,"lesson"),Qz=podId(CUR.k,c.id,"quiz");if(!PD()[L]&&!PD()[Qz])return "";const on=PO.id===L||PO.id===Qz;
-  return `<button class="hp g ${on?"on":""}" data-act="podmenu" data-arg="${c.id}" aria-label="Listen to this chapter">🎧</button>`;}
+  return `<button class="hp g ${on?"on":""}" data-act="podmenu" data-arg="${c.id}" aria-label="${tr("Listen to this chapter")}">🎧</button>`;}
 function podMenu(cid){const c=CH.find(x=>x.id===cid);if(!c)return;const L=podId(CUR.k,c.id,"lesson"),Qz=podId(CUR.k,c.id,"quiz");
   const d=document.createElement("div");d.className="psheet";
-  d.innerHTML=`<div class="pin g"><div class="ph"><b>Listen to this chapter</b><button class="px" aria-label="Close">✕</button></div><div class="listen">${podBtn(L,"🎧","Audio lesson","")}${podBtn(Qz,"🗣️","Oral quiz",c.qs.length+" q")}</div><button class="podall" data-all>All episodes ›</button></div>`;
+  d.innerHTML=`<div class="pin g"><div class="ph"><b>${tr("Listen to this chapter")}</b><button class="px" aria-label="${tr("Close")}">✕</button></div>${podLangNote()}<div class="listen">${podBtn(L,"🎧",tr("Audio lesson"),"")}${podBtn(Qz,"🗣️",tr("Oral quiz"),c.qs.length+" q")}</div><button class="podall" data-all>${tr("All episodes")} ›</button></div>`;
   const close=()=>{d.classList.add("out");setTimeout(()=>d.remove(),180);};
   d.onclick=e=>{const t=e.target;if(t===d||t.closest(".px")){close();return;}const b=t.closest("[data-act=pod]");if(b){podPlay(b.dataset.arg);close();return;}if(t.closest("[data-all]")){close();go("pods");}};
   document.body.appendChild(d);haptic(8);}
 function pods(){const n=podList(CUR.k).length;
-  return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="Back">‹</button><span class="t">Podcast · ${CUR.name}</span><span></span></div>
-  <div class="lhd2"><div class="lt"><span class="spill">🎧 Podcast</span><h1 class="h1">Listen &amp; learn</h1></div><span class="la"><img src="img/hd/podcast-duck.webp" alt=""></span></div>
-  <p class="sub" style="margin:0 2px 14px">Each chapter has an audio lesson and an oral quiz: you hear the question and 4 answers, get 5 seconds to answer out loud, then the correct answer. Keeps playing with the screen locked, and goes on to the next episode by itself.</p>
-  ${n?"":`<p class="note">Audio for ${CUR.name} is coming soon.</p>`}
+  return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t">${tr("Podcast")} · ${CUR.name}</span><span></span></div>
+  <div class="lhd2"><div class="lt"><span class="spill">🎧 ${tr("Podcast")}</span><h1 class="h1">${tr("Listen &amp; learn")}</h1></div><span class="la"><img src="img/hd/podcast-duck.webp" alt=""></span></div>
+  <p class="sub" style="margin:0 2px 14px">${tr("Each chapter has an audio lesson and an oral quiz: you hear the question and 4 answers, get 5 seconds to answer out loud, then the correct answer. Keeps playing with the screen locked, and goes on to the next episode by itself.")}</p>${podLangNote()}
+  ${n?"":`<p class="note">${tr("Audio for {c} is coming soon.",{c:CUR.name})}</p>`}
   ${podOffCard()}
   <div class="pods">${CH.map((c,i)=>{const L=podId(CUR.k,c.id,"lesson"),Qz=podId(CUR.k,c.id,"quiz");if(!PD()[L]&&!PD()[Qz])return "";
-    return `<div class="row"><div class="ch g"><b>${i+1}. ${esc(c.title)}</b><span>${[L,Qz].filter(x=>PD()[x]).map(x=>mins(PD()[x])).join(" + ")}${POFF.has(L)?" · ✓ offline":""}</span></div>${podBtn(L,"🎧","Lesson","").replace(/<span>[^<]*<\/span><span class="bar">/,'<span class="bar">')}${podBtn(Qz,"🗣️","Quiz","").replace(/<span>[^<]*<\/span><span class="bar">/,'<span class="bar">')}</div>`;}).join("")}</div>
-  <p class="note">Without a download, audio needs a connection. Voices are generated by AI.</p>`;}
+    return `<div class="row"><div class="ch g"><b>${i+1}. ${esc(c.title)}</b><span>${[L,Qz].filter(x=>PD()[x]).map(x=>mins(PD()[x])).join(" + ")}${POFF.has(L)?" · ✓ "+tr("offline"):""}</span></div>${podBtn(L,"🎧",tr("Lesson"),"").replace(/<span>[^<]*<\/span><span class="bar">/,'<span class="bar">')}${podBtn(Qz,"🗣️",tr("Quiz"),"").replace(/<span>[^<]*<\/span><span class="bar">/,'<span class="bar">')}</div>`;}).join("")}</div>
+  <p class="note">${tr("Without a download, audio needs a connection. Voices are generated by AI.")}</p>`;}
 /* ---------- podcast offline downloads ---------- */
 const PODC="ducky-pods",PODMB={aida2:63,aida3:99},POFF=new Set(),PDL={k:null,n:0,of:0,err:0};
 const podUrl=id=>`audio/${id}.mp3`;
@@ -1645,13 +1658,13 @@ async function podDownload(k){if(PDL.k||!window.caches)return;const L=podList(k)
   try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist();}catch(e){}
   Object.assign(PDL,{k,n:0,of:L.length,err:0});if(view.name==="pods")render();const c=await caches.open(PODC);
   for(const id of L){try{const r=await fetch(podUrl(id),{cache:"no-store"});if(!r.ok)throw 0;await c.put(podUrl(id),r);POFF.add(id);}catch(e){PDL.err++;}
-    PDL.n++;const el=$("#pdlp");if(el)el.textContent=`Downloading ${PDL.n} of ${PDL.of}…`;const b=$("#pdlb");if(b)b.style.width=Math.round(100*PDL.n/PDL.of)+"%";}
-  const err=PDL.err;PDL.k=null;toast(err?`⚠️ ${err} episode${err>1?"s":""} failed. Tap Download again.`:"✓ Podcast saved for offline");if(view.name==="pods")render();}
-async function podRemove(k){try{const c=await caches.open(PODC);for(const id of podList(k)){await c.delete(podUrl(id));POFF.delete(id);}}catch(e){}toast("Offline podcast removed");if(view.name==="pods")render();}
+    PDL.n++;const el=$("#pdlp");if(el)el.textContent=tr("Downloading {a} of {b}…",{a:PDL.n,b:PDL.of});const b=$("#pdlb");if(b)b.style.width=Math.round(100*PDL.n/PDL.of)+"%";}
+  const err=PDL.err;PDL.k=null;toast(err?"⚠️ "+tp(err,"{n} episode failed. Tap Download again.","{n} episodes failed. Tap Download again."):"✓ "+tr("Podcast saved for offline"));if(view.name==="pods")render();}
+async function podRemove(k){try{const c=await caches.open(PODC);for(const id of podList(k)){await c.delete(podUrl(id));POFF.delete(id);}}catch(e){}toast(tr("Offline podcast removed"));if(view.name==="pods")render();}
 function podOffCard(){const k=CUR.k,L=podList(k);if(!L.length||!window.caches)return "";const have=L.filter(id=>POFF.has(id)).length;
-  if(PDL.k===k)return `<div class="g pdl"><b>⬇️ Saving for offline</b><span id="pdlp">Downloading ${PDL.n} of ${PDL.of}…</span><span class="bar"><i id="pdlb" style="width:${Math.round(100*PDL.n/PDL.of)}%"></i></span></div>`;
-  if(have===L.length)return `<div class="g pdl"><b>✓ Available offline</b><span>All ${L.length} episodes are on this phone (~${PODMB[k]||"?"} MB).</span><button class="btn gl" data-act="podrm" data-arg="${k}">Remove download</button></div>`;
-  return `<div class="g pdl"><b>Listen without a connection</b><span>${have?`${have} of ${L.length} episodes saved. `:""}Download all ${L.length} episodes once (~${PODMB[k]||"?"} MB, best on Wi-Fi).</span><button class="btn y" data-act="poddl" data-arg="${k}">⬇️ Download for offline</button></div>`;}
+  if(PDL.k===k)return `<div class="g pdl"><b>⬇️ ${tr("Saving for offline")}</b><span id="pdlp">${tr("Downloading {a} of {b}…",{a:PDL.n,b:PDL.of})}</span><span class="bar"><i id="pdlb" style="width:${Math.round(100*PDL.n/PDL.of)}%"></i></span></div>`;
+  if(have===L.length)return `<div class="g pdl"><b>✓ ${tr("Available offline")}</b><span>${tr("All {n} episodes are on this phone (~{mb} MB).",{n:L.length,mb:PODMB[k]||"?"})}</span><button class="btn gl" data-act="podrm" data-arg="${k}">${tr("Remove download")}</button></div>`;
+  return `<div class="g pdl"><b>${tr("Listen without a connection")}</b><span>${have?tr("{a} of {b} episodes saved.",{a:have,b:L.length})+" ":""}${tr("Download all {n} episodes once (~{mb} MB, best on Wi-Fi).",{n:L.length,mb:PODMB[k]||"?"})}</span><button class="btn y" data-act="poddl" data-arg="${k}">⬇️ ${tr("Download for offline")}</button></div>`;}
 const PO={id:null};const AU=()=>$("#pod");
 function podPlay(id){const a=AU(),inf=podInfo(id);if(!inf)return;
   if(PO.id===id){a.paused?a.play().catch(()=>{}):a.pause();return;}
@@ -1663,8 +1676,8 @@ function podPlay(id){const a=AU(),inf=podInfo(id);if(!inf)return;
   if(["lesson","pods"].includes(view.name))render();}
 function podBar(){const b=$("#podbar"),a=AU();if(!PO.id){b.hidden=true;document.body.classList.remove("haspod");return;}const inf=podInfo(PO.id);b.hidden=false;
   const d=a.duration||PD()[PO.id]||0;
-  b.innerHTML=`<div class="r1"><div class="tt"><b>${esc(inf.title)}</b><span>${esc(inf.sub)} · <span id="pcur">${mmss(a.currentTime)}</span> / ${mmss(d)}</span></div><button class="x" data-p="close" aria-label="Close player">✕</button></div>
-  <div class="r2"><button data-p="back" aria-label="Back 15 seconds">−15</button><button class="pp" data-p="pp" aria-label="${a.paused?"Play":"Pause"}">${a.paused?"▶":"❚❚"}</button><button data-p="fwd" aria-label="Forward 15 seconds">+15</button><input type="range" id="pseek" min="0" max="${Math.max(1,Math.floor(d))}" value="${Math.floor(a.currentTime||0)}" aria-label="Seek"></div><div class="r3">${[1,1.2,1.5].map(v=>`<button class="sp ${(PS.rate||1)===v?"on":""}" data-p="rate" data-v="${v}">${v.toFixed(1)}×</button>`).join("")}</div>`;
+  b.innerHTML=`<div class="r1"><div class="tt"><b>${esc(inf.title)}</b><span>${esc(inf.sub)} · <span id="pcur">${mmss(a.currentTime)}</span> / ${mmss(d)}</span></div><button class="x" data-p="close" aria-label="${tr("Close player")}">✕</button></div>
+  <div class="r2"><button data-p="back" aria-label="${tr("Back 15 seconds")}">−15</button><button class="pp" data-p="pp" aria-label="${a.paused?tr("Play"):tr("Pause")}">${a.paused?"▶":"❚❚"}</button><button data-p="fwd" aria-label="${tr("Forward 15 seconds")}">+15</button><input type="range" id="pseek" min="0" max="${Math.max(1,Math.floor(d))}" value="${Math.floor(a.currentTime||0)}" aria-label="${tr("Seek")}"></div><div class="r3">${[1,1.2,1.5].map(v=>`<button class="sp ${(PS.rate||1)===v?"on":""}" data-p="rate" data-v="${v}">${v.toFixed(1)}×</button>`).join("")}</div>`;
   b.querySelectorAll("[data-p]").forEach(x=>x.onclick=()=>{const k=x.dataset.p;
     if(k==="pp")a.paused?a.play().catch(()=>{}):a.pause();
     if(k==="back")a.currentTime=Math.max(0,a.currentTime-15);
@@ -1721,7 +1734,7 @@ function bind(){
   if(view.name==="explain")Voice.bind();
   document.querySelectorAll("[data-fig]").forEach(el=>el.onclick=()=>zoomFig(el.dataset.fig));
   document.querySelectorAll("[data-ifig]").forEach(el=>{const f=(window.IFIGS||{})[el.dataset.ifig];if(f)try{f.init(el.querySelector(".ifb"),CUR.k);}catch(e){console.error(e);}});
-  const f=$("#nf"); if(f) f.onsubmit=e=>{e.preventDefault();const v=$("#nm").value.trim();if(!v)return toast("Type a name first");newPlayer(v);toast(`Welcome aboard, ${esc(v)} 🤿`);go("courses",{first:1});};
+  const f=$("#nf"); if(f) f.onsubmit=e=>{e.preventDefault();const v=$("#nm").value.trim();if(!v)return toast(tr("Type a name first"));newPlayer(v);toast(tr("Welcome aboard, {n}",{n:esc(v)})+" 🤿");go("courses",{first:1});};
   keyh=null;
   if(view.name==="quiz") keyh=k=>{const it=Q&&Q.list[Q.i];if(!it)return;const n=ki(k);if(n!=null&&it.pick===null)answer(n);else if(k==="Enter"&&it.pick!==null)nextQ();};
   if(view.name==="exam"&&E&&!E.done){keyh=k=>{const n=ki(k);if(n!=null)act("eans",n);else if(k==="ArrowRight"||k==="Enter")act("enext");else if(k==="ArrowLeft")act("eprev");};runTimer();}
@@ -1730,50 +1743,51 @@ function bind(){
 const ki=k=>({"1":0,"2":1,"3":2,"4":3,a:0,b:1,c:2,d:3})[String(k).toLowerCase()] ?? null;
 document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(keyh)keyh(e.key);});
 function runTimer(){clearInterval(timer);timer=setInterval(()=>{const tm=$("#tm");
-  if(view.name==="exam"&&E&&!E.done){const l=E.end-Date.now();if(tm){tm.textContent=fmt(Math.max(0,l));tm.classList.toggle("low",l<120000);}if(l<=0){clearInterval(timer);toast("⏱ Time's up!");submitExam(true);}}
+  if(view.name==="exam"&&E&&!E.done){const l=E.end-Date.now();if(tm){tm.textContent=fmt(Math.max(0,l));tm.classList.toggle("low",l<120000);}if(l<=0){clearInterval(timer);toast("⏱ "+tr("Time's up!"));submitExam(true);}}
   else if(view.name==="blitz"&&B&&!B.done){const l=B.end-Date.now();if(tm)tm.textContent=Math.ceil(Math.max(0,l)/1000)+"s";const bb=$("#bb");if(bb)bb.style.width=Math.max(0,l)/(BLITZ_S*1000)*100+"%";if(l<=0){clearInterval(timer);endBlitz();}}
   else clearInterval(timer);},250);}
-async function share(){const url=chalURL({n:me().name,s:E.score,t:E.list.length,seed:E.seed,k:CUR.k});const text=`I scored ${E.score}/${E.list.length} on the ${CUR.name} mock exam 🤿 Same 30 questions. Can you beat me?`;award("buddy");
-  try{if(navigator.share){await navigator.share({title:CUR.name+" challenge",text,url});return;}}catch(e){if(e&&e.name==="AbortError")return;}
-  try{await navigator.clipboard.writeText(text+" "+url);toast("📋 Challenge link copied");}catch(e){toast("Couldn't copy the link here");}}
+async function share(){const url=chalURL({n:me().name,s:E.score,t:E.list.length,seed:E.seed,k:CUR.k});const text=tr("I scored {s} on the {c} mock exam 🤿 Same 30 questions. Can you beat me?",{s:E.score+"/"+E.list.length,c:CUR.name});award("buddy");
+  try{if(navigator.share){await navigator.share({title:tr("{c} challenge",{c:CUR.name}),text,url});return;}}catch(e){if(e&&e.name==="AbortError")return;}
+  try{await navigator.clipboard.writeText(text+" "+url);toast("📋 "+tr("Challenge link copied"));}catch(e){toast(tr("Couldn't copy the link here"));}}
 function act(a,arg){const p=me();switch(a){
   case "pod":podPlay(arg);break;
   case "poddl":podDownload(arg);break;
   case "podrm":podRemove(arg);break;
   case "podmenu":podMenu(arg);break;
-  case "fs":fsI=(fsI+1)%FS.length;try{localStorage.setItem("dd.fs",fsI);}catch(e){}applyFS();toast("Text size: "+["normal","large","extra large"][fsI]);break;
+  case "fs":fsI=(fsI+1)%FS.length;try{localStorage.setItem("dd.fs",fsI);}catch(e){}applyFS();toast(tr("Text size:")+" "+[tr("normal"),tr("large"),tr("extra large")][fsI]);break;
   case "ans":answer(+arg);break;
   case "nextq":nextQ();break;
   case "quitq":{const c=Q&&Q.ch, pt=Q&&Q.part;Q=null;pt?go("part",pt.cid+":"+pt.k):c?go("lesson",c):go("dive");break;}
-  case "retrymiss":{const m=Q.list.filter(x=>x.order[x.pick]!==0).map(x=>x.q);Q={arg:"retry",title:"Retry",items:m,list:m.map(q=>prep(q)),i:0,score:0,streak:0,best:0,xp:0,done:false,ch:Q.ch};go("quiz","retry");break;}
+  case "retrymiss":{const m=Q.list.filter(x=>x.order[x.pick]!==0).map(x=>x.q);Q={arg:"retry",title:tr("Retry"),items:m,list:m.map(q=>prep(q)),i:0,score:0,streak:0,best:0,xp:0,done:false,ch:Q.ch};go("quiz","retry");break;}
   case "pick":mem.cur=arg;useCourse(me().course);save();go("dive");break;
-  case "reset":if(confirm2("reset","Tap reset again to confirm")){Object.assign(p,{q:{},exams:[],blitz:0,xp:0,badges:{},mast:{},parts:{},lvl:0});save();toast("Back to the surface");go("dive");}break;
+  case "reset":if(confirm2("reset",tr("Tap reset again to confirm"))){Object.assign(p,{q:{},exams:[],blitz:0,xp:0,badges:{},mast:{},parts:{},lvl:0});save();toast(tr("Back to the surface"));go("dive");}break;
   case "startexam":startExam();go("exam");break;
-  case "hard":setHard(!HARDON);Q=null;toast(HARDON?"🔥 Hard answers <b>on</b>":"Hard answers <b>off</b>");render();break;
+  case "hard":setHard(!HARDON);Q=null;toast(HARDON?"🔥 "+tr("Hard answers <b>on</b>"):tr("Hard answers <b>off</b>"));render();break;
   case "eans":E.list[E.i].pick=+arg;haptic(10);render();setTimeout(()=>{if(E&&!E.done&&E.i+1<E.list.length){E.i++;render();}},220);break;
   case "enext":if(E.i+1<E.list.length){E.i++;render();}break;
   case "eprev":if(E.i>0){E.i--;render();}break;
   case "ejump":E.i=+arg;render();break;
   case "esubmit":submitExam();break;
-  case "quitexam":if(confirm2("quit","Tap ✕ again to abandon the exam")){E=null;go("exam");}break;
+  case "quitexam":if(confirm2("quit",tr("Tap ✕ again to abandon the exam"))){E=null;go("exam");}break;
   case "sharechal":share();break;
   case "takechal":{const c=CHAL;if(c.k&&!unlocked(p,c.k)){go("unlock");break;}CHAL=null;if(c.k&&CRS[c.k]&&p.course!==c.k){p.course=c.k;useCourse(c.k);save();}history.replaceState(null,"",location.pathname+location.search);startExam(c.seed,c);go("exam");break;}
   case "dropchal":CHAL=null;history.replaceState(null,"",location.pathname+location.search);go("dive");break;
   case "startblitz":startBlitz();break;
   case "bans":blitzAns(+arg);break;
-  case "quitblitz":if(B&&!B.done&&!confirm2("quitb","Tap ✕ again to abandon the blitz"))break;clearInterval(timer);B=null;go("blitz");break;
+  case "quitblitz":if(B&&!B.done&&!confirm2("quitb",tr("Tap ✕ again to abandon the blitz")))break;clearInterval(timer);B=null;go("blitz");break;
   case "crsmenu":{const d=document.createElement("div");d.className="psheet";
-    d.innerHTML=`<div class="pin g"><div class="ph"><b>Which course?</b><button class="px" aria-label="Close">✕</button></div><div class="cpick">${Object.values(CRS).map(c=>`<button class="g press ${p.course===c.k?"on":""}" data-c="${c.k}"><span class="de">${c.icon}</span><span class="dt"><b>${c.full}</b><small>${unlocked(p,c.k)?`${c.maxd} m · ${c.CH.length} stops · own progress`:"🔒 Pass the AIDA2 exam to unlock"}</small></span>${p.course===c.k?'<span class="ok">✓</span>':unlocked(p,c.k)?"":'<span class="ok">🔒</span>'}</button>`).join("")}</div></div>`;
+    d.innerHTML=`<div class="pin g"><div class="ph"><b>${tr("Which course?")}</b><button class="px" aria-label="${tr("Close")}">✕</button></div><div class="cpick">${Object.values(CRS).map(c=>`<button class="g press ${p.course===c.k?"on":""}" data-c="${c.k}"><span class="de">${c.icon}</span><span class="dt"><b>${c.full}</b><small>${unlocked(p,c.k)?`${c.maxd} m · ${tp(c.CH.length,"{n} stop","{n} stops")} · ${tr("own progress")}`:"🔒 "+tr("Pass the AIDA2 exam to unlock")}</small></span>${p.course===c.k?'<span class="ok">✓</span>':unlocked(p,c.k)?"":'<span class="ok">🔒</span>'}</button>`).join("")}</div></div>`;
     const close=()=>{d.classList.add("out");setTimeout(()=>d.remove(),180);};
     d.onclick=e=>{const t=e.target;if(t===d||t.closest(".px")){close();return;}const b=t.closest("[data-c]");if(b){close();act("setcourse",b.dataset.c);}};
     document.body.appendChild(d);haptic(8);break;}
-  case "setcourse":if(!unlocked(p,arg)){go("unlock");break;}if(p.course!==arg){p.course=arg;useCourse(arg);save();Q=null;E=null;B=null;haptic(10);toast(`${CUR.icon} Switched to <b>${CUR.full}</b>`);}go("dive");break;
-  case "pickcourse":{const [k,f]=String(arg).split(":");if(!unlocked(p,k)){go("unlock",{first:!!f});break;}p.course=k;useCourse(k);save();Q=null;E=null;B=null;if(f)go("modes",{first:1});else{toast(`${CUR.icon} Course set · <b>${CUR.full}</b>`);go("dive");}break;}
+  case "setcourse":if(!unlocked(p,arg)){go("unlock");break;}if(p.course!==arg){p.course=arg;useCourse(arg);save();Q=null;E=null;B=null;haptic(10);toast(`${CUR.icon} ${tr("Switched to")} <b>${CUR.full}</b>`);}go("dive");break;
+  case "pickcourse":{const [k,f]=String(arg).split(":");if(!unlocked(p,k)){go("unlock",{first:!!f});break;}p.course=k;useCourse(k);save();Q=null;E=null;B=null;if(f)go("modes",{first:1});else{toast(`${CUR.icon} ${tr("Course set")} · <b>${CUR.full}</b>`);go("dive");}break;}
   case "gradexam":p.course="aida2";useCourse("aida2");save();Q=null;E=null;B=null;startExam();go("exam");break;
-  case "sharedip":{const g=p.grad[arg],c=CRS[arg],t=`🎓 I graduated the ${c.full} (${arg.toUpperCase()} theory) on Ducky Dive with ${Math.round(100*g.s/g.t)}% 🦆`;if(navigator.share)navigator.share({text:t,url:location.href.split("#")[0]}).catch(()=>{});else{try{navigator.clipboard.writeText(t);toast("Copied, paste it anywhere");}catch(e){}}break;}
-  case "setmode":p.mode=arg;save();toast(`${MODES[arg][0]} Level set · <b>${MODES[arg][1]}</b>`);go("dive");break;
+  case "sharedip":{const g=p.grad[arg],c=CRS[arg],t="🎓 "+tr("I graduated the {c} ({k} theory) on Ducky Dive with {p}%",{c:c.full,k:arg.toUpperCase(),p:Math.round(100*g.s/g.t)})+" 🦆";if(navigator.share)navigator.share({text:t,url:location.href.split("#")[0]}).catch(()=>{});else{try{navigator.clipboard.writeText(t);toast(tr("Copied, paste it anywhere"));}catch(e){}}break;}
+  case "setmode":p.mode=arg;save();toast(`${MODES[arg][0]} ${tr("Level set")} · <b>${MODES[arg][1]}</b>`);go("dive");break;
   case "remtoggle":if(REM.on){REM.on=false;remSave();remRefresh();render();}
-    else Native.notifState(true).then(s=>{if(s==="granted"){REM.on=true;remSave();remRefresh();toast("🔔 Daily reminder on");}else toast("Notifications are off for Ducky Dive: turn them on in iOS Settings › Ducky Dive");render();});break;
+    else Native.notifState(true).then(s=>{if(s==="granted"){REM.on=true;remSave();remRefresh();toast("🔔 "+tr("Daily reminder on"));}else toast(tr("Notifications are off for Ducky Dive: turn them on in iOS Settings › Ducky Dive"));render();});break;
+  case "lang":Lang.set(arg);break;
   case "install":if(deferred){deferred.prompt();deferred.userChoice.finally(()=>{deferred=null;render();});}break;
 }}
 render(); remSoon();
