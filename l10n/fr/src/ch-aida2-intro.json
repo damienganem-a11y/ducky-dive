@@ -1,0 +1,237 @@
+{
+ "title": "L'apnée et les bases AIDA",
+ "tldr": "L'apnée commence dès la seconde où tu retiens ta respiration dans l'eau, piscine et baignoire comprises. C'est là que toutes les règles de sécurité s'appliquent. Règle numéro un, pour toujours : ne jamais plonger seul.",
+ "src": "Manuel ch. 1–2",
+ "numbers": [
+  [
+   "1992",
+   "Fondation d'AIDA (née en France, siège légal en Suisse)"
+  ],
+  [
+   "200 m / 300 m",
+   "Prérequis de nage : 200 m sans arrêt sans palmes OU 300 m avec masque, palmes et tuba"
+  ],
+  [
+   "1 an",
+   "Délai max pour finir un cours avec un autre instructeur"
+  ],
+  [
+   "20 m",
+   "Profondeur max recommandée par AIDA pour un apnéiste AIDA2"
+  ],
+  [
+   "75 %",
+   "Note minimale à l'examen théorique (plus 2:00 STA, 40 m DYNB, 12 m CWTB dans l'eau)"
+  ]
+ ],
+ "points": [
+  "<b>AIDA</b> = Association Internationale pour le Développement de l'Apnée. Association à but non lucratif, elle organise les championnats du monde et homologue les records.",
+  "<b>Apnée</b> vient du grec et signifie « sans respirer ». En anglais, on dit freediving.",
+  "<b>Les 4 règles d'or :</b> ne jamais plonger seul (binôme qualifié) · se relaxer avant l'apnée · être correctement lesté · ne jamais dépasser ses limites.",
+  "AIDA1 n'est <b>pas</b> obligatoire : AIDA2 le contient déjà.",
+  "Questionnaire médical : que des « NON » = c'est bon (selon le pays). Un seul « OUI » = autorisation écrite d'un médecin <b>avant</b> le cours.",
+  "<b>Relaxation</b> est sans doute le mot le plus important de l'apnée.",
+  "Tu veux rencontrer la communauté apnée de ta région ? <b>Sois bénévole aux événements et compétitions AIDA</b>.",
+  "Les chiffres sont une <b>conséquence</b> d'une bonne apnée, pas le but. L'obsession de la performance mène à des comportements dangereux."
+ ],
+ "traps": [
+  "« Un maître-nageur qui surveille la piscine compte comme binôme. » Faux. Il te faut un binôme dédié et qualifié.",
+  "« Tu dois finir avec le même instructeur. » Faux. N'importe quel instructeur, dans un délai d'un an."
+ ],
+ "qs": [
+  {
+   "q": "Techniquement, quand l'apnée commence-t-elle ?",
+   "a": [
+    "Dès que tu retiens ta respiration dans l'eau",
+    "Quand tu descends au-delà de 5 m",
+    "Quand tu commences à palmer sous la surface",
+    "Après ta première contraction"
+   ],
+   "e": "Toute apnée dans l'eau, c'est de l'apnée, piscine et baignoire comprises. C'est pour ça que toutes les règles de sécurité s'appliquent dès ce moment."
+  },
+  {
+   "q": "Quelle est la règle numéro un d'une apnée en sécurité ?",
+   "a": [
+    "Ne jamais plonger seul : toujours avec un binôme qualifié",
+    "Toujours hyperventiler légèrement avant une plongée",
+    "Ne jamais descendre au-delà de 10 m",
+    "Toujours porter une ceinture de lest"
+   ],
+   "e": "Plonger seul est la toute première cause de décès en apnée. Chaque apnée demande deux personnes : l'apnéiste et son binôme."
+  },
+  {
+   "q": "Que signifie le sigle AIDA ?",
+   "a": [
+    "Association Internationale pour le Développement de l'Apnée",
+    "American Institute of Diving and Apnea",
+    "Apnea International Diving Academy",
+    "Association of International Deep Athletes"
+   ],
+   "e": "Le nom est français ; en anglais : International Association for the Development of Apnea."
+  },
+  {
+   "q": "En quelle année AIDA a-t-elle été fondée, et où est son siège légal aujourd'hui ?",
+   "a": [
+    "1992, en Suisse",
+    "1992, en France",
+    "2002, en Suisse",
+    "1985, en Italie"
+   ],
+   "e": "Née en France en 1992, elle a aujourd'hui son siège légal en Suisse."
+  },
+  {
+   "q": "Quel est le prérequis de nage pour AIDA2 ?",
+   "a": [
+    "200 m sans arrêt sans palmes, ou 300 m avec masque, palmes et tuba",
+    "100 m sans palmes, ou 200 m avec palmes",
+    "400 m avec masque, palmes et tuba uniquement",
+    "Pas de test de nage, seulement une apnée"
+   ],
+   "e": "200 m sans palmes ou 300 m avec masque, palmes et tuba, les deux sans arrêt."
+  },
+  {
+   "q": "Faut-il passer AIDA1 avant AIDA2 ?",
+   "a": [
+    "Non, AIDA2 contient déjà AIDA1",
+    "Oui, toujours",
+    "Seulement pour la version profondeur d'AIDA2",
+    "Seulement si tu n'as aucune expérience en plongée bouteille"
+   ],
+   "e": "AIDA1 existe mais n'est pas obligatoire : son contenu est inclus dans AIDA2."
+  },
+  {
+   "q": "Tu commences AIDA2 avec un instructeur. Peux-tu le finir avec un autre ?",
+   "a": [
+    "Oui, à condition de continuer dans un délai d'un an",
+    "Non, ce doit être le même instructeur",
+    "Oui, mais tu dois recommencer le cours de zéro",
+    "Seulement si les deux sont Master Instructors"
+   ],
+   "e": "Changer est permis. Seule contrainte : poursuivre ta formation dans un délai d'un an."
+  },
+  {
+   "q": "Laquelle de ces règles ne fait PAS partie des quatre règles de sécurité de base ?",
+   "a": [
+    "Prendre quelques grandes inspirations pour faire le plein d'oxygène avant de plonger",
+    "Se relaxer avant de retenir sa respiration",
+    "Être correctement lesté",
+    "Ne jamais dépasser ses limites"
+   ],
+   "e": "Les quatre règles : ne jamais plonger seul, se relaxer d'abord, un lestage correct, ne pas dépasser ses limites. Les grandes inspirations « pour charger en oxygène », c'est de l'hyperventilation, et c'est dangereux."
+  },
+  {
+   "q": "Tu réponds OUI à une question du questionnaire médical AIDA. Que se passe-t-il ?",
+   "a": [
+    "Il te faut une autorisation médicale écrite d'un médecin avant de commencer",
+    "Tu peux commencer mais tu dois prévenir ton binôme",
+    "Tu fais seulement la partie piscine",
+    "Rien, c'est une simple auto-déclaration"
+   ],
+   "e": "Le moindre OUI signifie qu'un médecin doit t'autoriser par écrit avant le début du cours."
+  },
+  {
+   "q": "Quel mot le manuel considère-t-il comme sans doute le plus important en apnée ?",
+   "a": [
+    "Relaxation",
+    "Profondeur",
+    "Oxygène",
+    "Performance"
+   ],
+   "e": "Moins d'activité physique et mentale = moins d'O2 consommé et moins de CO2 produit. Tout repose sur la relaxation."
+  },
+  {
+   "q": "Que signifie « apnée » ?",
+   "a": [
+    "Sans respirer",
+    "Eau profonde",
+    "Rester immobile",
+    "Sous pression"
+   ],
+   "e": "Du grec « apnoia », sans respiration."
+  },
+  {
+   "q": "Quel est un bon moyen de rencontrer la communauté apnée de ta région ?",
+   "a": [
+    "Être bénévole aux événements et compétitions AIDA",
+    "Plonger seul sur les spots locaux pour rencontrer du monde",
+    "Suivre seulement des athlètes sur les réseaux sociaux",
+    "Rejoindre exclusivement des clubs de plongée bouteille"
+   ],
+   "e": "Les organisations nationales AIDA fonctionnent grâce aux bénévoles : aider lors des événements, c'est la porte d'entrée que suggère le manuel."
+  }
+ ],
+ "hard": [
+  [
+   "Dès que tu retiens ta respiration dans l'eau",
+   "Dès que ta tête passe sous la surface",
+   "Quand tu dépasses les premiers mètres de profondeur",
+   "Quand arrive la première contraction de l'apnée"
+  ],
+  [
+   "Ne jamais plonger seul : toujours avec un binôme qualifié",
+   "Ne jamais plonger sans longe attachée au câble",
+   "Ne jamais plonger sans une phase de relaxation complète avant",
+   "Ne jamais descendre plus profond que ton binôme"
+  ],
+  [
+   "Association Internationale pour le Développement de l'Apnée",
+   "Association Internationale des Disciplines de l'Apnée",
+   "Association Internationale pour la Diffusion de l'Apnée",
+   "Académie Internationale pour le Développement de l'Apnée"
+  ],
+  [
+   "1992, en Suisse",
+   "1992, en France",
+   "1996, en Suisse",
+   "1996, en France"
+  ],
+  [
+   "200 m sans arrêt sans palmes, ou 300 m avec masque, palmes et tuba",
+   "300 m sans arrêt sans palmes, ou 400 m avec masque, palmes et tuba",
+   "200 m sans palmes, ou 300 m avec palmes, pauses au mur autorisées",
+   "100 m sans arrêt sans palmes, ou 200 m avec masque, palmes et tuba"
+  ],
+  [
+   "Non, AIDA2 contient déjà AIDA1",
+   "Non, mais il faut d'abord réussir la théorie AIDA1",
+   "Oui, sauf si tu as un niveau de plongée bouteille",
+   "Oui, AIDA1 est le premier module d'AIDA2"
+  ],
+  [
+   "Oui, à condition de continuer dans un délai d'un an",
+   "Oui, à condition de continuer dans un délai de six mois",
+   "Oui, mais seulement avec un instructeur de la même école",
+   "Non, le cours doit se terminer avec le même instructeur"
+  ],
+  [
+   "Prendre quelques grandes inspirations pour faire le plein d'oxygène avant de plonger",
+   "Se relaxer complètement avant chaque apnée, à chaque fois",
+   "Être lesté pour flotter après une expiration complète",
+   "Ne jamais dépasser ses limites, même quand on se sent en forme"
+  ],
+  [
+   "Il te faut une autorisation médicale écrite d'un médecin avant de commencer",
+   "Il te faut une autorisation médicale seulement avant les séances en profondeur",
+   "Tu peux commencer la théorie mais pas la piscine ni le milieu naturel",
+   "Tu dois le signaler à ton instructeur, qui décide"
+  ],
+  [
+   "Relaxation",
+   "Sécurité",
+   "Binôme",
+   "Technique"
+  ],
+  [
+   "Sans respirer",
+   "Sans air",
+   "Retenir son souffle",
+   "Absence d'oxygène"
+  ],
+  [
+   "Être bénévole aux événements et compétitions AIDA",
+   "Assister à des cours d'instructeur AIDA comme observateur",
+   "Suivre l'entraînement du représentant national AIDA",
+   "Rejoindre le classement des athlètes AIDA en tant que débutant"
+  ]
+ ]
+}

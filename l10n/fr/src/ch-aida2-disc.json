@@ -1,0 +1,257 @@
+{
+ "title": "Disciplines",
+ "tldr": "Piscine : STA (temps), DYN (monopalme), DYNB (bipalmes), DNF (sans palmes). Profondeur : FIM (tirer sur le câble), CWT (monopalme), CWTB (bipalmes), CNF (sans palmes). Hors compétition : VWT (descente en gueuse, remontée par ses propres moyens) et NLT (descente en gueuse, remontée au ballon, abandonné par AIDA).",
+ "src": "Manuel ch. 9",
+ "numbers": [
+  [
+   "1 traction",
+   "Autorisée sur le câble en poids constant (au virage)"
+  ],
+  [
+   "≤ 5 m",
+   "Profondeur d'eau max pour faire du dynamique en milieu naturel (et ni vagues ni courant)"
+  ]
+ ],
+ "points": [
+  "<b>STA</b> (apnée statique) : face dans l'eau, immobile, en surface. Mesurée en <b>temps</b>. La plus facile à entraîner, même à sec.",
+  "<b>DYN</b> = dynamique avec <b>monopalme</b>. <b>DYNB</b> = dynamique avec <b>bipalmes</b>. <b>DNF</b> = dynamique <b>sans palmes</b> (brasse). Distance horizontale sur une seule inspiration.",
+  "Le dynamique est en général introduit en AIDA2. Idéal pour la posture, le palmage et la tolérance au CO₂.",
+  "<b>FIM</b> (immersion libre) : tu te tires vers le bas puis vers le haut le long du câble. Sans palmes en compétition (palmes autorisées en cours pour la sécurité). Parfait pour s'échauffer, se relaxer et contrôler finement l'équilibrage.",
+  "<b>CWT</b> = poids constant avec <b>monopalme</b>. <b>CWTB</b> = <b>bipalmes</b>. <b>CNF</b> = <b>sans palmes</b> (la plus « pure »).",
+  "<b>Poids constant</b> = tout le lest avec lequel tu descends, tu le remontes. Une seule <b>traction</b> sur le câble, au virage.",
+  "<b>VWT</b> (poids variable) : descente en gueuse lestée, remontée par tes propres moyens (palmage ou traction). Records reconnus, <b>pas de compétitions</b>.",
+  "<b>NLT</b> (no limits) : descente en gueuse, remontée au ballon ou avec un dispositif de levage. Le Grand Bleu. AIDA l'a <b>abandonné</b> pour des raisons de sécurité."
+ ],
+ "traps": [
+  "« DYN = bipalmes. » Non : DYN, c'est la monopalme aujourd'hui. Bipalmes = DYNB.",
+  "« Poids constant veut dire sans lest. » Non : ça veut dire remonter ce que tu as descendu."
+ ],
+ "qs": [
+  {
+   "q": "Qu'est-ce que l'apnée statique (STA) ?",
+   "a": [
+    "Retenir sa respiration face dans l'eau en surface, sans bouger",
+    "Descendre le long d'un câble sans palmes",
+    "Nager sous l'eau à l'horizontale",
+    "Retenir sa respiration au fond d'une piscine"
+   ],
+   "e": "La performance se mesure en temps."
+  },
+  {
+   "q": "DYNB signifie…",
+   "a": [
+    "Apnée dynamique avec bipalmes",
+    "Apnée dynamique, sans flottabilité",
+    "Dynamique avec monopalme",
+    "Plongée en profondeur avec bipalmes"
+   ],
+   "e": "DYN, c'est désormais la monopalme. DNF, c'est sans palmes."
+  },
+  {
+   "q": "Quelle est aujourd'hui la différence entre DYN et DYNB ?",
+   "a": [
+    "DYN, c'est la monopalme ; DYNB, les bipalmes",
+    "DYN, c'est en piscine ; DYNB, en milieu naturel",
+    "DYN, c'est sans palmes ; DYNB, avec bipalmes",
+    "Aucune différence"
+   ],
+   "e": "AIDA les a séparées quand le dynamique en bipalmes est devenu populaire."
+  },
+  {
+   "q": "La DNF, c'est…",
+   "a": [
+    "Le dynamique sans palmes : nage horizontale avec bras et jambes (brasse)",
+    "La profondeur sans palmes",
+    "Did not finish, abandon",
+    "Le dynamique avec pince-nez"
+   ],
+   "e": "Techniquement exigeante, rarement au cœur des cours."
+  },
+  {
+   "q": "En immersion libre (FIM), l'apnéiste…",
+   "a": [
+    "Se tire vers le bas puis vers le haut le long du câble",
+    "Descend en palmant avec des bipalmes",
+    "Descend sur une gueuse lestée",
+    "Retient sa respiration en surface"
+   ],
+   "e": "Sans palmes en compétition, mais tu peux en porter en cours pour la sécurité."
+  },
+  {
+   "q": "Pourquoi la FIM est-elle idéale pour commencer une séance en profondeur ?",
+   "a": [
+    "Des tractions lentes et relâchées, avec un contrôle fin de la vitesse : parfait pour l'équilibrage et pour passer en « mode apnée »",
+    "C'est la façon la plus rapide de descendre",
+    "Pas besoin de binôme",
+    "C'est elle qui brûle le plus de CO₂"
+   ],
+   "e": "Un minimum d'effort, beaucoup de contrôle."
+  },
+  {
+   "q": "La CWTB, c'est…",
+   "a": [
+    "Le poids constant avec bipalmes",
+    "Le poids constant avec monopalme",
+    "Le poids constant sans palmes",
+    "Le poids constant avec un lest"
+   ],
+   "e": "CWT = monopalme, CNF = sans palmes."
+  },
+  {
+   "q": "Que signifie « poids constant » ?",
+   "a": [
+    "Tout le lest avec lequel tu descends doit remonter avec toi",
+    "Tu ne portes aucun lest",
+    "Tu portes le même lest à chaque plongée",
+    "Une gueuse porte un poids constant"
+   ],
+   "e": "Historiquement opposé au « poids variable », où le lest est laissé au fond."
+  },
+  {
+   "q": "Combien de tractions sur le câble sont autorisées dans les disciplines en poids constant ?",
+   "a": [
+    "Une, au virage",
+    "Aucune",
+    "Trois",
+    "Autant que nécessaire"
+   ],
+   "e": "Tu peux le toucher pour t'orienter sans te propulser. L'attraper autrement est permis pour la sécurité, mais te disqualifie en compétition."
+  },
+  {
+   "q": "Laquelle est considérée par beaucoup comme la forme la plus « pure » de l'apnée ?",
+   "a": [
+    "La CNF (poids constant sans palmes)",
+    "Le NLT (no limits)",
+    "Le DYN",
+    "Le VWT"
+   ],
+   "e": "Seul ton propre corps te fait descendre et remonter."
+  },
+  {
+   "q": "En poids variable (VWT), l'apnéiste…",
+   "a": [
+    "Descend avec une gueuse lestée et remonte par ses propres moyens",
+    "Descend et remonte avec une gueuse et un ballon",
+    "Descend en palmant seulement",
+    "Se tire vers le bas puis vers le haut le long du câble"
+   ],
+   "e": "AIDA reconnaît les records individuels mais n'inclut pas le VWT dans les compétitions."
+  },
+  {
+   "q": "Quelle est la position actuelle d'AIDA sur le No Limits (NLT) ?",
+   "a": [
+    "Complètement abandonné pour des raisons de sécurité",
+    "Discipline principale des championnats du monde",
+    "Autorisé seulement en piscine",
+    "Reconnu en compétition"
+   ],
+   "e": "Descente en gueuse, remontée au ballon. Célèbre grâce au Grand Bleu, mais un risque extrême."
+  },
+  {
+   "q": "Le dynamique en milieu naturel est possible si l'eau est…",
+   "a": [
+    "Peu profonde (≤ ~5 m), sans vagues ni courants et avec une visibilité correcte",
+    "Plus profonde que 10 m",
+    "Agitée mais claire",
+    "Dans n'importe quelles conditions avec une longe"
+   ],
+   "e": "Une plage abritée ou un lagon font l'affaire."
+  },
+  {
+   "q": "Quelle discipline est la plus facile à entraîner n'importe où, même à sec ?",
+   "a": [
+    "L'apnée statique",
+    "La CNF",
+    "La FIM",
+    "Le VWT"
+   ],
+   "e": "Les piscines l'autorisent plus souvent, et tu peux l'entraîner à sec, sur terre."
+  }
+ ],
+ "hard": [
+  [
+   "Retenir sa respiration face dans l'eau en surface, sans bouger",
+   "Retenir sa respiration face dans l'eau en surface, en palmant doucement sur place",
+   "Retenir sa respiration en piscine, assis au fond",
+   "Retenir sa respiration sur le dos en surface, sans bouger"
+  ],
+  [
+   "Apnée dynamique avec bipalmes",
+   "Apnée dynamique sans palmes",
+   "Apnée en profondeur avec bipalmes",
+   "Apnée dynamique, lestée au fond"
+  ],
+  [
+   "DYN, c'est la monopalme ; DYNB, les bipalmes",
+   "DYN, c'est les bipalmes ; DYNB, la monopalme",
+   "DYN, c'est n'importe quelles palmes ; DYNB, seulement les bipalmes",
+   "DYN, c'est sans palmes ; DYNB, avec bipalmes"
+  ],
+  [
+   "Le dynamique sans palmes : nage horizontale avec bras et jambes (brasse)",
+   "La profondeur sans palmes : nage verticale avec bras et jambes (brasse)",
+   "Le dynamique sans palmes : nage horizontale avec les jambes seulement (ondulation)",
+   "Le dynamique sans palmes : traction horizontale le long d'un câble avec les bras"
+  ],
+  [
+   "Se tire vers le bas puis vers le haut le long du câble",
+   "Se tire vers le bas le long du câble et remonte en palmant",
+   "Descend en nageant sans palmes et remonte en tirant sur le câble",
+   "Se tire vers le bas le long du câble et se fait remonter"
+  ],
+  [
+   "Des tractions lentes et relâchées, avec un contrôle fin de la vitesse : parfait pour l'équilibrage et pour passer en « mode apnée »",
+   "Des tractions rapides et puissantes qui échauffent bras et jambes avant les plongées en palmes plus profondes",
+   "Des tractions lentes et relâchées qui te gardent plus longtemps au fond pour travailler la tolérance au CO₂",
+   "Pas besoin d'équilibrer en FIM, donc tu te concentres seulement sur la relaxation et la respiration"
+  ],
+  [
+   "Le poids constant avec bipalmes",
+   "Le poids constant avec monopalme",
+   "Le poids constant avec bipalmes et une gueuse",
+   "Le poids constant sans palmes"
+  ],
+  [
+   "Tout le lest avec lequel tu descends doit remonter avec toi",
+   "Tu dois lâcher ton lest au fond et remonter plus léger",
+   "Tu portes la même quantité de lest à chaque plongée de la séance",
+   "Tu dois être en flottabilité neutre en surface"
+  ],
+  [
+   "Une, au virage",
+   "Aucune, même pas au virage",
+   "Deux : une pour s'arrêter, une pour virer",
+   "Une au virage et une pour démarrer la remontée"
+  ],
+  [
+   "La CNF (poids constant sans palmes)",
+   "La FIM (immersion libre)",
+   "La CWTB (poids constant avec bipalmes)",
+   "La STA (apnée statique)"
+  ],
+  [
+   "Descend avec une gueuse lestée et remonte par ses propres moyens",
+   "Descend avec une gueuse lestée et remonte avec un ballon",
+   "Descend avec du lest en plus et le lâche au fond",
+   "Descend par ses propres moyens et remonte tiré par un contrepoids"
+  ],
+  [
+   "Complètement abandonné pour des raisons de sécurité",
+   "Autorisé seulement pour les tentatives de record, pas en compétition",
+   "Autorisé seulement avec un apnéiste de sécurité en plus",
+   "Reconnu en compétition jusqu'à 100 m"
+  ],
+  [
+   "Peu profonde (≤ ~5 m), sans vagues ni courants et avec une visibilité correcte",
+   "Peu profonde (≤ ~10 m), avec de petites vagues tolérées et une bonne visibilité",
+   "Assez profonde (≥ ~5 m) pour rester loin des vagues de surface",
+   "De n'importe quelle profondeur, si une longe te relie à un câble horizontal"
+  ],
+  [
+   "L'apnée statique",
+   "Le dynamique sans palmes",
+   "L'immersion libre",
+   "Le dynamique en bipalmes"
+  ]
+ ]
+}
