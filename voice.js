@@ -15,7 +15,7 @@ const SKIP=/\bNOT\b|which of these|which list|true or false|roughly how much|abo
 
 function pool(){const c=H.course(), t=st();
   const all=[];c.CH.forEach(ch=>ch.qs.forEach(q=>{if(t.ch!=="all"&&ch.id!==t.ch)return;const ref=(q.ae||q.a)[0];
-    if(OPEN.test(q.q)&&!SKIP.test(q.q)&&ref.length>=25)all.push(q);}));
+    if(OPEN.test(q.q)&&!SKIP.test(q.q)&&!/(…|\.\.\.|:)\s*$/.test(q.q)&&ref.length>=25)all.push(q);}));
   return all;}
 function pick(){const P=pool();if(!P.length)return null;const recent=st().recent||[];
   let c=P.filter(q=>!recent.includes(q.id));if(!c.length)c=P;return c[Math.floor(Math.random()*c.length)];}
@@ -53,7 +53,7 @@ async function startRec(){
   stopSpeak();
   if(!canRec)return startBrowserRec();
   try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});}
-  catch(e){H.toast("Microphone blocked: allow it for this app in Settings, or type your answer");return;}
+  catch(e){const ta=$("#vxt");if(ta)S.said=ta.value;S.err="mic:"+(e&&e.name||"Error");H.render();return;}
   const m=mime();chunks=[];
   try{mr=new MediaRecorder(stream,m?{mimeType:m}:undefined);}catch(e){mr=new MediaRecorder(stream);}
   mr.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
@@ -102,6 +102,14 @@ function ring(v){const c=v>=80?"#2fbf71":v>=50?"#f5a623":"#ff6b5b";return `<div 
 const VERD={correct:"Spot on 🎯",partly:"Partly there 👍",wrong:"Not quite yet",off_topic:"Off topic 🤔"};
 function list(cls,title,a){return a&&a.length?`<div class="vxl ${cls}"><h4>${title}</h4><ul>${a.map(x=>`<li>${H.esc(x)}</li>`).join("")}</ul></div>`:"";}
 
+function micHelp(name){const home=navigator.standalone||matchMedia("(display-mode: standalone)").matches;
+  return `<div class="g vxset"><h3>🎙️ The microphone is blocked</h3>
+  <p>${name==="NotAllowedError"?"Your iPhone said no to the microphone for Ducky Dive.":"The microphone couldn't start ("+H.esc(name)+")."} To allow it:</p>
+  <ol style="margin:0 0 10px;padding-left:20px;font-size:14px;line-height:1.5">
+  <li>iPhone <b>Settings › Apps › Safari › Microphone</b>: choose <b>Ask</b> or <b>Allow</b>.</li>
+  ${home?"<li>Close Ducky Dive fully (swipe it away) and reopen it, then tap the mic and answer <b>Allow</b>.</li>":"<li>In Safari, tap <b>aA</b> in the address bar › <b>Website Settings</b> › <b>Microphone › Allow</b>, then reload.</li>"}
+  </ol><p style="font-size:13px;opacity:.8">Meanwhile you can type your answer, or use the 🎤 on the keyboard.</p>
+  <button class="btn gl" data-vact="mic">Try the mic again</button></div>`;}
 function setupCard(){const t=st();return `<div class="g vxset"><h3>🔌 Connect the feedback server</h3>
   <p>Claude's feedback runs on your own small server, so the API key never sits inside the app. Paste its address once (it looks like <code>https://ducky-feedback.yourname.workers.dev</code>).</p>
   <input id="vxurl" type="url" inputmode="url" placeholder="https://…workers.dev" value="${H.esc(t.url||DEFAULT_URL)}" autocomplete="off" autocapitalize="off">
@@ -123,7 +131,7 @@ function view(){const t=st();
   else if(S.showRef){body=`<p class="sub" style="margin:6px 0 10px">Compare with what you said:</p><div class="g vxsaid">${H.esc(S.said||"(nothing yet)")}</div>${ref}<div class="vxbtns"><button class="btn y" data-vact="next">Next question →</button></div>`;}
   else{body=`<button id="vxmic" class="vxmic press ${listening?"on":""}" data-vact="mic"><span class="dot">🎙️</span><b>${listening?"Listening… tap to stop":"Tap and explain out loud"}</b></button>
     <textarea id="vxt" class="g vxt" rows="5" placeholder="Your explanation appears here. You can also type, or use the 🎤 on your keyboard.">${H.esc(S.said)}</textarea>
-    ${S.err==="nourl"?setupCard():S.err?`<div class="g vxerr">⚠️ ${H.esc(S.err)}</div>`:""}
+    ${S.err==="nourl"?setupCard():String(S.err).startsWith("mic:")?micHelp(S.err.slice(4)):S.err?`<div class="g vxerr">⚠️ ${H.esc(S.err)}</div>`:""}
     <div class="vxbtns"><button class="btn y" data-vact="send" ${busy?"disabled":""}>${busy?"Claude is listening to your answer…":"Get feedback ✨"}</button><button class="btn gl" data-vact="ref">Show the answer</button></div>
     <button class="vxskip" data-vact="next">Skip this question</button>`;}
   return head+`<div class="vxtop">${chs}<button class="vxlang" data-vact="lang" aria-label="Spoken language">${lang().startsWith("fr")?"🇫🇷 FR":"🇬🇧 EN"}</button><button class="vxlang" data-vact="tts" aria-label="Read questions aloud">${t.tts?"🔊":"🔇"}</button><button class="vxlang" data-vact="setup" aria-label="Feedback server">⚙️</button></div>
@@ -133,7 +141,7 @@ function view(){const t=st();
 
 function act(a){const t=st();unlock();
   switch(a){
-  case "mic":if(transcribing)break;listening?stopRec():startRec();paintMic();break;
+  case "mic":if(transcribing)break;if(S&&String(S.err).startsWith("mic:")){const ta=$("#vxt");if(ta)S.said=ta.value;S.err=null;H.render();}listening?stopRec():startRec();paintMic();break;
   case "send":send();break;
   case "setup":{const ta=$("#vxt");if(ta)S.said=ta.value;S.fb=null;S.showRef=false;S.err="nourl";H.render();break;}
   case "say":S&&S.q&&speak(S.q.q);break;
