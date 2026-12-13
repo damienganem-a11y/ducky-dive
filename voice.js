@@ -6,6 +6,7 @@
 (function(){
 let H=null, S=null, rec=null, listening=false, finalTxt="", busy=false;
 const st=()=>{const t=H.store();t.ex=t.ex||{n:0,sum:0,best:0,url:"",lang:"",ch:"all",tts:true};return t.ex;};
+const DEFAULT_URL="https://ducky-feedback.damien-ganem.workers.dev";
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const canTTS="speechSynthesis" in window;
 const $=s=>document.querySelector(s);
@@ -43,10 +44,10 @@ function paintMic(){const b=$("#vxmic");if(!b)return;b.classList.toggle("on",lis
 async function send(){
   stopRec();const ta=$("#vxt");const said=(ta?ta.value:"").trim();S.said=said;
   if(said.split(/\s+/).length<3)return H.toast("Say a bit more first 🙂");
-  const t=st();if(!t.url){S.err="nourl";return H.render();}
+  const t=st();const url=t.url||DEFAULT_URL;
   busy=true;S.err=null;H.render();
   const q=S.q;
-  try{const r=await fetch(t.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q.q,ref:(q.ae||q.a)[0],e:q.e||"",said})});
+  try{const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q.q,ref:(q.ae||q.a)[0],e:q.e||"",said})});
     const j=await r.json().catch(()=>({error:"Unreadable answer from the server"}));
     if(!r.ok||j.error){S.err=j.error||("Server error "+r.status);}
     else{S.fb=j;t.n++;t.sum+=j.score|0;t.best=Math.max(t.best,j.score|0);H.save();H.addXP(j.score>=80?10:j.score>=50?6:3);
@@ -60,7 +61,7 @@ function list(cls,title,a){return a&&a.length?`<div class="vxl ${cls}"><h4>${tit
 
 function setupCard(){const t=st();return `<div class="g vxset"><h3>🔌 Connect the feedback server</h3>
   <p>Claude's feedback runs on your own small server, so the API key never sits inside the app. Paste its address once (it looks like <code>https://ducky-feedback.yourname.workers.dev</code>).</p>
-  <input id="vxurl" type="url" inputmode="url" placeholder="https://…workers.dev" value="${H.esc(t.url)}" autocomplete="off" autocapitalize="off">
+  <input id="vxurl" type="url" inputmode="url" placeholder="https://…workers.dev" value="${H.esc(t.url||DEFAULT_URL)}" autocomplete="off" autocapitalize="off">
   <div class="row"><button class="btn y" data-vact="saveurl">Save</button><button class="btn gl" data-vact="ref">Just show the manual answer</button></div></div>`;}
 
 function view(){const t=st();
