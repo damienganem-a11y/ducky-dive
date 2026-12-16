@@ -652,6 +652,19 @@ html .pts li{font-size:calc(16px*var(--rs,1))}
 .ltop .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
 @media (max-width:360px){.ltop{gap:8px}.ltop .hr{gap:5px}.hp{width:36px}.aa{min-width:38px;padding:0 6px}.ltop .stars{font-size:12px!important;letter-spacing:-1px}}
 
+/* library */
+.lsec{display:flex;align-items:baseline;justify-content:space-between}.lall{font-size:13.5px;font-weight:800;color:var(--cyan);background:none;padding:4px 2px}
+.lrow{display:flex;gap:10px;overflow-x:auto;margin:0 -16px;padding:2px 16px 8px;scroll-snap-type:x mandatory;scrollbar-width:none}.lrow::-webkit-scrollbar{display:none}
+.lcard{flex:0 0 62%;max-width:240px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:14px;border-radius:20px;min-height:128px}
+.tex .lcard,.lnext .lcard{max-width:none;width:100%}
+.lcard .e{font-size:28px;line-height:1}.lcard small{font-size:11px;font-weight:800;letter-spacing:.6px;color:var(--mute);text-transform:uppercase;margin-top:6px}.lcard b{font-size:15px;font-weight:800;line-height:1.25}.lcard>span:last-child{font-size:12px;color:var(--mute);font-weight:600;margin-top:auto}
+.lart p{margin:6px 0 0;line-height:1.55}.lart p+p{margin-top:10px}
+sup.lref{font-size:10.5px;line-height:0;margin-left:1px}sup.lref a{color:var(--cyan);font-weight:800;text-decoration:none;padding:0 1px}sup.lref a::before{content:"["}sup.lref a::after{content:"]"}
+.ltry{display:flex;flex-direction:column;gap:10px}
+.lsrc{padding:14px 16px 14px 34px;border-radius:22px;font-size:13px;line-height:1.45}.lsrc li{margin:0 0 10px;padding:4px 6px;border-radius:10px;transition:background .6s}.lsrc li:last-child{margin-bottom:0}
+.lsrc li.hl{background:rgba(255,214,90,.35)}.lsrc a{color:var(--cyan);word-break:break-all;font-weight:700}
+.lsrc .lk{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;padding:1px 7px;border-radius:99px;background:rgba(76,155,255,.16);margin-right:6px}
+.llink{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 16px;border-radius:20px;margin:0 0 12px}.llink .e{font-size:24px}.llink>span:nth-child(2){flex:1}.llink small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.8px;color:var(--mute)}.llink b{font-size:14.5px;font-weight:800}.llink .go2{font-size:20px;font-weight:800;color:var(--mute)}
 /* v26: training runner */
 .trun2{display:flex;flex-direction:column;gap:14px;padding-top:4px}
 .tph{text-align:center;min-height:84px;display:flex;flex-direction:column;justify-content:center}
@@ -1121,7 +1134,7 @@ html,body{overscroll-behavior-y:none}
 <script src="hard.js"></script>
 <script src="course3.js"></script>
 <script src="figs.js"></script>
-<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="glossary.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="voice.js"></script>
+<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="glossary.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="library.js"></script><script src="voice.js"></script>
 <script>
 {
 "use strict";
@@ -1299,8 +1312,8 @@ function go(name,arg){ if(name!=="explain"&&window.Voice)Voice.stop(); if(PEND.l
 function render(){
   const p=me(); document.documentElement.style.setProperty("--depth",(depthOf(p)/MAXD).toFixed(3));
   if(!p && view.name!=="who") view={name:"who"};
-  const V={dive,who,lesson,quiz,results,exam,blitz,sheet,meView,modes,part,courses,pods,train:()=>Train.home(),tsetup:a=>Train.setup(a),trun:()=>Train.runView(),tdone:()=>Train.doneView(),explain:()=>Voice.view(),unlock,diploma}[view.name]||dive;
-  const focus=["lesson","quiz","sheet","who","part","modes","courses","pods","tsetup","trun","tdone","explain","unlock","diploma"].includes(view.name)||(view.name==="exam"&&E&&!E.done)||(view.name==="blitz"&&B&&!B.done)||!p;
+  const V={dive,who,lesson,quiz,results,exam,blitz,sheet,meView,modes,part,courses,pods,train:()=>Train.home(),tsetup:a=>Train.setup(a),trun:()=>Train.runView(),tdone:()=>Train.doneView(),explain:()=>Voice.view(),lib:()=>Lib.list(),art:a=>Lib.view(a),unlock,diploma}[view.name]||dive;
+  const focus=["lesson","quiz","sheet","who","part","modes","courses","pods","tsetup","trun","tdone","explain","unlock","diploma","lib","art"].includes(view.name)||(view.name==="exam"&&E&&!E.done)||(view.name==="blitz"&&B&&!B.done)||!p;
   $("#app").innerHTML=V(view.arg)+(focus?"":tabs());document.body.classList.toggle("notabs",!!focus);
   bind();hlGloss($("#app"));if(["lesson","part","sheet"].includes(view.name))hlNums($("#app"));
   {const js=$("#ejs"),c=js&&js.querySelector(".c");if(c)js.scrollLeft=c.offsetLeft-js.clientWidth/2+c.offsetWidth/2;}

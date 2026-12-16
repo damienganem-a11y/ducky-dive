@@ -10,7 +10,7 @@ def js_unescape(s): return json.loads('"' + s + '"')
 keys = {}
 def add(k, where):
     keys.setdefault(k, where)
-for f in ["index.html", "train.js", "voice.js", "figs2.js"]:
+for f in ["index.html", "train.js", "voice.js", "figs2.js", "library.js"]:
     s = open(os.path.join(ROOT, f), encoding="utf-8").read()
     for m in re.finditer(r'(?<![\w.$])(?:tr|t)\(' + LIT, s): add(js_unescape(m.group(1)), f)
     for m in re.finditer(r'(?<![\w.$])tp\([^,()]*(?:\([^()]*\))?[^,()]*,\s*' + LIT + r'\s*,\s*' + LIT, s):
@@ -23,6 +23,7 @@ for f in ["index.html", "train.js", "voice.js", "figs2.js"]:
         for m in re.finditer(r'P\("\w+",[^,]+,[^,"]+\?' + LIT + r':' + LIT + r',[^?]+\?' + LIT + r':' + LIT, s):
             for g in (1, 2, 3, 4): add(js_unescape(m.group(g)), f)
 for k in ["English", "French", "Spanish", "Italian"]: add(k, "voice.js")  # tr(LNAME[…])
+for k in ["Study", "Paper", "Safety body", "Coaching"]: add(k, "library.js")  # t(KIND[…])
 keys = {k: v for k, v in keys.items() if k.strip()}
 if os.environ.get("SRC"): import collections; print(collections.Counter(keys.values())); [print(v, "|", k) for k, v in keys.items() if v == os.environ["SRC"]]; sys.exit()
 json.dump(sorted(keys), open(os.path.join(ROOT, "l10n", "keys.json"), "w"), ensure_ascii=False, indent=0)
