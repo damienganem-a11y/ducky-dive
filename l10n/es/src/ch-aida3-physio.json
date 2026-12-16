@@ -1,0 +1,538 @@
+{
+ "title": "Sangre, gases e hiperventilación",
+ "tldr": "La sangre transporta O₂ y CO₂. Los gases se difunden de mayor a menor concentración. La hiperventilación no añade oxígeno: elimina CO₂, lo que oculta tus señales de aviso, debilita la respuesta de inmersión y adelanta la hipoxia.",
+ "src": "Manual cap. 2",
+ "numbers": [
+  [
+   "60–80 s",
+   "Lo que aguanta la mayoría de la gente en apnea, incluso en buenas condiciones"
+  ],
+  [
+   "≈ 8 %",
+   "Parte del peso corporal que es sangre"
+  ],
+  [
+   "4–5 L / 5–6 L",
+   "Volumen de sangre: mujeres / hombres"
+  ],
+  [
+   "96–99 %",
+   "SpO₂ normal respirando. Por debajo del 96 % en reposo: no bucees"
+  ],
+  [
+   "≈ 45 %",
+   "SpO₂ a la que puede producirse un síncope"
+  ],
+  [
+   "1 célula",
+   "Grosor de las paredes del alvéolo y del capilar"
+  ]
+ ],
+ "points": [
+  "La sangre es alrededor del <b>8 % del peso corporal</b>: 4–5 L en mujeres, 5–6 L en hombres.",
+  "Las 3 funciones de la sangre: <b>transporte</b> (gases, nutrientes, desechos, hormonas, calor) · <b>protección</b> frente a la inflamación (glóbulos blancos, anticuerpos, plaquetas) · <b>regulación</b> del pH y del equilibrio hídrico.",
+  "Sangre = plasma + glóbulos rojos (eritrocitos) + glóbulos blancos (leucocitos) + plaquetas. La <b>hemoglobina</b>, una proteína rica en hierro de los glóbulos rojos, transporta la mayor parte del O₂ y da a la sangre su color rojo.",
+  "La sangre oxigenada es <b>rojo vivo</b>; la sangre pobre en O₂ tira a <b>morado</b>. Un <b>pulsioxímetro</b> en el dedo lee ese color. Lo normal es <b>96–99 %</b>. Por debajo del 96 % respirando = estás haciendo esfuerzo o estás enfermo: no hagas apneas.",
+  "<b>Cianosis</b> («labios azules»): los labios tienen la piel más fina, así que el cambio de color se ve primero ahí. Es la <b>primera señal de aviso</b> de que el O₂ baja, no un nivel peligroso, y desaparece en unas pocas respiraciones. No la notas: <b>tu compañero tiene que decírtelo</b>.",
+  "Los labios azules también pueden indicar <b>frío</b>: los vasos de los labios se contraen (vasoconstricción). Entra en calor (nada, sol) o termina la sesión. No bucees con frío. Si la cianosis persiste aunque te calientes = ve al médico.",
+  "<b>Difusión</b> = un gas pasa de <b>mayor a menor concentración</b>. Cuanto mayor es la diferencia (más pronunciado el <b>gradiente</b>), más rápido ocurre.",
+  "El intercambio de gases se produce en los <b>alvéolos</b>, separados de la sangre de los capilares por paredes de <b>una sola célula</b> de grosor. El O₂ pasa del aire a la sangre y el CO₂ de la sangre al aire.",
+  "El O₂ se necesita para producir energía; <b>el CO₂ es el principal motor de las ganas de respirar</b>.",
+  "Las <b>arterias</b> llevan la sangre <b>desde el corazón</b> (normalmente rica en O₂). Las <b>venas</b> la llevan <b>al corazón</b> (normalmente pobre en O₂ y rica en CO₂). Excepción: la <b>arteria pulmonar</b> lleva sangre pobre en O₂ a los pulmones; la <b>vena pulmonar</b> lleva sangre oxigenada al corazón.",
+  "El recorrido del O₂: inspiras → se difunde a la sangre → se une a la hemoglobina → vena pulmonar al corazón → circulación general a los tejidos → los tejidos usan O₂ y producen CO₂ (sobre todo disuelto en el <b>plasma</b>) → vuelta al corazón → arteria pulmonar a los pulmones → el CO₂ se difunde a los alvéolos → espiras.",
+  "<b>Hiperventilación</b> = respirar más de lo que tu actividad necesita. Baja el CO₂ (<b>hipocapnia</b>) y la acidez de la sangre, así que las ganas de respirar llegan tarde: síncope con pocos avisos o ninguno.",
+  "CO₂ bajo → <b>vasoconstricción cerebral</b> → menos sangre y O₂ al cerebro. En casos extremos puedes sufrir un síncope <b>aún respirando en superficie</b>.",
+  "El CO₂ bajo también <b>debilita la respuesta de inmersión</b> (que la subida del CO₂ refuerza), así que gastas O₂ más rápido y llegas antes a la hipoxia.",
+  "<b>Efecto Bohr:</b> CO₂ bajo → pH más alto (más alcalino) → la hemoglobina retiene el O₂ <b>con más fuerza</b> → llega menos O₂ a los tejidos.",
+  "La cadena: hiperventilación → ↓CO₂ → ↑pH → vasoconstricción cerebral + efecto Bohr → sin señales de aviso + respuesta de inmersión más débil + <b>hipoxia temprana</b>. <b>No</b> sube de forma apreciable la saturación de O₂."
+ ],
+ "traps": [
+  "«La hiperventilación te carga de oxígeno extra». Falso. La saturación apenas cambia; solo baja el CO₂.",
+  "«La cianosis significa que vas a sufrir un síncope». Falso. Es una señal de aviso temprana y puede significar simplemente que tienes frío.",
+  "«Las arterias siempre llevan sangre rica en oxígeno». Falso. La arteria pulmonar lleva sangre pobre en O₂ a los pulmones."
+ ],
+ "qs": [
+  {
+   "q": "¿Cuánto aguanta la mayoría de la gente en apnea, incluso en buenas condiciones?",
+   "a": [
+    "60–80 segundos",
+    "20–30 segundos",
+    "2–3 minutos",
+    "4 minutos"
+   ],
+   "e": "La mayoría para a los 60–80 s. Los alumnos de AIDA2 ya pasan de 2 minutos gracias a la fisiología y la técnica."
+  },
+  {
+   "q": "¿Qué parte aproximada del peso de un adulto es sangre?",
+   "a": [
+    "Alrededor del 8 %",
+    "Alrededor del 2 %",
+    "Alrededor del 20 %",
+    "Alrededor del 35 %"
+   ],
+   "e": "Cerca del 8 %: 4–5 L en mujeres, 5–6 L en hombres."
+  },
+  {
+   "q": "¿Cuál es el volumen de sangre típico de un hombre adulto?",
+   "a": [
+    "5–6 litros",
+    "2–3 litros",
+    "8–10 litros",
+    "12 litros"
+   ],
+   "e": "5–6 L en hombres y 4–5 L en mujeres, según la corpulencia."
+  },
+  {
+   "q": "¿Cuál NO es una función de la sangre?",
+   "a": [
+    "Almacenar aire para la apnea",
+    "Transportar gases, nutrientes y calor",
+    "Proteger frente a la inflamación",
+    "Regular el pH y el equilibrio hídrico"
+   ],
+   "e": "La sangre transporta, protege y regula. El aire se almacena en los pulmones, no en la sangre."
+  },
+  {
+   "q": "¿Qué componente de la sangre transporta la mayor parte del oxígeno?",
+   "a": [
+    "La hemoglobina de los glóbulos rojos",
+    "El plasma",
+    "Los glóbulos blancos",
+    "Las plaquetas"
+   ],
+   "e": "La hemoglobina, una proteína rica en hierro de los glóbulos rojos, transporta la mayor parte del O₂ y da a la sangre su color rojo."
+  },
+  {
+   "q": "¿Cuál es la saturación de oxígeno normal de una persona sana mientras respira?",
+   "a": [
+    "96–99 %",
+    "85–90 %",
+    "100 % siempre",
+    "70–80 %"
+   ],
+   "e": "La saturación de una sangre sana respirando es del 96–99 %."
+  },
+  {
+   "q": "Tu pulsioxímetro marca 93 % en reposo, respirando normal, antes de una sesión. ¿Qué haces?",
+   "a": [
+    "No hacer apneas ni bucear: estás haciendo esfuerzo o estás enfermo",
+    "Hacer unas tablas de CO₂ para subirla",
+    "Hiperventilar para subirla y luego bucear",
+    "Bucear pero quedarte somero"
+   ],
+   "e": "Por debajo del 96 % en reposo significa que estás haciendo esfuerzo o estás enfermo. Sáltate las apneas."
+  },
+  {
+   "q": "¿Cómo estima la oxigenación un pulsioxímetro?",
+   "a": [
+    "Lee el color de la luz que atraviesa la piel",
+    "Mide el CO₂ de tu aliento",
+    "Cuenta tus latidos",
+    "Mide la tensión arterial"
+   ],
+   "e": "La sangre rica en O₂ es rojo vivo y la pobre en O₂ tira a morado. El pulsioxímetro lee ese color."
+  },
+  {
+   "q": "¿Hacia qué color tira la sangre pobre en O₂?",
+   "a": [
+    "Morado",
+    "Rojo vivo",
+    "Amarillo",
+    "Verde"
+   ],
+   "e": "La sangre oxigenada es rojo vivo; la pobre en O₂ tira a morado."
+  },
+  {
+   "q": "¿Por qué la cianosis aparece primero en los labios?",
+   "a": [
+    "La piel ahí es la más fina",
+    "Los labios no tienen vasos sanguíneos",
+    "Los labios siempre están fríos",
+    "Los labios tienen hemoglobina extra"
+   ],
+   "e": "La piel fina hace que el cambio de color de la sangre se vea primero ahí."
+  },
+  {
+   "q": "¿Qué le indica la cianosis a un apneísta recreativo?",
+   "a": [
+    "Una primera señal de aviso: el O₂ ha empezado a bajar y te acercas a tus límites",
+    "El síncope está a segundos",
+    "Tus pulmones están lesionados",
+    "Has hiperventilado"
+   ],
+   "e": "No es un nivel peligrosamente bajo, pero indica que te acercas a tus límites. Desaparece en unas pocas respiraciones."
+  },
+  {
+   "q": "¿Por qué tu compañero es importante con la cianosis?",
+   "a": [
+    "Tú no la notas, así que te lo tiene que decir",
+    "Puede tratarla con oxígeno",
+    "Tiene que empezar las insuflaciones",
+    "Solo se ve en vídeo"
+   ],
+   "e": "El apneísta no puede notar la cianosis. El compañero tiene que avisarle."
+  },
+  {
+   "q": "Tu compañero tiene los labios azules, pero la inmersión le resultó fácil. ¿Qué otra cosa puede causarlo?",
+   "a": [
+    "El frío: vasoconstricción en los labios",
+    "Demasiado oxígeno",
+    "Haber comido antes de bucear",
+    "Compensar demasiado a menudo"
+   ],
+   "e": "El frío contrae los vasos de los labios. Entra en calor o termina la sesión; nunca bucees con frío."
+  },
+  {
+   "q": "Los labios de un apneísta siguen azules incluso tras calentarse un buen rato. ¿Qué debe hacer?",
+   "a": [
+    "Ir al médico",
+    "Bajar más hondo para calentarse",
+    "Hacer una tabla de CO₂",
+    "Ignorarlo"
+   ],
+   "e": "Una cianosis que persiste pese a calentarse requiere ver a un médico."
+  },
+  {
+   "q": "¿Qué es la difusión?",
+   "a": [
+    "Un gas que pasa de mayor a menor concentración",
+    "Un gas que pasa de menor a mayor concentración",
+    "La sangre bombeada por el corazón",
+    "El aire empujado por el diafragma"
+   ],
+   "e": "Los gases van de forma natural de donde están más concentrados a donde lo están menos."
+  },
+  {
+   "q": "¿Qué hace más rápida la difusión?",
+   "a": [
+    "Un gradiente más pronunciado: una mayor diferencia de concentración",
+    "Una menor diferencia de concentración",
+    "Agua más fría",
+    "Aguantar más la respiración"
+   ],
+   "e": "Cuanto mayor es la diferencia entre dos zonas, más rápido se mueve el gas."
+  },
+  {
+   "q": "¿Qué grosor tienen las paredes que separan el aire alveolar de la sangre capilar?",
+   "a": [
+    "Una célula",
+    "Alrededor de 1 mm",
+    "Diez células",
+    "No están separados"
+   ],
+   "e": "Las paredes del alvéolo y del capilar tienen una sola célula de grosor, así que los gases pasan con facilidad."
+  },
+  {
+   "q": "En los alvéolos, ¿en qué dirección van los gases?",
+   "a": [
+    "El O₂ del aire a la sangre, el CO₂ de la sangre al aire",
+    "El O₂ de la sangre al aire, el CO₂ del aire a la sangre",
+    "Los dos del aire a la sangre",
+    "Los dos de la sangre al aire"
+   ],
+   "e": "El O₂ entra en la sangre; el CO₂ sale para ser espirado."
+  },
+  {
+   "q": "¿Qué gas es el principal responsable de las ganas de respirar?",
+   "a": [
+    "El dióxido de carbono (CO₂)",
+    "El oxígeno (O₂)",
+    "El nitrógeno (N₂)",
+    "El vapor de agua"
+   ],
+   "e": "La subida del CO₂ provoca las ganas de respirar y la mayoría de las sensaciones de la apnea."
+  },
+  {
+   "q": "¿Qué define a una arteria?",
+   "a": [
+    "Un vaso que lleva la sangre desde el corazón",
+    "Un vaso que lleva la sangre hacia el corazón",
+    "Cualquier vaso con sangre rica en oxígeno",
+    "Cualquier vaso de los pulmones"
+   ],
+   "e": "Las arterias van del corazón a los órganos; las venas vuelven al corazón."
+  },
+  {
+   "q": "¿Qué lleva la arteria pulmonar?",
+   "a": [
+    "Sangre pobre en O₂ del corazón a los pulmones",
+    "Sangre rica en O₂ de los pulmones al corazón",
+    "Sangre rica en O₂ a los músculos",
+    "Linfa a los pulmones"
+   ],
+   "e": "Es la excepción: una arteria que lleva sangre pobre en O₂, a los pulmones."
+  },
+  {
+   "q": "¿Qué lleva la vena pulmonar?",
+   "a": [
+    "Sangre oxigenada de los pulmones al corazón",
+    "Sangre pobre en O₂ a los pulmones",
+    "Sangre rica en CO₂ al cerebro",
+    "Sangre de las piernas al corazón"
+   ],
+   "e": "La otra excepción: una vena que lleva sangre recién oxigenada."
+  },
+  {
+   "q": "¿Cómo vuelve la mayor parte del CO₂ producido por los tejidos?",
+   "a": [
+    "Sobre todo disuelto en el plasma",
+    "Unido a las plaquetas",
+    "En los glóbulos blancos",
+    "En forma de burbujas de nitrógeno"
+   ],
+   "e": "En el recorrido del O₂, el CO₂ de los tejidos se disuelve sobre todo en el plasma y vuelve al corazón y los pulmones."
+  },
+  {
+   "q": "¿Qué es la hiperventilación?",
+   "a": [
+    "Respirar más de lo que tu actividad necesita, bajando el CO₂",
+    "Respirar despacio y hondo antes de bucear",
+    "Aguantar la respiración demasiado",
+    "Respirar oxígeno puro"
+   ],
+   "e": "Sobreventilar (demasiado hondo, demasiado rápido o ambas cosas) elimina CO₂ y baja la acidez de la sangre."
+  },
+  {
+   "q": "¿Qué efecto tiene la hiperventilación en la saturación de oxígeno?",
+   "a": [
+    "Apenas la cambia, pero baja el CO₂",
+    "La sube al 120 %",
+    "La baja mucho",
+    "Duplica el oxígeno de los pulmones"
+   ],
+   "e": "Como dice el manual: no cambia la saturación de forma apreciable, solo baja el CO₂."
+  },
+  {
+   "q": "¿Qué hace el CO₂ bajo (hipocapnia) a los vasos sanguíneos del cerebro?",
+   "a": [
+    "Los contrae y reduce el aporte de O₂ al cerebro",
+    "Los dilata y aumenta el O₂",
+    "Nada",
+    "Hace que pierdan líquido"
+   ],
+   "e": "Es la vasoconstricción cerebral. En casos extremos puedes sufrir un síncope aún respirando en superficie."
+  },
+  {
+   "q": "¿Cómo afecta la hiperventilación a la respuesta de inmersión de los mamíferos?",
+   "a": [
+    "La debilita, así que la hipoxia llega antes",
+    "La refuerza",
+    "No tiene efecto",
+    "La sustituye"
+   ],
+   "e": "La subida del CO₂ refuerza la respuesta de inmersión. Empezar con el CO₂ bajo significa ahorrar menos O₂."
+  },
+  {
+   "q": "¿Qué es el efecto Bohr, en relación con la hiperventilación?",
+   "a": [
+    "Un pH más alto hace que la hemoglobina retenga el O₂ con más fuerza y ceda menos a los tejidos",
+    "Un pH bajo ralentiza el corazón",
+    "Un CO₂ alto expande los pulmones",
+    "El agua fría espesa la sangre"
+   ],
+   "e": "CO₂ bajo → sangre más alcalina → unión hemoglobina–O₂ más fuerte → llega menos O₂."
+  },
+  {
+   "q": "¿Por qué la hiperventilación puede provocar un síncope?",
+   "a": [
+    "La alarma del CO₂ llega tarde, así que el O₂ puede bajar antes al nivel del síncope",
+    "Llena los pulmones de demasiado oxígeno",
+    "Para el corazón por completo",
+    "Provoca un squeeze pulmonar"
+   ],
+   "e": "Normalmente las ganas de respirar te frenan mucho antes de que la SpO₂ llegue al ~45 %. Sin suficiente CO₂, ese aviso se retrasa."
+  },
+  {
+   "q": "¿Alrededor de qué saturación de oxígeno puede sufrir un síncope un apneísta?",
+   "a": [
+    "Alrededor del 45 %",
+    "Alrededor del 90 %",
+    "Alrededor del 75 %",
+    "Alrededor del 10 %"
+   ],
+   "e": "Desde un 96–99 % normal, el síncope puede llegar hacia el 45 % de saturación."
+  }
+ ],
+ "hard": [
+  [
+   "60–80 segundos",
+   "30–45 segundos",
+   "90–120 segundos",
+   "2–3 minutos"
+  ],
+  [
+   "Alrededor del 8 %",
+   "Alrededor del 5 %",
+   "Alrededor del 12 %",
+   "Alrededor del 15 %"
+  ],
+  [
+   "5–6 litros",
+   "4–5 litros",
+   "6–7 litros",
+   "3–4 litros"
+  ],
+  [
+   "Almacenar aire para la apnea",
+   "Transportar gases, nutrientes y calor",
+   "Proteger frente a la inflamación",
+   "Regular el pH y el equilibrio hídrico"
+  ],
+  [
+   "La hemoglobina de los glóbulos rojos",
+   "La mioglobina de los glóbulos rojos",
+   "La hemoglobina disuelta en el plasma",
+   "El oxígeno disuelto en el plasma"
+  ],
+  [
+   "96–99 %",
+   "92–95 %",
+   "98–100 %",
+   "90–94 %"
+  ],
+  [
+   "No hacer apneas ni bucear: estás haciendo esfuerzo o estás enfermo",
+   "Descansar 10 minutos y bucear si vuelve a pasar del 90 %",
+   "Bucear solo somero: está dentro de lo normal",
+   "Hacer una ventilación más larga para subirla antes de bucear"
+  ],
+  [
+   "Lee el color de la luz que atraviesa la piel",
+   "Lee la temperatura de la sangre a través de la piel",
+   "Lee la presión del pulso en la yema del dedo",
+   "Lee el nivel de CO₂ a través de la piel"
+  ],
+  [
+   "Morado",
+   "Rojo oscuro",
+   "Gris",
+   "Rosa pálido"
+  ],
+  [
+   "La piel ahí es la más fina",
+   "Los labios son los primeros en perder riego con la vasoconstricción",
+   "Los labios son la parte más fría de la cara",
+   "Los labios son los que más O₂ consumen"
+  ],
+  [
+   "Una primera señal de aviso: el O₂ ha empezado a bajar y te acercas a tus límites",
+   "Una señal de que el síncope está a segundos: sube de inmediato",
+   "Una señal de acumulación de CO₂, inofensiva por sí sola",
+   "Un efecto normal de la respuesta de inmersión, sin importancia para la seguridad"
+  ],
+  [
+   "Tú no la notas, así que te lo tiene que decir",
+   "Tiene que darte oxígeno si la ve",
+   "Tiene que terminar la inmersión en el acto",
+   "Solo se ve bajo el agua, no en superficie"
+  ],
+  [
+   "El frío: vasoconstricción en los labios",
+   "Haber hiperventilado antes de la inmersión",
+   "Una máscara apretada que presiona la cara",
+   "Deshidratación tras una sesión larga"
+  ],
+  [
+   "Ir al médico",
+   "Dejar de bucear por hoy y calentarse más",
+   "Respirar oxígeno puro unos minutos",
+   "Hacer respiraciones de recuperación hasta que se pase"
+  ],
+  [
+   "Un gas que pasa de mayor a menor concentración",
+   "Un gas que pasa de menor a mayor presión",
+   "Un gas llevado por la hemoglobina a los tejidos",
+   "Un gas que se disuelve en el plasma en profundidad"
+  ],
+  [
+   "Un gradiente más pronunciado: una mayor diferencia de concentración",
+   "Un pulso más alto durante la apnea",
+   "Un mayor volumen pulmonar en superficie",
+   "Respirar más despacio antes de bucear"
+  ],
+  [
+   "Una célula",
+   "Dos células",
+   "Alrededor de 0,1 mm",
+   "Alrededor de 1 mm"
+  ],
+  [
+   "El O₂ del aire a la sangre, el CO₂ de la sangre al aire",
+   "El O₂ de la sangre al aire, el CO₂ del aire a la sangre",
+   "El O₂ del aire a la sangre, el CO₂ se queda en la sangre",
+   "El O₂ y el CO₂ ambos del aire a la sangre"
+  ],
+  [
+   "El dióxido de carbono (CO₂)",
+   "La falta de oxígeno (O₂)",
+   "El ácido láctico",
+   "El nitrógeno (N₂)"
+  ],
+  [
+   "Un vaso que lleva la sangre desde el corazón",
+   "Un vaso que lleva sangre rica en oxígeno",
+   "Un vaso que lleva la sangre hacia el corazón",
+   "Un vaso de paredes gruesas y con válvulas"
+  ],
+  [
+   "Sangre pobre en O₂ del corazón a los pulmones",
+   "Sangre rica en O₂ de los pulmones al corazón",
+   "Sangre pobre en O₂ del cuerpo al corazón",
+   "Sangre rica en O₂ del corazón al cuerpo"
+  ],
+  [
+   "Sangre oxigenada de los pulmones al corazón",
+   "Sangre pobre en O₂ del corazón a los pulmones",
+   "Sangre oxigenada del corazón al cuerpo",
+   "Sangre pobre en O₂ del cuerpo al corazón"
+  ],
+  [
+   "Sobre todo disuelto en el plasma",
+   "Sobre todo unido a la hemoglobina",
+   "Sobre todo disuelto en los glóbulos rojos",
+   "Almacenado en los músculos hasta salir"
+  ],
+  [
+   "Respirar más de lo que tu actividad necesita, bajando el CO₂",
+   "Respirar más de lo que tu actividad necesita, subiendo el O₂",
+   "Respirar hondo antes de bucear, subiendo las reservas de O₂",
+   "Respirar rápido y superficial, subiendo el CO₂"
+  ],
+  [
+   "Apenas la cambia, pero baja el CO₂",
+   "La sube alrededor de un 10 % y baja el CO₂",
+   "Apenas la cambia, pero sube el CO₂",
+   "La baja un poco y baja el CO₂"
+  ],
+  [
+   "Los contrae y reduce el aporte de O₂ al cerebro",
+   "Los dilata y reduce el aporte de O₂ al cerebro",
+   "Los contrae y aumenta el aporte de O₂ al cerebro",
+   "Los dilata y aumenta el aporte de O₂ al cerebro"
+  ],
+  [
+   "La debilita, así que la hipoxia llega antes",
+   "La refuerza, así que el corazón se ralentiza más",
+   "La debilita, pero retrasa la hipoxia",
+   "No tiene ningún efecto sobre ella"
+  ],
+  [
+   "Un pH más alto hace que la hemoglobina retenga el O₂ con más fuerza y ceda menos a los tejidos",
+   "Un pH más bajo hace que la hemoglobina retenga el O₂ con más fuerza y ceda menos a los tejidos",
+   "Un pH más alto hace que la hemoglobina ceda el O₂ con más facilidad a los tejidos",
+   "Un CO₂ más alto hace que la hemoglobina retenga el O₂ con más fuerza"
+  ],
+  [
+   "La alarma del CO₂ llega tarde, así que el O₂ puede bajar antes al nivel del síncope",
+   "La alarma del CO₂ llega pronto y el apneísta la ignora",
+   "El O₂ baja más rápido porque los pulmones tienen menos aire",
+   "El CO₂ sube demasiado rápido y provoca un síncope"
+  ],
+  [
+   "Alrededor del 45 %",
+   "Alrededor del 60 %",
+   "Alrededor del 30 %",
+   "Alrededor del 70 %"
+  ]
+ ]
+}

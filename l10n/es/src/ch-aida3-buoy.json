@@ -1,0 +1,507 @@
+{
+ "title": "Flotabilidad y caída libre",
+ "tldr": "Ahora el lastre es cosa tuya. Flotabilidad neutra hacia un tercio de la profundidad objetivo (al menos ~10 m). Más allá caes libre: hidrodinámico, cabeza neutra, relajado. Nunca te sobrelastres para ocultar una técnica floja.",
+ "src": "Manual cap. 5",
+ "numbers": [
+  [
+   "⅓",
+   "Regla práctica: flotabilidad neutra a un tercio de la profundidad objetivo"
+  ],
+  [
+   "≈ 10 m",
+   "Profundidad mínima segura de FN para inmersiones de menos de 30 m"
+  ],
+  [
+   "10 → 1",
+   "Cuenta atrás mental para probar la flotabilidad neutra"
+  ],
+  [
+   "≈ 4 patadas",
+   "Patadas extra tras la FN antes de empezar la caída libre"
+  ],
+  [
+   "20 / 25 / 15 m",
+   "30 m en CWTB: patadas fuertes / patadas relajadas / sin esfuerzo"
+  ]
+ ],
+ "points": [
+  "Ir <b>demasiado pesado</b> es peligroso (te hundes, la vuelta es dura). Ir <b>demasiado ligero</b> no es seguro sin más: gastas energía luchando contra la flotabilidad al bajar.",
+  "En AIDA2 el instructor se ocupaba del lastre. En AIDA3 el responsable eres <b>tú</b>, y aprendes a usar la caída libre.",
+  "<b>Arquímedes:</b> un objeto sumergido recibe un empuje hacia arriba igual al <b>peso del agua que desplaza</b>. Sobre ti actúan dos fuerzas: tu peso hacia abajo y el empuje hacia arriba.",
+  "<b>Flotabilidad neutra (FN):</b> peso = empuje. Te quedas a la misma profundidad sin esfuerzo.",
+  "<b>Encontrar la FN:</b> FIM hasta la profundidad estimada · agarra el cabo con un anillo de «OK» entre pulgar e índice · suelta la otra mano y relájate del todo, deja que el cuerpo derive y gire · cuenta de <b>10 a 1</b> · subes = demasiado arriba, baja; te hundes = demasiado abajo, sube · ajusta más o menos <b>un brazo</b> y repite. Usa las inmersiones de calentamiento para esto.",
+  "Ajusta la FN a la <b>profundidad objetivo</b> de la sesión: demasiado arriba (por encima de −10 m) = subida dura; demasiado abajo (más de −20 m) = bajada dura.",
+  "Regla práctica: FN a más o menos <b>⅓ de la profundidad objetivo</b>. Importa de verdad a partir de 30 m; en inmersiones menos profundas mantén la FN en un mínimo seguro de unos <b>−10 m</b>.",
+  "<b>Una FN alta no sustituye a la técnica.</b> ¿Te cuesta salir de la superficie? Corrige tu <b>golpe de riñón</b>. Sobrelastrarse para ocultar una técnica floja es peligroso.",
+  "Control de seguridad: en superficie debes <b>seguir flotando tras una espiración completa</b>. Aprobarlo no demuestra que el lastre sea correcto, pero suspenderlo significa que vas muy sobrelastrado.",
+  "<b>Caída libre:</b> más abajo de la FN, el aire de tus pulmones y del traje se comprime, el empuje baja, gana el peso → te hundes sin esfuerzo.",
+  "Patalea o tira para coger velocidad; cerca de la FN la misma velocidad cuesta menos; unos pocos movimientos más y <b>planeas sin propulsión</b>.",
+  "La caída libre es una fase <b>pasiva</b>, como una estática: céntrate en la <b>hidrodinámica y la compensación</b>. Cuerpo vertical, <b>cabeza alineada</b> con el cuerpo. ¿Distraído? Vuelve a tu rutina de relajación.",
+  "Mirar hacia abajo crea una <b>forma de plátano</b> → te pones horizontal → postura de «paracaídas» que te frena, como un paracaidista.",
+  "<b>Dirección (Sunnex y Trubridge):</b> plano sagital (mitades izquierda/derecha) = inclinarte hacia delante contra el cabo o hacia atrás alejándote, por el peso delante/detrás o la tensión de las piernas. La parte superior del cuerpo flota más: peso cerca de la cabeza (p. ej. un <b>lastre de cuello</b>) estabiliza, como una flecha. Corrige con pequeños ajustes de cabeza y cuello, mirada en el cabo.",
+  "Plano frontal (coronal; mitades delante/detrás) = derivar hacia un lado, por un cinturón mal repartido o una tensión asimétrica: ves que el cabo se desplaza a un lado. <b>Corrige la causa</b>, pronto. En CNF/FIM: gira un pie hacia fuera como un timón (pie derecho → vas a la derecha). En CWT las aletas estabilizan; con monoaleta, estirar más una pierna te lleva al lado <b>contrario</b>.",
+  "Subida: primero luchas contra la flotabilidad negativa (patadas/tracciones fuertes, hidrodinámico), se hace más fácil cerca de la FN, luego los pulmones se expanden y <b>subes flotando</b>: deja de moverte.",
+  "<b>Ahorra oxígeno:</b> solo el esfuerzo necesario para mantener la velocidad. 30 m en CWTB con la FN a 10 m: patadas fuertes 0–10 m, aflojas 10–20 m, caída libre 20–30 m, patadas fuertes 30–20 m, aflojas 20–5 m, flotas 5–0 m. Solo ~20 m fuerte, ~25 m aflojando, ~15 m sin esfuerzo.",
+  "<b>¿Molestias en caída libre?</b> Para de inmediato, agarra el cabo, relájate y sube controlado. Bucea por sensaciones, no por números.",
+  "<b>Entrenar la caída libre:</b> cuenta las patadas hasta la FN, añade unas <b>4 más</b> (contando una pierna), para, ponte hidrodinámico y observa tu velocidad. Debería mantenerse más o menos igual; si baja mucho, paraste <b>demasiado pronto</b>: añade un par de patadas la próxima vez.",
+  "Hidrodinámico ≠ rígido: <b>relajado y alineado</b>, ojos cerrados o mirada suave en el cabo.",
+  "<b>Grosor del traje (Matsuno):</b> un traje más grueso necesita más lastre para la misma FN → más flotabilidad en superficie (salida más dura), más negativo en profundidad (caída libre más rápida, inicio de la subida más duro). Un traje más fino = menos cambio de flotabilidad. El lastre se piensa para <b>toda la inmersión</b>, no solo para la profundidad de FN."
+ ],
+ "traps": [
+  "«Si voy un poco ligero, voy seguro.» No necesariamente: te esfuerzas de más al bajar y gastas oxígeno.",
+  "«¿No consigo bajar desde la superficie? Añado lastre.» Falso. Mejora tu golpe de riñón. Sobrelastrarse es peligroso.",
+  "«Flotar tras una espiración completa demuestra que mi lastre es perfecto.» Falso. Solo demuestra que no vas muy sobrelastrado."
+ ],
+ "qs": [
+  {
+   "q": "¿Por qué ir «demasiado ligero» no es seguro sin más?",
+   "a": [
+    "Te esfuerzas de más al bajar y gastas energía luchando contra la flotabilidad",
+    "Te hundirás demasiado rápido",
+    "Provoca barotrauma de oído",
+    "Desencadena la diuresis de inmersión"
+   ],
+   "e": "Un exceso de flotabilidad positiva significa más trabajo y fatiga en la primera mitad de la inmersión."
+  },
+  {
+   "q": "¿Qué dice el principio de Arquímedes?",
+   "a": [
+    "Un objeto sumergido recibe un empuje hacia arriba igual al peso del fluido desplazado",
+    "El volumen de un gas se reduce a la mitad cuando la presión se duplica",
+    "La presión total es la suma de las presiones parciales",
+    "Los gases van de mayor a menor concentración"
+   ],
+   "e": "Ese empuje se opone a tu peso."
+  },
+  {
+   "q": "¿Qué es la flotabilidad neutra?",
+   "a": [
+    "Tu peso es igual al empuje: te quedas a esa profundidad sin esfuerzo",
+    "Flotas en superficie tras una espiración completa",
+    "Te hundes despacio desde la superficie",
+    "No necesitas nada de lastre"
+   ],
+   "e": "Ni subes ni te hundes."
+  },
+  {
+   "q": "Al probar tu flotabilidad neutra en el cabo, ¿cómo lo sujetas?",
+   "a": [
+    "Con un anillo de «OK» de pulgar e índice alrededor del cabo, la otra mano suelta",
+    "Con las dos manos, con fuerza",
+    "No lo sujetas",
+    "Con los pies"
+   ],
+   "e": "Después relájate del todo y deja que el cuerpo derive y gire libremente."
+  },
+  {
+   "q": "Durante la prueba de FN cuentas de 10 a 1 y derivas hacia arriba. ¿Qué significa?",
+   "a": [
+    "Estás por encima de tu FN: tira un poco más abajo",
+    "Estás por debajo de tu FN: sube",
+    "Estás perfectamente neutro",
+    "Necesitas más lastre"
+   ],
+   "e": "Subir = demasiado arriba. Muévete más o menos un brazo y repite."
+  },
+  {
+   "q": "Al ajustar durante la prueba de FN, ¿cuánto te desplazas por el cabo?",
+   "a": [
+    "Más o menos un brazo",
+    "Unos 5 m",
+    "Unos 10 cm",
+    "Unos 3 m"
+   ],
+   "e": "Pasos pequeños de más o menos un brazo, y vuelves a contar."
+  },
+  {
+   "q": "¿Cuándo es un buen momento para buscar tu flotabilidad neutra?",
+   "a": [
+    "Durante tus inmersiones de calentamiento",
+    "En tu intento máximo",
+    "Durante una tabla de CO₂",
+    "Solo en piscina"
+   ],
+   "e": "Puede llevar varias inmersiones; los calentamientos son ideales."
+  },
+  {
+   "q": "¿Qué problema tiene poner la FN demasiado arriba, p. ej. por encima de −10 m?",
+   "a": [
+    "La subida cuesta más esfuerzo",
+    "La bajada cuesta más esfuerzo",
+    "No puedes compensar",
+    "La caída libre empieza demasiado abajo"
+   ],
+   "e": "Demasiado arriba = pesado en profundidad = subida más dura. Demasiado abajo (más de −20 m) = bajada más dura."
+  },
+  {
+   "q": "¿Cuál es la regla práctica para ajustar la flotabilidad neutra?",
+   "a": [
+    "Más o menos un tercio de tu profundidad objetivo",
+    "La mitad de tu profundidad objetivo",
+    "En superficie",
+    "En tu profundidad objetivo"
+   ],
+   "e": "Más o menos ⅓ de la profundidad objetivo; en inmersiones menos profundas mantén un mínimo seguro de unos −10 m."
+  },
+  {
+   "q": "En inmersiones de menos de unos 30 m, ¿dónde se suele mantener la FN?",
+   "a": [
+    "En un mínimo seguro de unos −10 m",
+    "A −3 m",
+    "A −25 m",
+    "En la placa del fondo"
+   ],
+   "e": "La regla del ⅓ importa sobre todo a partir de 30 m. Menos profundo, mantén unos −10 m."
+  },
+  {
+   "q": "En cada inmersión te cuesta salir de la superficie. ¿Cuál es la solución correcta?",
+   "a": [
+    "Trabajar la técnica de tu golpe de riñón",
+    "Añadir más lastre",
+    "Poner la FN a −3 m",
+    "Hiperventilar antes"
+   ],
+   "e": "Sobrelastrarse para compensar la técnica es peligroso."
+  },
+  {
+   "q": "¿Qué control sencillo en superficie te dice que no vas muy sobrelastrado?",
+   "a": [
+    "Sigues flotando tras una espiración completa",
+    "Te hundes tras una inspiración completa",
+    "Flotas con los pulmones llenos",
+    "Tu compañero puede levantarte"
+   ],
+   "e": "Si empiezas a hundirte tras una espiración completa, vas peligrosamente pesado. Aprobarlo no demuestra un lastre perfecto."
+  },
+  {
+   "q": "¿Por qué empiezas a hundirte solo (caída libre) una vez por debajo de tu FN?",
+   "a": [
+    "El aire de los pulmones y del traje se comprime, así que el empuje baja y gana el peso",
+    "El agua se vuelve más densa",
+    "La respuesta de inmersión tira de ti hacia abajo",
+    "Tu cinturón de lastre pesa más"
+   ],
+   "e": "Menos volumen = menos empuje."
+  },
+  {
+   "q": "¿En qué debes centrarte durante la caída libre?",
+   "a": [
+    "En la hidrodinámica y la compensación, relajado",
+    "En patalear más fuerte",
+    "En mirar la placa del fondo",
+    "En agarrar fuerte el cabo"
+   ],
+   "e": "Es una fase pasiva, parecida a una apnea estática."
+  },
+  {
+   "q": "¿Por qué mantener la cabeza alineada con el cuerpo en caída libre?",
+   "a": [
+    "Mirar abajo crea una forma de plátano que te frena, hasta acabar en postura de «paracaídas»",
+    "Ayuda a compensar con Valsalva",
+    "Mirar abajo te hace bajar más rápido",
+    "Es solo para las fotos"
+   ],
+   "e": "Cabeza alineada = vertical e hidrodinámico."
+  },
+  {
+   "q": "En caída libre te inclinas una y otra vez hacia delante contra el cabo. ¿Cómo lo corriges?",
+   "a": [
+    "Con pequeños ajustes de cabeza y cuello, mirada en el cabo",
+    "Pataleando fuerte con una pierna",
+    "Agarrando el cabo con las dos manos",
+    "Mirando hacia la superficie"
+   ],
+   "e": "Las desviaciones sagitales se corrigen con ajustes suaves de cabeza y cuello; el peso cerca de la cabeza ayuda."
+  },
+  {
+   "q": "¿Por qué el peso cerca de la cabeza (p. ej. un lastre de cuello) estabiliza la caída libre?",
+   "a": [
+    "La parte superior del cuerpo flota más; el peso cerca de la cabeza funciona como una flecha bien equilibrada",
+    "Ayuda a compensar",
+    "Calienta el cuello",
+    "Te hace más ligero en profundidad"
+   ],
+   "e": "Cabeza abajo con un pecho que flota es inestable, como una flecha con plumas pesadas."
+  },
+  {
+   "q": "En caída libre derivas una y otra vez hacia un lado. ¿Qué haces primero?",
+   "a": [
+    "Buscar y corregir la causa, p. ej. un cinturón mal repartido o una tensión asimétrica",
+    "Compensarlo nadando de lado",
+    "Ignorarlo",
+    "Añadir más lastre"
+   ],
+   "e": "Las desviaciones frontales se corrigen en su origen, y pronto."
+  },
+  {
+   "q": "En FIM o CNF, ¿cómo te diriges hacia la derecha durante la caída libre?",
+   "a": [
+    "Girando un poco el pie derecho hacia fuera, como un timón",
+    "Girando la cabeza a la izquierda",
+    "Levantando el brazo izquierdo",
+    "Pataleando con la pierna izquierda"
+   ],
+   "e": "Más resistencia en un lado te gira hacia ese lado."
+  },
+  {
+   "q": "Con monoaleta, estirar una pierna un poco más que la otra te lleva…",
+   "a": [
+    "Al lado contrario",
+    "Al mismo lado",
+    "Recto hacia abajo, más rápido",
+    "Hacia atrás, lejos del cabo"
+   ],
+   "e": "Con monoaleta el efecto va hacia el lado contrario."
+  },
+  {
+   "q": "En la subida, ¿cuándo puedes dejar de moverte?",
+   "a": [
+    "Una vez pasada la FN, cuando el aire de los pulmones al expandirse te hace subir",
+    "Justo después del giro",
+    "Solo en superficie",
+    "Nunca"
+   ],
+   "e": "Tras la FN, unos pocos movimientos más y subes flotando sin esfuerzo."
+  },
+  {
+   "q": "En el ejemplo del manual, 30 m en CWTB con la FN a 10 m, ¿qué fase es de caída libre?",
+   "a": [
+    "La bajada de 20 a 30 m",
+    "La bajada de 0 a 10 m",
+    "La subida de 30 a 20 m",
+    "La subida de 5 a 0 m"
+   ],
+   "e": "0–10 patadas fuertes, 10–20 aflojas, 20–30 caída libre; luego 30–20 fuerte, 20–5 aflojas, 5–0 flotas."
+  },
+  {
+   "q": "En ese mismo ejemplo de 30 m, ¿cuántos metros se patalean fuerte, más o menos?",
+   "a": [
+    "Unos 20 m",
+    "Unos 60 m",
+    "Unos 5 m",
+    "Unos 45 m"
+   ],
+   "e": "~20 m fuerte, ~25 m aflojando, ~15 m sin esfuerzo. Mucho menos que nadar 60 m en horizontal."
+  },
+  {
+   "q": "Sientes molestias durante la caída libre. ¿Qué haces?",
+   "a": [
+    "Parar la bajada de inmediato, agarrar el cabo, relajarte y subir controlado",
+    "Seguir, ya casi es el fondo",
+    "Patalear más fuerte para llegar a la placa",
+    "Hacer un giro en paracaídas"
+   ],
+   "e": "Bucea por sensaciones, no por números."
+  },
+  {
+   "q": "¿Cómo empiezas a entrenar la caída libre en CWTB?",
+   "a": [
+    "Contar las patadas hasta la FN, añadir unas 4 más, parar y quedarte hidrodinámico",
+    "Dejar de patalear a 2 m",
+    "Patalear hasta la placa",
+    "Empezar la caída libre justo en la FN"
+   ],
+   "e": "Cuenta una sola pierna para ser constante, y observa tu velocidad."
+  },
+  {
+   "q": "Al dejar de patalear, tu velocidad baja mucho. ¿Qué significa?",
+   "a": [
+    "Paraste demasiado pronto: añade un par de patadas la próxima vez",
+    "Vas sobrelastrado",
+    "Tu FN está demasiado abajo",
+    "Caída libre perfecta"
+   ],
+   "e": "La velocidad debería quedarse más o menos igual que pataleando."
+  },
+  {
+   "q": "¿Qué significa «hidrodinámico» en caída libre?",
+   "a": [
+    "Relajado y alineado, no rígido",
+    "Todos los músculos en tensión",
+    "Brazos abiertos para equilibrarte",
+    "Piernas flexionadas para frenar"
+   ],
+   "e": "La tensión gasta energía. Quédate relajado, cabeza alineada, ojos cerrados o mirada suave en el cabo."
+  },
+  {
+   "q": "Comparado con un traje fino (misma profundidad de FN), un traje grueso te hace…",
+   "a": [
+    "Más flotante al principio, más negativo en profundidad",
+    "Menos flotante al principio, más flotante en profundidad",
+    "Exactamente igual todo el rato",
+    "Neutro en todas partes"
+   ],
+   "e": "Más neopreno compresible = mayor cambio de flotabilidad: salida más dura, caída libre más rápida, inicio de la subida más duro."
+  }
+ ],
+ "hard": [
+  [
+   "Te esfuerzas de más al bajar y gastas energía luchando contra la flotabilidad",
+   "Te esfuerzas de más al subir y gastas energía al final",
+   "No llegas a la caída libre, así que no puedes compensar",
+   "Subes demasiado rápido a la superficie y te arriesgas a un síncope"
+  ],
+  [
+   "Un objeto sumergido recibe un empuje hacia arriba igual al peso del fluido desplazado",
+   "Un objeto sumergido recibe un empuje hacia arriba igual a su propio peso",
+   "Un objeto sumergido recibe un empuje hacia arriba igual al volumen del fluido desplazado",
+   "Un objeto sumergido recibe un empuje hacia arriba que crece con la profundidad"
+  ],
+  [
+   "Tu peso es igual al empuje: te quedas a esa profundidad sin esfuerzo",
+   "Tu peso es igual al empuje: flotas en superficie tras espirar",
+   "Tu peso es algo mayor que el empuje: te hundes despacio",
+   "Tu peso es igual a la presión del agua a esa profundidad"
+  ],
+  [
+   "Con un anillo de «OK» de pulgar e índice alrededor del cabo, la otra mano suelta",
+   "Con una mano apretando un poco el cabo, la otra en el lanyard",
+   "Con las dos manos formando un anillo suelto alrededor del cabo",
+   "Con el lanyard enganchado y las dos manos sueltas"
+  ],
+  [
+   "Estás por encima de tu FN: tira un poco más abajo",
+   "Estás por debajo de tu FN: sube un poco",
+   "Estás por encima de tu FN: necesitas más lastre",
+   "Estás por debajo de tu FN: necesitas menos lastre"
+  ],
+  [
+   "Más o menos un brazo",
+   "Más o menos dos brazos",
+   "Unos 50 cm",
+   "Unos 1–2 m"
+  ],
+  [
+   "Durante tus inmersiones de calentamiento",
+   "Durante tu primer intento máximo del día",
+   "Durante la última inmersión de la sesión",
+   "En superficie, antes de cualquier inmersión"
+  ],
+  [
+   "La subida cuesta más esfuerzo",
+   "La bajada cuesta más esfuerzo",
+   "No llegas a la caída libre",
+   "El giro en el fondo se vuelve más difícil"
+  ],
+  [
+   "Más o menos un tercio de tu profundidad objetivo",
+   "Más o menos la mitad de tu profundidad objetivo",
+   "Más o menos un cuarto de tu profundidad objetivo",
+   "Más o menos dos tercios de tu profundidad objetivo"
+  ],
+  [
+   "En un mínimo seguro de unos −10 m",
+   "En un mínimo seguro de unos −5 m",
+   "A unos −15 m",
+   "A un tercio de la profundidad, aunque quede por encima de −10 m"
+  ],
+  [
+   "Trabajar la técnica de tu golpe de riñón",
+   "Añadir un poco más de lastre",
+   "Patalear más fuerte en los primeros metros",
+   "Poner la FN un poco más arriba"
+  ],
+  [
+   "Sigues flotando tras una espiración completa",
+   "Flotas tras una inspiración completa",
+   "Te hundes despacio tras una espiración completa",
+   "Te mantienes horizontal en superficie sin patalear"
+  ],
+  [
+   "El aire de los pulmones y del traje se comprime, así que el empuje baja y gana el peso",
+   "Aumenta la densidad del agua, así que el mismo peso tira más",
+   "El aire de los pulmones y del traje se expande, así que el empuje baja",
+   "El blood shift añade peso a tu pecho"
+  ],
+  [
+   "En la hidrodinámica y la compensación, relajado",
+   "En la hidrodinámica y en patadas lentas y regulares",
+   "En sujetar el cabo y compensar cada metro",
+   "En mirar la placa para calcular tu velocidad"
+  ],
+  [
+   "Mirar abajo crea una forma de plátano que te frena, hasta acabar en postura de «paracaídas»",
+   "Mirar abajo cierra las trompas de Eustaquio y dificulta la compensación",
+   "Mirar abajo te inclina hacia delante contra el cabo",
+   "Mirar abajo aumenta la resistencia de la máscara"
+  ],
+  [
+   "Con pequeños ajustes de cabeza y cuello, mirada en el cabo",
+   "Con pequeños movimientos de brazos, mirada al fondo",
+   "Con pequeñas patadas de una aleta, mirada en el cabo",
+   "Con pequeños giros de hombros, mirada hacia abajo"
+  ],
+  [
+   "La parte superior del cuerpo flota más; el peso cerca de la cabeza funciona como una flecha bien equilibrada",
+   "La parte inferior flota más; el peso cerca de la cabeza levanta las piernas",
+   "La parte superior flota menos; el peso cerca de la cabeza añade velocidad",
+   "Ayuda a mantener la cabeza baja y el cuello relajado"
+  ],
+  [
+   "Buscar y corregir la causa, p. ej. un cinturón mal repartido o una tensión asimétrica",
+   "Recolocarte con un pequeño timón del pie, y hacer lo mismo en cada inmersión",
+   "Sujetar el cabo suavemente con una mano para quedarte cerca",
+   "Girar la cabeza hacia el otro lado para reequilibrar el cuerpo"
+  ],
+  [
+   "Girando un poco el pie derecho hacia fuera, como un timón",
+   "Girando un poco el pie izquierdo hacia fuera, como un timón",
+   "Girando un poco la cabeza a la derecha",
+   "Bajando un poco el hombro derecho"
+  ],
+  [
+   "Al lado contrario",
+   "Al mismo lado",
+   "Hacia atrás, lejos del cabo",
+   "Hacia delante, contra el cabo"
+  ],
+  [
+   "Una vez pasada la FN, cuando el aire de los pulmones al expandirse te hace subir",
+   "Una vez a media profundidad, sea cual sea tu FN",
+   "Una vez superada de vuelta la profundidad de caída libre",
+   "En cuanto empiezan las ganas de respirar"
+  ],
+  [
+   "La bajada de 20 a 30 m",
+   "La bajada de 10 a 30 m",
+   "La bajada de 15 a 30 m",
+   "La bajada de 10 a 20 m"
+  ],
+  [
+   "Unos 20 m",
+   "Unos 30 m",
+   "Unos 10 m",
+   "Unos 40 m"
+  ],
+  [
+   "Parar la bajada de inmediato, agarrar el cabo, relajarte y subir controlado",
+   "Frenar abriendo los brazos y luego seguir despacio",
+   "Volver a compensar y seguir si se pasa",
+   "Girar de inmediato y patalear fuerte hacia la superficie"
+  ],
+  [
+   "Contar las patadas hasta la FN, añadir unas 4 más, parar y quedarte hidrodinámico",
+   "Contar las patadas hasta la FN, luego parar y quedarte hidrodinámico",
+   "Contar las patadas hasta el fondo y hacer la mitad la próxima vez",
+   "Contar las patadas hasta la FN, añadir unas 10 más y parar"
+  ],
+  [
+   "Paraste demasiado pronto: añade un par de patadas la próxima vez",
+   "Paraste demasiado tarde: quita un par de patadas",
+   "Vas sublastrado: añade lastre",
+   "Tu posición de cabeza no es buena: mira hacia abajo"
+  ],
+  [
+   "Relajado y alineado, no rígido",
+   "Tenso y recto, no relajado",
+   "Relajado, con los brazos un poco separados",
+   "Alineado, con las rodillas un poco flexionadas"
+  ],
+  [
+   "Más flotante al principio, más negativo en profundidad",
+   "Más flotante al principio y en profundidad",
+   "Menos flotante al principio, más negativo en profundidad",
+   "Igual al principio, más negativo en profundidad"
+  ]
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "title": "Rescate, reducción de riesgos y EDC",
+ "title": "Rescate, reducción de riesgos y ED",
  "tldr": "Rescate de síncope = SAFE (Surface = superficie, Airways = vías respiratorias, Facial Equipment = quitar equipo facial) y luego BTT (Blow, Tap, Talk = soplar, tocar, hablar) durante 10–15 s, luego hasta 5 insuflaciones, y si no respira hacia los ~30 s: pedir ayuda + RCP + servicios de emergencia. Intervalo en superficie ≥ 3× el tiempo de inmersión. Reglas de 12 h / 24 h con el buceo con botella. Nunca aceptes aire de un buceador con botella en profundidad.",
  "src": "Manual cap. 7.9–7.11",
  "numbers": [
@@ -49,7 +49,7 @@
   "<b>Reducción de riesgos:</b> compañero · prudencia y progresión · relajación · respiración de recuperación en cada inmersión · técnica · <b>hidratación</b> (la inmersión quita la sed) · lastre correcto · <b>tubo fuera</b> · boya · lanyard · practicar rescates.",
   "<b>Comprobar el lastre:</b> tras una espiración completa en superficie no deberías hundirte (la cabeza puede sumergirse un poco). Flotabilidad positiva en los últimos 10 m.",
   "<b>Tubo fuera</b> antes de bajar: así el agua no tiene un camino directo a las vías respiratorias si sufres un síncope.",
-  "<b>EDC</b> (enfermedad descompresiva, DCI en inglés; la ED es un subtipo): los apneístas no son inmunes. El riesgo sube con la frecuencia, la profundidad y la duración de las inmersiones.",
+  "<b>ED</b> (enfermedad descompresiva, DCI en inglés; la EDC es un subtipo): los apneístas no son inmunes. El riesgo sube con la frecuencia, la profundidad y la duración de las inmersiones.",
   "Ejemplo de intervalo en superficie: una inmersión de <b>1:20</b> → al menos <b>4:00</b> en superficie (3 × 80 s). Vale también antes de una inmersión de seguridad.",
   "AIDA recomienda encarecidamente un <b>curso de primeros auxilios</b>. Los instructores deben renovarlo <b>al menos cada 2 años</b>.",
   "<b>Nunca aceptes aire de un buceador con botella en profundidad</b>: riesgo de sobreexpansión pulmonar. «¡No, gracias!»"
@@ -300,7 +300,7 @@
    "e": "Nunca aceptes aire en profundidad mientras haces apnea. «¡No, gracias!»"
   },
   {
-   "q": "¿Cuáles son los principales factores de riesgo de EDC en apnea?",
+   "q": "¿Cuáles son los principales factores de riesgo de ED en apnea?",
    "a": [
     "La frecuencia, la profundidad y la duración de las inmersiones",
     "Solo la temperatura del agua",

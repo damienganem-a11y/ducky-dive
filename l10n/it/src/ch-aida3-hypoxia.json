@@ -1,0 +1,617 @@
+{
+ "title": "Ipossia, sincope e MDD",
+ "tldr": "Un apneista ricreativo ben formato non si avvicina mai a una sincope. La sincope in acque basse arriva negli ultimi 10 m perché lì la pressione (e la ppO₂) si dimezza: è lì che la tua sicurezza ti viene incontro. Anche gli apneisti possono avere una MDD: riposa 3× il tempo del tuffo.",
+ "src": "Manuale cap. 8",
+ "numbers": [
+  [
+   "< 90% / < 80%",
+   "Ipossiemia clinica / ipossiemia grave"
+  ],
+  [
+   "45–50%",
+   "SpO₂ a cui spesso si perde conoscenza in apnea"
+  ],
+  [
+   "0,21 bar",
+   "ppO₂ dell'aria in superficie (N₂ 0,79 bar)"
+  ],
+  [
+   "0,16–1,6 bar",
+   "Intervallo di ppO₂ sicuro per l'uomo"
+  ],
+  [
+   "0,1 bar",
+   "ppO₂ sotto cui la maggior parte delle persone ha una sincope"
+  ],
+  [
+   "−50% / −25%",
+   "Calo di pressione 10 m→superficie / 30 m→20 m"
+  ],
+  [
+   "10 m",
+   "Profondità minima a cui l'apneista di sicurezza ti viene incontro"
+  ],
+  [
+   "3× / 6× / 1 ogni 24 h",
+   "Intervallo in superficie: fino a 30 m / 30–55 m / oltre 55 m"
+  ]
+ ],
+ "points": [
+  "Le sincopi sono il motivo principale per cui l'apnea sembra pericolosa al grande pubblico. Con una buona formazione un apneista ricreativo <b>non dovrebbe mai avvicinarsi a una sincope</b>. Una samba (<b>LMC</b>) o una sincope (<b>BO</b>) indicano tecnica, consapevolezza o allenamento insufficienti.",
+  "<b>Ipossia</b>: il corpo o i tessuti non ricevono abbastanza O₂, di solito per una pressione parziale di O₂ bassa nel sangue arterioso.",
+  "SpO₂ normale 96–99%. In clinica, <b>sotto il 90%</b> = ipossiemia, <b>sotto ~80%</b> = grave. In apnea si può scendere molto più in basso senza sintomi; spesso si perde conoscenza intorno al <b>45–50%</b>.",
+  "<b>Ipossia cerebrale</b>: il flusso di sangue al cervello è normale, ma il sangue porta troppo poco O₂.",
+  "Conseguenze: sincope, <b>lesioni cerebrali, morte</b>. Contano sia la gravità sia la durata; anche un'ipossia «lieve» ripetuta può causare danni <b>cumulativi</b>.",
+  "<b>La sincope non ha alcun valore come allenamento.</b> Il cervello non si adatta alla mancanza di O₂ a forza di sincopi. Da evitare assolutamente.",
+  "Ipossia cerebrale iniziale: memoria a breve termine che non funziona, difficoltà cognitive, controllo motorio ridotto = <b>LMC</b>, di solito in superficie dopo un tuffo.",
+  "<b>Ischemia</b>: non arriva abbastanza <b>sangue</b> a un tessuto (vasi ristretti o ostruiti). L'O₂ nel sangue può essere normale, ma il flusso no.",
+  "Per il cervello, ipossia o ischemia finiscono allo stesso modo: <b>arriva meno O₂</b>. Cause di ischemia cerebrale: <b>pressione bassa</b>, <b>alzarsi troppo in fretta</b>, <b>iperventilazione</b> (vasocostrizione cerebrale), un <b>cappuccio stretto al collo</b>, una sacca d'aria sotto la muta, una pressione sul collo. In apnea la più comune è l'<b>embolia gassosa arteriosa (EGA)</b>.",
+  "<b>Legge di Dalton</b>: la pressione totale di una miscela di gas = somma delle pressioni parziali dei singoli gas. L'aria in superficie: ~79% N₂, 21% O₂ → <b>0,79 bar e 0,21 bar</b>.",
+  "ppO₂ sicura per l'uomo: più o meno da <b>0,16 a 1,6 bar</b>, secondo la durata dell'esposizione.",
+  "<b>Sincope in acque basse</b> (shallow water blackout, nel senso dell'apnea): perdita di conoscenza per <b>ipossia verso la fine di un tuffo</b>, causata o aggravata dal <b>calo di pressione in risalita</b>. Non è «qualsiasi sincope in acqua bassa».",
+  "In discesa la compressione <b>alza la ppO₂</b> nei polmoni: gradiente forte, l'O₂ passa facilmente nel sangue e nei tessuti.",
+  "In risalita la pressione cala, la ppO₂ cala, il gradiente si appiattisce e può perfino <b>invertirsi</b>: l'O₂ può tornare dai tessuti verso i polmoni, e il cervello resta senza.",
+  "La maggior parte delle persone perde conoscenza sotto circa <b>0,1 bar di ppO₂</b>. Esempio: 0,18 bar a 10 m possono scendere sotto la soglia intorno ai <b>4 m</b> dalla superficie.",
+  "Il calo di pressione relativo è più grande vicino alla superficie: 30→20 m = <b>−25%</b>; 10 m→superficie = <b>−50%</b>. In statica o dinamica (senza variazioni di pressione), lo stesso consumo di O₂ ti porterebbe prima sotto il livello critico.",
+  "Per questo gli <b>ultimi 10 m</b> della risalita sono i più critici. AIDA: l'<b>apneista di sicurezza ti viene incontro almeno a 10 m</b>; nei tuffi più profondi, più in basso, coprendo più o meno l'<b>ultimo terzo</b> della risalita. La maggior parte degli incidenti avviene vicino alla superficie.",
+  "La sicurezza in gara si impara nei corsi <b>AIDA Competition Safety Freediver</b>.",
+  "La <b>MDD</b> (malattia da decompressione) non riguarda solo le bombole. Anche gli apneisti possono averla; l'assorbimento di azoto e la predisposizione variano molto da persona a persona. La MDD comprende la <b>PDD</b> e l'<b>EGA</b> (approfondite in AIDA4).",
+  "Sintomi che senti: stanchezza prolungata · dolore a braccia, gambe o tronco · capogiri/vertigini · fiato corto o respiro doloroso · intorpidimento, formicolio, paralisi.",
+  "Segni che vede il tuo compagno: <b>eruzione cutanea a chiazze</b> · si strofina le articolazioni · barcolla · attacchi di tosse · collasso · perdita di coscienza.",
+  "Uno qualsiasi di questi: <b>smetti con l'apnea</b>, chiama i soccorsi e <b>respira ossigeno puro</b> durante il tragitto se disponibile.",
+  "<b>Intervallo in superficie, regole pratiche:</b> fino a 30 m = <b>3× il tempo del tuffo</b> (25 m in 1:10 → riposo 3:30) · 30–55 m = <b>6×</b> · oltre 55 m = <b>un tuffo ogni 24 h</b>. Contano anche il numero di tuffi, la forma fisica e la salute."
+ ],
+ "traps": [
+  "«Sincope in acque basse = qualsiasi sincope in acqua bassa, come in piscina.» Non in apnea: è un'ipossia a fine tuffo, provocata dal calo di pressione in risalita.",
+  "«Le sincopi ripetute allenano il cervello a sopportare la mancanza di O₂.» Falso. Nessun valore come allenamento, un rischio reale di danni.",
+  "«La MDD capita solo a chi usa le bombole.» Falso. Tuffi profondi, lunghi o ripetuti con poco riposo possono causarla negli apneisti."
+ ],
+ "qs": [
+  {
+   "q": "Cosa ti dice una LMC o una sincope, da apneista ricreativo?",
+   "a": [
+    "Tecnica, consapevolezza o allenamento insufficienti",
+    "Hai trovato il tuo vero limite, bravo",
+    "La tua risposta di immersione funziona",
+    "Dovresti fare più tabelle CO₂"
+   ],
+   "e": "Con una buona formazione non dovresti mai avvicinarti a una perdita di conoscenza ipossica."
+  },
+  {
+   "q": "Che cos'è l'ipossia?",
+   "a": [
+    "Un apporto di ossigeno insufficiente al corpo o ai suoi tessuti",
+    "Troppa CO₂ nel sangue",
+    "Troppo poco sangue al cervello",
+    "Bolle di azoto nei tessuti"
+   ],
+   "e": "Di solito per una pressione parziale di O₂ bassa nel sangue arterioso."
+  },
+  {
+   "q": "Sotto quale saturazione si parla di ipossiemia in ambito clinico?",
+   "a": [
+    "Sotto il 90%",
+    "Sotto il 99%",
+    "Sotto il 50%",
+    "Sotto il 70%"
+   ],
+   "e": "Sotto il 90% in clinica, sotto ~80% è grave. Gli apneisti scendono molto più in basso prima di avere sintomi."
+  },
+  {
+   "q": "Intorno a quale saturazione si perde spesso conoscenza in apnea?",
+   "a": [
+    "Circa 45–50%",
+    "Circa 90%",
+    "Circa 80%",
+    "Circa 20%"
+   ],
+   "e": "Varia con la fisiologia di ciascuno e le condizioni del tuffo."
+  },
+  {
+   "q": "Che cos'è l'ipossia cerebrale?",
+   "a": [
+    "Al cervello arriva abbastanza sangue, ma porta troppo poco O₂",
+    "Al cervello arriva troppo poco sangue",
+    "Troppo O₂ nel cervello",
+    "Un'emorragia cerebrale"
+   ],
+   "e": "La circolazione va bene; il problema è il contenuto di ossigeno."
+  },
+  {
+   "q": "Perché non serve a nulla provocarsi una sincope di proposito?",
+   "a": [
+    "Il cervello non si adatta alla mancanza di O₂ con le sincopi, ed è rischioso",
+    "Aiuta il cervello ad adattarsi col tempo",
+    "Rafforza la risposta di immersione",
+    "Migliora la tolleranza alla CO₂"
+   ],
+   "e": "La sincope non ha valore come allenamento. Anche un'ipossia lieve ripetuta può causare danni cumulativi."
+  },
+  {
+   "q": "Che cos'è la LMC e quando avviene di solito?",
+   "a": [
+    "Una perdita di controllo motorio da ipossia lieve, di solito in superficie dopo un tuffo",
+    "Una perdita di memoria in profondità",
+    "Un crampo dei muscoli respiratori in discesa",
+    "Un crampo alle gambe alla virata"
+   ],
+   "e": "Primi segni di ipossia cerebrale: problemi di memoria, di cognizione e di controllo motorio."
+  },
+  {
+   "q": "Che cos'è l'ischemia?",
+   "a": [
+    "Una carenza di sangue a un tessuto, per vasi ristretti o ostruiti",
+    "Poco ossigeno nel sangue",
+    "Troppa CO₂",
+    "Una lesione da pressione all'orecchio"
+   ],
+   "e": "L'ossigeno nel sangue può essere normale, ma non arriva abbastanza sangue."
+  },
+  {
+   "q": "Quale di queste cose può causare un'ischemia cerebrale?",
+   "a": [
+    "Un cappuccio stretto intorno al collo",
+    "Immergersi con un compagno",
+    "Una ventilazione rilassata",
+    "Bere acqua"
+   ],
+   "e": "Anche: pressione bassa, alzarsi in fretta, iperventilazione, una sacca d'aria sotto la muta, una pressione sul collo."
+  },
+  {
+   "q": "Come può l'iperventilazione causare un'ischemia cerebrale?",
+   "a": [
+    "La CO₂ bassa restringe i vasi sanguigni del cervello",
+    "Alza troppo la pressione",
+    "Riempie i polmoni di azoto",
+    "Rallenta il cuore"
+   ],
+   "e": "La vasocostrizione cerebrale riduce il flusso di sangue al cervello."
+  },
+  {
+   "q": "Qual è la causa più comune di ischemia cerebrale in apnea?",
+   "a": [
+    "L'embolia gassosa arteriosa (EGA)",
+    "L'acqua fredda",
+    "La glicemia bassa",
+    "Una maschera stretta"
+   ],
+   "e": "L'EGA è approfondita in AIDA4."
+  },
+  {
+   "q": "Cosa afferma la legge di Dalton?",
+   "a": [
+    "La pressione totale di una miscela di gas è uguale alla somma delle pressioni parziali",
+    "Il volume è inversamente proporzionale alla pressione",
+    "La spinta è pari al peso spostato",
+    "I gas vanno dalla concentrazione alta a quella bassa"
+   ],
+   "e": "Ogni gas si comporta come se occupasse da solo tutto il volume."
+  },
+  {
+   "q": "Quali sono le pressioni parziali di ossigeno e azoto dell'aria in superficie?",
+   "a": [
+    "O₂ circa 0,21 bar, N₂ circa 0,79 bar",
+    "O₂ 1 bar, N₂ 0 bar",
+    "O₂ 0,79 bar, N₂ 0,21 bar",
+    "O₂ 0,5 bar, N₂ 0,5 bar"
+   ],
+   "e": "L'aria è circa il 21% O₂ e il 79% N₂ a 1 bar."
+  },
+  {
+   "q": "Qual è più o meno l'intervallo di pressione parziale di ossigeno sicuro per l'uomo?",
+   "a": [
+    "Circa da 0,16 a 1,6 bar",
+    "Circa da 0,01 a 0,1 bar",
+    "Circa da 2 a 5 bar",
+    "Circa da 0,5 a 0,6 bar"
+   ],
+   "e": "L'effetto dipende anche dalla durata dell'esposizione."
+  },
+  {
+   "q": "In apnea, cosa significa «sincope in acque basse» (shallow water blackout)?",
+   "a": [
+    "Una perdita di conoscenza ipossica verso la fine di un tuffo, causata o aggravata dal calo di pressione in risalita",
+    "Qualsiasi sincope in piscina",
+    "Una sincope causata dal freddo",
+    "Una sincope da iperventilazione in superficie"
+   ],
+   "e": "Il termine ha un significato preciso in apnea."
+  },
+  {
+   "q": "Cosa succede alla pressione parziale di O₂ nei polmoni in discesa?",
+   "a": [
+    "Sale, rendendo più facile il passaggio di O₂ ai tessuti",
+    "Scende",
+    "Resta uguale",
+    "Scende a zero"
+   ],
+   "e": "La compressione alza la ppO₂ e rende più ripido il gradiente di diffusione."
+  },
+  {
+   "q": "Perché la risalita aumenta il rischio di sincope?",
+   "a": [
+    "Il calo di pressione abbassa la ppO₂ e appiattisce, o perfino inverte, il gradiente di O₂",
+    "L'azoto lascia il sangue",
+    "Il cuore accelera",
+    "I polmoni si restringono in risalita"
+   ],
+   "e": "Negli ultimi metri l'O₂ può perfino tornare dai tessuti verso i polmoni."
+  },
+  {
+   "q": "Sotto quale ppO₂ la maggior parte delle persone perde conoscenza?",
+   "a": [
+    "Circa 0,1 bar",
+    "Circa 0,21 bar",
+    "Circa 0,5 bar",
+    "Circa 1,6 bar"
+   ],
+   "e": "Un apneista sopra quel valore in profondità può scendere di colpo sotto in risalita."
+  },
+  {
+   "q": "Nell'esempio del manuale, una ppO₂ di 0,18 bar a 10 m può scendere sotto la soglia critica intorno a…",
+   "a": [
+    "4 m dalla superficie",
+    "9 m",
+    "15 m",
+    "Solo in superficie"
+   ],
+   "e": "Per questo la sincope è così probabile negli ultimi metri."
+  },
+  {
+   "q": "Tra 10 m e la superficie, di quanto cala la pressione?",
+   "a": [
+    "50%",
+    "25%",
+    "10%",
+    "75%"
+   ],
+   "e": "Da 2 bar a 1 bar. Da 30 m (4 bar) a 20 m (3 bar) è solo il 25%."
+  },
+  {
+   "q": "Da 30 m a 20 m, di quanto cala la pressione?",
+   "a": [
+    "25%",
+    "50%",
+    "10%",
+    "33%"
+   ],
+   "e": "4 bar → 3 bar. Molto meno del calo del 50% degli ultimi 10 m."
+  },
+  {
+   "q": "Quale parte di un tuffo in apnea è la più critica?",
+   "a": [
+    "Gli ultimi 10 metri della risalita",
+    "La capovolta",
+    "La virata sul fondo",
+    "I primi 10 metri di discesa"
+   ],
+   "e": "La maggior parte degli incidenti, se ce ne sono, avviene vicino alla superficie."
+  },
+  {
+   "q": "Secondo le procedure AIDA, a che profondità minima l'apneista di sicurezza deve raggiungere chi si immerge?",
+   "a": [
+    "10 m",
+    "3 m",
+    "In superficie",
+    "Sempre a metà della profondità"
+   ],
+   "e": "Nei tuffi più profondi, più in basso, coprendo più o meno l'ultimo terzo della risalita."
+  },
+  {
+   "q": "Nei tuffi più profondi, quanta parte della risalita deve accompagnare l'apneista di sicurezza?",
+   "a": [
+    "Più o meno l'ultimo terzo",
+    "Solo l'ultimo metro",
+    "Tutto il tuffo dalla superficie",
+    "Niente, aspetta in superficie"
+   ],
+   "e": "Il minimo è 10 m; i tuffi più profondi richiedono un punto d'incontro più profondo."
+  },
+  {
+   "q": "Quale serie di corsi AIDA insegna i protocolli di sicurezza in gara?",
+   "a": [
+    "I corsi AIDA Competition Safety Freediver",
+    "AIDA Monofin",
+    "AIDA Youth",
+    "AIDA Judge"
+   ],
+   "e": "Corsi specialistici per una sicurezza in gara all'avanguardia."
+  },
+  {
+   "q": "Vero o falso: la MDD capita solo a chi respira gas compresso.",
+   "a": [
+    "Falso: anche gli apneisti possono averla, con tuffi profondi, lunghi o ripetuti",
+    "Vero",
+    "Vero, tranne oltre i 100 m",
+    "Falso, ma solo in piscina"
+   ],
+   "e": "L'assorbimento di azoto e la predisposizione variano molto da persona a persona."
+  },
+  {
+   "q": "Quali due meccanismi comprende la MDD?",
+   "a": [
+    "La patologia da decompressione (PDD) e l'embolia gassosa arteriosa (EGA)",
+    "L'ipossia e l'ischemia",
+    "Lo squeeze e il blocco inverso",
+    "La LMC e la sincope"
+   ],
+   "e": "Entrambi sono approfonditi in AIDA4."
+  },
+  {
+   "q": "Quale sintomo può indicare una MDD?",
+   "a": [
+    "Dolore a braccia, gambe o tronco, o intorpidimento e formicolio localizzati",
+    "Labbra blu che tornano normali in pochi respiri",
+    "Una leggera pressione alle orecchie",
+    "Gambe pesanti durante una tabella CO₂"
+   ],
+   "e": "Anche stanchezza prolungata, capogiri, respiro doloroso, paralisi."
+  },
+  {
+   "q": "Quale segno può notare un compagno in chi ha una MDD?",
+   "a": [
+    "Un'eruzione cutanea a chiazze o che si strofina le articolazioni",
+    "Labbra rosso vivo",
+    "Pinneggiate rapide",
+    "Un respiro calmo e lento"
+   ],
+   "e": "Anche barcollare, attacchi di tosse, collasso, perdita di coscienza."
+  },
+  {
+   "q": "Sospetti una MDD dopo una sessione. Cosa fai?",
+   "a": [
+    "Smetti con l'apnea, chiami i soccorsi, respiri ossigeno puro durante il tragitto se disponibile",
+    "Un altro tuffo poco profondo per ricomprimere",
+    "Doccia calda e a letto",
+    "Bevi un caffè e aspetti"
+   ],
+   "e": "Stop immediato, assistenza medica, ossigeno."
+  },
+  {
+   "q": "Quale regola di intervallo in superficie vale per i tuffi fino a 30 m?",
+   "a": [
+    "Tempo in superficie = 3 × tempo del tuffo",
+    "Tempo in superficie = 6 × tempo del tuffo",
+    "Un tuffo ogni 24 h",
+    "Tempo in superficie = tempo del tuffo"
+   ],
+   "e": "I tuffi AIDA3 arrivano a 30 m, quindi vale 3×."
+  },
+  {
+   "q": "Sei sceso a 25 m e il tuffo è durato 1:10. Qual è il tuo intervallo minimo in superficie?",
+   "a": [
+    "3:30",
+    "1:10",
+    "7:00",
+    "2:20"
+   ],
+   "e": "3 × 1:10 = 3:30."
+  },
+  {
+   "q": "Quale intervallo in superficie vale per i tuffi tra 30 e 55 m?",
+   "a": [
+    "6 × tempo del tuffo",
+    "3 × tempo del tuffo",
+    "Un tuffo ogni 24 h",
+    "2 × tempo del tuffo"
+   ],
+   "e": "Approfondito in AIDA4."
+  },
+  {
+   "q": "Qual è la regola per i tuffi oltre i 55 m?",
+   "a": [
+    "Un tuffo ogni 24 ore",
+    "6 × tempo del tuffo",
+    "10 × tempo del tuffo",
+    "Nessun limite con l'ossigeno"
+   ],
+   "e": "Un grande margine di sicurezza per i tuffi profondi."
+  }
+ ],
+ "hard": [
+  [
+   "Tecnica, consapevolezza o allenamento insufficienti",
+   "Hai superato i tuoi limiti una volta, cosa normale",
+   "Una risposta di immersione debole che va allenata di più",
+   "Solo una zavorra sbagliata"
+  ],
+  [
+   "Un apporto di ossigeno insufficiente al corpo o ai suoi tessuti",
+   "Un apporto di sangue insufficiente al corpo o ai suoi tessuti",
+   "Troppo poco ossigeno solo nei polmoni",
+   "Troppo poca emoglobina nel sangue"
+  ],
+  [
+   "Sotto il 90%",
+   "Sotto il 95%",
+   "Sotto l'85%",
+   "Sotto l'80%"
+  ],
+  [
+   "Circa 45–50%",
+   "Circa 60–65%",
+   "Circa 30–35%",
+   "Circa 70–75%"
+  ],
+  [
+   "Al cervello arriva abbastanza sangue, ma porta troppo poco O₂",
+   "Al cervello arriva troppo poco sangue, ma porta abbastanza O₂",
+   "Al cervello arriva troppo poco sangue, che porta troppo poco O₂",
+   "Al cervello arriva abbastanza O₂, ma non riesce a usarlo"
+  ],
+  [
+   "Il cervello non si adatta alla mancanza di O₂ con le sincopi, ed è rischioso",
+   "Il cervello si adatta, ma troppo lentamente perché valga il rischio",
+   "Aiuta solo dopo molte sincopi, il che è troppo rischioso",
+   "Abbassa la tua tolleranza alla CO₂"
+  ],
+  [
+   "Una perdita di controllo motorio da ipossia lieve, di solito in superficie dopo un tuffo",
+   "Una perdita di controllo motorio da ipossia lieve, di solito in profondità",
+   "Una perdita di controllo motorio da CO₂ alta, di solito in superficie",
+   "Una perdita di controllo muscolare da freddo, di solito dopo una lunga sessione"
+  ],
+  [
+   "Una carenza di sangue a un tessuto, per vasi ristretti o ostruiti",
+   "Una carenza di ossigeno nel sangue, per l'apnea",
+   "Una carenza di sangue nei polmoni, per il blood shift",
+   "Una carenza di globuli rossi, per l'effetto milza"
+  ],
+  [
+   "Un cappuccio stretto intorno al collo",
+   "Un cinghiolo della maschera troppo stretto",
+   "CO₂ bassa dopo una ventilazione lenta",
+   "Una cintura di zavorra portata sui fianchi"
+  ],
+  [
+   "La CO₂ bassa restringe i vasi sanguigni del cervello",
+   "La CO₂ bassa dilata i vasi sanguigni del cervello",
+   "L'O₂ alto restringe i vasi sanguigni del cervello",
+   "L'O₂ basso restringe i vasi sanguigni del cervello"
+  ],
+  [
+   "L'embolia gassosa arteriosa (EGA)",
+   "L'iperventilazione",
+   "Un cappuccio o una zavorra da collo stretti",
+   "Una patologia da decompressione al midollo"
+  ],
+  [
+   "La pressione totale di una miscela di gas è uguale alla somma delle pressioni parziali",
+   "La pressione parziale di un gas è uguale alla pressione totale per il suo volume",
+   "La pressione totale di una miscela di gas è uguale a quella del gas principale",
+   "Un gas si scioglie in un liquido in proporzione alla sua pressione parziale"
+  ],
+  [
+   "O₂ circa 0,21 bar, N₂ circa 0,79 bar",
+   "O₂ circa 0,18 bar, N₂ circa 0,82 bar",
+   "O₂ circa 0,16 bar, N₂ circa 0,84 bar",
+   "O₂ circa 0,25 bar, N₂ circa 0,75 bar"
+  ],
+  [
+   "Circa da 0,16 a 1,6 bar",
+   "Circa da 0,10 a 1,4 bar",
+   "Circa da 0,21 a 2,0 bar",
+   "Circa da 0,16 a 1,0 bar"
+  ],
+  [
+   "Una perdita di conoscenza ipossica verso la fine di un tuffo, causata o aggravata dal calo di pressione in risalita",
+   "Una perdita di conoscenza ipossica in acqua sotto i 10 m di fondo, qualunque sia la causa",
+   "Una perdita di conoscenza ipossica in profondità, causata dall'aumento di pressione",
+   "Una perdita di conoscenza in superficie dopo un tuffo, causata da CO₂ alta"
+  ],
+  [
+   "Sale, rendendo più facile il passaggio di O₂ ai tessuti",
+   "Sale, rendendo più difficile il passaggio di O₂ ai tessuti",
+   "Scende, rendendo più facile il passaggio di O₂ ai tessuti",
+   "Resta uguale, perché la quantità di O₂ non cambia"
+  ],
+  [
+   "Il calo di pressione abbassa la ppO₂ e appiattisce, o perfino inverte, il gradiente di O₂",
+   "Il calo di pressione alza la ppO₂, quindi il cervello consuma O₂ più in fretta",
+   "Il calo di pressione abbassa la ppCO₂ e ritarda lo stimolo a respirare",
+   "Lo sforzo di pinneggiare verso l'alto consuma quasi tutto l'O₂ rimasto"
+  ],
+  [
+   "Circa 0,1 bar",
+   "Circa 0,16 bar",
+   "Circa 0,05 bar",
+   "Circa 0,3 bar"
+  ],
+  [
+   "4 m dalla superficie",
+   "2 m dalla superficie",
+   "6 m dalla superficie",
+   "8 m dalla superficie"
+  ],
+  [
+   "50%",
+   "33%",
+   "40%",
+   "66%"
+  ],
+  [
+   "25%",
+   "33%",
+   "20%",
+   "50%"
+  ],
+  [
+   "Gli ultimi 10 metri della risalita",
+   "Gli ultimi 5 metri della risalita",
+   "La virata e i primi metri della risalita",
+   "I primi 10 metri della risalita"
+  ],
+  [
+   "10 m",
+   "5 m",
+   "15 m",
+   "A un terzo della profondità del tuffo"
+  ],
+  [
+   "Più o meno l'ultimo terzo",
+   "Più o meno l'ultima metà",
+   "Più o meno l'ultimo quarto",
+   "Solo gli ultimi 10 m, qualunque sia la profondità"
+  ],
+  [
+   "I corsi AIDA Competition Safety Freediver",
+   "I corsi AIDA Instructor Trainer",
+   "Il corso AIDA4 Master Freediver",
+   "I corsi AIDA Competition Judge"
+  ],
+  [
+   "Falso: anche gli apneisti possono averla, con tuffi profondi, lunghi o ripetuti",
+   "Falso, ma solo per tuffi oltre i 55 m",
+   "Vero: gli apneisti respirano aria solo in superficie",
+   "Falso, ma solo dopo un'immersione con le bombole lo stesso giorno"
+  ],
+  [
+   "La patologia da decompressione (PDD) e l'embolia gassosa arteriosa (EGA)",
+   "La patologia da decompressione (PDD) e lo squeeze polmonare",
+   "L'embolia gassosa arteriosa (EGA) e l'ipossia",
+   "La patologia da decompressione (PDD) e la narcosi da azoto"
+  ],
+  [
+   "Dolore a braccia, gambe o tronco, o intorpidimento e formicolio localizzati",
+   "Dolore alle orecchie o ai seni dopo il tuffo",
+   "Un leggero mal di testa che passa in pochi respiri",
+   "Un forte stimolo a respirare alla fine del tuffo"
+  ],
+  [
+   "Un'eruzione cutanea a chiazze o che si strofina le articolazioni",
+   "Labbra blu che tornano normali dopo essersi scaldato",
+   "Brividi dopo una lunga sessione",
+   "Mani fredde e pallide dopo la sessione"
+  ],
+  [
+   "Smetti con l'apnea, chiami i soccorsi, respiri ossigeno puro durante il tragitto se disponibile",
+   "Smetti con l'apnea, riposi e bevi acqua, e vai dal medico se dura un giorno",
+   "Fai un tuffo lento alla stessa profondità per ricomprimere, poi chiami aiuto",
+   "Respiri ossigeno puro e continui se i sintomi passano"
+  ],
+  [
+   "Tempo in superficie = 3 × tempo del tuffo",
+   "Tempo in superficie = 2 × tempo del tuffo",
+   "Tempo in superficie = 4 × tempo del tuffo",
+   "Tempo in superficie = 5 × tempo del tuffo"
+  ],
+  [
+   "3:30",
+   "2:20",
+   "4:40",
+   "7:00"
+  ],
+  [
+   "6 × tempo del tuffo",
+   "5 × tempo del tuffo",
+   "4 × tempo del tuffo",
+   "8 × tempo del tuffo"
+  ],
+  [
+   "Un tuffo ogni 24 ore",
+   "Due tuffi ogni 24 ore",
+   "10 × tempo del tuffo",
+   "Un tuffo ogni 12 ore"
+  ]
+ ]
+}
