@@ -781,5 +781,6 @@ I18N.fr={
 "Safety body": "Organisme de sécurité",
 "Coaching": "Coaching",
 "Numbers in brackets point to these sources. Links open online; the article itself works offline.": "Les numéros entre crochets renvoient à ces sources. Les liens s'ouvrent en ligne ; l'article lui-même fonctionne hors ligne.",
-"This is general education, not medical advice. If you have a heart, lung or blood-pressure condition, or you are pregnant, ask a doctor before breath-hold training.": "Ceci est de l'information générale, pas un avis médical. Si tu as un problème cardiaque, pulmonaire ou de tension, ou si tu es enceinte, demande l'avis d'un médecin avant de t'entraîner en apnée."
+"This is general education, not medical advice. If you have a heart, lung or blood-pressure condition, or you are pregnant, ask a doctor before breath-hold training.": "Ceci est de l'information générale, pas un avis médical. Si tu as un problème cardiaque, pulmonaire ou de tension, ou si tu es enceinte, demande l'avis d'un médecin avant de t'entraîner en apnée.",
+"Glossary": "Glossaire"
 };

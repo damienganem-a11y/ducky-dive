@@ -641,6 +641,14 @@ html .pts li{font-size:calc(16px*var(--rs,1))}
 .psheet .ph b{font-size:17px;font-weight:800}
 .psheet .px{width:34px;height:34px;border-radius:50%;border:0;background:rgba(19,41,75,.07);color:var(--ink);font-size:16px;cursor:pointer}
 .psheet .podall{display:block;margin:12px auto 2px}
+/* glossary terms: bold, dotted underline, tap for a reminder sheet */
+.gt{font-weight:800;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--cyan);cursor:pointer;border-radius:4px;-webkit-tap-highlight-color:rgba(0,160,200,.18)}
+.gt:active,.gt:focus-visible{background:rgba(0,170,210,.14);outline:none}
+.psheet.gls .pin{background:#fff!important;box-shadow:0 -10px 40px -12px rgba(15,42,68,.35)}
+.psheet.gls .ph{align-items:flex-start}
+.glh{display:flex;flex-direction:column;gap:3px;min-width:0}
+.glh small{font-size:11.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--cyan)}
+.gld{margin:0 4px 6px;font-size:calc(15.5px*var(--rs,1));line-height:1.55;color:var(--ink)}
 .ltop .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
 @media (max-width:360px){.ltop{gap:8px}.ltop .hr{gap:5px}.hp{width:36px}.aa{min-width:38px;padding:0 6px}.ltop .stars{font-size:12px!important;letter-spacing:-1px}}
 
@@ -1126,7 +1134,7 @@ html,body{overscroll-behavior-y:none}
 <script src="hard.js"></script>
 <script src="course3.js"></script>
 <script src="figs.js"></script>
-<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="library.js"></script><script src="voice.js"></script>
+<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="glossary.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="library.js"></script><script src="voice.js"></script>
 <script>
 {
 "use strict";
@@ -1307,7 +1315,7 @@ function render(){
   const V={dive,who,lesson,quiz,results,exam,blitz,sheet,meView,modes,part,courses,pods,train:()=>Train.home(),tsetup:a=>Train.setup(a),trun:()=>Train.runView(),tdone:()=>Train.doneView(),explain:()=>Voice.view(),lib:()=>Lib.list(),art:a=>Lib.view(a),unlock,diploma}[view.name]||dive;
   const focus=["lesson","quiz","sheet","who","part","modes","courses","pods","tsetup","trun","tdone","explain","unlock","diploma","lib","art"].includes(view.name)||(view.name==="exam"&&E&&!E.done)||(view.name==="blitz"&&B&&!B.done)||!p;
   $("#app").innerHTML=V(view.arg)+(focus?"":tabs());document.body.classList.toggle("notabs",!!focus);
-  bind();if(["lesson","part","sheet"].includes(view.name))hlNums($("#app"));
+  bind();hlGloss($("#app"));if(["lesson","part","sheet"].includes(view.name))hlNums($("#app"));
   {const js=$("#ejs"),c=js&&js.querySelector(".c");if(c)js.scrollLeft=c.offsetLeft-js.clientWidth/2+c.offsetWidth/2;}
   if(view.name==="dive"&&!scrolled){ scrolled=true; const c=$(".dr.cur"); if(c&&totalM(p)>0) setTimeout(()=>c.scrollIntoView({block:"center",behavior:"smooth"}),350); }
 }
@@ -1439,8 +1447,28 @@ function boldSum(x){let h=esc(x.sum);const T=[...new Set([...(x.body||"").matchA
 /* number highlight: wrap values with units in reading text */
 const NUMRE=/(\d+(?:[.,]\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?)?\s?(?:%|×|x(?=\s)|m(?![A-Za-z])|kg\b|L\b|l\b|bar\b|s\b|sec\b|min\b|mm\b|cm\b|h\b|ml\b|°C)|\b\d{1,2}:\d{2}\b|≈\s?\d+(?:[.,]\d+)?\s?%?)/g;
 function hlNums(root){if(!root)return;root.querySelectorAll(".body,.expl2 p,.pts li:not(.figli),.tldr,.trap").forEach(el=>{
-  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".nm,small,figure,button,svg")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const L=[];while(w.nextNode())L.push(w.currentNode);
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".nm,.gt,small,figure,button,svg")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const L=[];while(w.nextNode())L.push(w.currentNode);
   L.forEach(t=>{if(!NUMRE.test(t.nodeValue)){NUMRE.lastIndex=0;return;}NUMRE.lastIndex=0;const f=document.createElement("span");f.innerHTML=esc(t.nodeValue).replace(NUMRE,'<span class="nm">$1</span>');t.replaceWith(...f.childNodes);});});}
+/* glossary: acronyms and key concepts in reading text show bold with a dotted underline; tap one for a reminder.
+   Entries: glossary.js (English) and l10n/<lang>/glossary.js (the words the translated course uses). The first time a
+   term appears in each block (a lesson part, the TL;DR, the checklist, a trap, a quiz explanation) is marked. */
+const GLS=(()=>{const G=(LANG!=="en"&&window.GLOSS_TR)||window.GLOSS||{};return{G,M:window.glossMatcher?glossMatcher(G):null};})();
+function hlGloss(root){const M=GLS.M;if(!root||!M)return;
+  root.querySelectorAll(".body,.expl2 p,.pts,.tldr,.trap,.expl.why,.miss .me").forEach(el=>{if(el.dataset.gl)return;el.dataset.gl=1;const seen=new Set();
+    const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".gt,.nm,small,figure,button,svg,a,.figli,.xpb")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const L=[];while(w.nextNode())L.push(w.currentNode);
+    L.forEach(t=>{const s=t.nodeValue;let out=null,last=0;M.re.lastIndex=0;let m;
+      while((m=M.re.exec(s))){const id=M.id(m[2]);if(!id||seen.has(id))continue;seen.add(id);
+        const st=m.index+m[1].length,en=st+m[2].length+m[3].length;out=out||document.createDocumentFragment();
+        out.append(s.slice(last,st));const g=document.createElement("span");g.className="gt";g.dataset.g=id;g.setAttribute("role","button");g.tabIndex=0;g.textContent=s.slice(st,en);out.append(g);last=en;}
+      if(out){out.append(s.slice(last));t.replaceWith(out);}});});}
+function glossSheet(id){const e=GLS.G[id];if(!e)return;document.querySelectorAll(".psheet.gls").forEach(x=>x.remove());
+  const d=document.createElement("div");d.className="psheet gls";
+  d.innerHTML=`<div class="pin g" role="dialog" aria-modal="true" aria-label="${esc(e.t)}"><div class="ph"><span class="glh"><small>📖 ${tr("Glossary")}</small><b>${esc(e.t)}</b></span><button class="px" aria-label="${tr("Close")}">✕</button></div><p class="gld">${esc(e.d)}</p></div>`;
+  const close=()=>{d.classList.add("out");setTimeout(()=>d.remove(),180);};
+  d.onclick=ev=>{if(ev.target===d||ev.target.closest(".px"))close();};
+  document.body.appendChild(d);d.querySelector(".px").focus({preventScroll:true});haptic(8);}
+document.addEventListener("click",e=>{const g=e.target.closest&&e.target.closest(".gt");if(!g)return;e.preventDefault();e.stopPropagation();glossSheet(g.dataset.g);},true);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){const d=$(".psheet.gls");if(d)d.click();return;}const g=e.target.closest&&e.target.closest(".gt");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();glossSheet(g.dataset.g);}});
 /* reading text size */
 const FS=[1,1.12,1.25];let fsI=+(localStorage.getItem("dd.fs")||0)||0;
 function applyFS(){document.documentElement.style.setProperty("--rs",FS[fsI]);}
