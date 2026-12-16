@@ -1,5 +1,13 @@
 // Italian UI strings: English text → translation. Check with python3 scripts/l10n-keys.py
 I18N.it={
+"Complete": "Completo",
+"Questions answered today (daily goal: {n})": "Domande risposte oggi (obiettivo giornaliero: {n})",
+"Goal done · {n} today": "Obiettivo raggiunto · {n} oggi",
+"Today {a}/{b}": "Oggi {a}/{b}",
+"Progress": "Progressi",
+"Settings": "Opzioni",
+"All levels": "Tutti i livelli",
+"Buddy board": "Classifica dei buddy",
 "(nothing yet)": "(ancora niente)",
 "+3 XP per correct answer · badges at 10 and 20": "+3 XP per risposta giusta · badge a 10 e a 20",
 "10 breathing or flexibility sessions": "10 sessioni di respirazione o flessibilità",

@@ -1059,6 +1059,42 @@ html,body{overscroll-behavior-y:none}
 .dpi p{margin:10px 0 2px;font-size:13.5px;color:var(--mute)}.dn{display:block;font-size:30px;font-weight:800;letter-spacing:-.5px;font-family:Georgia,serif;color:var(--ink)}.dc{display:block;font-size:19px;color:var(--ink)}.dpi em{display:block;font-style:normal;font-size:12.5px;color:var(--goldt);font-weight:700;margin-top:2px}
 .dr2{display:flex;justify-content:center;gap:18px;margin:16px 0 12px;font-weight:700;font-size:14px}.dr2 small{display:block;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--mute);font-weight:800}
 .dpi i{display:block;font-size:11px;color:var(--dim)}
+
+/* v58: text that fits its frame at 320–390px (and in longer languages), Me in tabs */
+.hd2{min-width:0}.br2{flex:1 1 auto;min-width:0}.br2 b{overflow:hidden;text-overflow:ellipsis}
+.who2{flex:0 1 auto!important;min-width:0;max-width:62%}.who2 .wt{min-width:0}.who2 .wt b,.who2 .wt small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:374px){.br2 img{width:34px;height:34px}.br2 b{font-size:18px!important}.who2 .wbar{width:64px}}
+.gpills{flex-wrap:wrap!important;row-gap:6px}
+@media (max-width:400px){.gpills{gap:5px!important}.gpills span{padding:5px 8px!important;font-size:11.5px!important}}
+.gpills span{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:374px){.sw2 b{font-size:13.5px!important}.sw2 .se{font-size:16px}.sw2 button{gap:4px!important;padding:0 6px!important}}
+.exq .cat{flex-wrap:wrap;row-gap:4px}.exq .cat>span{min-width:0}
+.num b{overflow-wrap:anywhere}.num.lg b{font-size:17px}
+.badges .bd{min-width:0}.badges .bd b,.badges .bd span{overflow-wrap:anywhere;hyphens:auto}
+@media (max-width:374px){.badges{gap:6px}.badges .bd img{width:78px!important;height:78px!important}.badges .bd.lock::after{top:52px}}
+.mpn b{font-size:22px!important;line-height:1.15;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.mduck{width:56px;height:56px;flex:none}.mpn small{display:block;line-height:1.3}
+.jg .jd{flex:none;width:32px;text-align:center}
+.mtabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;border-radius:18px;margin:16px 0 14px;position:sticky;top:calc(env(safe-area-inset-top) + 6px);z-index:5}
+.mtabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:52px;padding:6px 2px;border-radius:14px;border:0;background:none;font:inherit;color:var(--mute);cursor:pointer;min-width:0}
+.mtabs .e{font-size:18px;line-height:1.1}.mtabs .l{font-size:12.5px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mtabs button.on{background:#fff;color:var(--ink);box-shadow:0 3px 10px -4px rgba(14,42,71,.25)}
+.mpane>.sec:first-child,.mpane>.troom:first-child{margin-top:4px}
+.mst.m6{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mst.m6>div{padding:10px 4px;min-width:0}.mst.m6 b{font-size:18px;max-width:100%;overflow:hidden;text-overflow:ellipsis}.mst.m6 small{line-height:1.2}
+.mdl{border-radius:20px;margin-top:14px;padding:0}
+.mdl summary{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;list-style:none}.mdl summary::-webkit-details-marker{display:none}
+.mdl summary>span{flex:1;min-width:0}.mdl summary b{display:block;font-size:16px;font-weight:700}.mdl summary small{display:block;font-size:13px;color:var(--mute)}
+.mdl .cv{width:10px;height:10px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin:-4px 4px 0;transition:transform .2s}.mdl[open] .cv{transform:rotate(-135deg);margin-top:4px}
+.mdl .lad{box-shadow:none!important;background:none!important;border:0!important;padding-top:0}.mdl .lnote{padding:0 16px 14px;margin:0}
+.mpod{width:100%;flex-direction:row!important;align-items:center;gap:12px}.mpod .mpt{flex:1;min-width:0}.mpod .mpt b{display:block;margin:0;color:var(--ink)}.mpod .mch{color:var(--mute);font-size:22px}
+
+@media (max-width:360px){
+ .pods .row{gap:6px}.pods .row .lbtn{width:64px;padding:8px 4px}.pods .ch{padding:10px 12px}.pods .ch b{font-size:13.5px}
+ .dpl2 .dr.cur{flex-wrap:wrap}.dpl2 .dr.cur .dt{flex-basis:150px}.dpl2 .dr.cur .dgo{margin:2px 0 0 auto}
+ .dt b{overflow-wrap:anywhere}
+ .num span{overflow-wrap:anywhere}
+ .dip .dr2{gap:6px}.dip .dr2 span{min-width:0}
+}
 /* language picker (Me page + first screen) */
 .langc{padding:14px 16px;margin-top:10px}.langc>b{display:block;font-size:15px;font-weight:800}
 .langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -1181,6 +1217,9 @@ function newPlayer(name){ const id="p"+Date.now().toString(36); const n=Object.k
 /* ---------- helpers ---------- */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* keep a number and its unit on one line ("300 m" never splits into "300" / "m") */
+const nbu=s=>esc(s).replace(/(\d) (?=(?:m|s|min|h|bar|kg|mm|cm|km|°C|%)(?![\w]))/g,"$1\u00a0");
+const numCard=n=>`<div class="num g ${String(n[0]).length>11?"lg":""}"><b>${nbu(n[0])}</b><span>${nbu(n[1])}</span></div>`;
 function rng(seed){let s=seed>>>0||1;return()=>{s^=s<<13;s>>>=0;s^=s>>17;s^=s<<5;s>>>=0;return s/4294967296;};}
 function shuffle(a,r=Math.random){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 const pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -1300,15 +1339,15 @@ function dive(){
   return `
   ${CHAL?`<div class="g banner">${tr("<b>🏁 {n}</b> scored <b>{s}</b> and challenged you to the same {c} mock exam.",{n:esc(CHAL.n),s:CHAL.s+"/"+CHAL.t,c:(CRS[CHAL.k]||CRS.aida2).name})}<div class="row" style="margin-top:12px"><button class="btn" style="min-height:48px" data-act="takechal">${tr("Accept")}</button><button class="btn gl" style="min-height:48px" data-act="dropchal">${tr("Later")}</button></div></div>`:""}
   <div class="hd2"><div class="br2"><img src="icon-192.png" alt=""><b>Ducky Dive</b></div>
-    <button class="who2 g press" data-tab="me"><span class="wt"><b>${tr("Hi {n}",{n:esc(p.name)})}</b><small>${tr("Lv")} ${rk.lv} · ${rk.name}</small><i class="wbar"><u style="width:${Math.max(4,rk.pct*100)}%"></u></i></span>${rImg(CUR,rk.i)}</button></div>
-  <div class="sw2 g"><button class="press" data-act="crsmenu" aria-label="${tr("Change course")}"><span class="se">${CUR.icon}</span><b>${CUR.name} · ${MAXD}m</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><i></i><button class="press" data-go="modes" aria-label="${tr("Change speed")}"><span class="se">${MODES[p.mode][0]}</span><b>${MODES[p.mode][1]}</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button></div>
+    <button class="who2 g press" data-tab="me"><span class="wt"><b>${tr("Hi {n}",{n:esc(String(p.name).trim().split(/\s+/)[0])})}</b><small>${tr("Lv")} ${rk.lv} · ${rk.name}</small><i class="wbar"><u style="width:${Math.max(4,rk.pct*100)}%"></u></i></span>${rImg(CUR,rk.i)}</button></div>
+  <div class="sw2 g"><button class="press" data-act="crsmenu" aria-label="${tr("Change course")}"><span class="se">${CUR.icon}</span><b>${CUR.name}</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><i></i><button class="press" data-go="modes" aria-label="${tr("Change speed")}"><span class="se">${MODES[p.mode][0]}</span><b>${p.mode==="full"&&LANG!=="en"?tr("Complete"):MODES[p.mode][1]}</b><svg class="cv" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button></div>
   <div class="orb2"><div class="ow"><img class="orbimg" src="img/hd/orb.webp" alt="">
     <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="o-ring" cx="100" cy="100" r="${RR}"/><g class="o-tk">${tk}</g>
       <circle class="o-arc" cx="100" cy="100" r="${RR}" stroke-dasharray="${CC}" stroke-dashoffset="${CC*(1-Math.max(pct,.002))}" transform="rotate(-90 100 100)"/></svg>
     ${lab}
     <div class="ob"><b>${num(d)}m</b><em>${tr("of {m}m",{m:MAXD})}</em><small>${tr("Next stop:")}<br>${esc(nxt)}</small></div>
     <img class="oduck" src="img/hd/duck.webp" alt="" style="left:${(50+44*Math.sin(pct*2*Math.PI)).toFixed(1)}%;top:${(50-44*Math.cos(pct*2*Math.PI)).toFixed(1)}%"></div></div>
-  <div class="gpills"><span>✓ ${tr("{a}/{b} mastered",{a:totalM(p),b:ALLQ.length})}</span><span class="t" title="${tr("Questions answered today (daily goal)")}">◎ ${tr("Today {a}/{b} answers",{a:tn,b:GOAL})}</span><span class="s">🔥 ${tp(st,"{n} day","{n} days")}</span></div>
+  <div class="gpills"><span>✓ ${tr("{a}/{b} mastered",{a:totalM(p),b:ALLQ.length})}</span><span class="t" title="${tr("Questions answered today (daily goal: {n})",{n:GOAL})}">${tn>=GOAL?`✓ ${tr("Goal done · {n} today",{n:tn})}`:`◎ ${tr("Today {a}/{b}",{a:tn,b:GOAL})}`}</span><span class="s">🔥 ${tp(st,"{n} day","{n} days")}</span></div>
   <p class="gm2">${msg}</p>
   <div class="qgrid">
     <button class="qb g press" data-go="quiz" data-arg="random"><img class="ui" src="img/ui/quick.webp" alt="">${tr("Quick 10")}</button>
@@ -1328,7 +1367,7 @@ function courses(a){const p=me(), first=a&&a.first;
   <span class="spill">🎓 ${first?tr("Select your level"):tr("Your course")}</span>
   <h1 class="h1 obt">${first?`${tr("Welcome aboard,")}<br>${esc(p.name)}`:tr("Choose your course")}</h1>
   <p class="sub obs">${tr("Which course are you doing?")}</p>
-  ${Object.values(CRS).map(c=>{const on=p.course===c.k&&!first||first&&c.k==="aida2";return `<button class="occ g press ${on?"on":""}" data-act="pickcourse" data-arg="${c.k}${first?":first":""}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="oct"><b>${c.full} • ${c.maxd} m</b><span>${tp(c.CH.length,"{n} chapter","{n} chapters")} • ${tp(c.ALLQ.length,"{n} question","{n} questions")} • ${tr("{k} theory",{k:c.k==="aida2"?"AIDA 2":"AIDA 3"})}</span><em>${on?tr("Select")+" ✓":unlocked(p,c.k)?tr("Choose"):"🔒 "+tr("Unlock with the AIDA2 exam")}</em></span></button>`;}).join("")}
+  ${Object.values(CRS).map(c=>{const on=p.course===c.k&&!first||first&&c.k==="aida2";return `<button class="occ g press ${on?"on":""}" data-act="pickcourse" data-arg="${c.k}${first?":first":""}"><img src="img/ch/art/${c.k}-intro.webp" alt=""><span class="oct"><b>${c.full} • ${c.maxd}&nbsp;m</b><span>${tp(c.CH.length,"{n} chapter","{n} chapters")} • ${tp(c.ALLQ.length,"{n} question","{n} questions")} • ${tr("{k} theory",{k:c.k==="aida2"?"AIDA 2":"AIDA 3"})}</span><em>${on?tr("Select")+" ✓":unlocked(p,c.k)?tr("Choose"):"🔒 "+tr("Unlock with the AIDA2 exam")}</em></span></button>`;}).join("")}
   <p class="sub obn">${tr("Each course has its own dive map, XP, badges and exam. Switch any time from the top of the dive map.")}</p>`;}
 function modeBar(p){const m=MODES[p.mode];const sub=p.mode==="full"?tr("{a}/{b} parts done",{a:allPartsDone(p),b:nParts()}):p.mode==="standard"?tr("Explained chapters + quizzes"):tr("Essentials + quizzes");
   return `<button class="modebar g press" data-go="modes"><span class="mi">${m[0]}</span><span class="mt"><small>${tr("Your level")}</small><b>${m[1]}</b><span>${sub}</span></span><span class="ch">${tr("Change")} ›</span></button>`;}
@@ -1399,7 +1438,7 @@ function lesson(id){
   const c=CH.find(x=>x.id===id)||CH[0], i=CH.indexOf(c), p0=me(), v=chPct(p0,c), s=stars(v), P=COURSE[c.id]||[];
   const head=`<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t"></span><span class="hr">${podHdr(c)}${AA}<span class="stars" style="font-size:16px">${[0,1,2].map(k=>`<span class="${k<s?"on":"off"}">★</span>`).join("")}</span></span></div>
   <div class="lhd2"><div class="lt"><span class="spill">🎓 ${tr("Stop {a}/{b}",{a:i+1,b:CH.length})}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>`;
-  const nums=`<h2 class="sec">${tr("Numbers to know")}</h2><div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`;
+  const nums=`<h2 class="sec">${tr("Numbers to know")}</h2><div class="nums">${c.numbers.map(numCard).join("")}</div>`;
   const traps=`<h2 class="sec">${tr("Exam traps")}</h2>${c.traps.map(t=>`<div class="trap g"><small>⚠ ${tr("TRAP")}</small>${esc(t)}</div>`).join("")}`;
   const lis="";
   const quizBtn=`<div class="endcta"><div><button class="btn y stack2" data-go="quiz" data-arg="ch:${c.id}"><span>${tr("Dive in")} · ${tp(c.qs.length,"{n} question","{n} questions")}</span><small>${tr("up to +{n} XP",{n:c.qs.length*10})}</small></button></div></div>`;
@@ -1416,7 +1455,7 @@ function lesson(id){
   <div class="lhd2"><div class="lt"><span class="spill">🎓 ${tr("Stop {a}/{b}",{a:i+1,b:CH.length})}</span><h1 class="h1">${esc(c.title)}</h1></div><span class="la"><img class="${CUR.k}" src="img/ch/art/${CUR.k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode('${c.icon}'))"></span></div>
   <div class="tldr g"><small>${tr("TL;DR")}</small>${esc(c.tldr)}</div>${lis}
   <h2 class="sec">${tr("Numbers to know")}</h2>
-  <div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>
+  <div class="nums">${c.numbers.map(numCard).join("")}</div>
   <h2 class="sec">${tr("Must-know")}</h2>
   ${(()=>{const H=heroIds(c.id),M=figPlace(c,H),more=figIds(c.id).length-H.length;
     return `<ul class="pts">${c.points.map((x,i)=>`<li class="g">${x}</li>${(M[i]||[]).map(id=>`<li class="figli">${figHTML(id)}</li>`).join("")}`).join("")}${(M[-1]||[]).map(id=>`<li class="figli">${figHTML(id)}</li>`).join("")}</ul>${more>0?`<p class="note" style="margin-top:10px">${tp(more,"{n} more diagram in the Standard and Full course levels.","{n} more diagrams in the Standard and Full course levels.")}</p>`:""}`;})()}
@@ -1559,7 +1598,7 @@ function blitzAns(k){const it=B.cur;if(it.pick!==null||B.done)return;it.pick=k;c
 function endBlitz(){B.done=true;B.ms=milestones();const p=me();if(B.score>p.blitz){p.blitz=B.score;save();}if(B.score>=10)award("blitz10");if(B.score>=20)award("blitz20");go("blitz");}
 /* ---------- CHEAT SHEET ---------- */
 function sheet(){return `<div class="ltop"><button class="x g" data-tab="dive" aria-label="${tr("Back")}">‹</button><span class="t">${tr("Every key number, one scroll")}</span></div><h1 class="h1">${tr("{c} cheat sheet",{c:CUR.name})}</h1>
-  <div class="sheetg">${CH.map(c=>`<h3>${c.icon} ${esc(c.title)}</h3><div class="nums">${c.numbers.map(n=>`<div class="num g"><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("")}</div>`).join("")}
+  <div class="sheetg">${CH.map(c=>`<h3>${c.icon} ${esc(c.title)}</h3><div class="nums">${c.numbers.map(numCard).join("")}</div>`).join("")}
   <h3>🔤 ${tr("Acronyms")}</h3><div class="nums">${[["LMC",tr("Loss of Motor Control ('samba')")],["BO",tr("Blackout")],["SAFE",tr("Surface · Airways · Facial Equipment off")],["BTT",tr("Blow · Tap · Talk")],["STA",tr("Static apnea")],["DYN · DYNB · DNF",tr("Dynamic: monofin · bifins · no fins")],["FIM",tr("Free immersion")],["CWT · CWTB · CNF",tr("Constant weight: monofin · bifins · no fins")],["VWT · NLT",tr("Variable weight · No limits")],["BTV · VTO",tr("Hands-free equalization")],["DCI · DCS",tr("Decompression illness · sickness")]].concat(CUR.acr).map(n=>`<div class="num g"><b style="font-size:16px">${n[0]}</b><span>${n[1]}</span></div>`).join("")}</div></div>`;}
 /* ---------- language ---------- */
 function langBtns(){return Lang.list.map(l=>`<button class="press ${l===LANG?"on":""}" data-act="lang" data-arg="${l}" aria-pressed="${l===LANG}"><span>${Lang.flags[l]}</span>${Lang.names[l]}</button>`).join("");}
@@ -1568,35 +1607,40 @@ function langRow(){return `<div class="langs langw">${langBtns()}</div>`;}
 /* the podcast episodes exist in English only for now */
 function podLangNote(){return LANG==="en"?"":`<p class="note" style="margin:0 2px 12px">🇬🇧 ${tr("The podcast episodes are in English for now.")}</p>`;}
 /* ---------- ME ---------- */
-function meView(){
+/* Me is split into 4 tabs so it no longer scrolls forever. The tab stays picked while the app is open */
+const METABS=[["progress","📈",tr("Progress")],["trophies","🏆",tr("Trophies")],["buddies","🤝",tr("Buddies")],["settings","⚙️",tr("Settings")]];
+let meTab="progress";
+function meView(arg){
+  if(arg&&METABS.some(t=>t[0]===arg)) meTab=arg;
   const p=me(), r=rankOf(cOf(p)), be=bestExam(p), nb=Object.keys(p.badges).length;
   const ps=Object.entries(mem.players).map(([id,x])=>({id,x})).sort((a,b)=>(cOf(b.x).lvl-cOf(a.x).lvl)||(cOf(b.x).xp-cOf(a.x).xp));
-  const qv=Object.values(p.q||{}), na=qv.reduce((a,x)=>a+x.n,0), nok=qv.reduce((a,x)=>a+x.ok,0);
-  const done=CH.filter(c=>chPct(p,c)===100).length;
+  const qv=Object.values(p.q||{}), na=qv.reduce((a,x)=>a+x.n,0), nok=qv.reduce((a,x)=>a+x.ok,0), sk=liveStreak(p);
+  const stat=(e,v,l)=>`<div class="g"><em>${e}</em><b>${v}</b><small>${l}</small></div>`;
+  const T={
+  progress:()=>`<div class="mst m6">${stat("🔥",sk,tr("Day streak"))}${stat("⭐",be==null?"–":be+"%",tr("Best exam"))}${stat("⚡",p.blitz,tr("Blitz best"))}${stat("✍️",na.toLocaleString(LANG),tr("Answered"))}${stat("🎯",na?Math.round(100*nok/na)+"%":"–",tr("Accuracy"))}${stat("🫧",`${totalM(p)}/${ALLQ.length}`,tr("Mastered"))}</div>
+  <h2 class="sec">${tr("Your journey")}</h2>${journey(p)}
+  <details class="mdl g"><summary><span><b>${tr("All levels")}</b><small>${tr("Level")} ${r.lv} · ${esc(r.name)}</small></span><i class="cv"></i></summary>
+  <ol class="lad">${r.RS.map((x,k)=>`<li class="${k<r.i?"done":k===r.i?"on":"lock"}">${rImg(CUR,k)}<span class="lt2"><b>${tr("Level")} ${r.b+k+1} · ${x[0]}</b><small>${needTxt(k,r.N)}</small></span><em>${k<r.i?"✓":k===r.i?tr("You"):"🔒"}</em></li>`).join("")}</ol>
+  <p class="note lnote">${tr("A stop is complete once every question of that chapter has been answered right: retry the ones you miss. XP keeps counting for the buddy board, but only stops and the exam raise your level.")}</p></details>`,
+  trophies:()=>`<div class="g troom"><span><b>${tr("Your Trophy Room")}</b><small>${tr("{a} of {b} unlocked",{a:nb,b:BADGES.length})}</small></span><img src="img/tro/book.webp" alt=""></div>
+  ${BGROUPS.map(([gt,ids])=>`<h3 class="bgh">${gt} · ${ids.filter(id=>p.badges[id]).length}/${ids.length}</h3><div class="badges">${BADGES.filter(b=>ids.includes(b[0])).map(([id,e,n,d])=>`<div class="bd g ${p.badges[id]?"":"lock"}">${TIMG(id).replace('data-e=""',`data-e="${e}"`)}<b>${n}</b><span>${d}</span></div>`).join("")}</div>`).join("")}`,
+  buddies:()=>`<h2 class="sec">${tr("Buddy board")} · ${CUR.name}</h2>
+  <div class="plist">${ps.map((o,i)=>`<button class="g pl press ${o.id===mem.cur?"me":""}" data-act="pick" data-arg="${o.id}"><span class="rkn">${["🥇","🥈","🥉"][i]||i+1}</span>${av(o.x)}<span class="tx"><b>${esc(o.x.name)}</b><span>${(r=>`${r.e} ${tr("Lv")} ${r.lv}`)(rankOf(cOf(o.x)))} · ${cOf(o.x).xp.toLocaleString(LANG)} XP · ${num(depthOf(o.x))} m · 🔥${liveStreak(o.x)}</span></span></button>`).join("")}</div>
+  <button class="btn gl" style="margin-top:12px" data-go="who">+ ${tr("Add a diver on this phone")}</button>
+  <div class="g" style="padding:18px;margin-top:12px"><b>${tr("Buddy on another phone?")}</b><p class="sub" style="font-size:14px;margin:4px 0 0">${tr("Finish a mock exam and tap “Challenge a buddy”. They get the exact same 30 questions and see your score at the end.")}</p></div>`,
+  settings:()=>`${modeBar(p)}${hardSw()}
+  <button class="g lbtn press mpod" data-go="pods"><span class="e">🎧</span><span class="mpt"><b>${tr("Podcast")} · ${CUR.name}</b><span>${tr("Every chapter as audio + oral quizzes")}</span></span><span class="mch">›</span></button>
+  ${langCard()}${installCard()}${remCard()}
+  <button class="btn gl" style="margin-top:22px;min-height:50px;font-size:15px" data-act="reset">${tr("Reset my progress")}</button>
+  <p class="note">${tr("Progress, XP and badges are saved on this device only, separately for each course. Reset only clears your {c} progress.",{c:CUR.name})}</p>`};
   return `<div class="meh"><span></span><b>${tr("Me")}</b><span></span></div>
   <div class="mep"><span class="mav">${av(p,64)}</span><span class="mpn"><b>${esc(p.name)}</b><small>${tp(nb,"{n} badge","{n} badges")} · ${CUR.full}</small></span><img class="mduck" src="img/duck.webp" alt=""></div>
   <div class="lvc"><div class="lvi">${rImg(CUR,r.i)}</div><div class="lt"><small>${tr("Level {a} of {b}",{a:r.lv,b:RANKS.length+RANKS3.length})} · ${CUR.k.toUpperCase()}</small><b>${r.name}</b>
     ${r.nx==null?"":r.exam?`<div class="pips ex"><i class="on"></i></div>`:`<div class="pips">${Array.from({length:r.need},(_,k)=>`<i class="${k<r.n?"on":""}"></i>`).join("")}</div>`}
     <span>${r.next}</span></div></div>
   <div class="xpl"><span>✦ ${tr("<b>{n} XP</b> earned",{n:p.xp.toLocaleString(LANG)})}</span><span>${tr("{a}/{b} stops complete",{a:r.n,b:r.N})}</span></div>
-  <h2 class="sec">${tr("Your levels")}</h2>
-  <ol class="lad g">${r.RS.map((x,k)=>`<li class="${k<r.i?"done":k===r.i?"on":"lock"}">${rImg(CUR,k)}<span class="lt2"><b>${tr("Level")} ${r.b+k+1} · ${x[0]}</b><small>${needTxt(k,r.N)}</small></span><em>${k<r.i?"✓":k===r.i?tr("You"):"🔒"}</em></li>`).join("")}</ol>
-  <p class="note lnote">${tr("A stop is complete once every question of that chapter has been answered right: retry the ones you miss. XP keeps counting for the buddy board, but only stops and the exam raise your level.")}</p>
-  <h2 class="sec">${tr("Stats")}</h2>
-  <div class="mst"><div class="g"><em>🔥</em><b>${tp(liveStreak(p),"{n} day","{n} days")}</b><small>${tr("Day streak")}</small></div><div class="g"><em>⭐</em><b>${be==null?"–":be+"%"}</b><small>${tr("Best exam")}</small></div><div class="g"><em>⚡</em><b>${p.blitz}</b><small>${tr("Blitz best")}</small></div></div>
-  <div class="mst"><div class="g"><em>✍️</em><b>${na}</b><small>${tr("Answered")}</small></div><div class="g"><em>🎯</em><b>${na?Math.round(100*nok/na)+"%":"–"}</b><small>${tr("Accuracy")}</small></div><div class="g"><em>🫧</em><b>${totalM(p)}/${ALLQ.length}</b><small>${tr("Mastered")}</small></div></div>
-  <h2 class="sec">${tr("Your journey")}</h2>${journey(p)}
-  <div style="margin-top:12px">${modeBar(p)}${hardSw()}</div>
-  <button class="g lbtn press" style="width:100%;margin-top:12px;flex-direction:row;align-items:center;gap:12px" data-go="pods"><span class="e">🎧</span><span style="flex:1"><b style="display:block;margin:0;color:var(--ink)">${tr("Podcast")} · ${CUR.name}</b><span>${tr("Every chapter as audio + oral quizzes")}</span></span><span style="color:var(--mute);font-size:22px">›</span></button>
-  ${langCard()}${installCard()}${remCard()}
-  <div class="g troom"><span><b>${tr("Your Trophy Room")}</b><small>${tr("{a} of {b} unlocked",{a:nb,b:BADGES.length})}</small></span><img src="img/tro/book.webp" alt=""></div>
-  ${BGROUPS.map(([gt,ids])=>`<h3 class="bgh">${gt} · ${ids.filter(id=>p.badges[id]).length}/${ids.length}</h3><div class="badges">${BADGES.filter(b=>ids.includes(b[0])).map(([id,e,n,d])=>`<div class="bd g ${p.badges[id]?"":"lock"}">${TIMG(id).replace('data-e=""',`data-e="${e}"`)}<b>${n}</b><span>${d}</span></div>`).join("")}</div>`).join("")}
-  <h2 class="sec">${tr("Buddies")} · ${CUR.name}</h2>
-  <div class="plist">${ps.map((o,i)=>`<button class="g pl press ${o.id===mem.cur?"me":""}" data-act="pick" data-arg="${o.id}"><span class="rkn">${["🥇","🥈","🥉"][i]||i+1}</span>${av(o.x)}<span class="tx"><b>${esc(o.x.name)}</b><span>${(r=>`${r.e} ${tr("Lv")} ${r.lv}`)(rankOf(cOf(o.x)))} · ${cOf(o.x).xp} XP · ${num(depthOf(o.x))} m · 🔥${liveStreak(o.x)}</span></span></button>`).join("")}</div>
-  <div class="g" style="padding:18px;margin-top:12px"><b>${tr("Buddy on another phone?")}</b><p class="sub" style="font-size:14px;margin:4px 0 14px">${tr("Finish a mock exam and tap “Challenge a buddy”. They get the exact same 30 questions and see your score at the end.")}</p>
-  <button class="btn gl" data-go="who">+ ${tr("Add a diver on this phone")}</button></div>
-  <button class="btn gl" style="margin-top:12px;min-height:50px;font-size:15px" data-act="reset">${tr("Reset my progress")}</button>
-  <p class="note">${tr("Progress, XP and badges are saved on this device only, separately for each course. Reset only clears your {c} progress.",{c:CUR.name})}</p>`;
+  <div class="mtabs g" role="tablist">${METABS.map(([k,e,l])=>`<button class="press ${meTab===k?"on":""}" role="tab" aria-selected="${meTab===k}" data-act="metab" data-arg="${k}"><span class="e">${e}</span><span class="l">${l}</span></button>`).join("")}</div>
+  <div class="mpane">${T[meTab]()}</div>`;
 }
 
 /* ---------- journey: AIDA2 → graduation → AIDA3 → diploma ---------- */
@@ -1762,6 +1806,7 @@ function act(a,arg){const p=me();switch(a){
   case "pick":mem.cur=arg;useCourse(me().course);save();go("dive");break;
   case "reset":if(confirm2("reset",tr("Tap reset again to confirm"))){Object.assign(p,{q:{},exams:[],blitz:0,xp:0,badges:{},mast:{},parts:{},lvl:0});save();toast(tr("Back to the surface"));go("dive");}break;
   case "startexam":startExam();go("exam");break;
+  case "metab":meTab=arg;haptic(8);render();break;
   case "hard":setHard(!HARDON);Q=null;toast(HARDON?"🔥 "+tr("Hard answers <b>on</b>"):tr("Hard answers <b>off</b>"));render();break;
   case "eans":E.list[E.i].pick=+arg;haptic(10);render();setTimeout(()=>{if(E&&!E.done&&E.i+1<E.list.length){E.i++;render();}},220);break;
   case "enext":if(E.i+1<E.list.length){E.i++;render();}break;
