@@ -70,6 +70,6 @@
   if (L !== "en") {
     document.write('<script src="l10n/' + L + '.js"><\/script>');
   }
-  /* the translated course content: written after the English content files (see index.html) */
-  window.L10N.load = () => { if (L !== "en") document.write('<script src="l10n/' + L + '/content.js"><\/script>'); };
+  /* the translated course content and glossary: written after the English content files (see index.html) */
+  window.L10N.load = () => { if (L !== "en") document.write('<script src="l10n/' + L + '/content.js"><\/script><script src="l10n/' + L + '/glossary.js"><\/script>'); };
 })();

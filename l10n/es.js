@@ -766,5 +766,6 @@ I18N.es={
 "French": "francés",
 "Spanish": "español",
 "Italian": "italiano",
-"Stop {a}/{b}": "Parada {a}/{b}"
+"Stop {a}/{b}": "Parada {a}/{b}",
+"Glossary": "Glosario"
 };
