@@ -1,0 +1,396 @@
+{
+ "title": "El sistema de compañeros",
+ "tldr": "El nivel 1 de seguridad eres tú; el nivel 2, tu compañero. Uno arriba, uno abajo. El compañero siempre con tubo. Estática: comprobación → respuesta → confirmación. Profundidad: vigila la tensión del cabo, sal al encuentro del apneísta, acompáñale los últimos 10 m, cara a cara ~1 m por debajo. La salida es el momento más peligroso. Si crees que debes actuar, actúa.",
+ "src": "Manual cap. 7.4–7.8",
+ "numbers": [
+  [
+   "Últimos 10 m",
+   "Acompañamiento mínimo en la subida (⅓ de la profundidad a partir de 30 m)"
+  ],
+  [
+   "~1 m por debajo",
+   "Posición del buzo de seguridad, cara a cara"
+  ],
+  [
+   "1 palmo",
+   "Distancia de la cabeza del apneísta de estática al borde"
+  ],
+  [
+   "3 pasos",
+   "Comprobación en estática: petición → respuesta → confirmación"
+  ]
+ ],
+ "points": [
+  "<b>Nivel 1 de seguridad = tú</b> (sano, prudente, buen equipo y buena técnica). <b>Nivel 2 = tu compañero.</b>",
+  "La mayoría de los accidentes ocurren en contextos <b>recreativos</b> (sobre todo pesca submarina), casi siempre con apneístas <b>solos</b>.",
+  "Un <b>socorrista no es un compañero</b>.",
+  "El compañero <b>siempre usa tubo</b>, se queda cerca y se toma tu inmersión tan en serio como la suya.",
+  "<b>Uno arriba, uno abajo</b>, siempre con boya. Cuéntale tu plan a tu compañero antes de cada inmersión: tiempo, profundidad y si harás pausa en el fondo.",
+  "<b>Comprobaciones en estática:</b> petición (compañero) → respuesta (apneísta) → confirmación (compañero). Verbal (levantar el índice, cálculo sencillo) o no verbal (apretón en el hombro derecho → índice derecho arriba). Confirma de forma no verbal <b>repitiendo la señal dos veces</b>. Evita la señal de OK como respuesta: una mano relajada que se hunde se le parece.",
+  "Plan de estática: <b>comprobación, contacto, tiempo, palabras, secuencia</b>. Mantén el mismo papel durante toda una tabla.",
+  "<b>Dinámica:</b> idealmente en el agua con tubo, un poco por detrás, con aletas cortas. Vigila la salida.",
+  "<b>Profundidad:</b> rotación de compañeros, vigila la tensión del cabo desde la superficie, dale ventaja y baja para <b>acompañar los últimos 10 m</b>. Truco recreativo: empieza a bajar cuando notes el giro y te lo encontrarás a mitad de subida. Posición <b>delante, ~1 m por debajo</b>. Tu inmersión de seguridad tiene que ser <b>fácil</b> para ti.",
+  "<b>Señales de problemas:</b> aleteo alterado, <b>acelerar</b> al final, <b>mirada perdida</b>, <b>soltar aire</b>, problemas en superficie. Agarra el cabo: tranquilo y coordinado = quizá un calambre, subida controlada, vigila de cerca; agitado o descoordinado = súbelo ya. (Burbujitas en la cabeza al subir = aire residual de la compensación, normal.)",
+  "<b>Si crees que debes actuar, actúa.</b> Mejor una vez de más que una de menos."
+ ],
+ "traps": [
+  "«El apneísta acelera al final = está fuerte». No, es una señal de apuro.",
+  "«Responde a una comprobación de estática con la señal de OK». Mejor no, es ambigua. Usa el índice."
+ ],
+ "qs": [
+  {
+   "q": "¿Cuál es el primer nivel de seguridad en apnea?",
+   "a": [
+    "Tú: tu propio comportamiento responsable",
+    "Tu compañero",
+    "El instructor",
+    "El socorrista"
+   ],
+   "e": "Bucear sano y con prudencia, con buen equipo y buena técnica. El compañero es el nivel dos."
+  },
+  {
+   "q": "¿Dónde ocurren la mayoría de los accidentes y muertes en apnea?",
+   "a": [
+    "En contextos recreativos como la pesca submarina, sobre todo con apneístas solos",
+    "En competiciones, buscando récords",
+    "En piscinas con socorrista",
+    "Durante los cursos AIDA"
+   ],
+   "e": "La mayoría se evitarían no buceando solo."
+  },
+  {
+   "q": "¿Puede un socorrista de piscina ser tu compañero de apnea?",
+   "a": [
+    "No, vigila a mucha gente y puede no reconocer un accidente de apnea",
+    "Sí, si le dices que haces apnea",
+    "Sí, en piscinas poco profundas",
+    "Solo para la apnea estática"
+   ],
+   "e": "Necesitas la atención exclusiva de una persona cualificada."
+  },
+  {
+   "q": "¿Qué debe usar siempre un compañero que vigila desde la superficie?",
+   "a": [
+    "Un tubo",
+    "Una pinza de nariz",
+    "Aletas largas de carbono",
+    "Solo un ordenador de buceo"
+   ],
+   "e": "Para respirar tranquilo boca abajo, vigilar y preparar su inmersión de seguridad."
+  },
+  {
+   "q": "La regla «uno arriba, uno abajo» significa…",
+   "a": [
+    "Solo un apneísta bucea a la vez mientras el otro vigila desde la superficie",
+    "Uno baja profundo y el otro se queda somero",
+    "Bucean juntos, uno un poco por encima",
+    "Alternar sesiones de piscina y de mar"
+   ],
+   "e": "Cambiad los papeles cuando el apneísta esté de vuelta en la boya y bien."
+  },
+  {
+   "q": "Antes de cada inmersión en el cabo, debes decirle a tu compañero…",
+   "a": [
+    "Tu profundidad prevista, el tiempo estimado y si harás pausa en el fondo",
+    "Nada, te va a vigilar igualmente",
+    "Solo tu profundidad objetivo",
+    "Tu mejor marca personal"
+   ],
+   "e": "Un plan claro permite a tu compañero calcular bien su inmersión de seguridad."
+  },
+  {
+   "q": "¿Cuáles son los tres pasos de una comprobación de seguridad en estática?",
+   "a": [
+    "Petición (compañero) → respuesta (apneísta) → confirmación (compañero)",
+    "Petición (apneísta) → respuesta (compañero) → parar",
+    "Tocar → hablar → cronometrar",
+    "Apretón → señal de OK → salir"
+   ],
+   "e": "La confirmación tranquiliza al apneísta para que siga relajado."
+  },
+  {
+   "q": "¿Cómo debe confirmar un compañero una comprobación no verbal?",
+   "a": [
+    "Repitiendo dos veces la señal acordada (p. ej., doble apretón)",
+    "Diciendo «OK» en voz alta",
+    "Con el pulgar arriba",
+    "Dando un toque en la cabeza"
+   ],
+   "e": "Repetirla evita confundir una confirmación con una nueva petición."
+  },
+  {
+   "q": "¿Por qué evitar la señal de OK como respuesta en estática?",
+   "a": [
+    "Una mano relajada que se hunde hacia el fondo puede parecer una señal de OK",
+    "Está reservada a competición",
+    "Tarda demasiado en hacerse",
+    "Los jueces no la aceptan"
+   ],
+   "e": "Elige algo inequívoco, como levantar el índice."
+  },
+  {
+   "q": "En estática, ¿a qué distancia del borde debe estar idealmente la cabeza del apneísta?",
+   "a": [
+    "Alrededor de un palmo",
+    "Alrededor de 1 m",
+    "Tocando el borde",
+    "Alrededor de 2 m"
+   ],
+   "e": "El compañero lo mantiene en su sitio, con la mano firme o agarrando un poco el traje, como prefiera el apneísta."
+  },
+  {
+   "q": "En una sesión de estática, los papeles de compañero y apneísta deben…",
+   "a": [
+    "Mantenerse durante toda una tabla antes de cambiar",
+    "Cambiar tras cada apnea",
+    "Echarse a suertes cada vez",
+    "Da igual, pueden bucear los dos a la vez"
+   ],
+   "e": "Así es más fácil concentrarse en cada papel."
+  },
+  {
+   "q": "¿Cuál es el momento más delicado de cualquier inmersión?",
+   "a": [
+    "La salida, el final de la inmersión",
+    "El golpe de riñón",
+    "La fase de relajación",
+    "El giro en el fondo"
+   ],
+   "e": "La hipoxia aparece al final. Mantente cerca y observa."
+  },
+  {
+   "q": "Para hacer de compañero en una marca personal de dinámica, lo mejor es…",
+   "a": [
+    "Estar en el agua con tubo, siguiéndole un poco por detrás",
+    "Caminar por el borde de la piscina",
+    "Nadar justo encima del apneísta, aleta con aleta",
+    "Esperar en la pared final"
+   ],
+   "e": "Quédate un poco por detrás, sin estorbar, sobre todo en los giros. Las aletas cortas ayudan."
+  },
+  {
+   "q": "En profundidad, ¿cuánto debes acompañar al apneísta en la subida?",
+   "a": [
+    "Al menos los últimos 10 m (o ⅓ de la profundidad a partir de 30 m)",
+    "Solo los últimos 2 m",
+    "Toda la inmersión desde la superficie",
+    "Desde la placa de fondo"
+   ],
+   "e": "Durante los cursos, el instructor puede ajustar las distancias."
+  },
+  {
+   "q": "Truco recreativo en profundidad: ¿cuándo puedes empezar tu inmersión de seguridad?",
+   "a": [
+    "Cuando notes el giro del apneísta en el cabo, para encontrarlo a mitad de subida",
+    "Cuando deja la superficie",
+    "Cuando sale a la superficie",
+    "Cuando ya no lo ves"
+   ],
+   "e": "Sirve en profundidades recreativas, no en inmersiones profundas de competición."
+  },
+  {
+   "q": "¿Dónde debe colocarse el buzo de seguridad al encontrarse con el apneísta?",
+   "a": [
+    "Delante de él, alrededor de 1 m por debajo",
+    "Justo detrás",
+    "Por encima",
+    "A su lado, a 2 m"
+   ],
+   "e": "Ve bien sus ojos y puede intervenir fácilmente."
+  },
+  {
+   "q": "Tu compañero te pide una inmersión de seguridad más profunda de lo que te resulta cómodo. Deberías…",
+   "a": [
+    "Negarte: una inmersión de seguridad tiene que ser fácil para ti",
+    "Aceptar y forzarte",
+    "Aceptar pero sin inspiración completa",
+    "Pedírselo a un desconocido"
+   ],
+   "e": "Necesitas un gran margen para poder intervenir."
+  },
+  {
+   "q": "Un apneísta acelera al final de la subida. ¿Qué sugiere?",
+   "a": [
+    "Posible apuro: ganas de llegar rápido a la superficie",
+    "Se encuentra genial",
+    "Técnica normal, ahorra oxígeno",
+    "Quiere impresionarte"
+   ],
+   "e": "Acelerar quema O₂ y genera CO₂. Un apneísta experimentado frena."
+  },
+  {
+   "q": "Te encuentras con tu compañero en la subida y su mirada parece perdida. Deberías…",
+   "a": [
+    "Tomarlo como una señal clara de problemas y estar listo para intervenir",
+    "Saludarle para llamar su atención y marcharte",
+    "Ignorarlo, es la máscara",
+    "Tocarle las aletas"
+   ],
+   "e": "Cara a cara, mira los ojos. Una mirada que «te atraviesa» es una señal de alarma."
+  },
+  {
+   "q": "Un apneísta agarra el cabo en una subida de CWT, tranquilo y coordinado. ¿Qué es lo más probable?",
+   "a": [
+    "Quizá un calambre y una subida controlada: no necesariamente una emergencia, pero vigílalo de cerca",
+    "Un síncope seguro",
+    "Ha incumplido una norma de competición, ignóralo",
+    "Está compensando"
+   ],
+   "e": "Si parece agitado o descoordinado, ayúdale a subir de inmediato."
+  },
+  {
+   "q": "Ves burbujitas alrededor de la cabeza de tu compañero en una subida profunda. Esto es…",
+   "a": [
+    "Normalmente aire residual de la compensación que se expande, nada preocupante",
+    "Una señal segura de síncope",
+    "Una fuga de la máscara que hay que arreglar en profundidad",
+    "Que está soltando aire a propósito"
+   ],
+   "e": "Una espiración visible es distinto: es una señal de alarma seria."
+  },
+  {
+   "q": "Tu instinto te dice que alguien haciendo snorkel cerca puede tener problemas, pero nadie más reacciona. Deberías…",
+   "a": [
+    "Actuar: mejor ayudar una vez de más que una de menos",
+    "Esperar al socorrista",
+    "Esperar a ver si empeora",
+    "Grabarlo para enseñárselo al instructor"
+   ],
+   "e": "Los apneístas formados son pocos. Que los demás no reaccionen no es motivo para frenarte."
+  }
+ ],
+ "hard": [
+  [
+   "Tú: tu propio comportamiento responsable",
+   "Tu compañero: vigila cada inmersión que haces",
+   "Tu instructor, que fija el plan de inmersión",
+   "El equipo de seguridad del barco o del borde"
+  ],
+  [
+   "En contextos recreativos como la pesca submarina, sobre todo con apneístas solos",
+   "En contextos recreativos, sobre todo con un compañero sin formación",
+   "En competiciones, sobre todo en disciplinas de profundidad",
+   "En piscinas, sobre todo entrenando dinámica"
+  ],
+  [
+   "No, vigila a mucha gente y puede no reconocer un accidente de apnea",
+   "Sí, si le avisas antes de cada apnea para que te vigile",
+   "Sí, solo para estática, porque te quedas siempre en el mismo sitio",
+   "Solo si también tiene algún nivel de apnea"
+  ],
+  [
+   "Un tubo",
+   "Un lanyard",
+   "Un ordenador de buceo",
+   "Una pinza de nariz"
+  ],
+  [
+   "Solo un apneísta bucea a la vez mientras el otro vigila desde la superficie",
+   "Un apneísta baja mientras el otro le sigue hasta la mitad",
+   "Cada uno hace una inmersión y luego la pareja cambia para el siguiente turno",
+   "Solo una pareja bucea en un cabo a la vez, bajando los dos juntos"
+  ],
+  [
+   "Tu profundidad prevista, el tiempo estimado y si harás pausa en el fondo",
+   "Tu profundidad prevista y tu mejor marca personal",
+   "Tu tiempo estimado y cómo te encuentras",
+   "Tu profundidad prevista y nada más"
+  ],
+  [
+   "Petición (compañero) → respuesta (apneísta) → confirmación (compañero)",
+   "Petición (apneísta) → respuesta (compañero) → confirmación (apneísta)",
+   "Petición (compañero) → respuesta (apneísta) → segunda petición (compañero)",
+   "Respuesta (apneísta) → petición (compañero) → confirmación (apneísta)"
+  ],
+  [
+   "Repitiendo dos veces la señal acordada (p. ej., doble apretón)",
+   "Repitiendo una vez la señal acordada, con más fuerza",
+   "Dando dos toques en la espalda del apneísta",
+   "Diciendo «OK» claramente cerca de su oído"
+  ],
+  [
+   "Una mano relajada que se hunde hacia el fondo puede parecer una señal de OK",
+   "Una mano bajo el agua cuesta verla desde el borde",
+   "En estática, la señal de OK significa «salgo»",
+   "El apneísta podría moverse y romper la apnea"
+  ],
+  [
+   "Alrededor de un palmo",
+   "Alrededor de un brazo",
+   "Tocando el borde",
+   "Alrededor de 50 cm"
+  ],
+  [
+   "Mantenerse durante toda una tabla antes de cambiar",
+   "Cambiar tras cada apnea",
+   "Cambiar a mitad de la tabla",
+   "Cambiar cuando el apneísta se canse"
+  ],
+  [
+   "La salida, el final de la inmersión",
+   "El giro en el fondo",
+   "Los primeros metros del descenso",
+   "El golpe de riñón"
+  ],
+  [
+   "Estar en el agua con tubo, siguiéndole un poco por detrás",
+   "Estar en el agua con tubo, nadando por delante",
+   "Caminar por el borde, a la altura del apneísta",
+   "Estar en el agua en la pared opuesta, esperando"
+  ],
+  [
+   "Al menos los últimos 10 m (o ⅓ de la profundidad a partir de 30 m)",
+   "Al menos los últimos 5 m (o ¼ de la profundidad a partir de 30 m)",
+   "Al menos los últimos 10 m (o ½ de la profundidad a partir de 30 m)",
+   "Al menos los últimos 15 m, sea cual sea la profundidad"
+  ],
+  [
+   "Cuando notes el giro del apneísta en el cabo, para encontrarlo a mitad de subida",
+   "Cuando el apneísta llega al fondo, para encontrarlo en el fondo",
+   "Cuando lo ves empezar a subir, para encontrarlo en los últimos 5 m",
+   "Cuando su tiempo llega a la mitad del tiempo previsto"
+  ],
+  [
+   "Delante de él, alrededor de 1 m por debajo",
+   "Delante de él, a la altura de los ojos",
+   "Detrás de él, alrededor de 1 m por debajo",
+   "A su lado, a alrededor de 1 m"
+  ],
+  [
+   "Negarte: una inmersión de seguridad tiene que ser fácil para ti",
+   "Aceptar, pero solo con una relajación más larga",
+   "Aceptar, pero encontrarlo un poco más arriba de lo previsto",
+   "Aceptar si ya has hecho esa profundidad"
+  ],
+  [
+   "Posible apuro: ganas de llegar rápido a la superficie",
+   "Buena forma: aletea más fuerte para salir",
+   "Normal: el apneísta pesa menos cerca de la superficie",
+   "La flotabilidad positiva toma el relevo en los últimos metros"
+  ],
+  [
+   "Tomarlo como una señal clara de problemas y estar listo para intervenir",
+   "Acercarte y volver a comprobar unos metros más arriba",
+   "Hacer la señal de OK y esperar con calma su respuesta",
+   "Cogerle del brazo y subirlo directo a la superficie"
+  ],
+  [
+   "Quizá un calambre y una subida controlada: no necesariamente una emergencia, pero vigílalo de cerca",
+   "Probablemente empieza una SM: súbelo ahora mismo",
+   "Claramente falta de oxígeno: empieza ya el rescate",
+   "Probablemente un problema de compensación: no hace falta vigilar"
+  ],
+  [
+   "Normalmente aire residual de la compensación que se expande, nada preocupante",
+   "Normalmente señal de que el apneísta suelta aire: prepárate para actuar",
+   "Normalmente aire que se escapa de la máscara: hazle una seña",
+   "Normalmente señal de SM: acércate"
+  ],
+  [
+   "Actuar: mejor ayudar una vez de más que una de menos",
+   "Observarlo un minuto para estar seguro primero",
+   "Avisar al socorrista más cercano y seguir observando",
+   "Preguntar a alguien cercano si también lo ha visto"
+  ]
+ ]
+}
