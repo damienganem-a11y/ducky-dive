@@ -1,0 +1,507 @@
+{
+ "title": "Assetto e caduta libera",
+ "tldr": "Ora la zavorra è affar tuo. Assetto neutro intorno a un terzo della profondità obiettivo (almeno ~10 m). Oltre sei in caduta libera: idrodinamico, testa neutra, rilassato. Non zavorrarti mai troppo per nascondere una tecnica debole.",
+ "src": "Manuale cap. 5",
+ "numbers": [
+  [
+   "⅓",
+   "Regola pratica: assetto neutro a circa un terzo della profondità obiettivo"
+  ],
+  [
+   "≈ 10 m",
+   "Profondità minima sicura di AN per tuffi sotto i 30 m"
+  ],
+  [
+   "10 → 1",
+   "Conto alla rovescia mentale per provare l'assetto neutro"
+  ],
+  [
+   "≈ 4 pinneggiate",
+   "Pinneggiate in più dopo l'AN prima di iniziare la caduta libera"
+  ],
+  [
+   "20 / 25 / 15 m",
+   "30 m in CWTB: pinneggiate forti / pinneggiate rilassate / senza sforzo"
+  ]
+ ],
+ "points": [
+  "Essere <b>troppo pesante</b> è pericoloso (affondi, la risalita è dura). Essere <b>troppo leggero</b> non è per forza sicuro: sprechi energia a lottare contro il galleggiamento in discesa.",
+  "In AIDA2 alla zavorra pensava l'istruttore. In AIDA3 la responsabilità è <b>tua</b>, e impari a usare la caduta libera.",
+  "<b>Archimede:</b> un corpo immerso riceve una spinta verso l'alto pari al <b>peso dell'acqua che sposta</b>. Su di te agiscono due forze: il peso verso il basso, la spinta verso l'alto.",
+  "<b>Assetto neutro (AN):</b> peso = spinta. Resti alla stessa profondità senza sforzo.",
+  "<b>Trovare l'AN:</b> FIM fino alla profondità stimata · tieni il cavo con un anello «OK» tra pollice e indice · lascia l'altra mano e rilassati del tutto, lascia che il corpo derivi e ruoti · conta da <b>10 a 1</b> · sali = troppo in alto, scendi; affondi = troppo in basso, sali · aggiusta di circa <b>un braccio</b> e ripeti. Usa i tuffi di riscaldamento per questo.",
+  "Regola l'AN sulla <b>profondità obiettivo</b> della sessione: troppo in alto (sopra i −10 m) = risalita dura; troppo in basso (oltre i −20 m) = discesa dura.",
+  "Regola pratica: AN a circa <b>⅓ della profondità obiettivo</b>. Conta davvero oltre i 30 m; per tuffi meno profondi tieni l'AN a un minimo sicuro di circa <b>−10 m</b>.",
+  "<b>Un AN alto non sostituisce la tecnica.</b> Fai fatica a lasciare la superficie? Correggi la <b>capovolta</b>. Zavorrarsi troppo per nascondere una tecnica debole è pericoloso.",
+  "Controllo di sicurezza: in superficie devi <b>galleggiare ancora dopo un'espirazione completa</b>. Superarlo non prova che la zavorra sia giusta, ma non superarlo significa che sei decisamente troppo zavorrato.",
+  "<b>Caduta libera:</b> più in basso dell'AN, l'aria nei polmoni e nella muta si comprime, la spinta cala, vince il peso → affondi senza sforzo.",
+  "Pinneggia o tira per prendere velocità; vicino all'AN la stessa velocità costa meno fatica; ancora qualche movimento e <b>scivoli senza propulsione</b>.",
+  "La caduta libera è una fase <b>passiva</b>, come una statica: concentrati su <b>idrodinamica e compensazione</b>. Corpo verticale, <b>testa in linea</b> con il corpo. Distratto? Torna alla tua routine di rilassamento.",
+  "Guardare in basso crea una <b>forma a banana</b> → ti metti in orizzontale → postura a «paracadute» che ti frena, come un paracadutista.",
+  "<b>Direzione (Sunnex e Trubridge):</b> piano sagittale (metà sinistra/destra) = inclinarsi in avanti verso il cavo o indietro allontanandosene, per il peso davanti/dietro o la tensione delle gambe. La parte alta del corpo galleggia di più: un peso vicino alla testa (es. una <b>zavorra da collo</b>) stabilizza, come una freccia. Correggi con piccoli aggiustamenti di testa e collo, sguardo sul cavo.",
+  "Piano frontale (coronale; metà davanti/dietro) = derivare da un lato, per una cintura sbilanciata o una tensione asimmetrica: vedi il cavo spostarsi da un lato. <b>Correggi la causa</b>, presto. In CNF/FIM: ruota un piede verso l'esterno come un timone (piede destro → vai a destra). In CWT le pinne stabilizzano; con la monopinna, distendere di più una gamba ti porta dal lato <b>opposto</b>.",
+  "Risalita: prima lotti contro il galleggiamento negativo (pinneggiate/trazioni forti, idrodinamico), diventa più facile vicino all'AN, poi i polmoni si espandono e <b>risali galleggiando</b>: smetti di muoverti.",
+  "<b>Risparmia ossigeno:</b> solo lo sforzo necessario a mantenere la velocità. 30 m in CWTB con AN a 10 m: pinneggiate forti 0–10 m, alleggerisci 10–20 m, caduta libera 20–30 m, pinneggiate forti 30–20 m, alleggerisci 20–5 m, galleggi 5–0 m. Solo ~20 m forte, ~25 m alleggerendo, ~15 m senza sforzo.",
+  "<b>Disagio in caduta libera?</b> Fermati subito, afferra il cavo, rilassati, risali controllato. Immergiti ascoltando il corpo, non i numeri.",
+  "<b>Allenare la caduta libera:</b> conta le pinneggiate fino all'AN, aggiungine circa <b>4</b> (contando una gamba), fermati, mettiti idrodinamico, osserva la velocità. Dovrebbe restare più o meno uguale; se cala molto ti sei fermato <b>troppo presto</b>: aggiungi un paio di pinneggiate la volta dopo.",
+  "Idrodinamico ≠ rigido: <b>rilassato e allineato</b>, occhi chiusi o sguardo morbido sul cavo.",
+  "<b>Spessore della muta (Matsuno):</b> una muta più spessa richiede più zavorra per lo stesso AN → più galleggiamento in superficie (partenza più dura), più negativo in profondità (caduta libera più veloce, inizio risalita più duro). Una muta più sottile = minore variazione di galleggiamento. La zavorra riguarda <b>tutto il tuffo</b>, non solo la profondità di AN."
+ ],
+ "traps": [
+  "«Se sono un po' leggero sono al sicuro.» Non per forza: fatichi troppo in discesa e sprechi ossigeno.",
+  "«Non riesco a scendere dalla superficie? Aggiungo zavorra.» Falso. Migliora la capovolta. Zavorrarsi troppo è pericoloso.",
+  "«Galleggiare dopo un'espirazione completa prova che la mia zavorra è perfetta.» Falso. Mostra solo che non sei molto troppo zavorrato."
+ ],
+ "qs": [
+  {
+   "q": "Perché essere «troppo leggero» non è per forza sicuro?",
+   "a": [
+    "Fatichi troppo in discesa e sprechi energia a lottare contro il galleggiamento",
+    "Affonderai troppo in fretta",
+    "Causa barotrauma all'orecchio",
+    "Scatena la diuresi da immersione"
+   ],
+   "e": "Troppo galleggiamento positivo significa più lavoro e fatica nella prima metà del tuffo."
+  },
+  {
+   "q": "Cosa afferma il principio di Archimede?",
+   "a": [
+    "Un corpo immerso riceve una spinta verso l'alto pari al peso del fluido spostato",
+    "Il volume di un gas si dimezza quando la pressione raddoppia",
+    "La pressione totale è la somma delle pressioni parziali",
+    "I gas vanno dalla concentrazione alta a quella bassa"
+   ],
+   "e": "Quella spinta si oppone al tuo peso."
+  },
+  {
+   "q": "Che cos'è l'assetto neutro?",
+   "a": [
+    "Il tuo peso è pari alla spinta: resti a quella profondità senza sforzo",
+    "Galleggi in superficie dopo un'espirazione completa",
+    "Affondi lentamente dalla superficie",
+    "Non ti serve zavorra"
+   ],
+   "e": "Né risali né affondi."
+  },
+  {
+   "q": "Quando provi l'assetto neutro sul cavo, come lo tieni?",
+   "a": [
+    "Con un anello «OK» di pollice e indice intorno al cavo, l'altra mano libera",
+    "Con entrambe le mani, stretto",
+    "Non lo tieni",
+    "Con i piedi"
+   ],
+   "e": "Poi rilassati del tutto e lascia che il corpo derivi e ruoti liberamente."
+  },
+  {
+   "q": "Durante la prova di AN conti da 10 a 1 e derivi verso l'alto. Cosa significa?",
+   "a": [
+    "Sei sopra il tuo AN: tira un po' più giù",
+    "Sei sotto il tuo AN: risali",
+    "Sei perfettamente neutro",
+    "Ti serve più zavorra"
+   ],
+   "e": "Salire = troppo in alto. Spostati di circa un braccio e ripeti."
+  },
+  {
+   "q": "Quando aggiusti durante la prova di AN, di quanto ti sposti lungo il cavo?",
+   "a": [
+    "Circa un braccio",
+    "Circa 5 m",
+    "Circa 10 cm",
+    "Circa 3 m"
+   ],
+   "e": "Piccoli passi di circa un braccio, poi conti di nuovo."
+  },
+  {
+   "q": "Qual è un buon momento per cercare il tuo assetto neutro?",
+   "a": [
+    "Durante i tuffi di riscaldamento",
+    "Durante il tentativo massimo",
+    "Durante una tabella CO₂",
+    "Solo in piscina"
+   ],
+   "e": "Può richiedere più tuffi; i riscaldamenti sono ideali."
+  },
+  {
+   "q": "Che problema c'è a mettere l'AN troppo in alto, es. sopra i −10 m?",
+   "a": [
+    "La risalita richiede più sforzo",
+    "La discesa richiede più sforzo",
+    "Non riesci a compensare",
+    "La caduta libera inizia troppo in basso"
+   ],
+   "e": "Troppo in alto = pesante in profondità = risalita più dura. Troppo in basso (oltre i −20 m) = discesa più dura."
+  },
+  {
+   "q": "Qual è la regola pratica per regolare l'assetto neutro?",
+   "a": [
+    "Circa un terzo della profondità obiettivo",
+    "Metà della profondità obiettivo",
+    "In superficie",
+    "Alla profondità obiettivo"
+   ],
+   "e": "Circa ⅓ della profondità obiettivo; per tuffi meno profondi tieni un minimo sicuro di circa −10 m."
+  },
+  {
+   "q": "Per tuffi sotto i 30 m circa, dove si tiene di solito l'AN?",
+   "a": [
+    "A un minimo sicuro di circa −10 m",
+    "A −3 m",
+    "A −25 m",
+    "Al piattello sul fondo"
+   ],
+   "e": "La regola del ⅓ conta soprattutto oltre i 30 m. Più in superficie, tieni circa −10 m."
+  },
+  {
+   "q": "A ogni tuffo fai fatica a lasciare la superficie. Qual è la soluzione giusta?",
+   "a": [
+    "Lavorare sulla tecnica della capovolta",
+    "Aggiungere zavorra",
+    "Mettere l'AN a −3 m",
+    "Iperventilare prima"
+   ],
+   "e": "Zavorrarsi troppo per compensare la tecnica è pericoloso."
+  },
+  {
+   "q": "Quale semplice controllo in superficie ti dice che non sei molto troppo zavorrato?",
+   "a": [
+    "Galleggi ancora dopo un'espirazione completa",
+    "Affondi dopo un'inspirazione completa",
+    "Galleggi a polmoni pieni",
+    "Il tuo compagno riesce a sollevarti"
+   ],
+   "e": "Se cominci ad affondare dopo un'espirazione completa, sei pericolosamente pesante. Superarlo però non prova una zavorra perfetta."
+  },
+  {
+   "q": "Perché cominci ad affondare da solo (caduta libera) una volta sotto l'AN?",
+   "a": [
+    "L'aria di polmoni e muta si comprime, quindi la spinta cala e vince il peso",
+    "L'acqua diventa più densa",
+    "La risposta di immersione ti tira giù",
+    "La cintura di zavorra diventa più pesante"
+   ],
+   "e": "Meno volume = meno spinta."
+  },
+  {
+   "q": "Su cosa devi concentrarti durante la caduta libera?",
+   "a": [
+    "Idrodinamica e compensazione, restando rilassato",
+    "Pinneggiare più forte",
+    "Guardare il piattello in basso",
+    "Tenere stretto il cavo"
+   ],
+   "e": "È una fase passiva, simile a un'apnea statica."
+  },
+  {
+   "q": "Perché tenere la testa in linea con il corpo in caduta libera?",
+   "a": [
+    "Guardare in basso crea una forma a banana che ti frena, fino a una postura a «paracadute»",
+    "Aiuta a compensare con la Valsalva",
+    "Guardare in basso ti fa scendere più veloce",
+    "Serve solo per le foto"
+   ],
+   "e": "Testa in linea = verticale e idrodinamico."
+  },
+  {
+   "q": "In caduta libera continui a inclinarti in avanti verso il cavo. Come correggi?",
+   "a": [
+    "Con piccoli aggiustamenti di testa e collo, sguardo sul cavo",
+    "Pinneggiando forte con una gamba",
+    "Afferrando il cavo con due mani",
+    "Guardando verso la superficie"
+   ],
+   "e": "Le deviazioni sagittali si correggono con lievi aggiustamenti di testa e collo; un peso vicino alla testa aiuta."
+  },
+  {
+   "q": "Perché un peso vicino alla testa (es. una zavorra da collo) stabilizza la caduta libera?",
+   "a": [
+    "La parte alta del corpo galleggia di più; un peso vicino alla testa funziona come in una freccia ben bilanciata",
+    "Aiuta la compensazione",
+    "Scalda il collo",
+    "Ti rende più leggero in profondità"
+   ],
+   "e": "A testa in giù con un torace che galleggia si è instabili, come una freccia con le piume pesanti."
+  },
+  {
+   "q": "In caduta libera continui a derivare da un lato. Qual è la prima cosa da fare?",
+   "a": [
+    "Trovare e correggere la causa, es. una cintura sbilanciata o una tensione asimmetrica",
+    "Compensare nuotando di lato",
+    "Ignorarlo",
+    "Aggiungere zavorra"
+   ],
+   "e": "Le deviazioni frontali vanno corrette alla fonte, e presto."
+  },
+  {
+   "q": "In FIM o CNF, come ti dirigi verso destra durante la caduta libera?",
+   "a": [
+    "Ruotando un po' il piede destro verso l'esterno, come un timone",
+    "Girando la testa a sinistra",
+    "Alzando il braccio sinistro",
+    "Pinneggiando con la gamba sinistra"
+   ],
+   "e": "Più resistenza da un lato ti fa girare da quel lato."
+  },
+  {
+   "q": "Con la monopinna, distendere una gamba un po' più dell'altra ti porta…",
+   "a": [
+    "Dal lato opposto",
+    "Dallo stesso lato",
+    "Dritto in basso, più veloce",
+    "Indietro, lontano dal cavo"
+   ],
+   "e": "Con la monopinna l'effetto va dal lato opposto."
+  },
+  {
+   "q": "In risalita, quando puoi smettere di muoverti?",
+   "a": [
+    "Superato l'AN, quando l'aria dei polmoni che si espande ti fa risalire",
+    "Subito dopo la virata",
+    "Solo in superficie",
+    "Mai"
+   ],
+   "e": "Dopo l'AN, ancora qualche movimento e poi risali galleggiando senza sforzo."
+  },
+  {
+   "q": "Nell'esempio del manuale, 30 m in CWTB con AN a 10 m, quale fase è in caduta libera?",
+   "a": [
+    "La discesa da 20 a 30 m",
+    "La discesa da 0 a 10 m",
+    "La risalita da 30 a 20 m",
+    "La risalita da 5 a 0 m"
+   ],
+   "e": "0–10 pinneggiate forti, 10–20 alleggerisci, 20–30 caduta libera; poi 30–20 forte, 20–5 alleggerisci, 5–0 galleggi."
+  },
+  {
+   "q": "Nello stesso esempio a 30 m, quanti metri si pinneggiano forte, circa?",
+   "a": [
+    "Circa 20 m",
+    "Circa 60 m",
+    "Circa 5 m",
+    "Circa 45 m"
+   ],
+   "e": "~20 m forte, ~25 m alleggerendo, ~15 m senza sforzo. Molto meno di una nuotata orizzontale di 60 m."
+  },
+  {
+   "q": "Senti un disagio durante la caduta libera. Cosa fai?",
+   "a": [
+    "Fermi subito la discesa, afferri il cavo, ti rilassi, risali controllato",
+    "Continui, è quasi il fondo",
+    "Pinneggi più forte per arrivare al piattello",
+    "Fai una virata a paracadute"
+   ],
+   "e": "Immergiti ascoltando il corpo, non i numeri."
+  },
+  {
+   "q": "Come inizi ad allenare la caduta libera in CWTB?",
+   "a": [
+    "Contando le pinneggiate fino all'AN, aggiungendone circa 4, poi fermandoti idrodinamico",
+    "Smettendo di pinneggiare a 2 m",
+    "Pinneggiando fino al piattello",
+    "Iniziando la caduta libera esattamente all'AN"
+   ],
+   "e": "Conta una gamba sola per essere costante, poi osserva la velocità."
+  },
+  {
+   "q": "Quando smetti di pinneggiare, la velocità cala molto. Cosa significa?",
+   "a": [
+    "Ti sei fermato troppo presto: aggiungi un paio di pinneggiate la prossima volta",
+    "Sei troppo zavorrato",
+    "Il tuo AN è troppo profondo",
+    "Caduta libera perfetta"
+   ],
+   "e": "La velocità dovrebbe restare più o meno come quando pinneggi."
+  },
+  {
+   "q": "Cosa significa «idrodinamico» in caduta libera?",
+   "a": [
+    "Rilassato e allineato, non rigido",
+    "Tutti i muscoli contratti",
+    "Braccia aperte per l'equilibrio",
+    "Gambe piegate per frenare"
+   ],
+   "e": "La tensione spreca energia. Resta rilassato, testa in linea, occhi chiusi o sguardo morbido sul cavo."
+  },
+  {
+   "q": "Rispetto a una muta sottile (stessa profondità di AN), una muta spessa ti rende…",
+   "a": [
+    "Più galleggiante all'inizio, più negativo in profondità",
+    "Meno galleggiante all'inizio, più galleggiante in profondità",
+    "Esattamente uguale per tutto il tuffo",
+    "Neutro ovunque"
+   ],
+   "e": "Più neoprene comprimibile = variazione di galleggiamento maggiore: partenza più dura, caduta libera più veloce, inizio risalita più duro."
+  }
+ ],
+ "hard": [
+  [
+   "Fatichi troppo in discesa e sprechi energia a lottare contro il galleggiamento",
+   "Fatichi troppo in risalita e sprechi energia alla fine",
+   "Non arrivi alla caduta libera, quindi non riesci a compensare",
+   "Risali troppo in fretta in superficie e rischi la sincope"
+  ],
+  [
+   "Un corpo immerso riceve una spinta verso l'alto pari al peso del fluido spostato",
+   "Un corpo immerso riceve una spinta verso l'alto pari al proprio peso",
+   "Un corpo immerso riceve una spinta verso l'alto pari al volume del fluido spostato",
+   "Un corpo immerso riceve una spinta verso l'alto che cresce con la profondità"
+  ],
+  [
+   "Il tuo peso è pari alla spinta: resti a quella profondità senza sforzo",
+   "Il tuo peso è pari alla spinta: galleggi in superficie dopo un'espirazione",
+   "Il tuo peso supera di poco la spinta: affondi lentamente",
+   "Il tuo peso è pari alla pressione dell'acqua a quella profondità"
+  ],
+  [
+   "Con un anello «OK» di pollice e indice intorno al cavo, l'altra mano libera",
+   "Con una mano che stringe leggermente il cavo, l'altra sul lanyard",
+   "Con le due mani che formano un anello largo intorno al cavo",
+   "Con il lanyard agganciato e le due mani libere"
+  ],
+  [
+   "Sei sopra il tuo AN: tira un po' più giù",
+   "Sei sotto il tuo AN: risali un poco",
+   "Sei sopra il tuo AN: ti serve più zavorra",
+   "Sei sotto il tuo AN: ti serve meno zavorra"
+  ],
+  [
+   "Circa un braccio",
+   "Circa due braccia",
+   "Circa 50 cm",
+   "Circa 1–2 m"
+  ],
+  [
+   "Durante i tuffi di riscaldamento",
+   "Durante il primo tentativo massimo della giornata",
+   "Durante l'ultimo tuffo della sessione",
+   "In superficie, prima di qualsiasi tuffo"
+  ],
+  [
+   "La risalita richiede più sforzo",
+   "La discesa richiede più sforzo",
+   "Non arrivi affatto alla caduta libera",
+   "La virata sul fondo diventa più difficile"
+  ],
+  [
+   "Circa un terzo della profondità obiettivo",
+   "Circa metà della profondità obiettivo",
+   "Circa un quarto della profondità obiettivo",
+   "Circa due terzi della profondità obiettivo"
+  ],
+  [
+   "A un minimo sicuro di circa −10 m",
+   "A un minimo sicuro di circa −5 m",
+   "A circa −15 m",
+   "A un terzo della profondità, anche se sopra i −10 m"
+  ],
+  [
+   "Lavorare sulla tecnica della capovolta",
+   "Aggiungere un po' più di zavorra",
+   "Pinneggiare più forte nei primi metri",
+   "Mettere l'AN un po' più in alto"
+  ],
+  [
+   "Galleggi ancora dopo un'espirazione completa",
+   "Galleggi dopo un'inspirazione completa",
+   "Affondi lentamente dopo un'espirazione completa",
+   "Resti orizzontale in superficie senza pinneggiare"
+  ],
+  [
+   "L'aria di polmoni e muta si comprime, quindi la spinta cala e vince il peso",
+   "La densità dell'acqua aumenta, quindi lo stesso peso tira di più",
+   "L'aria di polmoni e muta si espande, quindi la spinta cala",
+   "Il blood shift aggiunge peso al torace"
+  ],
+  [
+   "Idrodinamica e compensazione, restando rilassato",
+   "Idrodinamica e pinneggiate lente e regolari",
+   "Tenere il cavo e compensare a ogni metro",
+   "Guardare il piattello per valutare la velocità"
+  ],
+  [
+   "Guardare in basso crea una forma a banana che ti frena, fino a una postura a «paracadute»",
+   "Guardare in basso chiude le tube di Eustachio e rende difficile compensare",
+   "Guardare in basso ti fa inclinare in avanti verso il cavo",
+   "Guardare in basso aumenta la resistenza della maschera"
+  ],
+  [
+   "Con piccoli aggiustamenti di testa e collo, sguardo sul cavo",
+   "Con piccoli movimenti delle braccia, sguardo verso il fondo",
+   "Con piccole pinneggiate di una pinna, sguardo sul cavo",
+   "Con piccole rotazioni delle spalle, sguardo in basso"
+  ],
+  [
+   "La parte alta del corpo galleggia di più; un peso vicino alla testa funziona come in una freccia ben bilanciata",
+   "La parte bassa galleggia di più; un peso vicino alla testa solleva le gambe",
+   "La parte alta galleggia di meno; un peso vicino alla testa aggiunge velocità",
+   "Aiuta a tenere la testa bassa e il collo rilassato"
+  ],
+  [
+   "Trovare e correggere la causa, es. una cintura sbilanciata o una tensione asimmetrica",
+   "Riportarti in linea con un piccolo timone del piede, e farlo a ogni tuffo",
+   "Tenere leggermente il cavo con una mano per restarci vicino",
+   "Girare la testa dall'altro lato per riequilibrare il corpo"
+  ],
+  [
+   "Ruotando un po' il piede destro verso l'esterno, come un timone",
+   "Ruotando un po' il piede sinistro verso l'esterno, come un timone",
+   "Girando un po' la testa a destra",
+   "Abbassando un po' la spalla destra"
+  ],
+  [
+   "Dal lato opposto",
+   "Dallo stesso lato",
+   "Indietro, lontano dal cavo",
+   "In avanti, verso il cavo"
+  ],
+  [
+   "Superato l'AN, quando l'aria dei polmoni che si espande ti fa risalire",
+   "A metà profondità, qualunque sia il tuo AN",
+   "Superata di nuovo la profondità di caduta libera",
+   "Appena arriva lo stimolo a respirare"
+  ],
+  [
+   "La discesa da 20 a 30 m",
+   "La discesa da 10 a 30 m",
+   "La discesa da 15 a 30 m",
+   "La discesa da 10 a 20 m"
+  ],
+  [
+   "Circa 20 m",
+   "Circa 30 m",
+   "Circa 10 m",
+   "Circa 40 m"
+  ],
+  [
+   "Fermi subito la discesa, afferri il cavo, ti rilassi, risali controllato",
+   "Rallenti allargando le braccia, poi continui piano",
+   "Compensi di nuovo, e continui se passa",
+   "Giri subito e pinneggi forte verso la superficie"
+  ],
+  [
+   "Contando le pinneggiate fino all'AN, aggiungendone circa 4, poi fermandoti idrodinamico",
+   "Contando le pinneggiate fino all'AN, poi fermandoti idrodinamico",
+   "Contando le pinneggiate fino al fondo e dimezzandole la volta dopo",
+   "Contando le pinneggiate fino all'AN, aggiungendone circa 10, poi fermandoti"
+  ],
+  [
+   "Ti sei fermato troppo presto: aggiungi un paio di pinneggiate la prossima volta",
+   "Ti sei fermato troppo tardi: togli un paio di pinneggiate",
+   "Sei poco zavorrato: aggiungi zavorra",
+   "La posizione della testa è sbagliata: guarda in basso"
+  ],
+  [
+   "Rilassato e allineato, non rigido",
+   "Teso e dritto, non rilassato",
+   "Rilassato, con le braccia un po' aperte",
+   "Allineato, con le ginocchia un po' piegate"
+  ],
+  [
+   "Più galleggiante all'inizio, più negativo in profondità",
+   "Più galleggiante all'inizio e in profondità",
+   "Meno galleggiante all'inizio, più negativo in profondità",
+   "Uguale all'inizio, più negativo in profondità"
+  ]
+ ]
+}

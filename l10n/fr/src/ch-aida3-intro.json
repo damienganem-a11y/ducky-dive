@@ -1,0 +1,376 @@
+{
+ "title": "AIDA3 : le niveau supérieur",
+ "tldr": "AIDA2 t'a appris les bases en sécurité. AIDA3 t'apprend à t'entraîner et à progresser méthodiquement. Règle d'or : la performance vient d'une bonne technique et de la bonne approche, jamais du fait de forcer au-delà de tes limites.",
+ "src": "Manuel ch. 1",
+ "numbers": [
+  [
+   "18+",
+   "Âge minimum (16 ans avec l'accord d'un parent ou tuteur)"
+  ],
+  [
+   "3 · 2 · 4",
+   "Minimum de cours théoriques · séances piscine · séances en milieu naturel"
+  ],
+  [
+   "30 m",
+   "Profondeur max du niveau AIDA3"
+  ],
+  [
+   "2:45 · 55 m · 24 m",
+   "Épreuves AIDA3 : STA · DYNB · CWTB"
+  ],
+  [
+   "2:00 · 40 m · 12–20 m",
+   "Compétences de passerelle pour entrer en AIDA3 : STA · DYNB · CWTB (comme AIDA2)"
+  ],
+  [
+   "1 jour",
+   "Durée minimale d'une évaluation de passerelle (Crossover)"
+  ]
+ ],
+ "points": [
+  "AIDA3 est le cours <b>Advanced Freediver</b> : on passe de l'apprentissage des principes de base à l'<b>entraînement et la progression méthodiques</b>.",
+  "État d'esprit : <b>la performance doit venir d'une bonne approche et d'une bonne technique</b>, jamais du fait de dépasser tes limites.",
+  "AIDA est une référence mondiale de l'enseignement de l'apnée depuis <b>1992</b>, et ses supports sont régulièrement révisés (connaissances, pratique de la compétition, recherche médicale).",
+  "<b>Prérequis :</b> 18 ans et plus (16 avec l'accord d'un parent ou tuteur) · AIDA2 <b>ou</b> une évaluation de passerelle réussie · questionnaire médical et décharge de responsabilité selon les cas.",
+  "<b>Cours :</b> au moins 3 cours théoriques, 2 séances en piscine, 4 séances en milieu naturel. Un <b>examen écrit après le 3e cours théorique</b>, puis l'instructeur revoit les réponses avec toi pour combler chaque lacune.",
+  "Le manuel ne <b>remplace pas</b> les cours théoriques en présentiel. Tu discutes de ta compréhension grâce aux <b>Knowledge Reviews</b> (révisions) à la fin de chaque chapitre.",
+  "<b>Évaluation de passerelle (Crossover) :</b> pour les apnéistes certifiés par une autre organisation, ou les apnéistes, chasseurs ou sportifs expérimentés sans certification. Tu montres les compétences AIDA2 : STA de plus de 2 min, DYNB de plus de 40 m, CWTB 12–20 m, une démo de FIM, binôme et sauvetage dans toutes les disciplines.",
+  "Les compétences doivent montrer une <b>technique solide</b> : atteindre −12 m ne suffit pas. Canard efficace, orientation sur le câble, hydrodynamisme, palmage, équilibrage, virage contrôlé, utilisation de la flottabilité à la remontée.",
+  "Format de l'évaluation : au moins <b>1 séance en salle, 1 en piscine et 1 en milieu naturel</b>, sur au moins une journée. Pas prêt ? L'instructeur peut proposer un entraînement supplémentaire. Ni l'évaluation ni les séances en plus ne font partie d'AIDA3.",
+  "Un <b>tableau d'équivalence entre organisations</b> aide les apnéistes d'autres organisations à trouver leur niveau (AIDA3 est à côté par ex. de PADI/SSI Advanced, Molchanovs Wave 2).",
+  "<b>Questionnaire médical :</b> que des « NON » = c'est bon. Un seul « OUI » = autorisation écrite d'un médecin <b>avant</b> le cours. Sois honnête, même pour une petite opération ou un asthme léger. Emporte les papiers si tu pars sur une île isolée.",
+  "Dans certains pays, les auto-déclarations n'ont pas de valeur légale, et il te faudra peut-être un <b>certificat médical de non-contre-indication</b> d'un médecin.",
+  "<b>Décharge de responsabilité :</b> signée avant toute activité dans l'eau. Elle confirme que tu connais les risques et que tu acceptes ta <b>responsabilité personnelle</b>. Les cours AIDA ont un bilan de sécurité exemplaire depuis plus de 25 ans.",
+  "<b>L'échelle :</b> AIDA1 (10 m) · AIDA2 (20 m, STA 2:00, DYNB 40, CWTB 12) · AIDA3 (30 m, STA 2:45, DYNB 55, CWTB 24) · AIDA4 (38 m, STA 3:30, DYNB 70, CWTB 32, premiers secours). AIDA3 Pool : STA 2:45, DYNB 55."
+ ],
+ "traps": [
+  "« Atteindre −12 m suffit pour réussir la passerelle. » Faux. La technique compte : canard, hydrodynamisme, équilibrage, virage, remontée.",
+  "« L'évaluation de passerelle est le premier jour d'AIDA3. » Faux. L'évaluation et l'éventuel entraînement en plus ne font pas partie du cours.",
+  "« Le manuel remplace les cours théoriques. » Faux. Tu discutes toujours des Knowledge Reviews avec ton instructeur et tu passes un examen écrit."
+ ],
+ "qs": [
+  {
+   "q": "Quel est le grand changement entre AIDA2 et AIDA3 ?",
+   "a": [
+    "Apprendre à s'entraîner et à progresser méthodiquement",
+    "Apprendre à plonger sans binôme",
+    "Passer des palmes à la monopalme",
+    "Apprendre à juger les compétitions"
+   ],
+   "e": "AIDA1 et 2 portent sur les bases en sécurité. AIDA3 porte sur l'entraînement et l'amélioration de tes compétences, pas à pas, en sécurité."
+  },
+  {
+   "q": "Selon le manuel AIDA3, d'où doit venir la performance ?",
+   "a": [
+    "D'une bonne approche et d'une technique correcte",
+    "De dépasser un peu tes limites à chaque séance",
+    "D'un entraînement maximal de tolérance au CO₂",
+    "D'un lestage plus lourd"
+   ],
+   "e": "La performance découle de la technique et de la bonne approche, jamais du fait de forcer au-delà de tes limites."
+  },
+  {
+   "q": "Depuis quand AIDA est-elle une référence mondiale de l'enseignement de l'apnée ?",
+   "a": [
+    "Depuis sa fondation en 1992",
+    "Depuis 2002",
+    "Depuis 1974",
+    "Depuis 2010"
+   ],
+   "e": "AIDA a été fondée en 1992 et révise sans cesse ses supports avec les nouvelles connaissances et la recherche médicale."
+  },
+  {
+   "q": "Quel est l'âge minimum pour s'inscrire en AIDA3 ?",
+   "a": [
+    "18 ans, ou 16 avec l'accord d'un parent ou tuteur",
+    "16 ans sans condition",
+    "14 ans avec accord",
+    "21 ans"
+   ],
+   "e": "18 ans, ou 16 avec l'accord d'un parent ou d'un tuteur."
+  },
+  {
+   "q": "Lequel de ces éléments est un prérequis pour AIDA3 ?",
+   "a": [
+    "La certification AIDA2 ou une évaluation de passerelle AIDA réussie",
+    "AIDA4 Master Freediver",
+    "Un certificat de premiers secours",
+    "Un niveau de plongée bouteille Open Water"
+   ],
+   "e": "Il faut AIDA2 ou une évaluation de passerelle réussie, plus le questionnaire médical et la décharge de responsabilité selon les cas."
+  },
+  {
+   "q": "Quelle est la structure minimale d'un cours AIDA3 ?",
+   "a": [
+    "3 cours théoriques, 2 séances piscine, 4 séances en milieu naturel",
+    "2 cours théoriques, 2 séances piscine, 2 séances en milieu naturel",
+    "3 cours théoriques, 4 séances piscine, 2 séances en milieu naturel",
+    "1 cours théorique, 1 séance piscine, 6 séances en milieu naturel"
+   ],
+   "e": "Au moins 3 cours théoriques, 2 séances piscine et 4 séances en milieu naturel."
+  },
+  {
+   "q": "Quand passe-t-on l'examen écrit d'AIDA3 ?",
+   "a": [
+    "Après le troisième cours théorique",
+    "Avant la première séance en piscine",
+    "Le dernier jour en milieu naturel",
+    "En ligne avant le début du cours"
+   ],
+   "e": "L'examen écrit a lieu après le 3e cours théorique. Ensuite, l'instructeur revoit les réponses avec toi."
+  },
+  {
+   "q": "Que se passe-t-il une fois l'examen écrit terminé ?",
+   "a": [
+    "L'instructeur revoit les réponses avec toi pour combler les lacunes",
+    "Tu reçois seulement ta note, sans discussion",
+    "Tu dois le repasser une semaine plus tard",
+    "Il est envoyé au siège d'AIDA pour être corrigé"
+   ],
+   "e": "L'instructeur discute de l'examen avec toi pour combler chaque connaissance manquante."
+  },
+  {
+   "q": "Qui peut passer l'évaluation de passerelle AIDA (Crossover) ?",
+   "a": [
+    "Les apnéistes certifiés par une autre organisation, ou les apnéistes, chasseurs ou sportifs expérimentés sans certification",
+    "Seulement les titulaires d'AIDA1",
+    "Seulement les instructeurs AIDA d'autres pays",
+    "Quiconque a échoué à l'examen AIDA3"
+   ],
+   "e": "Elle s'adresse aux personnes certifiées par une autre organisation, ou ayant une vraie expérience sans certificat."
+  },
+  {
+   "q": "Quelles compétences dois-tu montrer lors d'une évaluation de passerelle pour entrer en AIDA3 ?",
+   "a": [
+    "STA de plus de 2 min, DYNB de plus de 40 m, CWTB 12–20 m, démo de FIM, binôme et sauvetage",
+    "STA 2:45, DYNB 55 m, CWTB 24 m",
+    "STA 3:30, DYNB 70 m, CWTB 32 m",
+    "STA 1:30, DYNB 25 m, CWTB 10 m"
+   ],
+   "e": "Les mêmes compétences que pour la certification AIDA2 : STA de plus de 2:00, DYNB de plus de 40 m, CWTB 12–20 m, une démo de FIM, binôme et sauvetage dans toutes les disciplines."
+  },
+  {
+   "q": "Lors d'une passerelle, un apnéiste atteint −12 m avec un canard brouillon et un mauvais hydrodynamisme. Est-ce suffisant ?",
+   "a": [
+    "Non : les compétences doivent être montrées avec une technique solide",
+    "Oui : c'est la profondeur qui compte",
+    "Oui, si le temps de plongée est assez long",
+    "Seulement si c'est en FIM"
+   ],
+   "e": "Canard, orientation sur le câble, hydrodynamisme, palmage, équilibrage, virage et utilisation de la flottabilité : tout compte."
+  },
+  {
+   "q": "Quel est le format minimal d'une évaluation de passerelle ?",
+   "a": [
+    "1 séance en salle, 1 en piscine et 1 en milieu naturel, sur au moins une journée",
+    "Une seule séance en milieu naturel",
+    "Un test écrit seulement",
+    "3 jours avec un cours AIDA2 complet"
+   ],
+   "e": "Au moins une séance en salle, une en piscine ou en eau abritée et une en milieu naturel, sur au moins une journée."
+  },
+  {
+   "q": "L'évaluation de passerelle et les éventuelles séances en plus font-elles partie du cours AIDA3 ?",
+   "a": [
+    "Non, ni l'une ni les autres",
+    "Oui, toutes comptent comme séances AIDA3",
+    "Seulement l'évaluation",
+    "Seulement l'entraînement en plus"
+   ],
+   "e": "Les deux ont lieu avant le cours AIDA3, en dehors de celui-ci."
+  },
+  {
+   "q": "Tu as répondu « OUI » à une question du questionnaire médical AIDA. Et maintenant ?",
+   "a": [
+    "Obtenir l'autorisation écrite d'un médecin avant le début du cours",
+    "Le dire à l'instructeur le 3e jour",
+    "Rien, ce n'est qu'une formalité",
+    "Sauter seulement les séances en milieu naturel"
+   ],
+   "e": "Le moindre OUI demande une autorisation médicale écrite d'un médecin qualifié avant le cours."
+  },
+  {
+   "q": "Faut-il mentionner un asthme léger ou une petite opération passée sur le questionnaire médical, même s'ils n'y figurent pas ?",
+   "a": [
+    "Oui, sois totalement honnête pour que le médecin ait une vue complète",
+    "Non, seuls les éléments listés comptent",
+    "Seulement si c'était dans l'année",
+    "Seulement si l'instructeur le demande"
+   ],
+   "e": "Le manuel te demande d'être honnête sur tout, y compris ce qui n'est pas explicitement listé."
+  },
+  {
+   "q": "Dans certains pays, les auto-déclarations médicales n'ont pas de valeur légale. Que te faudra-t-il à la place ?",
+   "a": [
+    "Un examen médical et un certificat de non-contre-indication d'un médecin",
+    "Une lettre de ton ancien instructeur",
+    "Rien du tout",
+    "Seulement une décharge signée"
+   ],
+   "e": "Certains pays exigent un certificat médical de non-contre-indication avant le cours."
+  },
+  {
+   "q": "Que confirme la décharge de responsabilité AIDA ?",
+   "a": [
+    "Que tu connais les risques de l'apnée et acceptes ta responsabilité personnelle",
+    "Qu'AIDA couvre tous les frais médicaux",
+    "Que l'instructeur est responsable de tes erreurs",
+    "Que tu es apte médicalement"
+   ],
+   "e": "Elle indique que tu as conscience des risques et que la responsabilité personnelle fait partie d'une pratique sûre."
+  },
+  {
+   "q": "Quelle est la profondeur maximale du niveau AIDA3 ?",
+   "a": [
+    "30 m",
+    "20 m",
+    "38 m",
+    "40 m"
+   ],
+   "e": "AIDA3 va jusqu'à 30 m. AIDA2, c'est 20 m ; AIDA4, 38 m."
+  },
+  {
+   "q": "Quelles sont les épreuves dans l'eau d'AIDA3 ?",
+   "a": [
+    "STA 2:45 · DYNB 55 m · CWTB 24 m",
+    "STA 2:00 · DYNB 40 m · CWTB 12 m",
+    "STA 3:30 · DYNB 70 m · CWTB 32 m",
+    "STA 3:00 · DYNB 50 m · CWTB 30 m"
+   ],
+   "e": "AIDA3 : statique 2:45, dynamique en bipalmes 55 m, poids constant en bipalmes 24 m."
+  },
+  {
+   "q": "Quelles sont les épreuves d'AIDA4 ?",
+   "a": [
+    "38 m max · STA 3:30 · DYNB 70 m · CWTB 32 m · premiers secours",
+    "30 m max · STA 2:45 · DYNB 55 m · CWTB 24 m",
+    "40 m max · STA 4:00 · DYNB 90 m · CWTB 40 m",
+    "35 m max · STA 3:00 · DYNB 60 m · CWTB 30 m"
+   ],
+   "e": "AIDA4 Master Freediver : 38 m max, STA 3:30, DYNB 70, CWTB 32, plus les premiers secours."
+  }
+ ],
+ "hard": [
+  [
+   "Apprendre à s'entraîner et à progresser méthodiquement",
+   "Apprendre à descendre plus profond avec un meilleur équilibrage",
+   "Apprendre à diriger une équipe de binômes en sécurité",
+   "Apprendre à gérer des apnées statiques plus longues"
+  ],
+  [
+   "D'une bonne approche et d'une technique correcte",
+   "D'un lestage correct et d'un matériel adapté",
+   "D'un entraînement régulier et d'une profondeur augmentée peu à peu",
+   "De la relaxation et d'une forte réponse d'immersion"
+  ],
+  [
+   "Depuis sa fondation en 1992",
+   "Depuis sa fondation en 1996",
+   "Depuis sa fondation en 1988",
+   "Depuis son premier championnat du monde en 1998"
+  ],
+  [
+   "18 ans, ou 16 avec l'accord d'un parent ou tuteur",
+   "16 ans, ou 14 avec l'accord d'un parent ou tuteur",
+   "18 ans, sans exception",
+   "18 ans, ou 15 avec l'accord d'un parent ou tuteur"
+  ],
+  [
+   "La certification AIDA2 ou une évaluation de passerelle AIDA réussie",
+   "La certification AIDA2 et un certificat de premiers secours",
+   "La certification AIDA2 et au moins 20 plongées enregistrées",
+   "La certification AIDA2 ou un niveau Advanced en plongée bouteille"
+  ],
+  [
+   "3 cours théoriques, 2 séances piscine, 4 séances en milieu naturel",
+   "3 cours théoriques, 3 séances piscine, 3 séances en milieu naturel",
+   "2 cours théoriques, 2 séances piscine, 4 séances en milieu naturel",
+   "3 cours théoriques, 2 séances piscine, 3 séances en milieu naturel"
+  ],
+  [
+   "Après le troisième cours théorique",
+   "Après le deuxième cours théorique",
+   "Après la dernière séance en piscine",
+   "Avant la première séance en milieu naturel"
+  ],
+  [
+   "L'instructeur revoit les réponses avec toi pour combler les lacunes",
+   "L'instructeur te donne la note et les questions ratées à revoir seul",
+   "Tu ne réussis que si tu obtiens 100 % après la correction",
+   "L'instructeur envoie les résultats à AIDA avant toute discussion"
+  ],
+  [
+   "Les apnéistes certifiés par une autre organisation, ou les apnéistes, chasseurs ou sportifs expérimentés sans certification",
+   "Seulement les apnéistes certifiés par une autre organisation à un niveau équivalent",
+   "Seulement les chasseurs et sportifs sans aucune certification d'apnée",
+   "Les apnéistes certifiés par une autre organisation, mais seulement depuis moins de 2 ans"
+  ],
+  [
+   "STA de plus de 2 min, DYNB de plus de 40 m, CWTB 12–20 m, démo de FIM, binôme et sauvetage",
+   "STA de plus de 2 min, DYNB de plus de 40 m, CWTB 12–20 m, sans sauvetage",
+   "STA de plus de 2:45, DYNB de plus de 55 m, CWTB 20–24 m, démo de FIM, binôme et sauvetage",
+   "STA de plus de 1:30, DYNB de plus de 25 m, CWTB 10–12 m, démo de FIM, binôme et sauvetage"
+  ],
+  [
+   "Non : les compétences doivent être montrées avec une technique solide",
+   "Oui : la profondeur suffit si le protocole de surface est propre",
+   "Non : la plongée doit atteindre au moins −16 m",
+   "Oui, tant que l'apnéiste est détendu à la remontée"
+  ],
+  [
+   "1 séance en salle, 1 en piscine et 1 en milieu naturel, sur au moins une journée",
+   "1 séance en piscine et 1 en milieu naturel, sur au moins une journée",
+   "1 séance en salle, 1 en piscine et 1 en milieu naturel, sur au moins deux jours",
+   "1 séance en salle et 2 en milieu naturel, sur au moins une journée"
+  ],
+  [
+   "Non, ni l'une ni les autres",
+   "Oui, toutes comptent comme séances AIDA3",
+   "Seulement l'évaluation",
+   "Seulement l'entraînement en plus"
+  ],
+  [
+   "Obtenir l'autorisation écrite d'un médecin avant le début du cours",
+   "Obtenir l'autorisation écrite d'un médecin avant les séances en milieu naturel",
+   "Le dire à l'instructeur, qui décide si tu peux commencer",
+   "Signer la décharge pour prendre la responsabilité"
+  ],
+  [
+   "Oui, sois totalement honnête pour que le médecin ait une vue complète",
+   "Seulement l'asthme, car l'opération n'est pas un risque en apnée",
+   "Seulement si c'était dans les 5 dernières années",
+   "Non, sauf si tu prends encore un traitement"
+  ],
+  [
+   "Un examen médical et un certificat de non-contre-indication d'un médecin",
+   "Un examen médical par n'importe quel instructeur de plongée qualifié",
+   "Un certificat d'aptitude de ta fédération nationale",
+   "Un mot du médecin attestant que tu n'as pas de problème cardiaque"
+  ],
+  [
+   "Que tu connais les risques de l'apnée et acceptes ta responsabilité personnelle",
+   "Que tu connais les risques de l'apnée et es apte médicalement à plonger",
+   "Que tu acceptes les risques et que l'instructeur répond des erreurs",
+   "Que tu as lu le manuel et réussi l'examen théorique"
+  ],
+  [
+   "30 m",
+   "24 m",
+   "32 m",
+   "35 m"
+  ],
+  [
+   "STA 2:45 · DYNB 55 m · CWTB 24 m",
+   "STA 2:45 · DYNB 50 m · CWTB 24 m",
+   "STA 3:00 · DYNB 55 m · CWTB 24 m",
+   "STA 2:45 · DYNB 55 m · CWTB 30 m"
+  ],
+  [
+   "38 m max · STA 3:30 · DYNB 70 m · CWTB 32 m · premiers secours",
+   "40 m max · STA 3:30 · DYNB 70 m · CWTB 32 m · premiers secours",
+   "38 m max · STA 3:30 · DYNB 75 m · CWTB 32 m · premiers secours",
+   "38 m max · STA 3:00 · DYNB 70 m · CWTB 30 m · premiers secours"
+  ]
+ ]
+}

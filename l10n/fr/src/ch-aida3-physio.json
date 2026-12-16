@@ -1,0 +1,538 @@
+{
+ "title": "Sang, gaz et hyperventilation",
+ "tldr": "Le sang transporte l'O₂ et le CO₂. Les gaz diffusent de la concentration forte vers la faible. L'hyperventilation n'ajoute pas d'oxygène : elle retire du CO₂, ce qui masque tes signaux d'alerte, affaiblit la réponse d'immersion et amène l'hypoxie plus tôt.",
+ "src": "Manuel ch. 2",
+ "numbers": [
+  [
+   "60–80 s",
+   "Ce que la plupart des gens tiennent en apnée, même dans de bonnes conditions"
+  ],
+  [
+   "≈ 8 %",
+   "Part du poids du corps constituée par le sang"
+  ],
+  [
+   "4–5 L / 5–6 L",
+   "Volume sanguin : femmes / hommes"
+  ],
+  [
+   "96–99 %",
+   "SpO₂ normale en respirant. Moins de 96 % au repos : ne plonge pas"
+  ],
+  [
+   "≈ 45 %",
+   "SpO₂ à laquelle une syncope peut survenir"
+  ],
+  [
+   "1 cellule",
+   "Épaisseur des parois de l'alvéole et du capillaire"
+  ]
+ ],
+ "points": [
+  "Le sang représente environ <b>8 % du poids du corps</b> : 4–5 L chez les femmes, 5–6 L chez les hommes.",
+  "Les 3 rôles du sang : <b>transport</b> (gaz, nutriments, déchets, hormones, chaleur) · <b>protection</b> contre l'inflammation (globules blancs, anticorps, plaquettes) · <b>régulation</b> du pH et de l'équilibre hydrique.",
+  "Sang = plasma + globules rouges (érythrocytes) + globules blancs (leucocytes) + plaquettes. L'<b>hémoglobine</b>, une protéine riche en fer des globules rouges, transporte l'essentiel de l'O₂ et donne au sang sa couleur rouge.",
+  "Le sang oxygéné est <b>rouge vif</b> ; le sang appauvri en O₂ tire vers le <b>violet</b>. Un <b>oxymètre de pouls</b> au doigt lit cette couleur. La normale est <b>96–99 %</b>. Moins de 96 % en respirant = tu fais un effort ou tu es malade : pas d'apnée.",
+  "<b>Cyanose</b> (« lèvres bleues ») : la peau des lèvres est la plus fine, donc le changement de couleur s'y voit en premier. C'est le <b>premier signal d'alerte</b> que l'O₂ baisse, pas un niveau dangereux, et ça disparaît en quelques respirations. Tu ne la sens pas : <b>ton binôme doit te le dire</b>.",
+  "Des lèvres bleues peuvent aussi signifier le <b>froid</b> : les vaisseaux des lèvres se contractent (vasoconstriction). Réchauffe-toi (nage, soleil) ou termine la séance. Ne plonge pas en ayant froid. Une cyanose qui persiste malgré le réchauffement = consulte un médecin.",
+  "<b>Diffusion</b> = un gaz se déplace de la <b>concentration forte vers la faible</b>. Plus la différence est grande (plus le <b>gradient</b> est fort), plus c'est rapide.",
+  "Les échanges gazeux se font dans les <b>alvéoles</b>, séparées du sang des capillaires par des parois d'<b>une seule cellule</b> d'épaisseur. L'O₂ va de l'air au sang, le CO₂ du sang à l'air.",
+  "L'O₂ sert à produire de l'énergie ; <b>le CO₂ est le principal moteur de l'envie de respirer</b>.",
+  "Les <b>artères</b> emportent le sang <b>loin du cœur</b> (en général riche en O₂). Les <b>veines</b> le ramènent <b>au cœur</b> (en général pauvre en O₂, riche en CO₂). Exception : l'<b>artère pulmonaire</b> porte du sang pauvre en O₂ vers les poumons ; la <b>veine pulmonaire</b> ramène du sang oxygéné au cœur.",
+  "Le trajet de l'O₂ : inspiration → diffusion dans le sang → fixation sur l'hémoglobine → veine pulmonaire vers le cœur → circulation générale vers les tissus → les tissus consomment l'O₂ et produisent du CO₂ (surtout dissous dans le <b>plasma</b>) → retour au cœur → artère pulmonaire vers les poumons → le CO₂ diffuse dans les alvéoles → expiration.",
+  "<b>Hyperventilation</b> = respirer plus que ce que ton activité demande. Elle baisse le CO₂ (<b>hypocapnie</b>) et l'acidité du sang, donc l'envie de respirer arrive tard : syncope avec peu ou pas de signes d'alerte.",
+  "CO₂ bas → <b>vasoconstriction cérébrale</b> → moins de sang et d'O₂ au cerveau. Dans les cas extrêmes, on peut faire une syncope <b>en respirant encore en surface</b>.",
+  "Un CO₂ bas <b>affaiblit aussi la réponse d'immersion</b> (que la montée du CO₂ soutient), donc tu brûles l'O₂ plus vite et l'hypoxie arrive plus tôt.",
+  "<b>Effet Bohr :</b> CO₂ bas → pH plus élevé (plus alcalin) → l'hémoglobine retient l'O₂ <b>plus fortement</b> → moins d'O₂ libéré vers les tissus.",
+  "L'enchaînement : hyperventilation → ↓CO₂ → ↑pH → vasoconstriction cérébrale + effet Bohr → pas de signaux d'alerte + réponse d'immersion plus faible + <b>hypoxie précoce</b>. Elle n'augmente <b>pas</b> vraiment la saturation en O₂."
+ ],
+ "traps": [
+  "« L'hyperventilation te charge en oxygène. » Faux. La saturation change à peine ; elle ne fait que baisser le CO₂.",
+  "« La cyanose veut dire que tu vas faire une syncope. » Faux. C'est un signal d'alerte précoce, et ça peut simplement vouloir dire que tu as froid.",
+  "« Les artères transportent toujours du sang riche en oxygène. » Faux. L'artère pulmonaire porte du sang pauvre en O₂ vers les poumons."
+ ],
+ "qs": [
+  {
+   "q": "Combien de temps la plupart des gens tiennent-ils en apnée, même dans de bonnes conditions ?",
+   "a": [
+    "60–80 secondes",
+    "20–30 secondes",
+    "2–3 minutes",
+    "4 minutes"
+   ],
+   "e": "La plupart s'arrêtent à 60–80 s. Les élèves AIDA2 dépassent déjà les 2 minutes grâce à la physiologie et à la technique."
+  },
+  {
+   "q": "Quelle part environ du poids d'un adulte est constituée de sang ?",
+   "a": [
+    "Environ 8 %",
+    "Environ 2 %",
+    "Environ 20 %",
+    "Environ 35 %"
+   ],
+   "e": "Environ 8 % : 4–5 L chez les femmes, 5–6 L chez les hommes."
+  },
+  {
+   "q": "Quel est le volume sanguin typique d'un homme adulte ?",
+   "a": [
+    "5–6 litres",
+    "2–3 litres",
+    "8–10 litres",
+    "12 litres"
+   ],
+   "e": "5–6 L chez les hommes, 4–5 L chez les femmes, selon la corpulence."
+  },
+  {
+   "q": "Lequel n'est PAS un rôle du sang ?",
+   "a": [
+    "Stocker de l'air pour l'apnée",
+    "Transporter les gaz, les nutriments et la chaleur",
+    "Protéger contre l'inflammation",
+    "Réguler le pH et l'équilibre hydrique"
+   ],
+   "e": "Le sang transporte, protège et régule. L'air est stocké dans les poumons, pas dans le sang."
+  },
+  {
+   "q": "Quel composant du sang transporte la majeure partie de l'oxygène ?",
+   "a": [
+    "L'hémoglobine des globules rouges",
+    "Le plasma",
+    "Les globules blancs",
+    "Les plaquettes"
+   ],
+   "e": "L'hémoglobine, protéine riche en fer des globules rouges, transporte l'essentiel de l'O₂ et donne au sang sa couleur rouge."
+  },
+  {
+   "q": "Quelle est la saturation en oxygène normale d'une personne en bonne santé qui respire ?",
+   "a": [
+    "96–99 %",
+    "85–90 %",
+    "100 % en permanence",
+    "70–80 %"
+   ],
+   "e": "La saturation d'un sang sain en respirant est de 96–99 %."
+  },
+  {
+   "q": "Ton oxymètre affiche 93 % au repos, en respirant normalement, avant une séance. Que fais-tu ?",
+   "a": [
+    "Pas d'apnée ni de plongée : tu fais un effort ou tu es malade",
+    "Quelques tables CO₂ pour la faire monter",
+    "Hyperventiler pour la faire monter, puis plonger",
+    "Plonger mais rester peu profond"
+   ],
+   "e": "Moins de 96 % au repos veut dire que tu fais un effort ou que tu es malade. Saute les apnées."
+  },
+  {
+   "q": "Comment un oxymètre de pouls estime-t-il l'oxygénation ?",
+   "a": [
+    "Il lit la couleur de la lumière qui traverse la peau",
+    "Il mesure le CO₂ de ton souffle",
+    "Il compte tes battements de cœur",
+    "Il mesure la tension artérielle"
+   ],
+   "e": "Le sang riche en O₂ est rouge vif, le sang pauvre en O₂ tire vers le violet. L'oxymètre lit cette couleur."
+  },
+  {
+   "q": "Vers quelle couleur tire le sang appauvri en O₂ ?",
+   "a": [
+    "Le violet",
+    "Le rouge vif",
+    "Le jaune",
+    "Le vert"
+   ],
+   "e": "Le sang oxygéné est rouge vif, le sang appauvri tire vers le violet."
+  },
+  {
+   "q": "Pourquoi la cyanose apparaît-elle d'abord sur les lèvres ?",
+   "a": [
+    "La peau y est la plus fine",
+    "Les lèvres n'ont pas de vaisseaux sanguins",
+    "Les lèvres sont toujours froides",
+    "Les lèvres contiennent plus d'hémoglobine"
+   ],
+   "e": "Une peau fine rend le changement de couleur du sang visible là en premier."
+  },
+  {
+   "q": "Que dit la cyanose à un apnéiste de loisir ?",
+   "a": [
+    "C'est un premier signal d'alerte : l'O₂ a commencé à baisser, tu approches de tes limites",
+    "La syncope est à quelques secondes",
+    "Tes poumons sont blessés",
+    "Tu as hyperventilé"
+   ],
+   "e": "Ce n'est pas un niveau dangereusement bas, mais ça veut dire que tu approches de tes limites. Ça disparaît en quelques respirations."
+  },
+  {
+   "q": "Pourquoi ton binôme est-il important pour la cyanose ?",
+   "a": [
+    "Tu ne la sens pas, donc il doit te le dire",
+    "Il peut la traiter avec de l'oxygène",
+    "Il doit commencer les insufflations",
+    "Elle ne se voit qu'en vidéo"
+   ],
+   "e": "L'apnéiste ne peut pas sentir sa cyanose. C'est au binôme de la signaler."
+  },
+  {
+   "q": "Ton binôme a les lèvres bleues, mais sa plongée était facile. Quelle autre cause possible ?",
+   "a": [
+    "Le froid : vasoconstriction dans les lèvres",
+    "Trop d'oxygène",
+    "Avoir mangé avant de plonger",
+    "Équilibrer trop souvent"
+   ],
+   "e": "Le froid fait se contracter les vaisseaux des lèvres. Réchauffe-toi ou termine la séance ; ne plonge jamais en ayant froid."
+  },
+  {
+   "q": "Les lèvres d'un apnéiste restent bleues même après s'être longtemps réchauffé. Que doit-il faire ?",
+   "a": [
+    "Consulter un médecin",
+    "Plonger plus profond pour se réchauffer",
+    "Faire une table CO₂",
+    "L'ignorer"
+   ],
+   "e": "Une cyanose qui persiste malgré le réchauffement demande un médecin."
+  },
+  {
+   "q": "Qu'est-ce que la diffusion ?",
+   "a": [
+    "Un gaz qui se déplace de la concentration forte vers la faible",
+    "Un gaz qui se déplace de la concentration faible vers la forte",
+    "Le sang pompé par le cœur",
+    "L'air poussé par le diaphragme"
+   ],
+   "e": "Les gaz vont naturellement de là où ils sont concentrés vers là où ils le sont moins."
+  },
+  {
+   "q": "Qu'est-ce qui accélère la diffusion ?",
+   "a": [
+    "Un gradient plus fort : une plus grande différence de concentration",
+    "Une plus petite différence de concentration",
+    "Une eau plus froide",
+    "Une apnée plus longue"
+   ],
+   "e": "Plus la différence entre deux zones est grande, plus le gaz se déplace vite."
+  },
+  {
+   "q": "Quelle est l'épaisseur des parois qui séparent l'air des alvéoles du sang des capillaires ?",
+   "a": [
+    "Une cellule",
+    "Environ 1 mm",
+    "Dix cellules",
+    "Ils ne sont pas séparés du tout"
+   ],
+   "e": "Les parois de l'alvéole et du capillaire n'ont qu'une cellule d'épaisseur : les gaz passent facilement."
+  },
+  {
+   "q": "Dans les alvéoles, dans quel sens vont les gaz ?",
+   "a": [
+    "L'O₂ de l'air vers le sang, le CO₂ du sang vers l'air",
+    "L'O₂ du sang vers l'air, le CO₂ de l'air vers le sang",
+    "Les deux de l'air vers le sang",
+    "Les deux du sang vers l'air"
+   ],
+   "e": "L'O₂ entre dans le sang ; le CO₂ en sort pour être expiré."
+  },
+  {
+   "q": "Quel gaz est le principal responsable de l'envie de respirer ?",
+   "a": [
+    "Le dioxyde de carbone (CO₂)",
+    "L'oxygène (O₂)",
+    "L'azote (N₂)",
+    "La vapeur d'eau"
+   ],
+   "e": "C'est la montée du CO₂ qui pilote l'envie de respirer et la plupart des sensations de l'apnée."
+  },
+  {
+   "q": "Qu'est-ce qui définit une artère ?",
+   "a": [
+    "Un vaisseau qui emporte le sang loin du cœur",
+    "Un vaisseau qui ramène le sang vers le cœur",
+    "Tout vaisseau contenant du sang riche en oxygène",
+    "Tout vaisseau des poumons"
+   ],
+   "e": "Les artères vont du cœur vers les organes ; les veines retournent au cœur."
+  },
+  {
+   "q": "Que transporte l'artère pulmonaire ?",
+   "a": [
+    "Du sang pauvre en O₂, du cœur vers les poumons",
+    "Du sang riche en O₂, des poumons vers le cœur",
+    "Du sang riche en O₂ vers les muscles",
+    "De la lymphe vers les poumons"
+   ],
+   "e": "C'est l'exception : une artère qui transporte un sang pauvre en O₂, vers les poumons."
+  },
+  {
+   "q": "Que transporte la veine pulmonaire ?",
+   "a": [
+    "Du sang oxygéné, des poumons vers le cœur",
+    "Du sang pauvre en O₂ vers les poumons",
+    "Du sang riche en CO₂ vers le cerveau",
+    "Du sang des jambes vers le cœur"
+   ],
+   "e": "L'autre exception : une veine qui transporte du sang fraîchement oxygéné."
+  },
+  {
+   "q": "Comment la majeure partie du CO₂ produit par les tissus est-elle ramenée ?",
+   "a": [
+    "Surtout dissoute dans le plasma sanguin",
+    "Fixée aux plaquettes",
+    "Dans les globules blancs",
+    "Sous forme de bulles d'azote"
+   ],
+   "e": "Dans le trajet de l'O₂, le CO₂ des tissus se dissout surtout dans le plasma et revient vers le cœur et les poumons."
+  },
+  {
+   "q": "Qu'est-ce que l'hyperventilation ?",
+   "a": [
+    "Respirer plus que ce que ton activité demande, ce qui baisse le CO₂",
+    "Respirer lentement et profondément avant une plongée",
+    "Retenir sa respiration trop longtemps",
+    "Respirer de l'oxygène pur"
+   ],
+   "e": "La surventilation (trop profonde, trop rapide, ou les deux) chasse le CO₂ et baisse l'acidité du sang."
+  },
+  {
+   "q": "Quel effet l'hyperventilation a-t-elle sur la saturation en oxygène du sang ?",
+   "a": [
+    "Elle la change à peine, mais elle baisse le CO₂",
+    "Elle la fait monter à 120 %",
+    "Elle la fait beaucoup baisser",
+    "Elle double l'oxygène dans les poumons"
+   ],
+   "e": "Comme le dit le manuel : elle ne change pas vraiment la saturation, elle ne fait que baisser le CO₂."
+  },
+  {
+   "q": "Que fait un CO₂ bas (hypocapnie) aux vaisseaux sanguins du cerveau ?",
+   "a": [
+    "Il les contracte, ce qui réduit l'apport d'O₂ au cerveau",
+    "Il les dilate, ce qui augmente l'O₂",
+    "Rien",
+    "Il les rend perméables"
+   ],
+   "e": "C'est la vasoconstriction cérébrale. Dans les cas extrêmes, on peut faire une syncope en respirant encore en surface."
+  },
+  {
+   "q": "Comment l'hyperventilation agit-elle sur la réponse d'immersion des mammifères ?",
+   "a": [
+    "Elle l'affaiblit, donc l'hypoxie arrive plus tôt",
+    "Elle la renforce",
+    "Elle n'a aucun effet",
+    "Elle la remplace"
+   ],
+   "e": "La montée du CO₂ soutient la réponse d'immersion. Partir avec un CO₂ bas, c'est moins d'économie d'O₂."
+  },
+  {
+   "q": "Qu'est-ce que l'effet Bohr, en lien avec l'hyperventilation ?",
+   "a": [
+    "Un pH plus élevé fait que l'hémoglobine retient l'O₂ plus fortement et en libère moins vers les tissus",
+    "Un pH bas fait ralentir le cœur",
+    "Un CO₂ élevé fait se dilater les poumons",
+    "L'eau froide épaissit le sang"
+   ],
+   "e": "CO₂ bas → sang plus alcalin → liaison hémoglobine–O₂ plus forte → moins d'O₂ livré."
+  },
+  {
+   "q": "Pourquoi l'hyperventilation peut-elle mener à une syncope ?",
+   "a": [
+    "L'alarme du CO₂ arrive tard, donc l'O₂ peut d'abord tomber au niveau de la syncope",
+    "Elle remplit les poumons de trop d'oxygène",
+    "Elle ralentit le cœur jusqu'à zéro",
+    "Elle provoque un œdème pulmonaire"
+   ],
+   "e": "Normalement, l'envie de respirer t'arrête bien avant que la SpO₂ atteigne ~45 %. Sans assez de CO₂, cette alerte est retardée."
+  },
+  {
+   "q": "Vers quelle saturation en oxygène un apnéiste peut-il faire une syncope ?",
+   "a": [
+    "Environ 45 %",
+    "Environ 90 %",
+    "Environ 75 %",
+    "Environ 10 %"
+   ],
+   "e": "Depuis une normale de 96–99 %, la syncope peut survenir vers 45 % de saturation."
+  }
+ ],
+ "hard": [
+  [
+   "60–80 secondes",
+   "30–45 secondes",
+   "90–120 secondes",
+   "2–3 minutes"
+  ],
+  [
+   "Environ 8 %",
+   "Environ 5 %",
+   "Environ 12 %",
+   "Environ 15 %"
+  ],
+  [
+   "5–6 litres",
+   "4–5 litres",
+   "6–7 litres",
+   "3–4 litres"
+  ],
+  [
+   "Stocker de l'air pour l'apnée",
+   "Transporter les gaz, les nutriments et la chaleur",
+   "Protéger contre l'inflammation",
+   "Réguler le pH et l'équilibre hydrique"
+  ],
+  [
+   "L'hémoglobine des globules rouges",
+   "La myoglobine des globules rouges",
+   "L'hémoglobine dissoute dans le plasma",
+   "L'oxygène dissous dans le plasma"
+  ],
+  [
+   "96–99 %",
+   "92–95 %",
+   "98–100 %",
+   "90–94 %"
+  ],
+  [
+   "Pas d'apnée ni de plongée : tu fais un effort ou tu es malade",
+   "Te reposer 10 minutes, puis plonger si elle repasse au-dessus de 90 %",
+   "Plonger peu profond seulement : c'est dans la normale",
+   "Faire une ventilation plus longue pour la remonter avant de plonger"
+  ],
+  [
+   "Il lit la couleur de la lumière qui traverse la peau",
+   "Il lit la température du sang à travers la peau",
+   "Il lit la pression du pouls au bout du doigt",
+   "Il lit le taux de CO₂ à travers la peau"
+  ],
+  [
+   "Le violet",
+   "Le rouge foncé",
+   "Le gris",
+   "Le rose pâle"
+  ],
+  [
+   "La peau y est la plus fine",
+   "Les lèvres sont les premières privées de sang en vasoconstriction",
+   "Les lèvres sont la partie la plus froide du visage",
+   "Les lèvres consomment le plus d'O₂"
+  ],
+  [
+   "C'est un premier signal d'alerte : l'O₂ a commencé à baisser, tu approches de tes limites",
+   "Le signe que la syncope est à quelques secondes : remonte immédiatement",
+   "Un signe d'accumulation de CO₂, sans danger en soi",
+   "Un effet normal de la réponse d'immersion, sans importance pour la sécurité"
+  ],
+  [
+   "Tu ne la sens pas, donc il doit te le dire",
+   "Il doit te donner de l'oxygène s'il la voit",
+   "Il doit arrêter la plongée sur-le-champ",
+   "Elle ne se voit que sous l'eau, pas en surface"
+  ],
+  [
+   "Le froid : vasoconstriction dans les lèvres",
+   "Avoir hyperventilé avant la plongée",
+   "Un masque serré qui appuie sur le visage",
+   "La déshydratation après une longue séance"
+  ],
+  [
+   "Consulter un médecin",
+   "Arrêter de plonger pour la journée et se réchauffer davantage",
+   "Respirer de l'oxygène pur quelques minutes",
+   "Faire des respirations de récupération jusqu'à ce que ça passe"
+  ],
+  [
+   "Un gaz qui se déplace de la concentration forte vers la faible",
+   "Un gaz qui se déplace de la pression basse vers la haute",
+   "Un gaz transporté par l'hémoglobine vers les tissus",
+   "Un gaz qui se dissout dans le plasma en profondeur"
+  ],
+  [
+   "Un gradient plus fort : une plus grande différence de concentration",
+   "Un rythme cardiaque plus élevé pendant l'apnée",
+   "Un plus grand volume pulmonaire en surface",
+   "Une respiration plus lente avant la plongée"
+  ],
+  [
+   "Une cellule",
+   "Deux cellules",
+   "Environ 0,1 mm",
+   "Environ 1 mm"
+  ],
+  [
+   "L'O₂ de l'air vers le sang, le CO₂ du sang vers l'air",
+   "L'O₂ du sang vers l'air, le CO₂ de l'air vers le sang",
+   "L'O₂ de l'air vers le sang, le CO₂ reste dans le sang",
+   "L'O₂ et le CO₂ tous les deux de l'air vers le sang"
+  ],
+  [
+   "Le dioxyde de carbone (CO₂)",
+   "Le manque d'oxygène (O₂)",
+   "L'acide lactique",
+   "L'azote (N₂)"
+  ],
+  [
+   "Un vaisseau qui emporte le sang loin du cœur",
+   "Un vaisseau qui transporte du sang riche en oxygène",
+   "Un vaisseau qui ramène le sang vers le cœur",
+   "Un vaisseau aux parois épaisses, avec des valves"
+  ],
+  [
+   "Du sang pauvre en O₂, du cœur vers les poumons",
+   "Du sang riche en O₂, des poumons vers le cœur",
+   "Du sang pauvre en O₂, du corps vers le cœur",
+   "Du sang riche en O₂, du cœur vers le corps"
+  ],
+  [
+   "Du sang oxygéné, des poumons vers le cœur",
+   "Du sang pauvre en O₂, du cœur vers les poumons",
+   "Du sang oxygéné, du cœur vers le corps",
+   "Du sang pauvre en O₂, du corps vers le cœur"
+  ],
+  [
+   "Surtout dissoute dans le plasma sanguin",
+   "Surtout fixée à l'hémoglobine",
+   "Surtout dissoute dans les globules rouges",
+   "Stockée dans les muscles jusqu'à la remontée"
+  ],
+  [
+   "Respirer plus que ce que ton activité demande, ce qui baisse le CO₂",
+   "Respirer plus que ce que ton activité demande, ce qui augmente l'O₂",
+   "Respirer profondément avant une plongée, ce qui augmente les réserves d'O₂",
+   "Respirer vite et superficiellement, ce qui augmente le CO₂"
+  ],
+  [
+   "Elle la change à peine, mais elle baisse le CO₂",
+   "Elle l'augmente d'environ 10 %, et baisse le CO₂",
+   "Elle la change à peine, mais elle augmente le CO₂",
+   "Elle la baisse légèrement, et baisse le CO₂"
+  ],
+  [
+   "Il les contracte, ce qui réduit l'apport d'O₂ au cerveau",
+   "Il les dilate, ce qui réduit l'apport d'O₂ au cerveau",
+   "Il les contracte, ce qui augmente l'apport d'O₂ au cerveau",
+   "Il les dilate, ce qui augmente l'apport d'O₂ au cerveau"
+  ],
+  [
+   "Elle l'affaiblit, donc l'hypoxie arrive plus tôt",
+   "Elle la renforce, donc le cœur ralentit davantage",
+   "Elle l'affaiblit, mais retarde l'hypoxie",
+   "Elle n'a aucun effet sur elle"
+  ],
+  [
+   "Un pH plus élevé fait que l'hémoglobine retient l'O₂ plus fortement et en libère moins vers les tissus",
+   "Un pH plus bas fait que l'hémoglobine retient l'O₂ plus fortement et en libère moins vers les tissus",
+   "Un pH plus élevé fait que l'hémoglobine libère l'O₂ plus facilement vers les tissus",
+   "Un CO₂ plus élevé fait que l'hémoglobine retient l'O₂ plus fortement"
+  ],
+  [
+   "L'alarme du CO₂ arrive tard, donc l'O₂ peut d'abord tomber au niveau de la syncope",
+   "L'alarme du CO₂ arrive tôt, donc l'apnéiste l'ignore",
+   "L'O₂ baisse plus vite parce que les poumons contiennent moins d'air",
+   "Le CO₂ monte trop vite et déclenche une syncope"
+  ],
+  [
+   "Environ 45 %",
+   "Environ 60 %",
+   "Environ 30 %",
+   "Environ 70 %"
+  ]
+ ]
+}

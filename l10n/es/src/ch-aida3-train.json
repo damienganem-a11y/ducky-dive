@@ -1,0 +1,691 @@
+{
+ "title": "Conceptos de entrenamiento",
+ "tldr": "Tres tipos de tablas: calentamiento (preparar un intento máximo), CO₂ (tolerancia al CO₂) y O₂ (no para entrenar con poco O₂ en recreativo). Un solo objetivo por tabla. Calienta con el mínimo esfuerzo de piernas (FIM). Tabla de CO₂: apnea fija ≈ 50 % de tu estática máxima, descansos cada vez más cortos. Nunca entrenes apneas solo en el agua.",
+ "src": "Manual cap. 9",
+ "numbers": [
+  [
+   "3 tipos",
+   "Calentamiento · tolerancia al CO₂ · tablas de O₂"
+  ],
+  [
+   "≈ 50 %",
+   "Tiempo de apnea de una tabla de CO₂ como parte de tu estática máxima"
+  ],
+  [
+   "8",
+   "Apneas en una tabla de CO₂ estática clásica"
+  ],
+  [
+   "20",
+   "Repeticiones en el ejemplo de tabla de CO₂ dinámica (5 series × 4)"
+  ],
+  [
+   "2:00 → 0:15",
+   "Descansos de la tabla de CO₂ estática, bajando 15 s"
+  ],
+  [
+   "≈ 10 min",
+   "Tiempo en el agua antes de un máximo en el calentamiento de competición DYNB"
+  ]
+ ],
+ "points": [
+  "Las tablas se parecen pero tienen objetivos distintos: <b>calentamiento</b> (preparar un intento máximo), <b>tolerancia al CO₂</b>, <b>entrenamiento de O₂</b> (con poco O₂, <b>no</b> para la apnea recreativa). Un <b>solo objetivo principal por tabla</b>: nunca mezcles un gran estrés de CO₂ con exposición a poco O₂.",
+  "No copies la tabla de otra persona: <b>construye la tuya</b> y ajústala a medida que mejoras.",
+  "<b>Calentamiento = «modo apnea»</b>: músculos relajados, frecuencia cardiaca asentada, respiración tranquila. En el mar: inmersiones lentas, poco profundas y cortas. En piscina: apneas cortas.",
+  "Objetivo principal: la <b>relajación física y mental</b>, que se refuerzan entre sí. Céntrate en el presente; además <b>activa la respuesta de inmersión</b>, así que sus sensaciones llegan más suaves.",
+  "<b>Visualización</b>: repasa cada fase (golpe de riñón, posición, compensación, propulsión, ascenso, respiración de recuperación, señal). Algunos atletas de élite apenas calientan, pero eso <b>no se enseña ni se recomienda en AIDA3</b>.",
+  "<b>Ahorra las piernas</b>: en peso constante, el lactato en las piernas («piernas pesadas») limita el final de la inmersión. Calienta con el mínimo esfuerzo de piernas: mejor <b>inmersión libre (FIM)</b>.",
+  "Un calentamiento por tiempo puede no encajar con tu día. Usa la <b>primera contracción</b> como referencia: llega a un nivel de CO₂ bastante constante. El estrés o una mala relajación la adelantan, y eso también te dice algo.",
+  "Ejemplo de calentamiento STA: 3 min de relajación → apnea hasta la primera contracción, ×3, luego <b>6 min</b> de relajación → máximo.",
+  "<b>Comparte el plan con tu compañero</b>: te guía durante el calentamiento, te da las referencias de tiempo y anuncia el siguiente paso.",
+  "Calentamiento de competición DYNB: casi toda la relajación se hace <b>en seco</b> antes; en el agua solo <b>~10 min</b> antes del máximo (así puedes llevar un traje fino). P. ej. STA en seco hasta la 1.ª contracción · STA en seco 1.ª contracción +20 s · DYNB 25 m · 5 min · máximo. Otra opción: <b>1 min de STA seguido directamente de 25 m de DYNB</b> sin respirar, y luego una recuperación completa.",
+  "Calentamiento CWT con bajadas en FIM: FIM lenta hasta −10 m (o la FN), subes tirando · FIM hasta la FN, colgado hasta la 1.ª contracción · FIM hasta la FN, colgado hasta la 1.ª contracción +20 s · 5 min · máximo. Usa la contracción y una <b>cuenta atrás mental</b> en vez de un reloj.",
+  "Los calentamientos suelen volverse un ritual, pero no dependas de él: <b>la relajación sale de dentro</b>, no de la tabla. En AIDA3 mantenlos prudentes, con tu instructor.",
+  "<b>Tabla de CO₂</b>: el CO₂ sube en cada apnea porque los descansos bastan para recuperar el O₂ pero <b>no para eliminar todo el CO₂</b>. Objetivo: tolerancia al CO₂, física y mental. <b>Nada de hipoxia.</b>",
+  "Estática (relajado) o <b>dinámica</b> (nadando, caminando, trotando, que también entrena la tolerancia al lactato). <b>En seco</b> (cama, caminando) o en el agua. En el agua: un compañero cualificado que <b>vigila activamente</b>, uno bucea mientras el otro vigila. Uno al lado del otro no basta. Solo = <b>solo en seco</b>.",
+  "<b>Principio 1:</b> tiempo de apnea <b>constante</b>, descanso que <b>se reduce</b>. <b>Principio 2:</b> apnea ≈ <b>50 % de tu estática máxima</b> (máximo 3:20 → apneas de 1:40). Ejemplo: apneas de 2:00 con descansos de 2:00, 1:45 … 0:15.",
+  "<b>Principio 3:</b> unas <b>8 apneas</b> en estática. La dinámica produce más CO₂, así que <b>esfuerzos más cortos y más repeticiones</b>, p. ej. 25 m × 4 en cada descanso de 1:15, 1:00, 0:45, 0:30, 0:15 = <b>20 repeticiones</b>.",
+  "Hay apps que generan tablas y dan avisos sonoros como un compañero.",
+  "Las <b>tablas por conteo</b> usan respiraciones o pasos en vez de tiempo. Una respiración completa es un volumen claro y repetible, mientras que 20 s de respiración corriente ≠ 20 s de respiraciones completas. Ejemplos: 8 → 1 respiraciones con apneas de 2:00 · trote 30→10 pasos respirando, 50 pasos en apnea, ×4 cada uno · caminar en apnea (10 pasos respirando, 30 en apnea) · piscina: 5 respiraciones + 25 m, 4 respiraciones + 25 m…",
+  "<b>Ajustar</b>: cambia <b>una sola variable principal cada vez</b> (duración/distancia de la apnea, tiempo de descanso, número de respiraciones, repeticiones, intensidad del movimiento). Descansos más cortos = más CO₂; más repeticiones = más volumen; más intensidad = más CO₂ y fatiga. Parar en una referencia de contracción personaliza la tabla pero depende de cómo estés ese día. Mantenla controlada, relajada y <b>no un máximo en cada sesión</b>.",
+  "Las <b>contracciones</b> no son solo del diafragma: también intercostales y abdominales, y cada persona las nota de forma distinta. Son el intento automático del cuerpo de respirar, dirigido por el <b>tronco encefálico</b> a partir de señales químicas (acidez del CO₂, O₂ bajo) y mecánicas (volumen pulmonar, actividad muscular). El CO₂ suele ser el primer desencadenante, pero la primera contracción <b>no es una referencia fija</b>.",
+  "Ejercicio de conciencia: fíjate en dónde notas las contracciones. Con un <b>volumen pulmonar más bajo</b> (espiración pasiva) llegan antes, lo que simula en parte la profundidad (ley de Boyle).",
+  "<b>Tablas de O₂ tradicionales</b>: las apneas o distancias <b>se alargan</b>, el descanso sigue siendo cómodo. Objetivo: acostumbrarse a apneas más largas, <b>no</b> crear estados de poco O₂. Válido en recreativo si te mantienes bien dentro de límites no hipóxicos.",
+  "No es el espejo de una tabla de CO₂: no puedes bajar el O₂ sin subir el CO₂. Un descanso largo elimina ambos; uno corto = hipóxico <b>e</b> hipercápnico. Las apneas a bajo volumen (espiración pasiva, VR) traen antes la falta de O₂, pero son avanzadas y solo con supervisión. <b>Para mucho antes de cualquier síntoma de hipoxia.</b>",
+  "El entrenamiento hipóxico (tolerancia a la falta de O₂) es arriesgado y <b>no forma parte de la apnea recreativa</b>. <b>No se gana nada</b> con hipoxias, SM o síncopes repetidos.",
+  "<b>Varía</b>: sin aletas, monoaleta y otras disciplinas hacen el entrenamiento divertido y eficaz, pero necesitan una técnica específica (p. ej. los cursos AIDA Monofin)."
+ ],
+ "traps": [
+  "«Una tabla de CO₂ debe llevarte a la hipoxia.» Falso. El O₂ sigue siendo suficiente; solo se acumula CO₂.",
+  "«En una tabla de CO₂ clásica, las apneas se alargan.» Falso. Las apneas se mantienen fijas; lo que se acorta son los descansos. (Apneas más largas = tabla de O₂.)",
+  "«Entrenar uno al lado del otro en la piscina cuenta como seguridad de compañero.» Falso. Uno hace la apnea y el otro vigila activamente."
+ ],
+ "qs": [
+  {
+   "q": "¿Cuáles son los tres tipos principales de tablas de entrenamiento?",
+   "a": [
+    "Calentamiento, tolerancia al CO₂, entrenamiento de O₂",
+    "Estática, dinámica, profundidad",
+    "Fácil, media, difícil",
+    "En seco, piscina, mar"
+   ],
+   "e": "Cada tabla debe tener un solo objetivo principal."
+  },
+  {
+   "q": "En su forma deliberada de poco O₂, ¿qué tipo de tabla no se usa en la apnea recreativa?",
+   "a": [
+    "Las tablas de entrenamiento de O₂ (poco oxígeno)",
+    "Las tablas de calentamiento",
+    "Las tablas de tolerancia al CO₂",
+    "Las tablas de CO₂ por conteo"
+   ],
+   "e": "El entrenamiento deliberado de tolerancia a la falta de O₂ no forma parte de la práctica recreativa."
+  },
+  {
+   "q": "¿Una tabla recreativa debe combinar un gran estrés de CO₂ con exposición a poco O₂?",
+   "a": [
+    "No: un solo objetivo principal por tabla",
+    "Sí, ahorra tiempo",
+    "Solo los fines de semana",
+    "Solo en el mar"
+   ],
+   "e": "Nunca combines a propósito las dos cosas en el mismo ejercicio recreativo."
+  },
+  {
+   "q": "¿Por qué no deberías copiar sin más la tabla de entrenamiento de un apneísta famoso?",
+   "a": [
+    "Las tablas deben ajustarse a tu nivel y tus características; construye la tuya",
+    "Tienen derechos de autor",
+    "Siempre son demasiado fáciles",
+    "AIDA lo prohíbe"
+   ],
+   "e": "Rara vez funciona. Diseña la tuya y ajústala a medida que progresas."
+  },
+  {
+   "q": "¿Cuál es el objetivo principal de un calentamiento antes de un máximo?",
+   "a": [
+    "La relajación física y mental, entrar en «modo apnea»",
+    "Cansar las piernas",
+    "Subir el CO₂ al máximo",
+    "Bajar el O₂"
+   ],
+   "e": "Músculos relajados, frecuencia cardiaca asentada, respiración tranquila. También activa la respuesta de inmersión."
+  },
+  {
+   "q": "¿Qué es el enfoque de «ahorrar las piernas»?",
+   "a": [
+    "Calentar con el mínimo esfuerzo de piernas para que estén frescas para el máximo",
+    "No usar nunca aletas",
+    "Estirar las piernas antes de bucear",
+    "Bucear solo con monoaleta"
+   ],
+   "e": "El lactato en las piernas limita las inmersiones en peso constante. Por eso se prefiere la FIM para calentar."
+  },
+  {
+   "q": "¿Qué técnica se prefiere para las inmersiones de calentamiento en profundidad?",
+   "a": [
+    "La inmersión libre (FIM)",
+    "CWT con aleteo fuerte",
+    "CNF",
+    "Peso variable"
+   ],
+   "e": "Tirar despacio por el cabo mantiene relajado el resto del cuerpo y produce poco lactato."
+  },
+  {
+   "q": "¿Por qué usar la primera contracción y no un tiempo fijo en un calentamiento?",
+   "a": [
+    "Llega a un nivel de CO₂ bastante constante, así que se adapta a cómo estás ese día",
+    "Es más fácil de cronometrar",
+    "Lo exigen las normas AIDA",
+    "Significa que el O₂ está bajo"
+   ],
+   "e": "Una apnea de 3 minutos puede ser fácil un día y difícil al siguiente."
+  },
+  {
+   "q": "Tu primera contracción llega mucho antes de lo normal. ¿Qué puede indicar?",
+   "a": [
+    "Estrés o falta de relajación",
+    "Mejor tolerancia al CO₂",
+    "Tu tabla es demasiado fácil",
+    "La hiperventilación funciona"
+   ],
+   "e": "Esta variabilidad te da información útil sobre cómo estás."
+  },
+  {
+   "q": "En el ejemplo de calentamiento STA, ¿cuánto dura la relajación antes del máximo?",
+   "a": [
+    "6 minutos",
+    "3 minutos",
+    "30 segundos",
+    "15 minutos"
+   ],
+   "e": "3 min de relajación + apnea hasta la primera contracción, tres veces, y luego 6 min antes del máximo."
+  },
+  {
+   "q": "¿Qué debes hacer con tu tabla de calentamiento una vez preparada?",
+   "a": [
+    "Compartirla y comentarla con tu compañero, que te guía durante el calentamiento",
+    "Guardarla en secreto",
+    "Publicarla en internet",
+    "Dársela al juez"
+   ],
+   "e": "Tu compañero te da las referencias de tiempo y anuncia la siguiente repetición."
+  },
+  {
+   "q": "En el calentamiento de competición DYNB, ¿cuánto tiempo está el atleta en el agua antes del máximo, más o menos?",
+   "a": [
+    "Unos 10 minutos",
+    "Unos 45 minutos",
+    "Alrededor de 1 minuto",
+    "Unos 30 minutos"
+   ],
+   "e": "Casi toda la relajación se hace en seco, así que se puede llevar traje fino (o ninguno) sin pasar frío."
+  },
+  {
+   "q": "En el calentamiento mixto STA–DYNB, ¿qué sigue a la estática de 1 minuto?",
+   "a": [
+    "Una DYNB de 25 m sin respirar entre medias",
+    "Tres respiraciones de recuperación",
+    "5 minutos de descanso",
+    "Un intento máximo"
+   ],
+   "e": "Luego una recuperación suficiente antes del máximo."
+  },
+  {
+   "q": "En un calentamiento con bajadas en FIM, ¿cómo cronometras el tiempo colgado sin reloj?",
+   "a": [
+    "Con la primera contracción y luego una cuenta atrás mental",
+    "Contando tus latidos",
+    "Preguntándole a un pez",
+    "Adivinando"
+   ],
+   "e": "Los calentamientos no necesitan precisión: necesitan relajación."
+  },
+  {
+   "q": "¿Qué riesgo tiene un ritual de calentamiento demasiado rígido?",
+   "a": [
+    "Depender de él; la relajación sale de dentro",
+    "Te deja demasiado relajado",
+    "Es demasiado corto",
+    "Ninguno"
+   ],
+   "e": "Un buen máximo no depende de una secuencia de calentamiento perfecta."
+  },
+  {
+   "q": "¿Cuál es la lógica de una tabla de CO₂?",
+   "a": [
+    "El CO₂ se acumula apnea tras apnea porque los descansos recuperan el O₂ pero no eliminan todo el CO₂",
+    "Cada apnea baja más el O₂",
+    "Los descansos son lo bastante largos para eliminarlo todo",
+    "Te enseña a tener un síncope sin peligro"
+   ],
+   "e": "Entrena la tolerancia al CO₂, física y mentalmente."
+  },
+  {
+   "q": "¿Una tabla de CO₂ bien diseñada debe provocar hipoxia?",
+   "a": [
+    "No: el O₂ sigue siendo suficiente",
+    "Sí, en la última apnea",
+    "Sí, ese es el objetivo",
+    "Solo en las tablas dinámicas"
+   ],
+   "e": "La incomodidad sube por el CO₂, mientras el O₂ sigue siendo suficiente."
+  },
+  {
+   "q": "Además de la tolerancia al CO₂, ¿qué más entrena una tabla de CO₂ dinámica?",
+   "a": [
+    "La tolerancia muscular al lactato",
+    "La compensación",
+    "La flotabilidad",
+    "La visualización"
+   ],
+   "e": "Estar activo añade estrés por lactato."
+  },
+  {
+   "q": "Quieres entrenar apneas solo en casa. ¿Dónde debes hacerlo?",
+   "a": [
+    "Fuera del agua (en seco)",
+    "En la bañera",
+    "En una calle tranquila de la piscina",
+    "En el mar, en poca agua"
+   ],
+   "e": "Todo entrenamiento de apnea en solitario debe hacerse fuera del agua."
+  },
+  {
+   "q": "En la piscina, ¿basta con entrenar al lado de un amigo?",
+   "a": [
+    "No: uno hace la apnea, el otro vigila activamente, y luego cambiáis",
+    "Sí, si estáis cerca",
+    "Sí, si está el socorrista",
+    "Solo en estática"
+   ],
+   "e": "Un compañero cualificado debe vigilar activamente en todo momento."
+  },
+  {
+   "q": "¿Cuál es el primer principio de una tabla de CO₂ clásica?",
+   "a": [
+    "El tiempo de apnea es constante y el descanso se reduce",
+    "El tiempo de apnea crece y el descanso es constante",
+    "Crecen los dos",
+    "Se reducen los dos"
+   ],
+   "e": "Apnea fija, intervalos de respiración más cortos en cada ronda."
+  },
+  {
+   "q": "Tu estática máxima es 3:20. ¿Qué tiempo de apnea debería usar tu primera tabla de CO₂?",
+   "a": [
+    "Alrededor de 1:40",
+    "Alrededor de 3:00",
+    "Alrededor de 0:30",
+    "Alrededor de 2:45"
+   ],
+   "e": "Más o menos el 50 % de tu estática máxima."
+  },
+  {
+   "q": "¿Cuántas apneas suele tener una tabla de CO₂ estática clásica?",
+   "a": [
+    "Unas 8",
+    "Unas 3",
+    "Unas 20",
+    "Unas 50"
+   ],
+   "e": "Las tablas dinámicas usan más repeticiones con esfuerzos más cortos."
+  },
+  {
+   "q": "En el ejemplo de tabla de CO₂ estática del manual, ¿cómo van los descansos?",
+   "a": [
+    "De 2:00 a 0:15, bajando 15 s en cada ronda",
+    "De 0:15 a 2:00",
+    "Siempre 1:00",
+    "De 5:00 a 3:00"
+   ],
+   "e": "Con apneas fijas de 2:00."
+  },
+  {
+   "q": "¿Por qué las tablas de CO₂ dinámicas usan más repeticiones y apneas más cortas?",
+   "a": [
+    "Estar activo produce más CO₂; los esfuerzos cortos mantienen bajo control la técnica y la fatiga",
+    "Para ahorrar tiempo",
+    "Porque las piscinas son cortas",
+    "Para bajar el O₂"
+   ],
+   "e": "Más rondas dejan que el CO₂ suba poco a poco sin esfuerzos demasiado exigentes."
+  },
+  {
+   "q": "¿Cuántas repeticiones tiene el ejemplo de tabla de CO₂ dinámica del manual?",
+   "a": [
+    "20 (5 series de 4 × 25 m)",
+    "8",
+    "10",
+    "40"
+   ],
+   "e": "Descanso de 1:15, 1:00, 0:45, 0:30, 0:15, cuatro largos en cada uno."
+  },
+  {
+   "q": "¿Por qué las tablas por número de respiraciones pueden ser más precisas que las de tiempo?",
+   "a": [
+    "Una respiración completa es un volumen definido, mientras que 20 s de respiración pueden mover cantidades de aire muy distintas",
+    "Contar es más rápido",
+    "Los relojes están prohibidos bajo el agua",
+    "Siempre duran más"
+   ],
+   "e": "20 s de respiración corriente es muy distinto de 20 s de respiraciones completas."
+  },
+  {
+   "q": "¿Dónde son especialmente prácticas las tablas por conteo?",
+   "a": [
+    "En el entrenamiento dinámico como caminar o trotar en apnea, donde cronometrar es poco práctico",
+    "Solo para estáticas en la cama",
+    "Solo en competición",
+    "Solo en profundidad"
+   ],
+   "e": "P. ej. respirar 10 pasos, aguantar 30 pasos."
+  },
+  {
+   "q": "¿Cuál es la regla de oro al ajustar una tabla de CO₂?",
+   "a": [
+    "Cambiar una sola variable principal cada vez",
+    "Cambiarlo todo cada semana",
+    "Hacer de cada sesión un máximo",
+    "Acortar descansos y alargar apneas a la vez"
+   ],
+   "e": "Mantenla controlada, repetible y técnicamente limpia."
+  },
+  {
+   "q": "¿Qué cambio aumenta sobre todo la acumulación de CO₂ en una tabla?",
+   "a": [
+    "Descansos más cortos o menos respiraciones de recuperación",
+    "Descansos más largos",
+    "Menos repeticiones",
+    "Movimiento más lento"
+   ],
+   "e": "Más repeticiones suman volumen; más intensidad suma CO₂ y fatiga."
+  },
+  {
+   "q": "¿Qué inconveniente tiene terminar cada apnea en una referencia de contracción?",
+   "a": [
+    "Depende más de la relajación, el estrés y cómo estés ese día",
+    "Es menos personal",
+    "Provoca hipoxia",
+    "No está permitido"
+   ],
+   "e": "Personaliza la tabla pero la hace menos constante."
+  },
+  {
+   "q": "¿Las contracciones vienen solo del diafragma?",
+   "a": [
+    "No: también pueden intervenir los músculos intercostales y abdominales",
+    "Sí, solo del diafragma",
+    "Solo de la garganta",
+    "Solo del corazón"
+   ],
+   "e": "Cada persona las nota en sitios distintos, y varía con el volumen pulmonar y la postura."
+  },
+  {
+   "q": "¿Qué parte del cuerpo controla la respiración y desencadena las contracciones?",
+   "a": [
+    "Los centros respiratorios del tronco encefálico",
+    "Los propios pulmones",
+    "El bazo",
+    "El oído interno"
+   ],
+   "e": "Combinan señales químicas (acidez del CO₂, O₂ bajo) y mecánicas (volumen pulmonar, actividad muscular)."
+  },
+  {
+   "q": "¿La primera contracción es una referencia totalmente fija?",
+   "a": [
+    "No: el estrés, el cansancio, el volumen pulmonar o la postura pueden cambiarla",
+    "Sí, siempre al mismo nivel de CO₂",
+    "Sí, siempre tras 1 minuto",
+    "Solo depende del O₂"
+   ],
+   "e": "El CO₂ suele ser el primer desencadenante, pero no el único."
+  },
+  {
+   "q": "¿Qué les pasa a las contracciones tras una espiración pasiva comparado con una inspiración completa?",
+   "a": [
+    "Pueden llegar antes o sentirse distintas",
+    "Desaparecen",
+    "Siempre llegan más tarde",
+    "No cambia nada"
+   ],
+   "e": "Un volumen pulmonar más bajo simula en parte la compresión en profundidad."
+  },
+  {
+   "q": "¿Qué es una tabla de O₂ tradicional?",
+   "a": [
+    "Las apneas o distancias se alargan mientras el descanso sigue cómodo y completo",
+    "Los descansos se acortan con apneas fijas",
+    "Hiperventilar entre apneas",
+    "Respirar oxígeno puro"
+   ],
+   "e": "Objetivo: acostumbrarse a apneas más largas, no crear estados de poco O₂."
+  },
+  {
+   "q": "¿Por qué una tabla de O₂ no es justo lo contrario de una tabla de CO₂?",
+   "a": [
+    "No puedes bajar el O₂ sin subir el CO₂: con descansos cortos se vuelve hipóxica e hipercápnica",
+    "El O₂ se elimina más rápido que el CO₂",
+    "El oxígeno no se puede medir",
+    "Son idénticas"
+   ],
+   "e": "Los descansos largos eliminan ambos gases; los cortos estresan ambos."
+  },
+  {
+   "q": "Si pruebas tablas de O₂ tradicionales, ¿cuál es la regla?",
+   "a": [
+    "Parar siempre mucho antes de que aparezca cualquier síntoma de hipoxia",
+    "Apretar hasta ver estrellitas",
+    "Hacerlas solo en la piscina",
+    "Hiperventilar antes"
+   ],
+   "e": "No se gana nada con hipoxias, SM o síncopes repetidos."
+  },
+  {
+   "q": "¿Por qué variar tu entrenamiento con otras disciplinas?",
+   "a": [
+    "Hace el entrenamiento más divertido y eficaz",
+    "Sustituye la seguridad del compañero",
+    "Quita la necesidad de calentar",
+    "Es obligatorio en AIDA3"
+   ],
+   "e": "Sin aletas, monoaleta, etc. La mayoría necesitan aprender una técnica específica."
+  }
+ ],
+ "hard": [
+  [
+   "Calentamiento, tolerancia al CO₂, entrenamiento de O₂",
+   "Calentamiento, tolerancia al CO₂, recuperación",
+   "Tolerancia al CO₂, entrenamiento de O₂, intentos máximos",
+   "Calentamiento, entrenamiento de O₂, tolerancia al lactato"
+  ],
+  [
+   "Las tablas de entrenamiento de O₂ (poco oxígeno)",
+   "Las tablas de CO₂ por conteo",
+   "Las tablas de CO₂ dinámicas",
+   "Las tablas de calentamiento con referencia de contracción"
+  ],
+  [
+   "No: un solo objetivo principal por tabla",
+   "Sí, si los descansos son lo bastante largos",
+   "Solo para apneístas con experiencia, en seco",
+   "Sí, siempre que un compañero vigile"
+  ],
+  [
+   "Las tablas deben ajustarse a tu nivel y tus características; construye la tuya",
+   "Sus tablas están pensadas solo para profundidad",
+   "Sus tablas son demasiado largas para apneístas recreativos",
+   "Sus tablas necesitan un entrenador que las ajuste cada semana"
+  ],
+  [
+   "La relajación física y mental, entrar en «modo apnea»",
+   "Subir la tolerancia al CO₂ justo antes del máximo",
+   "Estirar los pulmones para aumentar la capacidad vital",
+   "Encontrar tu flotabilidad neutra del día"
+  ],
+  [
+   "Calentar con el mínimo esfuerzo de piernas para que estén frescas para el máximo",
+   "Calentar con inmersiones cortas y fáciles con aletas para soltar las piernas",
+   "Estirar las piernas en vez de hacer inmersiones de calentamiento",
+   "Calentar solo en estática, sin inmersiones dinámicas"
+  ],
+  [
+   "La inmersión libre (FIM)",
+   "CWTB con aleteo lento",
+   "CNF con deslizamientos largos",
+   "CWT con monoaleta"
+  ],
+  [
+   "Llega a un nivel de CO₂ bastante constante, así que se adapta a cómo estás ese día",
+   "Llega a un nivel de O₂ bastante constante, así que indica cuándo parar",
+   "Siempre llega al mismo tiempo, así que es fácil de repetir",
+   "Marca el inicio de la respuesta de inmersión"
+  ],
+  [
+   "Estrés o falta de relajación",
+   "Una respuesta de inmersión fuerte ese día",
+   "O₂ bajo por una mala ventilación",
+   "Mejor tolerancia al CO₂ que de costumbre"
+  ],
+  [
+   "6 minutos",
+   "4 minutos",
+   "8 minutos",
+   "10 minutos"
+  ],
+  [
+   "Compartirla y comentarla con tu compañero, que te guía durante el calentamiento",
+   "Llevarla encima y cronometrarte tú",
+   "Dársela a tu compañero, pero no cambiarla si te encuentras mal",
+   "Seguirla de memoria para mantenerte relajado"
+  ],
+  [
+   "Unos 10 minutos",
+   "Unos 20 minutos",
+   "Unos 5 minutos",
+   "Unos 15 minutos"
+  ],
+  [
+   "Una DYNB de 25 m sin respirar entre medias",
+   "Una DYNB de 25 m tras una respiración de recuperación",
+   "Una DYNB de 50 m sin respirar entre medias",
+   "2 minutos de descanso y luego una DYNB de 25 m"
+  ],
+  [
+   "Con la primera contracción y luego una cuenta atrás mental",
+   "Con una cuenta lenta desde que te paras",
+   "Con el número de tracciones que hiciste al bajar",
+   "Con un número fijo de compensaciones"
+  ],
+  [
+   "Depender de él; la relajación sale de dentro",
+   "Te sube demasiado el CO₂ justo antes del máximo",
+   "Te hace demasiado lento para arrancar el día de la prueba",
+   "Te cansa las piernas antes del intento máximo"
+  ],
+  [
+   "El CO₂ se acumula apnea tras apnea porque los descansos recuperan el O₂ pero no eliminan todo el CO₂",
+   "El O₂ baja apnea tras apnea porque los descansos son demasiado cortos para recuperarlo",
+   "El CO₂ se acumula porque las apneas se alargan un poco en cada ronda",
+   "El CO₂ y el O₂ se restablecen del todo entre apneas, así que cada apnea empieza de cero"
+  ],
+  [
+   "No: el O₂ sigue siendo suficiente",
+   "Solo un poco, en las dos últimas apneas",
+   "Sí, una hipoxia leve forma parte",
+   "No, pero solo si hiperventilas antes de cada apnea"
+  ],
+  [
+   "La tolerancia muscular al lactato",
+   "La compensación bajo estrés",
+   "La hidrodinámica con cansancio",
+   "El control de la flotabilidad neutra"
+  ],
+  [
+   "Fuera del agua (en seco)",
+   "En la bañera, boca arriba",
+   "En agua donde hagas pie",
+   "En una piscina, si hay alguien cerca"
+  ],
+  [
+   "No: uno hace la apnea, el otro vigila activamente, y luego cambiáis",
+   "Sí, si los dos paráis en la primera contracción",
+   "Sí, si estáis en la misma calle",
+   "No: hace falta una tercera persona en el borde"
+  ],
+  [
+   "El tiempo de apnea es constante y el descanso se reduce",
+   "El tiempo de apnea crece y el descanso se reduce",
+   "El tiempo de apnea es constante y el descanso crece",
+   "El descanso es constante y el tiempo de apnea crece"
+  ],
+  [
+   "Alrededor de 1:40",
+   "Alrededor de 2:10",
+   "Alrededor de 1:15",
+   "Alrededor de 2:30"
+  ],
+  [
+   "Unas 8",
+   "Unas 5",
+   "Unas 12",
+   "Unas 15"
+  ],
+  [
+   "De 2:00 a 0:15, bajando 15 s en cada ronda",
+   "De 2:00 a 0:30, bajando 15 s en cada ronda",
+   "De 2:30 a 0:15, bajando 20 s en cada ronda",
+   "De 1:45 a 0:15, bajando 10 s en cada ronda"
+  ],
+  [
+   "Estar activo produce más CO₂; los esfuerzos cortos mantienen bajo control la técnica y la fatiga",
+   "Estar activo produce menos CO₂, así que hacen falta más repeticiones para el mismo efecto",
+   "Las piscinas obligan a apneas cortas, así que más repeticiones compensan el tiempo",
+   "Las apneas cortas mantienen alto el O₂, así que más repeticiones son seguras"
+  ],
+  [
+   "20 (5 series de 4 × 25 m)",
+   "16 (4 series de 4 × 25 m)",
+   "24 (6 series de 4 × 25 m)",
+   "20 (4 series de 5 × 25 m)"
+  ],
+  [
+   "Una respiración completa es un volumen definido, mientras que 20 s de respiración pueden mover cantidades de aire muy distintas",
+   "Contar respiraciones te mantiene más tranquilo y concentrado que mirar un reloj",
+   "Contar respiraciones mantiene tu CO₂ más bajo que descansos cronometrados de igual duración",
+   "Un número de respiraciones siempre acorta el descanso, así que la tabla es más dura"
+  ],
+  [
+   "En el entrenamiento dinámico como caminar o trotar en apnea, donde cronometrar es poco práctico",
+   "En la estática en piscina, donde a menudo no ves un reloj",
+   "En la profundidad por el cabo, donde cada inmersión es algo distinta",
+   "En los calentamientos justo antes de una competición, para estar tranquilo"
+  ],
+  [
+   "Cambiar una sola variable principal cada vez",
+   "Cambiar descansos y apneas a la vez, en pasos pequeños",
+   "Cambiar la tabla en cada sesión para evitar costumbres",
+   "Añadir una apnea en cada sesión hasta que cueste"
+  ],
+  [
+   "Descansos más cortos o menos respiraciones de recuperación",
+   "Apneas más largas con descansos más largos",
+   "Más repeticiones con descansos más largos",
+   "Movimiento más lento durante las apneas"
+  ],
+  [
+   "Depende más de la relajación, el estrés y cómo estés ese día",
+   "Depende más de tu nivel de O₂ ese día",
+   "Hace que la tabla sea idéntica en cada sesión",
+   "Te lleva a la hipoxia más fácilmente que el tiempo"
+  ],
+  [
+   "No: también pueden intervenir los músculos intercostales y abdominales",
+   "No: también pueden intervenir la garganta y los músculos del cuello",
+   "Sí, el diafragma es el único músculo respiratorio",
+   "No: vienen sobre todo del estómago"
+  ],
+  [
+   "Los centros respiratorios del tronco encefálico",
+   "Los centros respiratorios de los pulmones",
+   "Quimiorreceptores en el diafragma",
+   "La corteza cerebral"
+  ],
+  [
+   "No: el estrés, el cansancio, el volumen pulmonar o la postura pueden cambiarla",
+   "Sí, siempre que estés totalmente relajado",
+   "No: solo cambia con tu nivel de O₂",
+   "Sí, se vuelve fija cuando estás bien entrenado"
+  ],
+  [
+   "Pueden llegar antes o sentirse distintas",
+   "Siempre llegan más tarde y se notan menos",
+   "No cambian: solo importa el CO₂",
+   "Llegan a la vez pero se notan más fuertes"
+  ],
+  [
+   "Las apneas o distancias se alargan mientras el descanso sigue cómodo y completo",
+   "Las apneas se alargan mientras los descansos se acortan, ronda tras ronda",
+   "Las apneas son fijas mientras los descansos se alargan, para recuperar del todo el O₂",
+   "Las apneas se alargan, con una hiperventilación corta entre medias"
+  ],
+  [
+   "No puedes bajar el O₂ sin subir el CO₂: con descansos cortos se vuelve hipóxica e hipercápnica",
+   "El O₂ baja más rápido de lo que sube el CO₂, así que siempre es mucho más peligrosa",
+   "Los descansos nunca pueden ser lo bastante largos para eliminar todo el CO₂ de la tabla",
+   "No puedes medir el O₂ al entrenar, así que no puedes diseñar una"
+  ],
+  [
+   "Parar siempre mucho antes de que aparezca cualquier síntoma de hipoxia",
+   "Parar al primerísimo síntoma de hipoxia",
+   "Hacerlas solo en el agua, con un compañero vigilando",
+   "Parar en cuanto las contracciones se vuelvan fuertes"
+  ],
+  [
+   "Hace el entrenamiento más divertido y eficaz",
+   "Reduce la necesidad de tablas de CO₂",
+   "Sustituye el entrenamiento en profundidad cuando el mar está mal",
+   "Entrena la respuesta de inmersión mejor que la apnea"
+  ]
+ ]
+}

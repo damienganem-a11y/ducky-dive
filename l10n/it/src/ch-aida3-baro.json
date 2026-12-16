@@ -1,0 +1,650 @@
+{
+ "title": "Barotraumi",
+ "tldr": "Barotrauma = lesione da differenza di pressione tra uno spazio aereo del corpo e l'acqua. Non riesci a compensare? Fermati. Ti fai male solo se continui. Ti sei fatto male? «Fuori dall'acqua e dal medico.» La miglior prevenzione per i seni: mai immergersi raffreddati.",
+ "src": "Manuale cap. 7",
+ "numbers": [
+  [
+   "2 settimane",
+   "Una piccola perforazione del timpano può guarire in un paio di settimane"
+  ],
+  [
+   "giorni → mesi",
+   "Tempo di guarigione di un barotrauma dell'orecchio medio"
+  ],
+  [
+   "26–27 °C",
+   "Impostazione comoda del condizionatore per non seccare le vie aeree"
+  ],
+  [
+   "2 regole",
+   "«Fuori dall'acqua e dal medico»"
+  ]
+ ],
+ "points": [
+  "<b>Barotrauma</b> («squeeze») = danno fisico da differenza di pressione tra uno spazio del corpo pieno d'aria e l'acqua. Soprattutto in discesa; alcuni (come il blocco inverso) in risalita. È <b>evitabile</b>: nasce da un comportamento sbagliato o da cattive condizioni fisiologiche.",
+  "<b>Non riesci a compensare? Smetti di scendere.</b> Dopo un tempo ragionevole ancora niente? Interrompi e risali. Non riuscire a compensare non ti fa male di per sé: a farti male è <b>continuare</b>.",
+  "Qualsiasi barotrauma: <b>fuori dall'acqua e dal medico</b>, niente tuffi finché non sei guarito del tutto.",
+  "<b>Timpano:</b> <b>perforazione</b> = forellino; <b>rottura</b> = grande lacerazione. Sintomi: <b>dolore acuto, vertigine, perdita dell'orientamento</b>, un certo calo dell'udito. L'acqua può entrare nell'orecchio medio → rischio di infezione. Altro segno: <b>bolle</b> che escono dall'orecchio quando compensi.",
+  "Una perforazione può guarire in <b>un paio di settimane</b>; può servire una terapia; una grande rottura o un foro che non si chiude può richiedere un <b>intervento</b>.",
+  "<b>Barotrauma dell'orecchio medio:</b> non compensi e continui a scendere → congestione e <b>sangue/liquido nell'orecchio medio</b> → grosso rischio di infezione. Sintomi: dolore acuto per giorni, orecchio pieno, udito ovattato o perso, sensazione di «acqua nell'orecchio» il giorno dopo.",
+  "Poi: fuori dall'acqua, <b>niente variazioni di pressione come i voli</b>, vai dal medico. Guarisce in pochi giorni o può richiedere <b>mesi</b>; ottieni il via libera medico.",
+  "<b>Blocco inverso:</b> in risalita l'aria di norma esce da sola. Se una tuba di Eustachio o l'ostio di un seno è chiuso, l'aria che si espande resta intrappolata → dolore crescente all'orecchio o al seno mentre risali.",
+  "Cause: un <b>raffreddore</b> in corso o non del tutto guarito · uso sbagliato dei <b>decongestionanti</b> (l'effetto può finire prima sotto pressione). Mai immergersi congestionati; niente farmaci se non su indicazione di un medico.",
+  "In un blocco inverso: se sei poco profondo, <b>afferra il cavo</b> (aiuta anche con la vertigine) · <b>NON compensare</b>, c'è già troppa aria · prenditi il tuo tempo, fai segno al compagno · per un orecchio: inclina la testa <b>dal lato opposto</b> (orecchio sinistro → inclina a destra) e muovi la mandibola · stringi il naso e <b>inspira o deglutisci</b> · risali più lentamente possibile lungo il cavo.",
+  "<b>Vertigine alternobarica (VA):</b> di solito in risalita, un orecchio rilascia la pressione più lentamente dell'altro; il cervello lo interpreta come movimento. Sintomi: movimenti involontari degli occhi, nausea, vomito, acufeni, udito ovattato. La causa può essere anche una differenza di temperatura tra le orecchie o acqua in un orecchio medio (timpano rotto).",
+  "VA: poco profondo → fermati afferrando il cavo. <b>Profondo → continua a risalire piano</b> per non allungare il tuffo. Dopo, smetti di immergerti e vai dal medico.",
+  "<b>Squeeze da cappuccio:</b> un cappuccio aderente tiene l'acqua fuori dal condotto uditivo, ma può <b>intrappolare aria</b> tra cappuccio e timpano, che si comprime in discesa e può ferire il timpano o il condotto. Sembra una normale mancata compensazione, ma il meccanismo è diverso.",
+  "Rimedio: <b>riempi le orecchie d'acqua prima di ogni tuffo</b> (o lascia entrare l'acqua scendendo, meno ideale), oppure forellini sopra le orecchie. <b>Non strappare mai il cappuccio dalle orecchie</b> in profondità.",
+  "<b>Squeeze dei seni:</b> un seno o un ostio chiuso = <b>blocco sinusale</b>. Del tutto chiuso: <b>dolore acuto già all'inizio della discesa</b> alla fronte, dietro lo zigomo o perfino ai <b>denti</b>; mucosa infiammata. Non immergerti così.",
+  "Blocco parziale da muco vecchio: il dolore arriva piano e non passa compensando. <b>Fermati, tieni il cavo, rilassati, compensa di nuovo</b>; ancora dolore → interrompi, risali controllato.",
+  "Dopo la risalita, soffiati il naso nella mano: <b>sangue fresco</b> = barotrauma sinusale, smetti di immergerti (guarisce in pochi giorni). <b>Rosso-bruno scuro/quasi nero</b> = sangue vecchio: continua solo con grande cautela (es. FIM lenta).",
+  "<b>Il consiglio migliore: non immergerti raffreddato o congestionato.</b> Uno stile di vita sano, una dieta equilibrata e meno stress sostengono le difese.",
+  "Cause frequenti di seni chiusi: <b>aria secca, irritanti, allergie</b>. Resta idratato, evita i fattori scatenanti. Problemi persistenti → <b>otorino</b>. Antistaminici/decongestionanti: niente tuffi mentre li prendi.",
+  "I <b>suffumigi</b> (ciotola + asciugamano, attenzione al calore) sciolgono il muco. Una doccia calda aperta è meno efficace e spreca energia.",
+  "I pranayama di pulizia (<b>kapalabhati, nadi shodhana, bhastrika</b>) con un insegnante qualificato. Non durante un raffreddore, un dolore all'orecchio o con le tube chiuse; possono provocare iperventilazione; <b>mai subito prima di immergersi</b>.",
+  "<b>Jala neti</b>: acqua sterile, distillata o bollita e raffreddata, tiepida, salinità come le lacrime, strumento pulito, <b>delicatamente, mai forzando</b>. Non con otite, narice chiusa o un intervento recente.",
+  "Seno o narice chiusi: dormi con il <b>lato colpito in alto</b> (drenaggio per gravità). Infiammazione dell'orecchio esterno: dormi con quell'orecchio <b>in basso</b>. Le infezioni dell'orecchio esterno sono più comuni di quelle dell'orecchio medio.",
+  "Il condizionatore secca le vie aeree: impostalo intorno ai <b>26–27 °C</b>. <b>Idratati</b>: sudore, respirazione dalla bocca e diuresi da immersione ti disidratano e rendono il muco più denso. Bevi a piccoli sorsi sulla boa; borracce riutilizzabili; attenzione all'idratazione in volo."
+ ],
+ "traps": [
+  "«Non riuscire a compensare ti fa male all'orecchio.» Non di per sé. La lesione arriva solo se continui a scendere.",
+  "«In un blocco inverso, compensa più forte.» Falso. C'è già troppa aria. Non compensare; risali piano.",
+  "«Con la vertigine alternobarica in profondità, fermati e aspetta.» Falso. In profondità continua a risalire piano; fermati sul cavo solo se sei poco profondo."
+ ],
+ "qs": [
+  {
+   "q": "Che cos'è un barotrauma?",
+   "a": [
+    "Un danno da differenza di pressione tra uno spazio aereo del corpo e l'acqua",
+    "Un'infezione da acqua di mare",
+    "Una mancanza di ossigeno in profondità",
+    "Bolle di azoto nel sangue"
+   ],
+   "e": "Di solito in discesa, a volte in risalita (blocco inverso). È evitabile."
+  },
+  {
+   "q": "Non riesci a compensare a 12 m. Cosa fai?",
+   "a": [
+    "Smetti di scendere; se non funziona entro un tempo ragionevole, interrompi e risali",
+    "Forzi fino al piattello",
+    "Compensi più forte con la Valsalva continuando a scendere",
+    "Acceleri per togliertelo di torno"
+   ],
+   "e": "Non riuscire a compensare non è una lesione. Continuare sì."
+  },
+  {
+   "q": "Quando una mancata compensazione provoca davvero una lesione?",
+   "a": [
+    "Solo se continui comunque a scendere (o a risalire, in un blocco inverso)",
+    "Sempre, subito",
+    "Solo in acqua fredda",
+    "Mai"
+   ],
+   "e": "Se ti fermi, la differenza di pressione non può crescere."
+  },
+  {
+   "q": "Qual è la regola da ricordare dopo qualsiasi barotrauma?",
+   "a": [
+    "Fuori dall'acqua e dal medico",
+    "Scendi piano, compensa di più",
+    "Riposo, ghiaccio, compressione, elevazione",
+    "Respira, rilassati, riprova"
+   ],
+   "e": "Fatti visitare e resta fuori dall'acqua finché non sei guarito del tutto."
+  },
+  {
+   "q": "Che differenza c'è tra timpano perforato e timpano rotto?",
+   "a": [
+    "La perforazione è un forellino; la rottura una grande lacerazione",
+    "La perforazione è più grave",
+    "La rottura riguarda solo l'orecchio interno",
+    "Sono la stessa cosa"
+   ],
+   "e": "Sono entrambe lesioni del timpano da barotrauma."
+  },
+  {
+   "q": "Quali sintomi fanno pensare a una perforazione del timpano?",
+   "a": [
+    "Dolore acuto, vertigine e perdita dell'orientamento",
+    "Tosse rosa e schiumosa",
+    "Dita intorpidite",
+    "Mal di denti"
+   ],
+   "e": "Anche un calo temporaneo dell'udito e bolle che escono dall'orecchio quando compensi."
+  },
+  {
+   "q": "Quale segno può indicare un timpano rotto anche senza molto dolore?",
+   "a": [
+    "Bolle d'aria che escono dall'orecchio quando compensi",
+    "Labbra blu",
+    "Gambe pesanti",
+    "Un'eruzione cutanea"
+   ],
+   "e": "Aria che fuoriesce dal foro."
+  },
+  {
+   "q": "Quanto può richiedere la guarigione di una piccola perforazione del timpano?",
+   "a": [
+    "Un paio di settimane",
+    "Un paio d'ore",
+    "Almeno un anno",
+    "Non guarisce mai"
+   ],
+   "e": "Spesso in qualche settimana; rotture grandi o fori che non si chiudono possono richiedere un intervento."
+  },
+  {
+   "q": "Come avviene un barotrauma dell'orecchio medio?",
+   "a": [
+    "Non compensi ma continui a scendere, così sangue e liquido vengono spinti nell'orecchio medio",
+    "Compensi troppo spesso",
+    "Entra acqua nell'orecchio esterno",
+    "Risali troppo in fretta"
+   ],
+   "e": "La differenza di pressione crescente causa congestione e sanguinamento."
+  },
+  {
+   "q": "Perché un sospetto barotrauma dell'orecchio medio va sempre fatto vedere a un medico?",
+   "a": [
+    "Il liquido nell'orecchio medio è un grosso rischio di infezione",
+    "Serve sempre un intervento",
+    "Provoca squeeze polmonare",
+    "È contagioso"
+   ],
+   "e": "L'accumulo di liquido aumenta molto il rischio di infezione."
+  },
+  {
+   "q": "Dopo un barotrauma dell'orecchio medio, quale attività devi evitare anche?",
+   "a": [
+    "Volare, o qualsiasi altra variazione di pressione",
+    "Camminare",
+    "Fare la doccia",
+    "Mangiare"
+   ],
+   "e": "Resta fuori dall'acqua ed evita variazioni di pressione fino al via libera."
+  },
+  {
+   "q": "Quanto può richiedere la guarigione di un barotrauma dell'orecchio medio?",
+   "a": [
+    "Da pochi giorni a diversi mesi",
+    "Sempre meno di un'ora",
+    "Esattamente una settimana",
+    "Due anni"
+   ],
+   "e": "Ottieni il via libera medico prima di immergerti di nuovo."
+  },
+  {
+   "q": "Cosa provoca un blocco inverso?",
+   "a": [
+    "Una tuba di Eustachio o l'apertura di un seno chiusa intrappola l'aria che si espande in risalita",
+    "Compensare troppo poco in discesa",
+    "Un cinghiolo della maschera stretto",
+    "Troppa zavorra"
+   ],
+   "e": "In risalita l'aria di norma esce da sola. Se non può, il dolore cresce."
+  },
+  {
+   "q": "Perché i decongestionanti possono essere un problema in immersione?",
+   "a": [
+    "L'effetto può finire prima sotto pressione, causando congestione durante il tuffo",
+    "Ti rendono troppo galleggiante",
+    "Rallentano il cuore",
+    "Provocano cianosi"
+   ],
+   "e": "Nessun farmaco prima di immergersi se non lo consiglia un medico."
+  },
+  {
+   "q": "Perché NON devi compensare durante un blocco inverso?",
+   "a": [
+    "C'è già troppa aria intrappolata; compensare ne aggiunge altra",
+    "Provoca squeeze polmonare",
+    "È troppo lento",
+    "Rompe l'orecchio interno"
+   ],
+   "e": "Risali invece più lentamente possibile lungo il cavo."
+  },
+  {
+   "q": "L'orecchio sinistro ti fa sempre più male in risalita (blocco inverso). Quale inclinazione può aiutare?",
+   "a": [
+    "Inclinare la testa a destra, allungando il lato sinistro, e muovere la mandibola",
+    "Inclinare la testa a sinistra",
+    "Guardare dritto in basso",
+    "Scuotere in fretta la testa"
+   ],
+   "e": "Allunga il collo dal lato colpito. Anche stringere il naso e inspirare o deglutire può aiutare."
+  },
+  {
+   "q": "Che cos'è la vertigine alternobarica?",
+   "a": [
+    "Una vertigine quando un orecchio rilascia la pressione più lentamente dell'altro, di solito in risalita",
+    "Capogiri da iperventilazione",
+    "Mal di mare in barca",
+    "Vertigine da mancanza di ossigeno"
+   ],
+   "e": "Il cervello interpreta male la differenza di pressione come un movimento."
+  },
+  {
+   "q": "Quale NON è un sintomo della vertigine alternobarica?",
+   "a": [
+    "Espettorato rosa e schiumoso",
+    "Movimenti involontari degli occhi",
+    "Nausea",
+    "Acufeni"
+   ],
+   "e": "VA: movimenti degli occhi, nausea, vomito, acufeni, udito ovattato. La schiuma rosa fa pensare a uno squeeze polmonare."
+  },
+  {
+   "q": "Oltre a un rilascio di pressione diseguale, cos'altro può causare sintomi di VA?",
+   "a": [
+    "Una differenza di temperatura tra i due orecchi medi",
+    "L'iperventilazione",
+    "Troppa zavorra",
+    "Indossare il cappuccio"
+   ],
+   "e": "Oppure un timpano rotto che lascia entrare l'acqua in un orecchio medio."
+  },
+  {
+   "q": "Hai una vertigine alternobarica a 25 m in risalita. Cosa fai?",
+   "a": [
+    "Continui a risalire piano; non ti fermi allungando il tuffo",
+    "Ti fermi e ti aggrappi al cavo finché passa",
+    "Compensi forte",
+    "Scendi di nuovo"
+   ],
+   "e": "In profondità continua piano. Fermati sul cavo solo se sei poco profondo. Dopo: smetti di immergerti, vai dal medico."
+  },
+  {
+   "q": "Perché un cappuccio aderente può causare uno «squeeze da cappuccio»?",
+   "a": [
+    "Può intrappolare aria nel condotto uditivo, che si comprime in discesa",
+    "Tiene troppo caldo",
+    "Chiude le tube di Eustachio",
+    "Preme sui seni"
+   ],
+   "e": "L'aria intrappolata può ferire il timpano o il condotto."
+  },
+  {
+   "q": "Come previeni lo squeeze da cappuccio?",
+   "a": [
+    "Riempi d'acqua le orecchie esterne prima di ogni tuffo, o usi forellini sopra le orecchie",
+    "Metti i tappi",
+    "Compensi di meno",
+    "Strappi via il cappuccio in profondità"
+   ],
+   "e": "Preparati prima del tuffo; far entrare l'acqua scendendo funziona anche, ma rompe la concentrazione."
+  },
+  {
+   "q": "Perché non devi mai strappare il cappuccio dalle orecchie durante un tuffo?",
+   "a": [
+    "Una sacca d'aria in pressione può ferire il condotto uditivo o il timpano",
+    "Perderai la maschera",
+    "È contro il regolamento di gara",
+    "Ti fa galleggiare"
+   ],
+   "e": "Niente movimenti bruschi del cappuccio in profondità."
+  },
+  {
+   "q": "Dove può comparire il dolore di uno squeeze dei seni?",
+   "a": [
+    "Alla fronte, dietro lo zigomo o perfino ai denti",
+    "Solo alle orecchie",
+    "Nella zona lombare",
+    "Alle dita"
+   ],
+   "e": "Un seno del tutto chiuso fa male già all'inizio della discesa."
+  },
+  {
+   "q": "Un dolore ai seni arriva piano durante la discesa e non passa compensando. Cosa fai?",
+   "a": [
+    "Ti fermi, tieni il cavo, ti rilassi, compensi di nuovo; se persiste, interrompi e risali controllato",
+    "Pinneggi più forte per superare il dolore",
+    "Forzi di più la Valsalva",
+    "Lo ignori, è normale"
+   ],
+   "e": "Probabilmente muco vecchio che chiude un ostio."
+  },
+  {
+   "q": "Dopo un tuffo ti soffi il naso nella mano e vedi sangue fresco. Cosa significa?",
+   "a": [
+    "Probabilmente un barotrauma sinusale: smetti di immergerti",
+    "Niente, continua la sessione",
+    "Sei disidratato",
+    "La maschera è troppo stretta"
+   ],
+   "e": "Di solito guarisce in pochi giorni, mentre ti riprendi dal raffreddore che l'ha causato."
+  },
+  {
+   "q": "Il muco che soffi fuori è rosso-bruno scuro, quasi nero. Cosa significa di solito?",
+   "a": [
+    "Sangue vecchio da un'irritazione precedente: continua solo con grande cautela",
+    "Lesione recente: vai subito in ospedale",
+    "Muco normale",
+    "Troppa acqua salata"
+   ],
+   "e": "Puoi continuare con molta attenzione, es. tuffi FIM lenti, attento a qualsiasi difficoltà."
+  },
+  {
+   "q": "Qual è IL consiglio migliore per evitare un blocco sinusale?",
+   "a": [
+    "Non immergersi raffreddati o congestionati",
+    "Usare sempre i decongestionanti",
+    "Immergersi solo in acqua calda",
+    "Lavare con acqua di mare ogni giorno"
+   ],
+   "e": "E restare ben idratati."
+  },
+  {
+   "q": "Quali sono cause frequenti di seni chiusi?",
+   "a": [
+    "Aria secca, irritanti e allergie",
+    "Troppo sport",
+    "Bevande fredde",
+    "Indossare la maschera"
+   ],
+   "e": "Evita i fattori scatenanti e resta idratato; se persiste, vai dall'otorino."
+  },
+  {
+   "q": "Qual è il problema con antistaminici o decongestionanti prima di immergersi?",
+   "a": [
+    "L'effetto può cambiare sotto pressione e finire in modo imprevedibile",
+    "Aumentano il VR",
+    "Causano squeeze da cappuccio",
+    "Abbassano la SpO₂"
+   ],
+   "e": "Evita di immergerti mentre li prendi."
+  },
+  {
+   "q": "Qual è il modo consigliato di fare i suffumigi per sciogliere il muco?",
+   "a": [
+    "Acqua calda in una ciotola con un asciugamano sulla testa, o un inalatore a vapore",
+    "Stare in bagno con la doccia calda aperta",
+    "Respirare sopra acqua bollente senza asciugamano",
+    "Sauna subito prima di immergersi"
+   ],
+   "e": "Il metodo della doccia è meno efficace e spreca energia."
+  },
+  {
+   "q": "Quando NON devi praticare kapalabhati o bhastrika?",
+   "a": [
+    "Con un raffreddore, mal d'orecchio, tube chiuse, o subito prima di immergerti",
+    "Mai, sono vietati",
+    "Solo nei giorni di riposo",
+    "Dopo un pasto"
+   ],
+   "e": "Creano un flusso d'aria forte e possono provocare iperventilazione."
+  },
+  {
+   "q": "Quale acqua è quella giusta per il lavaggio nasale jala neti?",
+   "a": [
+    "Sterile, distillata o bollita e raffreddata, tiepida, salinità come le lacrime",
+    "Acqua di mare",
+    "Acqua fredda del rubinetto",
+    "Acqua calda molto salata"
+   ],
+   "e": "Strumento pulito, flusso delicato, mai forzato."
+  },
+  {
+   "q": "Hai il seno sinistro chiuso. Come dovresti dormire?",
+   "a": [
+    "Con il lato sinistro in alto",
+    "Con il lato sinistro in basso",
+    "Solo supino",
+    "Seduto tutta la notte"
+   ],
+   "e": "Tenere più in alto il lato colpito lo aiuta a drenare."
+  },
+  {
+   "q": "Hai un'infiammazione dell'orecchio esterno. Come dovresti dormire?",
+   "a": [
+    "Con l'orecchio colpito in basso",
+    "Con l'orecchio colpito in alto",
+    "Con un tappo",
+    "Solo prono"
+   ],
+   "e": "Orecchio in basso così drena, senza tapparlo."
+  },
+  {
+   "q": "Quale impostazione del condizionatore suggerisce il manuale se non puoi evitarlo?",
+   "a": [
+    "Circa 26–27 °C",
+    "Circa 16 °C",
+    "Circa 20 °C",
+    "Il più freddo possibile"
+   ],
+   "e": "Il condizionatore secca le vie aeree abbassando temperatura e umidità."
+  },
+  {
+   "q": "Perché l'idratazione conta per i seni?",
+   "a": [
+    "Anche una lieve disidratazione rende il muco più denso e ostacola il drenaggio",
+    "L'acqua compensa i seni",
+    "Abbassa la CO₂",
+    "Ferma la diuresi da immersione"
+   ],
+   "e": "Perdi liquidi sudando, respirando dalla bocca e con la diuresi da immersione. Bevi a piccoli sorsi sulla boa."
+  }
+ ],
+ "hard": [
+  [
+   "Un danno da differenza di pressione tra uno spazio aereo del corpo e l'acqua",
+   "Un danno da bolle di gas che si formano nel sangue e nei tessuti in risalita",
+   "Un danno da mancanza di ossigeno in un tessuto in profondità",
+   "Un danno da acqua fredda che entra in uno spazio aereo come l'orecchio"
+  ],
+  [
+   "Smetti di scendere; se non funziona entro un tempo ragionevole, interrompi e risali",
+   "Smetti di scendere, risali di un paio di metri e continui a provare finché funziona",
+   "Rallenti ma continui, compensando più spesso",
+   "Passi alla Valsalva e continui la discesa"
+  ],
+  [
+   "Solo se continui comunque a scendere (o a risalire, in un blocco inverso)",
+   "Solo se continui a scendere; risalire è sempre sicuro",
+   "Appena senti pressione sul timpano",
+   "Solo oltre la profondità dove la Valsalva smette di funzionare"
+  ],
+  [
+   "Fuori dall'acqua e dal medico",
+   "Calma e dal medico",
+   "Smetti di immergerti, riposa le orecchie",
+   "Fuori dall'acqua e una settimana di riposo"
+  ],
+  [
+   "La perforazione è un forellino; la rottura una grande lacerazione",
+   "La perforazione è una grande lacerazione; la rottura un forellino",
+   "La perforazione è nel timpano; la rottura nella finestra rotonda",
+   "La perforazione guarisce da sola; la rottura mai"
+  ],
+  [
+   "Dolore acuto, vertigine e perdita dell'orientamento",
+   "Pressione sorda, acufeni e udito ovattato",
+   "Dolore acuto alla fronte e ai denti",
+   "Nausea, formicolio alle labbra e vista offuscata"
+  ],
+  [
+   "Bolle d'aria che escono dall'orecchio quando compensi",
+   "Un clic nell'orecchio quando deglutisci",
+   "Udito ovattato da un solo lato",
+   "Senso di orecchio pieno che passa in un giorno"
+  ],
+  [
+   "Un paio di settimane",
+   "Un paio di giorni",
+   "Un paio di mesi",
+   "Circa sei mesi"
+  ],
+  [
+   "Non compensi ma continui a scendere, così sangue e liquido vengono spinti nell'orecchio medio",
+   "Compensi troppo forte, così sangue e liquido vengono spinti nell'orecchio medio",
+   "Non compensi ma continui a scendere, così l'acqua viene spinta nell'orecchio medio",
+   "Non compensi in risalita, così l'aria viene spinta nell'orecchio interno"
+  ],
+  [
+   "Il liquido nell'orecchio medio è un grosso rischio di infezione",
+   "Il liquido nell'orecchio medio può danneggiare l'udito per sempre",
+   "Solo un medico può drenare il liquido",
+   "Nasconde sempre una rottura del timpano"
+  ],
+  [
+   "Volare, o qualsiasi altra variazione di pressione",
+   "Masticare gomme o cibi duri",
+   "Rumori forti, come i concerti",
+   "Docce calde e sauna"
+  ],
+  [
+   "Da pochi giorni a diversi mesi",
+   "Da poche ore a pochi giorni",
+   "Da due a sei settimane",
+   "Da un mese a un anno"
+  ],
+  [
+   "Una tuba di Eustachio o l'apertura di un seno chiusa intrappola l'aria che si espande in risalita",
+   "Una tuba di Eustachio chiusa intrappola aria compressa in discesa",
+   "Compensare troppo in discesa, così l'orecchio è troppo pieno",
+   "Un cappuccio stretto intrappola aria che si espande in risalita"
+  ],
+  [
+   "L'effetto può finire prima sotto pressione, causando congestione durante il tuffo",
+   "L'effetto può durare di più sotto pressione, dando sonnolenza in profondità",
+   "Seccano il muco e chiudono le tube di Eustachio",
+   "Alzano la frequenza cardiaca e indeboliscono la risposta di immersione"
+  ],
+  [
+   "C'è già troppa aria intrappolata; compensare ne aggiunge altra",
+   "C'è troppo poca aria intrappolata; compensare la svuoterebbe",
+   "Compensare in risalita rompe la finestra rotonda",
+   "Compensare contrae la gola e chiude ancora di più la tuba"
+  ],
+  [
+   "Inclinare la testa a destra, allungando il lato sinistro, e muovere la mandibola",
+   "Inclinare la testa a sinistra, comprimendo il lato sinistro, e deglutire",
+   "Inclinare la testa a destra e compensare piano",
+   "Piegare la testa all'indietro e muovere la mandibola"
+  ],
+  [
+   "Una vertigine quando un orecchio rilascia la pressione più lentamente dell'altro, di solito in risalita",
+   "Una vertigine quando un orecchio compensa più lentamente dell'altro, di solito in discesa",
+   "Una vertigine quando l'acqua fredda entra in un condotto uditivo",
+   "Una vertigine quando la pressione danneggia l'orecchio interno"
+  ],
+  [
+   "Espettorato rosa e schiumoso",
+   "Movimenti involontari degli occhi",
+   "Nausea",
+   "Acufeni"
+  ],
+  [
+   "Una differenza di temperatura tra i due orecchi medi",
+   "Una differenza di pressione tra i due seni",
+   "Girare in fretta la testa sul fondo",
+   "Una cintura di zavorra decentrata"
+  ],
+  [
+   "Continui a risalire piano; non ti fermi allungando il tuffo",
+   "Ti fermi e chiudi gli occhi finché passa, poi risali",
+   "Continui a risalire veloce per arrivare prima in superficie",
+   "Tieni il cavo e compensi piano, poi risali"
+  ],
+  [
+   "Può intrappolare aria nel condotto uditivo, che si comprime in discesa",
+   "Può intrappolare acqua nel condotto uditivo, che raffredda il timpano",
+   "Può premere sulla mandibola e chiudere le tube di Eustachio",
+   "Può intrappolare aria nel condotto uditivo, che si espande in discesa"
+  ],
+  [
+   "Riempi d'acqua le orecchie esterne prima di ogni tuffo, o usi forellini sopra le orecchie",
+   "Riempi d'acqua le orecchie esterne solo prima del primo tuffo della giornata",
+   "Metti tappi ventilati sotto il cappuccio per tenere asciutto il condotto",
+   "Compensi più spesso nei primi 5 m, prima che il cappuccio si comprima"
+  ],
+  [
+   "Una sacca d'aria in pressione può ferire il condotto uditivo o il timpano",
+   "L'acqua fredda che arriva al timpano può dare vertigine",
+   "Può strapparti via la maschera e allagarla",
+   "Può scatenare un blocco inverso nei seni"
+  ],
+  [
+   "Alla fronte, dietro lo zigomo o perfino ai denti",
+   "Solo alla fronte, sopra gli occhi",
+   "Dietro le orecchie e nel collo",
+   "Alla fronte e alla nuca"
+  ],
+  [
+   "Ti fermi, tieni il cavo, ti rilassi, compensi di nuovo; se persiste, interrompi e risali controllato",
+   "Ti fermi, risali di qualche metro, compensi, poi riscendi fino alla profondità obiettivo",
+   "Rallenti e compensi più forte con la Valsalva finché il dolore passa",
+   "Continui piano: il dolore ai seni di solito passa scendendo rilassato"
+  ],
+  [
+   "Probabilmente un barotrauma sinusale: smetti di immergerti",
+   "Probabilmente naso secco: continua con cautela",
+   "Probabilmente uno squeeze polmonare: avvia la procedura di emergenza",
+   "Probabilmente niente: è comune dopo tuffi profondi"
+  ],
+  [
+   "Sangue vecchio da un'irritazione precedente: continua solo con grande cautela",
+   "Lesione recente di questo tuffo: smetti di immergerti per oggi",
+   "Sangue vecchio: del tutto normale, continua la sessione come previsto",
+   "Infezione: inizia gli antibiotici prima di immergerti di nuovo"
+  ],
+  [
+   "Non immergersi raffreddati o congestionati",
+   "Usare uno spray nasale prima di ogni sessione",
+   "Soffiarsi forte il naso prima di ogni tuffo",
+   "Compensare i seni prima di scendere"
+  ],
+  [
+   "Aria secca, irritanti e allergie",
+   "Acqua fredda, sale e allergie",
+   "Sport, cibi salati e docce fredde",
+   "Irritanti, bevande fredde e alcol"
+  ],
+  [
+   "L'effetto può cambiare sotto pressione e finire in modo imprevedibile",
+   "L'effetto si rafforza sotto pressione e dà sonnolenza",
+   "Rendono il muco più denso in profondità",
+   "Sono vietati nelle gare AIDA"
+  ],
+  [
+   "Acqua calda in una ciotola con un asciugamano sulla testa, o un inalatore a vapore",
+   "Stare 15 minuti in sauna la sera prima",
+   "Respirare sopra acqua bollente con l'asciugamano, più caldo possibile",
+   "Una doccia calda subito prima della sessione"
+  ],
+  [
+   "Con un raffreddore, mal d'orecchio, tube chiuse, o subito prima di immergerti",
+   "Con un raffreddore, o subito dopo una sessione profonda",
+   "Solo subito prima di immergerti, mai in altri momenti",
+   "Con un raffreddore, o la mattina prima di colazione"
+  ],
+  [
+   "Sterile, distillata o bollita e raffreddata, tiepida, salinità come le lacrime",
+   "Acqua del rubinetto, tiepida, salinità come le lacrime",
+   "Sterile o bollita e raffreddata, fredda, salinità come l'acqua di mare",
+   "Acqua minerale in bottiglia, tiepida, senza sale"
+  ],
+  [
+   "Con il lato sinistro in alto",
+   "Con il lato sinistro in basso",
+   "Supino con la testa sollevata",
+   "Prono, con la testa girata a sinistra"
+  ],
+  [
+   "Con l'orecchio colpito in basso",
+   "Con l'orecchio colpito in alto",
+   "Supino",
+   "Con la testa sollevata su due cuscini"
+  ],
+  [
+   "Circa 26–27 °C",
+   "Circa 22–23 °C",
+   "Circa 24 °C",
+   "Circa 28–30 °C"
+  ],
+  [
+   "Anche una lieve disidratazione rende il muco più denso e ostacola il drenaggio",
+   "Anche una lieve disidratazione secca le tube di Eustachio",
+   "L'acqua tiene gli osti ben aperti",
+   "L'acqua aiuta i seni a compensare più in fretta"
+  ]
+ ]
+}

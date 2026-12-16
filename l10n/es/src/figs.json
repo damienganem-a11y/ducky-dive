@@ -1,0 +1,158 @@
+{
+ "ladder": {
+  "t": "La escalera AIDA",
+  "c": "Cada nivel baja más y pide apneas más largas. AIDA4 añade primeros auxilios."
+ },
+ "airway": {
+  "t": "El recorrido del aire",
+  "c": "De la nariz o la boca hasta los alvéolos, donde ocurre el intercambio de gases."
+ },
+ "alveolus": {
+  "t": "Intercambio de gases en un alvéolo",
+  "c": "Paredes de una sola célula de grosor. Los gases difunden de alta a baja concentración."
+ },
+ "circulation": {
+  "t": "Dos circuitos en serie",
+  "c": "Las arterias salen del corazón, las venas vuelven a él. Los pulmones son la excepción en los colores."
+ },
+ "diaphragm": {
+  "t": "Respirar: el diafragma hace el trabajo",
+  "c": "Inspirar = el diafragma se contrae y se aplana. Espirar = se relaja y el aire sale de forma pasiva."
+ },
+ "hypervent": {
+  "t": "Por qué la hiperventilación es una trampa",
+  "c": "Apenas añade O₂. Baja el CO₂, así que las ganas de respirar llegan demasiado tarde."
+ },
+ "cycle": {
+  "t": "El ciclo respiratorio de la apnea",
+  "c": "Sin breath-up especial: las mismas 4 fases siempre."
+ },
+ "fullbreath": {
+  "t": "Una inspiración completa, en dos fases",
+  "c": "Primero el abdomen, luego el pecho. Hombros sueltos, y luego cierra la glotis."
+ },
+ "boyle": {
+  "t": "Ley de Boyle: profundidad y volumen de aire",
+  "c": "La presión sube 1 bar cada 10 m. El aire se comprime más rápido cerca de la superficie."
+ },
+ "ear": {
+  "t": "Anatomía del oído",
+  "c": "Oído externo: lleno de agua. Oído medio: aire, lo compensas. Oído interno: líquido, no hay que hacer nada."
+ },
+ "middleear": {
+  "t": "Por qué compensas",
+  "c": "Bajar sin compensar empuja el tímpano hacia dentro. Compensar manda aire por la trompa de Eustaquio."
+ },
+ "sinuses": {
+  "t": "Los senos paranasales: espacios de aire en tu cráneo",
+  "c": "Una cara vista de frente. Igual que el oído medio, este aire se comprime al bajar. Los senos se compensan solos con los oídos, a través de pequeños conductos hacia la nariz. Bloqueados por un resfriado, duelen: nunca bucees congestionado."
+ },
+ "valfren": {
+  "t": "Valsalva o Frenzel",
+  "c": "Mismo objetivo, distinto motor: pulmones y abdomen, o la lengua con la garganta cerrada."
+ },
+ "duckdive": {
+  "t": "El golpe de riñón en 5 pasos",
+  "c": "Estírate, dóblate por la cintura, brazada, compensa, y patada una vez totalmente vertical."
+ },
+ "tumble": {
+  "t": "El giro de voltereta hacia delante",
+  "c": "Agarra con el pulgar hacia arriba, recógete y rueda hacia delante, luego una tracción firme y aletea hacia arriba."
+ },
+ "safety": {
+  "t": "Dónde te encuentra el apneísta de seguridad",
+  "c": "Los últimos 10 m son los más críticos. Encuentra al buceador ahí, delante de él y 1 m por debajo."
+ },
+ "safebtt": {
+  "t": "Rescate de un síncope: SAFE, luego BTT",
+  "c": "Tómate tu tiempo. Soplar en la cara es el paso más eficaz, así que quita primero todo el equipo facial."
+ },
+ "line": {
+  "t": "El montaje del cabo",
+  "c": "Cada pieza tiene una función de seguridad: el tope evita que el lanyard se enganche en el lastre."
+ },
+ "disciplines": {
+  "t": "Las disciplinas de la apnea",
+  "c": "Disciplinas de piscina a la izquierda, de profundidad a la derecha. AIDA reconoce récords de VWT pero no organiza competiciones con trineo, y abandonó el No Limits por motivos de seguridad."
+ },
+ "blood": {
+  "t": "De qué está hecha la sangre",
+  "c": "Cerca del 8 % del peso corporal. La hemoglobina de los glóbulos rojos transporta la mayor parte del oxígeno."
+ },
+ "lungvol": {
+  "t": "Volúmenes pulmonares",
+  "c": "CV = VRI + VC + VRE · CRF = VRE + VR · CPT = CV + VR"
+ },
+ "mdrmap": {
+  "t": "La respuesta de inmersión de los mamíferos",
+  "c": "Varios desencadenantes (apnea, agua fría en la cara, presión), varias adaptaciones: corazón más lento, blood shift, efecto bazo, menos sangre en las extremidades y metabolismo más bajo. Una respuesta, no un único reflejo."
+ },
+ "orange": {
+  "t": "El blood shift: la naranja",
+  "c": "El aire (la pulpa) encoge, los vasos sanguíneos (la piel) se llenan: el conjunto se reduce mucho menos que el aire solo."
+ },
+ "freefall": {
+  "t": "El esfuerzo en una inmersión CWTB a 30 m",
+  "c": "Flotabilidad neutra a 10 m. Solo unos 20 m de patada fuerte."
+ },
+ "wetsuit": {
+  "t": "El grosor del traje cambia toda la inmersión",
+  "c": "Misma profundidad neutra, pero un traje grueso flota más arriba y pesa más abajo."
+ },
+ "steer": {
+  "t": "Dirigir tu caída libre",
+  "c": "Mantén siempre la mirada en el cabo. Inclinarte hacia delante o atrás se debe al reparto del peso o a la tensión en las piernas: corrige con pequeños movimientos de cabeza. Desviarte hacia un lado se debe a un peso o una tensión desiguales: corrige la causa pronto, y en FIM o CNF gira un pie hacia fuera como un timón."
+ },
+ "eardrum": {
+  "t": "Lesiones del tímpano",
+  "c": "Una perforación es un agujerito, una rotura es un desgarro grande. Mantente en seco, ve al médico."
+ },
+ "swb": {
+  "t": "Síncope en aguas someras: por qué los últimos 10 m",
+  "c": "Modelo ilustrativo de una inmersión a 30 m. El O₂ que queda en los pulmones baja de forma constante, pero la presión se reduce a la mitad en los últimos 10 m: 0,18 bar a 10 m pueden bajar de 0,1 bar hacia los 4 m."
+ },
+ "surfint": {
+  "t": "Reglas prácticas del intervalo en superficie",
+  "c": "Descansa en superficie antes de la siguiente inmersión. También depende del número de inmersiones, la forma física y la salud."
+ },
+ "wu_sta": {
+  "t": "Tabla de calentamiento: estática (STA)",
+  "c": "Usa la primera contracción como referencia, no el reloj."
+ },
+ "wu_more": {
+  "t": "Calentamientos para DYNB y profundidad",
+  "c": "En DYNB casi toda la relajación se hace en seco. En profundidad, ahorra las piernas con descensos en FIM."
+ },
+ "co2_sta": {
+  "t": "Tabla de CO₂: estática, por tiempo",
+  "c": "Apnea fija en torno al 50 % de tu STA máxima. El descanso se acorta 15 s en cada ronda. Solo = únicamente en seco."
+ },
+ "co2_dyn": {
+  "t": "Tabla de CO₂: dinámica",
+  "c": "Esfuerzos más cortos, más repeticiones: 20 largos de 25 m en total."
+ },
+ "contractions": {
+  "t": "Qué desencadena las contracciones",
+  "c": "No solo el CO₂: el tronco encefálico combina señales químicas y mecánicas."
+ },
+ "foodweb": {
+  "t": "Quitar los grandes depredadores rompe el arrecife",
+  "c": "Una reacción en cadena que acaba con las algas ahogando el coral."
+ },
+ "toxins": {
+  "t": "Las toxinas suben por la cadena alimentaria",
+  "c": "Cada paso las concentra más. Los humanos comemos unas 50.000 partículas de microplástico al año."
+ },
+ "lmcbo": {
+  "t": "SM o síncope",
+  "c": "Los dos vienen de la falta de oxígeno, cerca del final de una inmersión o justo después. Los dos significan que se cometió un error."
+ },
+ "warnsigns": {
+  "t": "Detectar a un apneísta en apuros",
+  "c": "La hipoxia avanza poco a poco: un compañero atento puede verla venir. Si crees que deberías actuar, actúa."
+ },
+ "squeezeflow": {
+  "t": "Sospecha de squeeze pulmonar: qué hacer",
+  "c": "Una lesión grave, nunca la trates como un tirón muscular. Signos al salir: opresión en el pecho, sibilancias, falta de aire persistente, tos, líquido rosado y espumoso. Vuelta al agua: al menos 1 semana, y solo con autorización médica."
+ }
+}

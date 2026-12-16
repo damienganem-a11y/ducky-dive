@@ -1,0 +1,225 @@
+{
+ "title": "Ipossia: LMC e sincope",
+ "tldr": "Ipossia = poco O₂. LMC: la «samba» a scatti, ancora coscienti. Sincope: si spegne la luce. Entrambe capitano soprattutto in superficie o vicino, alla fine del tuffo. I segnali d'allarme dell'ipossia arrivano troppo tardi per fidarsene. Qualsiasi LMC o sincope = giornata finita + capire perché.",
+ "src": "Manuale cap. 7.1–7.3",
+ "numbers": [
+  [
+   "Resto della giornata",
+   "Niente più tuffi dopo una LMC o una sincope (riposo ~24 h, valuta un medico)"
+  ],
+  [
+   "0",
+   "Beneficio di allenamento di una sincope"
+  ]
+ ],
+ "points": [
+  "<b>Ipossia</b> = O₂ troppo basso per mantenere le normali funzioni mentali e fisiche. Il rischio principale in apnea, e non dovrebbe esistere nell'apnea ricreativa.",
+  "<b>LMC (perdita del controllo motorio)</b>, detta <b>«samba»</b>: movimenti a scatti e scoordinati di occhi, testa e arti. Reattività ridotta, <b>non incosciente</b>. Spesso in superficie alla fine del tuffo. Grave → non riesce a tenere le vie aeree fuori dall'acqua.",
+  "<b>Sincope (BO)</b>: perdita di coscienza per mancanza di O₂, verso la fine dell'apnea o subito dopo. Il cervello spegne il non essenziale per tenere l'O₂ per gli organi vitali. Può capitare in <b>qualsiasi</b> disciplina, anche in piscina.",
+  "<b>Segnali d'allarme prima di una sincope:</b> fischio nelle orecchie, calore («coperta calda»), il tuffo sembra all'improvviso più facile, visione a tunnel, pensieri confusi, formicolio.",
+  "Arrivano <b>vicinissimi</b> alla sincope e sono sottili. Non usarli <b>mai</b> per dosare un tuffo. Se li noti: interrompi e avvisa il compagno.",
+  "Cause: iperventilazione, stress, sentirsi poco bene, tecnica sbagliata (spesso un mix).",
+  "Dopo qualsiasi LMC o sincope: <b>stop per la giornata</b>, riposo (~24 h), valuta un medico, <b>analizza il perché</b> con un istruttore.",
+  "Una sincope <b>non ha alcun beneficio di allenamento</b>. Sono stati fatti record da atleti che non hanno mai avuto una sincope."
+ ],
+ "traps": [
+  "«Contrazioni forti sono un segno di ipossia.» No, quella è la CO₂. I segni di ipossia sono fischio, calore, visione a tunnel…",
+  "«Un apneista in LMC è incosciente.» No: quella è una sincope. LMC = cosciente ma sta perdendo il controllo."
+ ],
+ "qs": [
+  {
+   "q": "Cos'è l'ipossia?",
+   "a": [
+    "Non avere abbastanza ossigeno per mantenere le normali funzioni mentali e fisiche",
+    "Troppa CO₂ nel sangue",
+    "Acqua che entra nei polmoni",
+    "Bolle di azoto nel sangue"
+   ],
+   "e": "È il rischio principale in apnea. Può portare a una LMC o a una sincope."
+  },
+  {
+   "q": "Una LMC è caratterizzata da…",
+   "a": [
+    "Movimenti a scatti e scoordinati con reattività ridotta, ma senza perdita completa di coscienza",
+    "Perdita completa di coscienza",
+    "Forti contrazioni del diaframma",
+    "Dolore alle orecchie in profondità"
+   ],
+   "e": "Soprannominata «samba». Può passare in pochi secondi o evolvere in sincope."
+  },
+  {
+   "q": "Come chiamano gli apneisti la LMC?",
+   "a": [
+    "Samba",
+    "Tango",
+    "Acque basse",
+    "Il tremolio"
+   ],
+   "e": "Perché i movimenti a scatti sembrano un ballo scoordinato."
+  },
+  {
+   "q": "Cos'è una sincope (BO)?",
+   "a": [
+    "Perdita di coscienza per mancanza di ossigeno, verso la fine di un'apnea o subito dopo",
+    "Uno svenimento per l'acqua fredda",
+    "Un attacco di panico sott'acqua",
+    "Perdita della vista per lo squeeze della maschera"
+   ],
+   "e": "Il cervello spegne coscienza e movimento per tenere l'O₂ per gli organi vitali."
+  },
+  {
+   "q": "Dove può capitare una sincope?",
+   "a": [
+    "In qualsiasi disciplina, in piscina o in mare",
+    "Solo nei tuffi profondi, sotto i 20 m",
+    "Solo in apnea statica",
+    "Solo in acque libere"
+   ],
+   "e": "Per questo ogni apnea in acqua richiede un compagno qualificato."
+  },
+  {
+   "q": "Quale può essere un segnale d'allarme di una sincope imminente?",
+   "a": [
+    "Visione a tunnel o fischio nelle orecchie",
+    "La prima contrazione",
+    "Un forte stimolo a respirare",
+    "Sentirsi più pesanti in profondità"
+   ],
+   "e": "Anche: calore, il tuffo che sembra all'improvviso più facile, pensieri confusi, formicolio."
+  },
+  {
+   "q": "Quale NON è un tipico segnale d'allarme di una sincope imminente?",
+   "a": [
+    "Forti contrazioni del diaframma",
+    "Una sensazione di calore che parte dal collo",
+    "Il tuffo che sembra all'improvviso più facile",
+    "Pensieri confusi, ripetere lo stesso conteggio"
+   ],
+   "e": "Le contrazioni sono un segnale della CO₂ e arrivano molto prima."
+  },
+  {
+   "q": "Puoi fidarti delle sensazioni di ipossia per decidere quando finire un tuffo?",
+   "a": [
+    "No: sono sottili e compaiono vicinissime alla sincope",
+    "Sì, servono a questo",
+    "Sì, una volta brevettato AIDA2",
+    "Solo in apnea statica"
+   ],
+   "e": "Usa le sensazioni della CO₂ per dosare i tuffi. Se noti segni di ipossia, interrompi subito."
+  },
+  {
+   "q": "Il tuo compagno ha avuto una LMC. Cosa fa oggi?",
+   "a": [
+    "Smette di immergersi per il resto della giornata e capisce perché",
+    "Riposa 15 minuti, poi fa un tuffo facile",
+    "Continua ma resta meno profondo",
+    "Fa un tuffo profondo per ritrovare fiducia"
+   ],
+   "e": "Stessa regola dopo una sincope: giornata finita, riposo (~24 h), valutare un medico."
+  },
+  {
+   "q": "Avere sincopi migliora il tuo allenamento?",
+   "a": [
+    "No, nessun beneficio, solo rischio",
+    "Sì, aumenta la tolleranza all'ipossia",
+    "Sì, se supervisionato",
+    "Solo per gli atleti agonisti"
+   ],
+   "e": "Un vecchio mito. Sono stati fatti record senza una sola sincope."
+  },
+  {
+   "q": "Quale può essere una causa di LMC?",
+   "a": [
+    "Iperventilazione, stress, sentirsi poco bene o tecnica sbagliata",
+    "Compensare troppo spesso",
+    "Immergersi con un compagno",
+    "Indossare la muta"
+   ],
+   "e": "Spesso è una combinazione. Analizzala con il tuo istruttore."
+  },
+  {
+   "q": "Dove compaiono spesso i primi segni di ipossia?",
+   "a": [
+    "In superficie, alla fine del tuffo",
+    "All'inizio della discesa",
+    "Durante la fase di rilassamento",
+    "Solo alla virata sul fondo"
+   ],
+   "e": "Ecco perché il compagno sorveglia così da vicino l'uscita."
+  }
+ ],
+ "hard": [
+  [
+   "Non avere abbastanza ossigeno per mantenere le normali funzioni mentali e fisiche",
+   "Troppa CO₂ per mantenere le normali funzioni mentali e fisiche",
+   "Ossigeno nel sangue sotto il 90%, con o senza sintomi",
+   "Lo stimolo a respirare che viene dalla mancanza di ossigeno"
+  ],
+  [
+   "Movimenti a scatti e scoordinati con reattività ridotta, ma senza perdita completa di coscienza",
+   "Una breve perdita di coscienza di pochi secondi, preceduta da movimenti a scatti",
+   "Forti contrazioni con pinneggiata scoordinata negli ultimi metri",
+   "Una perdita completa di coscienza in superficie, dopo un tuffo lungo o profondo"
+  ],
+  [
+   "Samba",
+   "Tango",
+   "Rumba",
+   "Scossa"
+  ],
+  [
+   "Perdita di coscienza per mancanza di ossigeno, verso la fine di un'apnea o subito dopo",
+   "Perdita di coscienza per eccesso di CO₂, verso la fine di un'apnea",
+   "Perdita di coscienza per mancanza di ossigeno, soprattutto sul fondo",
+   "Perdita del controllo motorio per mancanza di ossigeno, in superficie"
+  ],
+  [
+   "In qualsiasi disciplina, in piscina o in mare",
+   "In qualsiasi disciplina, ma soprattutto in profondità",
+   "Solo in acque libere, raramente in piscina",
+   "Solo dopo un tuffo duro o profondo"
+  ],
+  [
+   "Visione a tunnel o fischio nelle orecchie",
+   "Contrazioni sempre più forti",
+   "Un forte stimolo a respirare",
+   "Bruciore nei muscoli delle gambe"
+  ],
+  [
+   "Forti contrazioni del diaframma",
+   "Una sensazione di calore che parte dal collo",
+   "Il tuffo che sembra all'improvviso più facile",
+   "Pensieri confusi, ripetere lo stesso conteggio"
+  ],
+  [
+   "No: sono sottili e compaiono vicinissime alla sincope",
+   "Solo dopo aver imparato a riconoscerle in allenamento",
+   "Sì, se risali appena le senti",
+   "Solo in statica, dove l'aiuto è a portata di mano"
+  ],
+  [
+   "Smette di immergersi per il resto della giornata e capisce perché",
+   "Riposa almeno 30 minuti, poi solo tuffi facili",
+   "Niente tuffi profondi per oggi, quelli bassi vanno bene",
+   "Si ferma un'ora, poi si immerge con un rilassamento più lungo"
+  ],
+  [
+   "No, nessun beneficio, solo rischio",
+   "Solo se capita in statica con un compagno",
+   "No, ma una LMC ogni tanto è un segnale utile",
+   "Sì, col tempo il corpo si adatta alla mancanza di ossigeno"
+  ],
+  [
+   "Iperventilazione, stress, sentirsi poco bene o tecnica sbagliata",
+   "Un rilassamento lungo, una pinneggiata lenta, una discesa calma",
+   "Una fase di rilassamento troppo lunga prima del tuffo",
+   "Immergersi dopo un pasto o dopo aver bevuto acqua"
+  ],
+  [
+   "In superficie, alla fine del tuffo",
+   "Sul fondo, prima della virata",
+   "Negli ultimi 5 m della risalita",
+   "Nei primi secondi del tuffo"
+  ]
+ ]
+}

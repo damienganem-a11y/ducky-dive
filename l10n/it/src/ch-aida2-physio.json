@@ -1,0 +1,313 @@
+{
+ "title": "Fisiologia: comanda la CO₂",
+ "tldr": "Lo stimolo a respirare viene dall'aumento della CO₂, non dal calo dell'O₂. La CO₂ è il tuo indicatore di allarme precoce. L'iperventilazione spegne l'indicatore senza aggiungere carburante, ed è così che si va in sincope senza preavviso.",
+ "src": "Manuale cap. 3",
+ "numbers": [
+  [
+   "96–99%",
+   "Saturazione normale di O₂ nel sangue a riposo: già pieno"
+  ],
+  [
+   "~30.000",
+   "Bronchioli per polmone"
+  ],
+  [
+   "0 O₂ in più",
+   "Quello che l'iperventilazione aggiunge alle tue riserve"
+  ]
+ ],
+ "points": [
+  "<b>Percorso dell'aria:</b> naso/bocca → trachea → 2 bronchi → bronchioli → <b>alveoli</b> (dove avvengono gli scambi gassosi).",
+  "L'<b>O₂</b> viaggia legato all'<b>emoglobina</b> (globuli rossi). La <b>CO₂</b> viaggia soprattutto <b>disciolta nel plasma</b> (come in una bibita gassata).",
+  "<b>Diaframma</b> = principale muscolo respiratorio (respirazione addominale). Intercostali e muscoli accessori aiutano nei respiri grandi.",
+  "<b>Inspirare = attivo. Espirare = passivo</b> quando sei rilassato (lasci andare e basta).",
+  "La CO₂ rende il sangue più acido (pH più basso) → chemocettori nel tronco encefalico e nei glomi aortici e carotidei → respiri di più.",
+  "<b>Contrazioni</b> = muscoli respiratori che cercano di espellere la CO₂. Un'informazione, non un'emergenza, non mancanza di O₂.",
+  "<b>Analogia:</b> O₂ = il carburante nel serbatoio, CO₂ = l'indicatore del carburante.",
+  "<b>Iperventilazione</b> = respirare più di quanto serve alla tua attività. Causa n. 1 di incidenti nell'apnea ricreativa. Alza la frequenza cardiaca, riduce il flusso di sangue al cervello e manda il sangue alle estremità.",
+  "Segni di iperventilazione: formicolio, capogiri, testa leggera, euforia, labbra intorpidite, sapore metallico, mani semiparalizzate → interrompi, rilassati finché passano.",
+  "<b>Senti il tuo compagno respirare</b> dal boccaglio prima di un tuffo? È iperventilazione: ricordagli di rilassarsi e di allungare il rilassamento finché il suono sparisce.",
+  "Modi sicuri per immergersi più a lungo: <b>tolleranza alla CO₂, rilassamento, tecnica</b>.",
+  "Le <b>apnee a secco da soli</b> vanno bene solo sdraiati su un letto o un tappetino, niente vicino al viso (né cuscini né coperte) e <b>senza stringinaso</b>. Ogni apnea in acqua richiede un compagno, vasca da bagno compresa."
+ ],
+ "traps": [
+  "«L'iperventilazione carica ossigeno extra.» FALSO. Non puoi riempire un bicchiere già pieno. Abbassa solo la CO₂.",
+  "«Le contrazioni significano che stai finendo l'ossigeno.» FALSO. Sono un segnale della CO₂."
+ ],
+ "qs": [
+  {
+   "q": "Cosa scatena principalmente lo stimolo a respirare?",
+   "a": [
+    "L'aumento della CO₂ nel sangue",
+    "Il calo dell'O₂ nel sangue",
+    "La riduzione del volume polmonare",
+    "L'aumento dell'azoto"
+   ],
+   "e": "La respirazione è regolata soprattutto dalla CO₂. I sensori di O₂ esistono ma scattano molto più tardi, vicino al tuo limite."
+  },
+  {
+   "q": "Dove avvengono gli scambi gassosi nei polmoni?",
+   "a": [
+    "Negli alveoli",
+    "Nella trachea",
+    "Nei bronchi",
+    "Nel diaframma"
+   ],
+   "e": "Gli alveoli (le «foglie» dell'albero bronchiale) scambiano CO₂ e O₂ con i capillari."
+  },
+  {
+   "q": "In che ordine l'aria attraversa le vie aeree quando inspiri?",
+   "a": [
+    "Bocca/naso → trachea → bronchi → bronchioli → alveoli",
+    "Bocca/naso → bronchi → trachea → alveoli → bronchioli",
+    "Bocca/naso → alveoli → bronchioli → bronchi",
+    "Trachea → bocca → bronchioli → bronchi → alveoli"
+   ],
+   "e": "Dal tubo grande ai sacchetti minuscoli: trachea, due bronchi principali, bronchioli che si ramificano, poi alveoli."
+  },
+  {
+   "q": "Come viene trasportata la maggior parte dell'ossigeno nel sangue?",
+   "a": [
+    "Legata all'emoglobina dei globuli rossi",
+    "Disciolta nel plasma",
+    "Immagazzinata negli alveoli",
+    "Attaccata alle molecole di CO₂"
+   ],
+   "e": "L'O₂ viaggia sull'emoglobina. È la CO₂ a essere soprattutto disciolta nel plasma."
+  },
+  {
+   "q": "Come circola la maggior parte della CO₂ nel corpo?",
+   "a": [
+    "Disciolta nel plasma",
+    "Legata all'emoglobina",
+    "Immagazzinata nei muscoli",
+    "Trasportata dai globuli bianchi"
+   ],
+   "e": "Come il gas disciolto in una lattina di bibita. Rende il sangue più acido, e il cervello lo rileva."
+  },
+  {
+   "q": "Qual è il principale muscolo respiratorio?",
+   "a": [
+    "Il diaframma",
+    "I muscoli intercostali",
+    "Gli addominali",
+    "Il trapezio"
+   ],
+   "e": "Il diaframma si appiattisce contraendosi: fa entrare l'aria e spinge fuori la pancia (respirazione addominale)."
+  },
+  {
+   "q": "In una respirazione rilassata, l'espirazione dovrebbe essere…",
+   "a": [
+    "Passiva: rilasci semplicemente i muscoli respiratori",
+    "Attiva: spingi fuori l'aria con forza",
+    "Solo dal naso",
+    "Lunga quanto l'inspirazione"
+   ],
+   "e": "L'inspirazione è attiva, l'espirazione è solo lasciar andare."
+  },
+  {
+   "q": "Qual è la saturazione di ossigeno tipica di una persona sana a riposo?",
+   "a": [
+    "96–99%",
+    "80–85%",
+    "70–75%",
+    "Esattamente 100%, solo dopo una ventilazione"
+   ],
+   "e": "Sei già praticamente pieno. Per questo una ventilazione speciale «per caricare O₂» non ha senso."
+  },
+  {
+   "q": "Iperventilare prima di un tuffo…",
+   "a": [
+    "Abbassa la CO₂ senza aggiungere O₂ utile, quindi perdi i segnali d'allarme",
+    "Aumenta molto l'ossigeno immagazzinato",
+    "Abbassa la frequenza cardiaca e ti rilassa",
+    "Aumenta il flusso di sangue al cervello"
+   ],
+   "e": "Togli l'«indicatore» della CO₂ e puoi andare in sincope senza preavviso. In più: cuore più veloce e meno sangue al cervello."
+  },
+  {
+   "q": "Quale NON è un effetto dell'iperventilazione?",
+   "a": [
+    "Più ossigeno immagazzinato per il tuffo",
+    "Frequenza cardiaca più alta",
+    "Meno sangue al cervello",
+    "Più sangue alle estremità"
+   ],
+   "e": "Non aggiunge ossigeno utile. Gli altri tre sono veri svantaggi e ti fanno bruciare O₂ più in fretta."
+  },
+  {
+   "q": "Secondo il manuale, qual è la causa più comune di incidenti nell'apnea ricreativa?",
+   "a": [
+    "L'iperventilazione",
+    "La mancata compensazione",
+    "L'acqua fredda",
+    "Una zavorra sbagliata"
+   ],
+   "e": "L'iperventilazione spegne gli allarmi della CO₂ e porta dritto a sincopi senza preavviso."
+  },
+  {
+   "q": "Quale è un sintomo di iperventilazione?",
+   "a": [
+    "Formicolio alle dita e intorpidimento intorno alla bocca",
+    "Forti contrazioni del diaframma",
+    "Labbra blu e polso lento",
+    "Un forte stimolo a respirare"
+   ],
+   "e": "Anche: capogiri, testa leggera, euforia, sapore metallico, mani semiparalizzate. Se li noti, interrompi e rilassati."
+  },
+  {
+   "q": "Senti chiaramente il tuo compagno respirare nel boccaglio prima di un tuffo. Dovresti…",
+   "a": [
+    "Ricordargli di rilassarsi e di allungare il rilassamento finché il suono sparisce",
+    "Lasciarlo andare, vuol dire che è ben ossigenato",
+    "Dirgli di respirare più veloce per finire la ventilazione",
+    "Fargli il segnale di OK"
+   ],
+   "e": "Un respiro udibile è un campanello d'allarme di iperventilazione."
+  },
+  {
+   "q": "Cosa sono le contrazioni durante un'apnea?",
+   "a": [
+    "Movimenti involontari dei muscoli respiratori che cercano di espellere la CO₂",
+    "Un segno di ossigeno pericolosamente basso",
+    "Crampi dovuti all'acqua fredda",
+    "Un segno che devi risalire subito"
+   ],
+   "e": "Sono informazioni dal centro respiratorio del cervello, non un allarme. Rilassati e lasciale andare."
+  },
+  {
+   "q": "Nell'analogia dell'auto, la CO₂ è…",
+   "a": [
+    "L'indicatore del carburante",
+    "Il carburante nel serbatoio",
+    "Il motore",
+    "I freni"
+   ],
+   "e": "O₂ = il carburante che non vedi. CO₂ = l'indicatore che leggi per sapere quando fermarti."
+  },
+  {
+   "q": "Quali tre cose allungano i tuoi tuffi in sicurezza?",
+   "a": [
+    "Tolleranza alla CO₂, rilassamento, tecnica",
+    "Iperventilazione, grande respiro, velocità",
+    "Più zavorra, pinne più lunghe, più respiri",
+    "Forzare oltre le contrazioni, forza di volontà, velocità"
+   ],
+   "e": "Abituati alla CO₂ e consuma meno O₂ con rilassamento e tecnica efficiente."
+  },
+  {
+   "q": "Allenarsi da soli in apnea a secco a casa va bene se…",
+   "a": [
+    "Sei sdraiato su un letto o un tappetino, lontano dai cuscini, e senza stringinaso",
+    "Sei seduto su una sedia con lo stringinaso",
+    "Lo fai nella vasca con qualcuno nella stanza accanto",
+    "Cronometri con un timer vicino alla vasca"
+   ],
+   "e": "A secco e sdraiati con le vie aeree libere va bene da soli. Ogni apnea in acqua richiede un compagno, vasca compresa."
+  }
+ ],
+ "hard": [
+  [
+   "L'aumento della CO₂ nel sangue",
+   "Il calo dell'O₂ nel sangue",
+   "L'aumento dell'acidità dovuto all'acido lattico",
+   "La riduzione del volume polmonare in profondità"
+  ],
+  [
+   "Negli alveoli",
+   "Nei bronchioli",
+   "Nei capillari dei bronchi",
+   "Nelle vene polmonari"
+  ],
+  [
+   "Bocca/naso → trachea → bronchi → bronchioli → alveoli",
+   "Bocca/naso → trachea → bronchioli → bronchi → alveoli",
+   "Bocca/naso → faringe → bronchi → trachea → alveoli",
+   "Bocca/naso → laringe → bronchioli → trachea → alveoli"
+  ],
+  [
+   "Legata all'emoglobina dei globuli rossi",
+   "Disciolta nel plasma, poi rilasciata nei tessuti",
+   "Legata alla mioglobina dei globuli rossi",
+   "Trasportata come bicarbonato nel plasma"
+  ],
+  [
+   "Disciolta nel plasma",
+   "Legata all'emoglobina dei globuli rossi",
+   "Legata alla mioglobina dei muscoli",
+   "Immagazzinata negli alveoli fino all'espirazione"
+  ],
+  [
+   "Il diaframma",
+   "Gli intercostali esterni",
+   "Gli addominali",
+   "Gli intercostali interni"
+  ],
+  [
+   "Passiva: rilasci semplicemente i muscoli respiratori",
+   "Attiva: una leggera spinta con gli addominali",
+   "Passiva all'inizio, poi attiva per svuotare i polmoni",
+   "Lunga il doppio dell'inspirazione, controllata"
+  ],
+  [
+   "96–99%",
+   "90–94%",
+   "88–92%",
+   "100%, sempre"
+  ],
+  [
+   "Abbassa la CO₂ senza aggiungere O₂ utile, quindi perdi i segnali d'allarme",
+   "Aggiunge un po' di O₂ e abbassa la CO₂, quindi i tuffi sono più lunghi e sicuri",
+   "Alza molto l'O₂ nel sangue, il che ritarda lo stimolo a respirare",
+   "Abbassa insieme CO₂ e O₂, quindi i segnali d'allarme arrivano prima"
+  ],
+  [
+   "Più ossigeno immagazzinato per il tuffo",
+   "Frequenza cardiaca più alta",
+   "Meno sangue al cervello",
+   "Formicolio alle dita"
+  ],
+  [
+   "L'iperventilazione",
+   "Immergersi senza compagno",
+   "Forzare oltre le contrazioni",
+   "Una zavorra sbagliata in profondità"
+  ],
+  [
+   "Formicolio alle dita e intorpidimento intorno alla bocca",
+   "Contrazioni che iniziano prima del solito",
+   "Forte stimolo a respirare subito dopo il respiro completo",
+   "Cuore più lento e mani calde"
+  ],
+  [
+   "Ricordargli di rilassarsi e di allungare il rilassamento finché il suono sparisce",
+   "Lasciarlo immergere: una ventilazione udibile indica buona ossigenazione",
+   "Chiedergli di rallentare ma con la stessa profondità",
+   "Dirgli di fare subito il respiro completo prima di stancarsi"
+  ],
+  [
+   "Movimenti involontari dei muscoli respiratori che cercano di espellere la CO₂",
+   "Movimenti involontari che avvisano che l'ossigeno è ormai pericolosamente basso",
+   "Spasmi involontari del diaframma dovuti alla compressione dei polmoni",
+   "Movimenti volontari da reprimere per risparmiare ossigeno"
+  ],
+  [
+   "L'indicatore del carburante",
+   "Il carburante nel serbatoio",
+   "La temperatura del motore",
+   "Il tachimetro"
+  ],
+  [
+   "Tolleranza alla CO₂, rilassamento, tecnica",
+   "Polmoni più grandi, rilassamento, tecnica",
+   "Tolleranza alla CO₂, una ventilazione più lunga, tecnica",
+   "Rilassamento, ignorare le contrazioni, tecnica"
+  ],
+  [
+   "Sei sdraiato su un letto o un tappetino, lontano dai cuscini, e senza stringinaso",
+   "Sei sdraiato su un letto con lo stringinaso per restare rilassato",
+   "Sei seduto dritto su una sedia senza niente vicino al viso",
+   "Qualcuno nella stanza accanto passa a controllarti ogni minuto"
+  ]
+ ]
+}

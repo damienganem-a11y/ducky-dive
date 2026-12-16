@@ -1,0 +1,646 @@
+{
+ "title": "Les poumons en profondeur",
+ "tldr": "Connais tes volumes pulmonaires. À la descente, l'air des poumons diminue vers le volume résiduel (VR) : « l'éléphant sur la poitrine ». Descendre trop profond trop tôt, c'est risquer le squeeze pulmonaire, une blessure grave. Plonge détendu, progresse lentement, jamais plus de 3 m au-delà de ton record.",
+ "src": "Manuel ch. 4",
+ "numbers": [
+  [
+   "≈ 500 ml",
+   "Volume courant, 10–20 respirations par minute au repos"
+  ],
+  [
+   "3–5 L",
+   "Capacité vitale (CV) d'un adulte en bonne santé"
+  ],
+  [
+   "≈ 25 %",
+   "Volume résiduel (VR) en part de la CPT"
+  ],
+  [
+   "≈ 50 %",
+   "CRF en part de la CPT (« plonger à la CRF » ≠ poumons vides)"
+  ],
+  [
+   "5–7 L",
+   "Capacité pulmonaire totale (CPT)"
+  ],
+  [
+   "1 semaine",
+   "Pause minimale après un squeeze pulmonaire, plus un feu vert médical"
+  ],
+  [
+   "3 m",
+   "Ne jamais plonger plus de 3 m sous ton record actuel"
+  ]
+ ],
+ "points": [
+  "<b>Volume courant (VC) :</b> une respiration détendue, ≈ <b>500 ml</b>, <b>10–20 fois par minute</b>. Inspire avec le diaphragme ; expire passivement, juste en relâchant.",
+  "<b>VRI :</b> l'air en plus que tu peux inspirer après une inspiration détendue. <b>VRE :</b> l'air en plus que tu peux souffler après une expiration passive.",
+  "<b>CV = VRI + VC + VRE</b> : le maximum d'air que tu peux mobiliser en une respiration, <b>3–5 L</b>. Ce n'est pas ta capacité totale.",
+  "<b>VR :</b> l'air qui reste après une expiration <b>forcée</b>, ≈ <b>25 % de la CPT</b>. On ne peut le mesurer qu'<b>indirectement</b> (impossible de vider complètement ses poumons). Il fixe jusqu'où tu peux encore <b>compenser instinctivement</b>.",
+  "<b>CRF = VRE + VR</b> : l'air qui reste après une expiration <b>détendue</b>. Sens-la avec un soupir doux « haaa » jusqu'à ce que l'air s'arrête. ≈ <b>50 % de la CPT</b> : « plonger à la CRF » (AIDA4) n'est donc pas plonger poumons vides.",
+  "<b>Pas de plongées au VR / poumons vides</b> dans le programme AIDA : trop risqué en dehors d'athlètes très entraînés.",
+  "<b>CPT = CV + VR</b>, environ <b>5–7 L</b>. Un spiromètre simple mesure la CV ; le VR et la CPT demandent des tests spécifiques (pléthysmographie, dilution de gaz, rinçage à l'azote).",
+  "Augmenter ta CV, de 2 façons : une <b>vraie inspiration complète</b> (lente, en 2 temps) et <b>réduire le VR</b> en étirant les muscles respiratoires, surtout le diaphragme.",
+  "Phase de relaxation : laisse ta respiration se poser naturellement au <b>volume courant</b>. Plus tu es détendu, moins tu as besoin d'air. Ne force pas (voir l'hyperventilation).",
+  "<b>Loi de Boyle :</b> le volume d'un gaz est inversement proportionnel à la pression absolue. Les poumons sont plus complexes qu'un ballon (élasticité, blood shift, cage thoracique), mais ils la suivent quand même.",
+  "Approcher du VR se sent comme une pression sur la poitrine : « <b>l'éléphant qui marche sur ta poitrine</b> ». Vas-y doucement, sans à-coups, contrôle ta vitesse (sers-toi du câble), adapte-toi sur des semaines et des mois.",
+  "<b>Profondeur limite</b> (failure depth) = là où la compression des poumons approche du VR et où <b>la compensation instinctive ne marche plus</b>. Une frontière physiologique, pas un plafond à forcer. AIDA4 enseigne des techniques pour aller plus profond en sécurité.",
+  "<b>Barotraumatisme pulmonaire (« squeeze pulmonaire »)</b> : blessure des poumons due à la pression, en général par une compression excessive en profondeur. Cause : <b>trop profond, trop tôt</b>, mais aussi le <b>stress ou le froid</b> (les muscles n'arrivent plus à se détendre et à s'étirer).",
+  "C'est une <b>blessure grave, potentiellement mortelle</b>. Chaque cas demande un médecin spécialisé. Ce n'est <b>pas</b> comme une élongation ; des blessures répétées peuvent devenir chroniques.",
+  "En plongée bouteille, c'est en général une surpression à la remontée (souffle bloqué). En apnée, ça peut arriver <b>à la descente</b> (compression excessive) ou à la remontée après une agression pulmonaire précédente.",
+  "Les tissus abîmés laissent <b>du liquide passer dans les alvéoles</b>, ce qui gêne les échanges gazeux.",
+  "<b>Symptômes :</b> oppression thoracique qui ne passe pas · <b>sifflements</b> · essoufflement qui dure · envie de tousser · <b>liquide rose et mousseux</b> · fatigue qui ne passe pas.",
+  "<b>Urgence :</b> arrête de plonger tout de suite, <b>y compris comme binôme</b>, pas d'effort (tirer le câble, porter du lest) · pas de toux forcée : tousse doucement, crache dans ta paume, regarde s'il y a du sang/de la mousse rose · respirations lentes et peu profondes · préviens ton binôme, bouge lentement · <b>respire de l'oxygène</b> si possible · vois un médecin.",
+  "Arrête de plonger <b>au moins une semaine</b> (plus si c'est grave) et obtiens un <b>feu vert médical</b> avant de reprendre.",
+  "Prévention : la <b>conscience de soi</b> avant les chiffres (certains champions aux multiples records n'ont jamais eu de squeeze) · <b>plonge détendu ou ne plonge pas</b> · <b>stressé ou tu frissonnes ? Arrête</b>, saute la plongée, préviens ton binôme.",
+  "Entraîne tes muscles respiratoires en <b>force et en souplesse</b>. Étire les intercostaux. <b>Ne combine jamais la carpe avec des étirements poumons pleins</b> : c'est lié à des lésions pulmonaires à long terme. La carpe n'est pas nécessaire pour plonger profond.",
+  "<b>Uddiyana bandha</b> étire le diaphragme et réduit le VR : échauffe-toi · pieds plus écartés que les épaules, penche-toi en avant, mains sur les cuisses · expire à fond, ferme les voies aériennes · rentre le nombril vers l'intérieur puis vers le haut · la poitrine s'ouvre, le diaphragme remonte · tiens un court instant · relâche · rouvre les voies aériennes, respire doucement · recommence. Possible aussi assis.",
+  "<b>Fais ton virage lentement et en douceur</b> en profondeur. Pas de mouvements brusques ou « d'ouverture » comme le <b>virage en parachute</b>.",
+  "Progresse <b>par petites étapes</b>, répète les plongées à une profondeur que tu maîtrises, commence chaque séance par des <b>plongées d'échauffement</b> (elles déclenchent le blood shift). Jamais plus de <b>3 m sous ton record</b>."
+ ],
+ "traps": [
+  "« Plonger à la CRF, c'est plonger poumons vides. » Faux. À la CRF, les poumons contiennent environ 50 % de la CPT.",
+  "« La profondeur limite est une barrière à franchir en forçant. » Faux. C'est une frontière physiologique où la compensation instinctive ne marche plus.",
+  "« Un squeeze pulmonaire, c'est comme une élongation, on continue doucement. » Faux. Arrête au moins une semaine et obtiens un feu vert médical."
+ ],
+ "qs": [
+  {
+   "q": "Quel est le volume courant typique d'un adulte au repos ?",
+   "a": [
+    "Environ 500 ml",
+    "Environ 50 ml",
+    "Environ 2 litres",
+    "Environ 5 litres"
+   ],
+   "e": "Une respiration détendue fait environ 500 ml, 10–20 fois par minute."
+  },
+  {
+   "q": "Comment doit se faire l'expiration en respiration courante détendue ?",
+   "a": [
+    "Passivement, juste en relâchant",
+    "En forçant, avec le ventre",
+    "Seulement lèvres pincées",
+    "Avec une pause à la fin"
+   ],
+   "e": "Inspire avec le diaphragme ; laisse l'expiration se faire passivement."
+  },
+  {
+   "q": "Qu'est-ce que le volume de réserve expiratoire (VRE) ?",
+   "a": [
+    "Le maximum d'air que tu peux expirer après une expiration passive",
+    "L'air que tu inspires au repos",
+    "L'air qui reste toujours dans les poumons",
+    "L'air inspiré après une expiration complète"
+   ],
+   "e": "Le VRE, c'est ce que tu peux encore souffler après une expiration détendue."
+  },
+  {
+   "q": "Quelle formule donne la capacité vitale ?",
+   "a": [
+    "CV = VRI + VC + VRE",
+    "CV = CPT + VR",
+    "CV = VRE + VR",
+    "CV = VC × respirations par minute"
+   ],
+   "e": "Capacité vitale = réserve inspiratoire + volume courant + réserve expiratoire."
+  },
+  {
+   "q": "Quelle est la capacité vitale de la plupart des adultes en bonne santé ?",
+   "a": [
+    "3–5 litres",
+    "0,5–1 litre",
+    "8–10 litres",
+    "1–2 litres"
+   ],
+   "e": "3–5 L selon le sexe, la taille et l'âge."
+  },
+  {
+   "q": "Qu'est-ce que le volume résiduel (VR) ?",
+   "a": [
+    "L'air qui reste dans tes poumons après une expiration forcée maximale",
+    "L'air qui reste après une expiration détendue",
+    "L'air que tu inspires en une respiration",
+    "La capacité pulmonaire totale"
+   ],
+   "e": "Le VR, c'est ce que tu ne peux pas souffler. En moyenne 25 % de la CPT."
+  },
+  {
+   "q": "En moyenne, quelle part de la capacité pulmonaire totale représente le volume résiduel ?",
+   "a": [
+    "Environ 25 %",
+    "Environ 5 %",
+    "Environ 50 %",
+    "Environ 75 %"
+   ],
+   "e": "Le VR représente environ un quart de la CPT."
+  },
+  {
+   "q": "Pourquoi ne peut-on pas mesurer le VR avec un simple spiromètre ?",
+   "a": [
+    "On ne peut pas vider complètement ses poumons, donc on ne le mesure qu'indirectement",
+    "Il change à chaque seconde",
+    "Il est trop grand",
+    "Les spiromètres ne mesurent que le CO₂"
+   ],
+   "e": "La spirométrie simple mesure la CV. Le VR et la CPT demandent des tests spécifiques comme la pléthysmographie ou la dilution de gaz."
+  },
+  {
+   "q": "Pourquoi le VR est-il si important en apnée ?",
+   "a": [
+    "Il détermine jusqu'où tu peux encore compenser instinctivement",
+    "Il fixe ton temps en statique",
+    "Il contrôle ton rythme cardiaque",
+    "Il décide de ton lestage"
+   ],
+   "e": "Près du VR, la compensation normale ne marche plus."
+  },
+  {
+   "q": "Qu'est-ce que la capacité résiduelle fonctionnelle (CRF) ?",
+   "a": [
+    "L'air qui reste après une expiration détendue (VRE + VR)",
+    "L'air qui reste après une expiration forcée",
+    "La CV moins le VC",
+    "L'air d'une respiration complète"
+   ],
+   "e": "CRF = VRE + VR. Trouve-la avec un soupir détendu « haaa » jusqu'à ce que l'air s'arrête."
+  },
+  {
+   "q": "À la CRF, les poumons sont remplis à peu près à combien ?",
+   "a": [
+    "Environ 50 % de la CPT",
+    "Presque vides",
+    "Environ 10 % de la CPT",
+    "Environ 90 % de la CPT"
+   ],
+   "e": "C'est pour ça que « plonger à la CRF » (AIDA4) n'est pas plonger poumons vides."
+  },
+  {
+   "q": "Les plongées au VR / poumons vides font-elles partie du programme AIDA ?",
+   "a": [
+    "Non, jamais",
+    "Oui, dès AIDA3",
+    "Oui, en piscine seulement",
+    "Seulement pendant les échauffements"
+   ],
+   "e": "Plonger au VR est potentiellement dangereux ; AIDA ne l'inclut pas dans son programme."
+  },
+  {
+   "q": "Quelle est la capacité pulmonaire totale de la plupart des adultes en bonne santé ?",
+   "a": [
+    "5–7 litres",
+    "2–3 litres",
+    "10–12 litres",
+    "3–4 litres"
+   ],
+   "e": "CPT = CV + VR, environ 5–7 L."
+  },
+  {
+   "q": "Quelles sont les deux façons les plus efficaces d'augmenter la capacité vitale ?",
+   "a": [
+    "Une vraie inspiration complète, et réduire le VR en étirant le diaphragme",
+    "La carpe et l'hyperventilation",
+    "La course et la natation",
+    "Les tables CO₂ et O₂"
+   ],
+   "e": "Remplis complètement avec une inspiration lente en deux temps, et réduis le VR en étirant les muscles respiratoires."
+  },
+  {
+   "q": "Pendant la phase de relaxation avant une apnée, comment dois-tu respirer ?",
+   "a": [
+    "La laisser se poser naturellement au volume courant",
+    "Prendre des respirations rapides et profondes",
+    "Alterner petites et grandes respirations",
+    "Respirer seulement par la bouche, en forçant"
+   ],
+   "e": "Plus tu es détendu, moins tu as besoin d'air. N'interviens pas."
+  },
+  {
+   "q": "Que dit la loi de Boyle ?",
+   "a": [
+    "Le volume d'un gaz est inversement proportionnel à la pression absolue",
+    "Le volume d'un gaz augmente avec la pression",
+    "La pression d'un gaz ne dépend que de la température",
+    "Chaque gaz se comporte indépendamment dans un mélange"
+   ],
+   "e": "Pression doublée, volume divisé par deux. Les poumons la suivent dans une certaine mesure."
+  },
+  {
+   "q": "Quelle sensation t'indique que tu approches de la profondeur de ton VR ?",
+   "a": [
+    "Une pression sur la poitrine : « l'éléphant qui marche sur ta poitrine »",
+    "Des fourmillements dans les doigts",
+    "Un sifflement dans les oreilles",
+    "De la chaleur dans les jambes"
+   ],
+   "e": "Une pression croissante sur le haut du torse. Approche-la avec beaucoup de prudence."
+  },
+  {
+   "q": "Comment approcher la profondeur de ton VR ?",
+   "a": [
+    "Lentement et en douceur, en contrôlant ta vitesse, en t'adaptant sur des semaines et des mois",
+    "Vite, pour en finir",
+    "Avec un virage en parachute",
+    "Seulement après avoir hyperventilé"
+   ],
+   "e": "Pas d'à-coups, sers-toi du câble pour contrôler ta vitesse, progresse petit à petit."
+  },
+  {
+   "q": "Qu'est-ce que la « profondeur limite » (failure depth) ?",
+   "a": [
+    "La profondeur où la compression des poumons approche du VR et où la compensation instinctive ne marche plus",
+    "La profondeur où tu fais une syncope",
+    "Ton record le plus profond",
+    "La profondeur où la réponse d'immersion s'arrête"
+   ],
+   "e": "Une frontière physiologique et mécanique, pas un plafond à franchir en forçant."
+  },
+  {
+   "q": "Quelle est la cause la plus typique d'un barotraumatisme pulmonaire en apnée ?",
+   "a": [
+    "Descendre trop profond, trop tôt",
+    "Compenser trop souvent",
+    "Plonger en eau chaude",
+    "Utiliser des palmes à voilure longue"
+   ],
+   "e": "Progresser plus vite que ton corps ne s'est adapté."
+  },
+  {
+   "q": "Quels facteurs peuvent provoquer un squeeze pulmonaire même chez un apnéiste expérimenté ?",
+   "a": [
+    "Le stress ou le froid, qui empêchent les muscles thoraciques de se détendre et de s'étirer",
+    "Un bon lestage",
+    "Une descente lente",
+    "Plonger avec un binôme"
+   ],
+   "e": "Les deux créent des tensions. Sois assez attentif pour interrompre avant qu'une pression négative excessive ne s'installe."
+  },
+  {
+   "q": "Comment faut-il traiter un squeeze pulmonaire ?",
+   "a": [
+    "Comme une blessure grave, toujours avec un médecin spécialisé",
+    "Comme une élongation : continuer à plonger peu profond",
+    "Avec une douche chaude",
+    "En faisant une carpe avant la plongée suivante"
+   ],
+   "e": "Les conséquences peuvent être graves, voire mortelles. Ne le prends jamais à la légère."
+  },
+  {
+   "q": "En plongée bouteille, le barotraumatisme pulmonaire arrive en général à la remontée, souffle bloqué. En apnée, il peut aussi arriver…",
+   "a": [
+    "À la descente, par une compression excessive des poumons",
+    "Seulement en surface",
+    "Seulement en piscine",
+    "Seulement en monopalme"
+   ],
+   "e": "En apnée, le squeeze peut survenir à la descente, ou à la remontée après une agression pulmonaire précédente."
+  },
+  {
+   "q": "Lequel de ces signes est un symptôme de squeeze pulmonaire après la remontée ?",
+   "a": [
+    "Cracher un liquide rose et mousseux",
+    "Un sifflement dans une oreille",
+    "Des fourmillements aux lèvres",
+    "Seulement des ongles bleus"
+   ],
+   "e": "Aussi : oppression thoracique qui ne passe pas, sifflements, essoufflement qui dure, fatigue inhabituelle."
+  },
+  {
+   "q": "Après une plongée, ton binôme a la respiration sifflante et une oppression thoracique qui ne passe pas. Que doit-il faire ?",
+   "a": [
+    "Arrêter de plonger tout de suite, y compris comme binôme, et lancer la procédure d'urgence",
+    "Une plongée facile pour vérifier",
+    "Tousser fort pour dégager les poumons",
+    "Remonter le câble pour se réchauffer"
+   ],
+   "e": "Arrêter toute plongée et tout effort, tousser doucement seulement, respirer calmement, oxygène si possible, voir un médecin."
+  },
+  {
+   "q": "Que faire si tu as besoin de tousser après un squeeze pulmonaire suspecté ?",
+   "a": [
+    "Tousser doucement, cracher dans ta paume et regarder s'il y a du sang ou de la mousse rose",
+    "Tousser aussi fort que possible",
+    "L'avaler",
+    "Retenir ton souffle pour couper l'envie"
+   ],
+   "e": "Évite la toux forcée. Examine ce qui sort."
+  },
+  {
+   "q": "Pourquoi respirer de l'oxygène après un squeeze pulmonaire suspecté ?",
+   "a": [
+    "Le liquide dans les poumons gêne les échanges gazeux ; l'O₂ améliore l'oxygénation",
+    "Ça chasse l'azote",
+    "Ça arrête le saignement",
+    "Ça réchauffe les poumons"
+   ],
+   "e": "L'oxygène aide l'oxygénation et peut réduire la fatigue."
+  },
+  {
+   "q": "Après un squeeze pulmonaire, combien de temps au minimum dois-tu arrêter de plonger ?",
+   "a": [
+    "Au moins une semaine, avec un feu vert médical",
+    "Un jour",
+    "Jusqu'à la séance suivante",
+    "Trois mois dans tous les cas"
+   ],
+   "e": "Au moins une semaine, peut-être plus. Un médecin te donne le feu vert pour reprendre."
+  },
+  {
+   "q": "Quel conseil aide à éviter le squeeze pulmonaire ?",
+   "a": [
+    "Plonge détendu ou ne plonge pas",
+    "Plonge toujours au froid pour t'endurcir",
+    "Combine carpe et étirements",
+    "Fais un virage en parachute"
+   ],
+   "e": "Relaxation, conscience de soi, arrêter si tu es stressé ou si tu frissonnes, étirements, virages lents, progression graduelle."
+  },
+  {
+   "q": "Tu commences à frissonner pendant une séance de profondeur. Que fais-tu ?",
+   "a": [
+    "Arrêter de plonger et sortir te réchauffer",
+    "Descendre plus profond pour te réchauffer",
+    "Faire une dernière tentative max",
+    "Hyperventiler pour te réchauffer"
+   ],
+   "e": "Frissons = tensions = risque plus élevé. Arrête."
+  },
+  {
+   "q": "Que dit le manuel sur la combinaison de la carpe et des étirements poumons pleins ?",
+   "a": [
+    "À éviter : c'est lié à des lésions du tissu pulmonaire à long terme",
+    "C'est la meilleure façon d'augmenter la CV",
+    "C'est obligatoire en AIDA3",
+    "C'est sans danger si on le fait tous les jours"
+   ],
+   "e": "La carpe n'est pas nécessaire pour plonger profond et peut être nocive combinée aux étirements."
+  },
+  {
+   "q": "À quoi sert uddiyana bandha ?",
+   "a": [
+    "À étirer le diaphragme pour réduire le VR",
+    "À compenser les oreilles",
+    "À échauffer les jambes",
+    "À baisser le CO₂"
+   ],
+   "e": "Une technique de yoga faite après une expiration complète, voies aériennes fermées : on rentre le nombril vers l'intérieur et vers le haut."
+  },
+  {
+   "q": "Dans uddiyana bandha, que fais-tu après avoir expiré à fond et fermé les voies aériennes ?",
+   "a": [
+    "Rentrer le nombril vers la colonne, puis vers le haut vers la poitrine",
+    "Inspirer aussi vite que possible",
+    "Pousser le ventre vers l'extérieur",
+    "Déglutir plusieurs fois"
+   ],
+   "e": "La poitrine s'ouvre pendant que le diaphragme remonte. Tiens un court instant, relâche, rouvre les voies aériennes."
+  },
+  {
+   "q": "Comment faire ton virage en profondeur près de ton VR ?",
+   "a": [
+    "Lentement et en douceur, pas de virage en parachute",
+    "Avec une bascule rapide",
+    "En lâchant le câble",
+    "En ouvrant grand les bras pour t'arrêter"
+   ],
+   "e": "Évite les mouvements brusques ou « d'ouverture »."
+  },
+  {
+   "q": "Au maximum, de combien plus profond que ton record actuel peux-tu tenter ?",
+   "a": [
+    "3 mètres",
+    "1 mètre",
+    "5 mètres",
+    "10 mètres"
+   ],
+   "e": "Ne tente jamais une plongée de plus de 3 m sous ton record personnel actuel."
+  },
+  {
+   "q": "Pourquoi commencer chaque séance de profondeur par des plongées d'échauffement ?",
+   "a": [
+    "Pour passer en mode apnée et déclencher le blood shift",
+    "Pour brûler du CO₂",
+    "Pour fatiguer les jambes",
+    "Pour tester le câble"
+   ],
+   "e": "Les échauffements laissent le corps et l'esprit s'adapter et déclenchent la réponse d'immersion, blood shift compris."
+  }
+ ],
+ "hard": [
+  [
+   "Environ 500 ml",
+   "Environ 1 litre",
+   "Environ 250 ml",
+   "Environ 1,5 litre"
+  ],
+  [
+   "Passivement, juste en relâchant",
+   "Activement, avec une légère poussée du ventre",
+   "Passivement, avec une courte pause avant l'inspiration suivante",
+   "Activement, lèvres légèrement pincées"
+  ],
+  [
+   "Le maximum d'air que tu peux expirer après une expiration passive",
+   "Le maximum d'air que tu peux inspirer après une inspiration passive",
+   "L'air qui reste dans les poumons après une expiration passive",
+   "Le maximum d'air que tu peux expirer après une inspiration complète"
+  ],
+  [
+   "CV = VRI + VC + VRE",
+   "CV = VRI + VC + VRE + VR",
+   "CV = CPT − VRE",
+   "CV = VRI + VRE + VR"
+  ],
+  [
+   "3–5 litres",
+   "2–3 litres",
+   "5–7 litres",
+   "6–8 litres"
+  ],
+  [
+   "L'air qui reste dans tes poumons après une expiration forcée maximale",
+   "L'air qui reste dans tes poumons après une expiration détendue et passive",
+   "L'air en plus que tu peux expirer après une expiration détendue",
+   "L'air qui reste dans les voies aériennes sans jamais atteindre les alvéoles"
+  ],
+  [
+   "Environ 25 %",
+   "Environ 15 %",
+   "Environ 35 %",
+   "Environ 40 %"
+  ],
+  [
+   "On ne peut pas vider complètement ses poumons, donc on ne le mesure qu'indirectement",
+   "Il diminue avec la profondeur, donc il faut le mesurer sous l'eau",
+   "Il varie trop avec la posture pour être mesuré",
+   "Il fait partie de l'espace mort, que les spiromètres ignorent"
+  ],
+  [
+   "Il détermine jusqu'où tu peux encore compenser instinctivement",
+   "Il détermine combien d'O₂ tu as pour la plongée",
+   "Il détermine ta profondeur de flottabilité neutre",
+   "Il détermine à quelle vitesse démarre le blood shift"
+  ],
+  [
+   "L'air qui reste après une expiration détendue (VRE + VR)",
+   "L'air qui reste après une expiration forcée (VR seul)",
+   "L'air qui reste après une expiration détendue (VC + VR)",
+   "L'air que tu peux encore expirer après une expiration détendue (VRE)"
+  ],
+  [
+   "Environ 50 % de la CPT",
+   "Environ 25 % de la CPT",
+   "Environ 70 % de la CPT",
+   "Environ 35 % de la CPT"
+  ],
+  [
+   "Non, jamais",
+   "Seulement à partir d'AIDA4",
+   "Seulement en piscine, avec un instructeur",
+   "Seulement en FIM au-dessus de 10 m"
+  ],
+  [
+   "5–7 litres",
+   "4–5 litres",
+   "7–9 litres",
+   "3–5 litres"
+  ],
+  [
+   "Une vraie inspiration complète, et réduire le VR en étirant le diaphragme",
+   "La carpe pour étirer les poumons, et réduire le VR en étirant le diaphragme",
+   "Une vraie inspiration complète, et augmenter le VR avec des étirements des poumons",
+   "La carpe tous les jours, et des étirements poumons pleins"
+  ],
+  [
+   "La laisser se poser naturellement au volume courant",
+   "Un peu plus profond que le volume courant, lentement",
+   "Des respirations lentes et complètes, poumons remplis à fond",
+   "Un peu plus vite que la normale pour baisser le CO₂"
+  ],
+  [
+   "Le volume d'un gaz est inversement proportionnel à la pression absolue",
+   "Le volume d'un gaz est proportionnel à la pression absolue",
+   "Le volume d'un gaz est inversement proportionnel à la profondeur en mètres",
+   "La pression d'un gaz est proportionnelle à la température"
+  ],
+  [
+   "Une pression sur la poitrine : « l'éléphant qui marche sur ta poitrine »",
+   "Une envie de respirer soudaine et forte au fond",
+   "Une pression derrière les yeux et dans les sinus",
+   "Une gêne dans la gorge quand tu essaies de compenser"
+  ],
+  [
+   "Lentement et en douceur, en contrôlant ta vitesse, en t'adaptant sur des semaines et des mois",
+   "Lentement et en douceur, en ajoutant environ 5 m à chaque séance",
+   "En chute libre à pleine vitesse, en t'adaptant en quelques semaines",
+   "Seulement après une carpe, pour que l'air en plus protège les poumons"
+  ],
+  [
+   "La profondeur où la compression des poumons approche du VR et où la compensation instinctive ne marche plus",
+   "La profondeur où le Valsalva ne marche plus, environ 10 m pour la plupart",
+   "La profondeur où le blood shift commence à remplir les poumons de sang",
+   "La profondeur où la chute libre commence et où tu arrêtes de palmer"
+  ],
+  [
+   "Descendre trop profond, trop tôt",
+   "Faire son virage trop vite en profondeur",
+   "Compenser trop fort en Valsalva",
+   "Plonger trop lesté"
+  ],
+  [
+   "Le stress ou le froid, qui empêchent les muscles thoraciques de se détendre et de s'étirer",
+   "La fatigue ou la déshydratation, qui épaississent le sang",
+   "Une descente lente, qui garde les poumons comprimés plus longtemps",
+   "L'hyperventilation, qui affaiblit le blood shift"
+  ],
+  [
+   "Comme une blessure grave, toujours avec un médecin spécialisé",
+   "Comme une blessure grave, mais seulement si on voit du sang",
+   "Comme une petite élongation, sauf si ça dure plus d'une journée",
+   "Par le repos seulement : ça guérit toujours tout seul"
+  ],
+  [
+   "À la descente, par une compression excessive des poumons",
+   "À la descente, en compensant trop fort",
+   "À la remontée, à cause de l'air qui se dilate dans les poumons",
+   "Au virage, à cause d'un arrêt brusque"
+  ],
+  [
+   "Cracher un liquide rose et mousseux",
+   "Une douleur sourde dans une oreille",
+   "Des fourmillements dans les mains et les lèvres",
+   "Une forte envie de respirer en surface"
+  ],
+  [
+   "Arrêter de plonger tout de suite, y compris comme binôme, et lancer la procédure d'urgence",
+   "Arrêter de plonger tout de suite, mais continuer à assurer les autres depuis la surface",
+   "Se reposer 30 minutes sur le bateau, puis décider pour la plongée suivante",
+   "Respirer lentement en surface jusqu'à ce que l'oppression disparaisse"
+  ],
+  [
+   "Tousser doucement, cracher dans ta paume et regarder s'il y a du sang ou de la mousse rose",
+   "Tousser fermement une fois pour dégager les voies aériennes, puis chercher du sang",
+   "Éviter à tout prix de tousser, et avaler",
+   "Tousser dans l'eau pour que ton binôme puisse vérifier"
+  ],
+  [
+   "Le liquide dans les poumons gêne les échanges gazeux ; l'O₂ améliore l'oxygénation",
+   "L'oxygène accélère la cicatrisation du tissu pulmonaire déchiré",
+   "L'oxygène chasse l'azote absorbé pendant la plongée",
+   "L'oxygène fait baisser le CO₂ qui s'accumule dans les poumons blessés"
+  ],
+  [
+   "Au moins une semaine, avec un feu vert médical",
+   "Au moins trois jours, avec un feu vert médical",
+   "Au moins une semaine, puis reprendre là où tu t'étais arrêté",
+   "Au moins un mois, sans besoin de feu vert"
+  ],
+  [
+   "Plonge détendu ou ne plonge pas",
+   "Fais toujours une carpe avant les plongées profondes",
+   "Plonge plus vite pour limiter le temps près du VR",
+   "Fais des étirements poumons pleins avant chaque plongée"
+  ],
+  [
+   "Arrêter de plonger et sortir te réchauffer",
+   "Faire quelques plongées peu profondes pour te réchauffer",
+   "Rester en surface et reprendre après quelques minutes",
+   "Faire tes prochaines plongées moins profondes et plus courtes"
+  ],
+  [
+   "À éviter : c'est lié à des lésions du tissu pulmonaire à long terme",
+   "Ça va, mais seulement sous l'œil d'un instructeur",
+   "À faire seulement après la séance de profondeur, jamais avant",
+   "C'est sans danger tant qu'on se limite à 5 carpes"
+  ],
+  [
+   "À étirer le diaphragme pour réduire le VR",
+   "À étirer le diaphragme pour augmenter le VR",
+   "À étirer les intercostaux pour augmenter la CPT",
+   "À détendre la gorge avant le Frenzel"
+  ],
+  [
+   "Rentrer le nombril vers la colonne, puis vers le haut vers la poitrine",
+   "Pousser le nombril vers l'extérieur, puis le remonter vers la poitrine",
+   "Rentrer le nombril, puis le pousser vers le bas vers le bassin",
+   "Rentrer le nombril vers la colonne, puis inspirer un peu"
+  ],
+  [
+   "Lentement et en douceur, pas de virage en parachute",
+   "Avec une bascule rapide pour gagner du temps au fond",
+   "Lentement, en ouvrant les bras pour t'arrêter comme un parachute",
+   "En attrapant fermement le câble et en te tirant pour tourner"
+  ],
+  [
+   "3 mètres",
+   "2 mètres",
+   "5 mètres",
+   "4 mètres"
+  ],
+  [
+   "Pour passer en mode apnée et déclencher le blood shift",
+   "Pour passer en mode apnée et augmenter ta tolérance au CO₂",
+   "Pour trouver ta FN et faire baisser ton rythme cardiaque",
+   "Pour étirer les poumons et augmenter ton VR"
+  ]
+ ]
+}

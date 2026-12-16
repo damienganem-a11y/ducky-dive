@@ -1,0 +1,617 @@
+{
+ "title": "Hypoxie, syncope et ADD",
+ "tldr": "Un apnéiste loisir bien formé n'approche jamais de la syncope. La syncope des 7 mètres survient dans les 10 derniers mètres parce que la pression (et la ppO₂) y est divisée par deux : c'est là que ta sécurité vient te chercher. Même en apnée on peut faire un ADD : repose-toi 3× ton temps de plongée.",
+ "src": "Manuel ch. 8",
+ "numbers": [
+  [
+   "< 90 % / < 80 %",
+   "Hypoxémie clinique / hypoxémie sévère"
+  ],
+  [
+   "45–50 %",
+   "SpO₂ à laquelle on perd souvent connaissance en apnée"
+  ],
+  [
+   "0,21 bar",
+   "ppO₂ de l'air en surface (N₂ 0,79 bar)"
+  ],
+  [
+   "0,16–1,6 bar",
+   "Plage de ppO₂ sûre pour l'humain"
+  ],
+  [
+   "0,1 bar",
+   "ppO₂ sous laquelle la plupart des gens font une syncope"
+  ],
+  [
+   "−50 % / −25 %",
+   "Baisse de pression 10 m→surface / 30 m→20 m"
+  ],
+  [
+   "10 m",
+   "Profondeur minimale où l'apnéiste de sécurité vient te chercher"
+  ],
+  [
+   "3× / 6× / 1 par 24 h",
+   "Intervalle de surface : jusqu'à 30 m / 30–55 m / au-delà de 55 m"
+  ]
+ ],
+ "points": [
+  "Les syncopes sont la principale raison pour laquelle l'apnée paraît dangereuse au grand public. Avec une bonne formation, un apnéiste loisir ne devrait <b>jamais s'en approcher</b>. Une samba (<b>PCM</b>) ou une syncope (<b>BO</b>) traduit une technique, une conscience de soi ou un entraînement insuffisants.",
+  "<b>Hypoxie</b> : le corps ou les tissus ne reçoivent pas assez d'O₂, en général à cause d'une pression partielle d'O₂ trop basse dans le sang artériel.",
+  "SpO₂ normale 96–99 %. En clinique, <b>sous 90 %</b> = hypoxémie, <b>sous ~80 %</b> = sévère. En apnée on peut descendre bien plus bas sans symptômes ; on perd souvent connaissance vers <b>45–50 %</b>.",
+  "<b>Hypoxie cérébrale</b> : le débit sanguin vers le cerveau est normal, mais le sang transporte trop peu d'O₂.",
+  "Conséquences : syncope, <b>lésions cérébrales, mort</b>. La gravité et la durée comptent toutes les deux ; même une hypoxie « légère » répétée peut causer des dégâts <b>cumulatifs</b>.",
+  "<b>La syncope n'a aucune valeur d'entraînement.</b> Le cerveau ne s'adapte pas au manque d'O₂ à force de syncopes. À éviter absolument.",
+  "Hypoxie cérébrale débutante : mémoire immédiate défaillante, troubles cognitifs, contrôle moteur réduit = <b>PCM</b>, en général en surface après une plongée.",
+  "<b>Ischémie</b> : pas assez d'<b>apport de sang</b> à un tissu (vaisseaux contractés ou bouchés). L'O₂ du sang peut être normal, mais pas le débit.",
+  "Pour le cerveau, hypoxie ou ischémie finissent pareil : <b>moins d'O₂ livré</b>. Causes d'ischémie cérébrale : <b>tension artérielle basse</b>, <b>se lever trop vite</b>, <b>hyperventilation</b> (vasoconstriction cérébrale), une <b>cagoule serrée au cou</b>, une poche d'air sous la combinaison, une pression sur le cou. En apnée, la plus fréquente est l'<b>embolie gazeuse artérielle (EGA)</b>.",
+  "<b>Loi de Dalton</b> : la pression totale d'un mélange gazeux = somme des pressions partielles de chaque gaz. L'air en surface : ~79 % N₂, 21 % O₂ → <b>0,79 bar et 0,21 bar</b>.",
+  "ppO₂ sûre pour l'humain : environ <b>0,16 à 1,6 bar</b>, selon la durée d'exposition.",
+  "<b>Syncope des 7 mètres</b> (shallow water blackout, au sens de l'apnée) : perte de connaissance par <b>hypoxie vers la fin d'une plongée</b>, causée ou aggravée par la <b>baisse de pression à la remontée</b>. Pas « n'importe quelle syncope en eau peu profonde ».",
+  "À la descente, la compression <b>augmente la ppO₂</b> dans les poumons : gradient fort, l'O₂ passe facilement dans le sang et les tissus.",
+  "À la remontée, la pression baisse, la ppO₂ baisse, le gradient s'aplatit et peut même <b>s'inverser</b> : l'O₂ peut repartir des tissus vers les poumons, et le cerveau en manque.",
+  "La plupart des gens perdent connaissance sous environ <b>0,1 bar de ppO₂</b>. Exemple : 0,18 bar à 10 m peut passer sous le seuil vers <b>4 m</b> de la surface.",
+  "La baisse de pression relative est la plus forte près de la surface : 30→20 m = <b>−25 %</b> ; 10 m→surface = <b>−50 %</b>. En statique ou en dynamique (sans variation de pression), la même consommation d'O₂ te ferait passer sous le seuil critique plus tôt.",
+  "Les <b>10 derniers mètres</b> de la remontée sont donc les plus critiques. AIDA : l'<b>apnéiste de sécurité vient te chercher à 10 m minimum</b> ; pour des plongées plus profondes, plus bas, en couvrant à peu près le <b>dernier tiers</b> de la remontée. La plupart des incidents ont lieu près de la surface.",
+  "La sécurité en compétition s'apprend dans les cursus <b>AIDA Competition Safety Freediver</b>.",
+  "L'<b>ADD</b> (accident de décompression) ne concerne pas que la plongée bouteille. Les apnéistes peuvent en faire aussi ; l'absorption d'azote et la sensibilité varient beaucoup d'une personne à l'autre. L'ADD regroupe la <b>MDD</b> (maladie de décompression) et l'<b>EGA</b> (détaillées en AIDA4).",
+  "Symptômes que tu ressens : fatigue prolongée · douleur dans les bras, les jambes ou le tronc · étourdissements/vertiges · essoufflement ou respiration douloureuse · engourdissement, fourmillements, paralysie.",
+  "Signes que ton binôme voit : <b>éruption cutanée marbrée</b> · se frotter les articulations · tituber · quintes de toux · effondrement · perte de connaissance.",
+  "N'importe lequel de ces signes : <b>arrête l'apnée</b>, fais appel aux secours, <b>respire de l'oxygène pur</b> pendant le trajet si possible.",
+  "<b>Intervalles de surface, règles simples :</b> jusqu'à 30 m = <b>3× le temps de plongée</b> (25 m en 1:10 → repos 3:30) · 30–55 m = <b>6×</b> · au-delà de 55 m = <b>une plongée par 24 h</b>. Le nombre de plongées, la forme et la santé comptent aussi."
+ ],
+ "traps": [
+  "« Syncope des 7 mètres = n'importe quelle syncope en eau peu profonde, comme en piscine. » Pas en apnée : c'est une hypoxie en fin de plongée, provoquée par la baisse de pression à la remontée.",
+  "« Des syncopes répétées entraînent le cerveau à supporter le manque d'O₂. » Faux. Aucune valeur d'entraînement, un vrai risque de lésions.",
+  "« L'ADD n'arrive qu'aux plongeurs bouteille. » Faux. Des plongées profondes, longues ou répétées avec peu de repos peuvent en provoquer chez les apnéistes."
+ ],
+ "qs": [
+  {
+   "q": "Que t'indique une PCM ou une syncope, en tant qu'apnéiste loisir ?",
+   "a": [
+    "Une technique, une conscience de soi ou un entraînement insuffisants",
+    "Tu as trouvé ta vraie limite, bravo",
+    "Ton réflexe d'immersion fonctionne",
+    "Tu devrais faire plus de tables CO₂"
+   ],
+   "e": "Avec une bonne formation, tu ne devrais jamais approcher une perte de connaissance hypoxique."
+  },
+  {
+   "q": "Qu'est-ce que l'hypoxie ?",
+   "a": [
+    "Un apport d'oxygène insuffisant au corps ou à ses tissus",
+    "Trop de CO₂ dans le sang",
+    "Trop peu de sang vers le cerveau",
+    "Des bulles d'azote dans les tissus"
+   ],
+   "e": "En général à cause d'une pression partielle d'O₂ basse dans le sang artériel."
+  },
+  {
+   "q": "Sous quelle saturation parle-t-on d'hypoxémie en milieu clinique ?",
+   "a": [
+    "Sous 90 %",
+    "Sous 99 %",
+    "Sous 50 %",
+    "Sous 70 %"
+   ],
+   "e": "Sous 90 % en clinique, sous ~80 % c'est sévère. Les apnéistes descendent bien plus bas avant d'avoir des symptômes."
+  },
+  {
+   "q": "Vers quelle saturation perd-on souvent connaissance en apnée ?",
+   "a": [
+    "Environ 45–50 %",
+    "Environ 90 %",
+    "Environ 80 %",
+    "Environ 20 %"
+   ],
+   "e": "Ça varie selon la physiologie de chacun et les conditions de plongée."
+  },
+  {
+   "q": "Qu'est-ce que l'hypoxie cérébrale ?",
+   "a": [
+    "Assez de sang arrive au cerveau, mais il transporte trop peu d'O₂",
+    "Trop peu de sang arrive au cerveau",
+    "Trop d'O₂ dans le cerveau",
+    "Un saignement dans le cerveau"
+   ],
+   "e": "La circulation va bien ; c'est la teneur en oxygène qui pose problème."
+  },
+  {
+   "q": "Pourquoi n'y a-t-il aucun intérêt à faire exprès une syncope ?",
+   "a": [
+    "Le cerveau ne s'adapte pas au manque d'O₂ par les syncopes, et c'est risqué",
+    "Ça aide le cerveau à s'adapter avec le temps",
+    "Ça renforce le réflexe d'immersion",
+    "Ça améliore la tolérance au CO₂"
+   ],
+   "e": "La syncope n'a aucune valeur d'entraînement. Même une hypoxie légère répétée peut causer des dégâts cumulatifs."
+  },
+  {
+   "q": "Qu'est-ce que la PCM et quand survient-elle en général ?",
+   "a": [
+    "Une perte de contrôle moteur due à une hypoxie légère, en général en surface après une plongée",
+    "Une perte de mémoire en profondeur",
+    "Une crampe des muscles respiratoires à la descente",
+    "Une crampe dans les jambes au virage"
+   ],
+   "e": "Premiers signes d'hypoxie cérébrale : troubles de la mémoire, de la cognition et du contrôle moteur."
+  },
+  {
+   "q": "Qu'est-ce que l'ischémie ?",
+   "a": [
+    "Un manque d'apport sanguin à un tissu, à cause de vaisseaux contractés ou bouchés",
+    "Un manque d'oxygène dans le sang",
+    "Trop de CO₂",
+    "Une blessure de l'oreille due à la pression"
+   ],
+   "e": "L'oxygène du sang peut être normal, mais il n'arrive pas assez de sang."
+  },
+  {
+   "q": "Laquelle de ces situations peut provoquer une ischémie cérébrale ?",
+   "a": [
+    "Une cagoule serrée autour du cou",
+    "Plonger avec un binôme",
+    "Une ventilation détendue",
+    "Boire de l'eau"
+   ],
+   "e": "Aussi : tension basse, se lever vite, hyperventilation, poche d'air sous la combinaison, pression sur le cou."
+  },
+  {
+   "q": "Comment l'hyperventilation peut-elle provoquer une ischémie cérébrale ?",
+   "a": [
+    "Le CO₂ bas contracte les vaisseaux sanguins du cerveau",
+    "Elle fait trop monter la tension",
+    "Elle remplit les poumons d'azote",
+    "Elle ralentit le cœur"
+   ],
+   "e": "La vasoconstriction cérébrale réduit le débit sanguin vers le cerveau."
+  },
+  {
+   "q": "Quelle est la cause la plus fréquente d'ischémie cérébrale en apnée ?",
+   "a": [
+    "L'embolie gazeuse artérielle (EGA)",
+    "L'eau froide",
+    "L'hypoglycémie",
+    "Un masque serré"
+   ],
+   "e": "L'EGA est détaillée en AIDA4."
+  },
+  {
+   "q": "Que dit la loi de Dalton ?",
+   "a": [
+    "La pression totale d'un mélange gazeux est égale à la somme des pressions partielles",
+    "Le volume est inversement proportionnel à la pression",
+    "La poussée est égale au poids déplacé",
+    "Les gaz vont de la concentration forte vers la faible"
+   ],
+   "e": "Chaque gaz se comporte comme s'il occupait seul le volume."
+  },
+  {
+   "q": "Quelles sont les pressions partielles d'oxygène et d'azote de l'air en surface ?",
+   "a": [
+    "O₂ environ 0,21 bar, N₂ environ 0,79 bar",
+    "O₂ 1 bar, N₂ 0 bar",
+    "O₂ 0,79 bar, N₂ 0,21 bar",
+    "O₂ 0,5 bar, N₂ 0,5 bar"
+   ],
+   "e": "L'air contient environ 21 % d'O₂ et 79 % de N₂ à 1 bar."
+  },
+  {
+   "q": "Quelle est à peu près la plage de pression partielle d'oxygène sûre pour l'humain ?",
+   "a": [
+    "Environ 0,16 à 1,6 bar",
+    "Environ 0,01 à 0,1 bar",
+    "Environ 2 à 5 bar",
+    "Environ 0,5 à 0,6 bar"
+   ],
+   "e": "L'effet dépend aussi de la durée d'exposition."
+  },
+  {
+   "q": "En apnée, que veut dire « syncope des 7 mètres » (shallow water blackout) ?",
+   "a": [
+    "Une perte de connaissance hypoxique vers la fin d'une plongée, causée ou aggravée par la baisse de pression à la remontée",
+    "N'importe quelle syncope en piscine",
+    "Une syncope due au froid",
+    "Une syncope due à l'hyperventilation en surface"
+   ],
+   "e": "Le terme a un sens précis en apnée."
+  },
+  {
+   "q": "Que devient la pression partielle d'O₂ dans tes poumons à la descente ?",
+   "a": [
+    "Elle augmente, ce qui facilite le passage de l'O₂ vers les tissus",
+    "Elle baisse",
+    "Elle reste la même",
+    "Elle tombe à zéro"
+   ],
+   "e": "La compression augmente la ppO₂ et accentue le gradient de diffusion."
+  },
+  {
+   "q": "Pourquoi la remontée augmente-t-elle le risque de syncope ?",
+   "a": [
+    "La baisse de pression fait baisser la ppO₂ et aplatit, voire inverse, le gradient d'O₂",
+    "L'azote quitte le sang",
+    "Le cœur accélère",
+    "Les poumons rétrécissent à la remontée"
+   ],
+   "e": "Dans les derniers mètres, l'O₂ peut même repartir des tissus vers les poumons."
+  },
+  {
+   "q": "Sous quelle ppO₂ la plupart des gens perdent-ils connaissance ?",
+   "a": [
+    "Environ 0,1 bar",
+    "Environ 0,21 bar",
+    "Environ 0,5 bar",
+    "Environ 1,6 bar"
+   ],
+   "e": "Un apnéiste au-dessus de ce seuil en profondeur peut passer brusquement dessous à la remontée."
+  },
+  {
+   "q": "Dans l'exemple du manuel, une ppO₂ de 0,18 bar à 10 m peut passer sous le seuil critique vers…",
+   "a": [
+    "4 m de la surface",
+    "9 m",
+    "15 m",
+    "Seulement en surface"
+   ],
+   "e": "C'est pour ça que la syncope est si probable dans les derniers mètres."
+  },
+  {
+   "q": "Entre 10 m et la surface, de combien la pression diminue-t-elle ?",
+   "a": [
+    "50 %",
+    "25 %",
+    "10 %",
+    "75 %"
+   ],
+   "e": "De 2 bar à 1 bar. De 30 m (4 bar) à 20 m (3 bar), c'est seulement 25 %."
+  },
+  {
+   "q": "De 30 m à 20 m, de combien la pression diminue-t-elle ?",
+   "a": [
+    "25 %",
+    "50 %",
+    "10 %",
+    "33 %"
+   ],
+   "e": "4 bar → 3 bar. Bien moins que la baisse de 50 % des 10 derniers mètres."
+  },
+  {
+   "q": "Quelle partie d'une plongée en apnée est la plus critique ?",
+   "a": [
+    "Les 10 derniers mètres de la remontée",
+    "Le canard",
+    "Le virage au fond",
+    "Les 10 premiers mètres de la descente"
+   ],
+   "e": "La plupart des incidents, s'il y en a, ont lieu près de la surface."
+  },
+  {
+   "q": "Selon les procédures AIDA, à quelle profondeur minimale l'apnéiste de sécurité doit-il rejoindre le plongeur ?",
+   "a": [
+    "10 m",
+    "3 m",
+    "En surface",
+    "Toujours à la moitié de la profondeur"
+   ],
+   "e": "Pour des plongées plus profondes, plus bas, en couvrant à peu près le dernier tiers de la remontée."
+  },
+  {
+   "q": "Pour des plongées plus profondes, quelle part de la remontée l'apnéiste de sécurité doit-il accompagner ?",
+   "a": [
+    "À peu près le dernier tiers",
+    "Seulement le dernier mètre",
+    "Toute la plongée depuis la surface",
+    "Aucune, il attend en surface"
+   ],
+   "e": "Le minimum est 10 m ; une plongée plus profonde justifie un point de rencontre plus profond."
+  },
+  {
+   "q": "Quelle série de cours AIDA enseigne les protocoles de sécurité en compétition ?",
+   "a": [
+    "Les cours AIDA Competition Safety Freediver",
+    "AIDA Monofin",
+    "AIDA Youth",
+    "AIDA Judge"
+   ],
+   "e": "Des cours spécialisés pour une sécurité de compétition à la pointe."
+  },
+  {
+   "q": "Vrai ou faux : l'ADD n'arrive qu'aux plongeurs qui respirent un gaz comprimé.",
+   "a": [
+    "Faux : les apnéistes peuvent en faire aussi, avec des plongées profondes, longues ou répétées",
+    "Vrai",
+    "Vrai, sauf au-delà de 100 m",
+    "Faux, mais seulement en piscine"
+   ],
+   "e": "L'absorption d'azote et la sensibilité varient beaucoup d'une personne à l'autre."
+  },
+  {
+   "q": "Quels sont les deux mécanismes de l'ADD ?",
+   "a": [
+    "La maladie de décompression (MDD) et l'embolie gazeuse artérielle (EGA)",
+    "L'hypoxie et l'ischémie",
+    "Le squeeze et le blocage inversé",
+    "La PCM et la syncope"
+   ],
+   "e": "Les deux sont détaillés en AIDA4."
+  },
+  {
+   "q": "Quel symptôme peut indiquer un ADD ?",
+   "a": [
+    "Une douleur dans les bras, les jambes ou le tronc, ou un engourdissement et des fourmillements localisés",
+    "Des lèvres bleues qui redeviennent normales en quelques respirations",
+    "Une légère pression dans les oreilles",
+    "Des jambes lourdes pendant une table CO₂"
+   ],
+   "e": "Aussi : fatigue prolongée, vertiges, respiration douloureuse, paralysie."
+  },
+  {
+   "q": "Quel signe un binôme peut-il observer chez un plongeur qui fait un ADD ?",
+   "a": [
+    "Une éruption cutanée marbrée ou qu'il se frotte les articulations",
+    "Des lèvres rouge vif",
+    "Des battements de palmes rapides",
+    "Une respiration calme et lente"
+   ],
+   "e": "Aussi : titubation, quintes de toux, effondrement, perte de connaissance."
+  },
+  {
+   "q": "Tu soupçonnes un ADD après une séance. Que fais-tu ?",
+   "a": [
+    "Arrêter l'apnée, appeler les secours, respirer de l'oxygène pur pendant le trajet si possible",
+    "Une dernière plongée peu profonde pour recomprimer",
+    "Douche chaude et dodo",
+    "Boire un café et attendre"
+   ],
+   "e": "Arrêt immédiat, assistance médicale, oxygène."
+  },
+  {
+   "q": "Quelle règle d'intervalle de surface s'applique aux plongées jusqu'à 30 m ?",
+   "a": [
+    "Temps en surface = 3 × temps de plongée",
+    "Temps en surface = 6 × temps de plongée",
+    "Une plongée par 24 h",
+    "Temps en surface = temps de plongée"
+   ],
+   "e": "Les plongées AIDA3 vont jusqu'à 30 m, donc c'est 3×."
+  },
+  {
+   "q": "Tu as plongé à 25 m et la plongée a duré 1:10. Quel est ton intervalle de surface minimum ?",
+   "a": [
+    "3:30",
+    "1:10",
+    "7:00",
+    "2:20"
+   ],
+   "e": "3 × 1:10 = 3:30."
+  },
+  {
+   "q": "Quel intervalle de surface s'applique aux plongées entre 30 et 55 m ?",
+   "a": [
+    "6 × temps de plongée",
+    "3 × temps de plongée",
+    "Une plongée par 24 h",
+    "2 × temps de plongée"
+   ],
+   "e": "Détaillé en AIDA4."
+  },
+  {
+   "q": "Quelle est la règle pour les plongées au-delà de 55 m ?",
+   "a": [
+    "Une plongée par 24 heures",
+    "6 × temps de plongée",
+    "10 × temps de plongée",
+    "Pas de limite avec de l'oxygène"
+   ],
+   "e": "Une grosse marge de sécurité pour les plongées profondes."
+  }
+ ],
+ "hard": [
+  [
+   "Une technique, une conscience de soi ou un entraînement insuffisants",
+   "Avoir dépassé tes limites une fois, ce qui est normal",
+   "Une réponse d'immersion faible qui demande plus d'entraînement",
+   "Seulement un mauvais lestage"
+  ],
+  [
+   "Un apport d'oxygène insuffisant au corps ou à ses tissus",
+   "Un apport de sang insuffisant au corps ou à ses tissus",
+   "Trop peu d'oxygène dans les poumons seulement",
+   "Trop peu d'hémoglobine dans le sang"
+  ],
+  [
+   "Sous 90 %",
+   "Sous 95 %",
+   "Sous 85 %",
+   "Sous 80 %"
+  ],
+  [
+   "Environ 45–50 %",
+   "Environ 60–65 %",
+   "Environ 30–35 %",
+   "Environ 70–75 %"
+  ],
+  [
+   "Assez de sang arrive au cerveau, mais il transporte trop peu d'O₂",
+   "Trop peu de sang arrive au cerveau, mais il transporte assez d'O₂",
+   "Trop peu de sang arrive au cerveau, et il transporte trop peu d'O₂",
+   "Assez d'O₂ arrive au cerveau, mais il ne peut pas l'utiliser"
+  ],
+  [
+   "Le cerveau ne s'adapte pas au manque d'O₂ par les syncopes, et c'est risqué",
+   "Le cerveau s'adapte, mais trop lentement pour que ça vaille le risque",
+   "Ça n'aide qu'après de nombreuses syncopes, ce qui est trop risqué",
+   "Ça baisse ta tolérance au CO₂"
+  ],
+  [
+   "Une perte de contrôle moteur due à une hypoxie légère, en général en surface après une plongée",
+   "Une perte de contrôle moteur due à une hypoxie légère, en général en profondeur",
+   "Une perte de contrôle moteur due à un CO₂ élevé, en général en surface",
+   "Une perte de contrôle musculaire due au froid, en général après une longue séance"
+  ],
+  [
+   "Un manque d'apport sanguin à un tissu, à cause de vaisseaux contractés ou bouchés",
+   "Un manque d'oxygène dans le sang, à cause de l'apnée",
+   "Un manque de sang dans les poumons, à cause du blood shift",
+   "Un manque de globules rouges, à cause de l'effet rate"
+  ],
+  [
+   "Une cagoule serrée autour du cou",
+   "Une sangle de masque trop serrée",
+   "Un CO₂ bas après une ventilation lente",
+   "Une ceinture de lest portée sur les hanches"
+  ],
+  [
+   "Le CO₂ bas contracte les vaisseaux sanguins du cerveau",
+   "Le CO₂ bas dilate les vaisseaux sanguins du cerveau",
+   "L'O₂ élevé contracte les vaisseaux sanguins du cerveau",
+   "L'O₂ bas contracte les vaisseaux sanguins du cerveau"
+  ],
+  [
+   "L'embolie gazeuse artérielle (EGA)",
+   "L'hyperventilation",
+   "Une cagoule ou un lest de cou trop serré",
+   "Une maladie de décompression de la moelle épinière"
+  ],
+  [
+   "La pression totale d'un mélange gazeux est égale à la somme des pressions partielles",
+   "La pression partielle d'un gaz est égale à la pression totale multipliée par son volume",
+   "La pression totale d'un mélange gazeux est égale à celle de son gaz principal",
+   "Un gaz se dissout dans un liquide en proportion de sa pression partielle"
+  ],
+  [
+   "O₂ environ 0,21 bar, N₂ environ 0,79 bar",
+   "O₂ environ 0,18 bar, N₂ environ 0,82 bar",
+   "O₂ environ 0,16 bar, N₂ environ 0,84 bar",
+   "O₂ environ 0,25 bar, N₂ environ 0,75 bar"
+  ],
+  [
+   "Environ 0,16 à 1,6 bar",
+   "Environ 0,10 à 1,4 bar",
+   "Environ 0,21 à 2,0 bar",
+   "Environ 0,16 à 1,0 bar"
+  ],
+  [
+   "Une perte de connaissance hypoxique vers la fin d'une plongée, causée ou aggravée par la baisse de pression à la remontée",
+   "Une perte de connaissance hypoxique à moins de 10 m de fond, quelle qu'en soit la cause",
+   "Une perte de connaissance hypoxique en profondeur, causée par la hausse de pression",
+   "Une perte de connaissance en surface après une plongée, causée par un CO₂ élevé"
+  ],
+  [
+   "Elle augmente, ce qui facilite le passage de l'O₂ vers les tissus",
+   "Elle augmente, ce qui rend le passage de l'O₂ vers les tissus plus difficile",
+   "Elle baisse, ce qui facilite le passage de l'O₂ vers les tissus",
+   "Elle reste la même, parce que la quantité d'O₂ ne change pas"
+  ],
+  [
+   "La baisse de pression fait baisser la ppO₂ et aplatit, voire inverse, le gradient d'O₂",
+   "La baisse de pression fait monter la ppO₂, donc le cerveau consomme l'O₂ plus vite",
+   "La baisse de pression fait baisser la ppCO₂ et retarde l'envie de respirer",
+   "L'effort de palmage à la remontée consomme presque tout l'O₂ restant"
+  ],
+  [
+   "Environ 0,1 bar",
+   "Environ 0,16 bar",
+   "Environ 0,05 bar",
+   "Environ 0,3 bar"
+  ],
+  [
+   "4 m de la surface",
+   "2 m de la surface",
+   "6 m de la surface",
+   "8 m de la surface"
+  ],
+  [
+   "50 %",
+   "33 %",
+   "40 %",
+   "66 %"
+  ],
+  [
+   "25 %",
+   "33 %",
+   "20 %",
+   "50 %"
+  ],
+  [
+   "Les 10 derniers mètres de la remontée",
+   "Les 5 derniers mètres de la remontée",
+   "Le virage et les premiers mètres de la remontée",
+   "Les 10 premiers mètres de la remontée"
+  ],
+  [
+   "10 m",
+   "5 m",
+   "15 m",
+   "Au tiers de la profondeur de la plongée"
+  ],
+  [
+   "À peu près le dernier tiers",
+   "À peu près la dernière moitié",
+   "À peu près le dernier quart",
+   "Seulement les 10 derniers mètres, quelle que soit la profondeur"
+  ],
+  [
+   "Les cours AIDA Competition Safety Freediver",
+   "Les cours AIDA Instructor Trainer",
+   "Le cours AIDA4 Master Freediver",
+   "Les cours AIDA Competition Judge"
+  ],
+  [
+   "Faux : les apnéistes peuvent en faire aussi, avec des plongées profondes, longues ou répétées",
+   "Faux, mais seulement pour des plongées au-delà de 55 m",
+   "Vrai : les apnéistes ne respirent de l'air qu'en surface",
+   "Faux, mais seulement après une plongée bouteille le même jour"
+  ],
+  [
+   "La maladie de décompression (MDD) et l'embolie gazeuse artérielle (EGA)",
+   "La maladie de décompression (MDD) et le squeeze pulmonaire",
+   "L'embolie gazeuse artérielle (EGA) et l'hypoxie",
+   "La maladie de décompression (MDD) et la narcose à l'azote"
+  ],
+  [
+   "Une douleur dans les bras, les jambes ou le tronc, ou un engourdissement et des fourmillements localisés",
+   "Une douleur dans les oreilles ou les sinus après la plongée",
+   "Un léger mal de tête qui passe en quelques respirations",
+   "Une forte envie de respirer à la fin de la plongée"
+  ],
+  [
+   "Une éruption cutanée marbrée ou qu'il se frotte les articulations",
+   "Des lèvres bleues qui redeviennent normales après s'être réchauffé",
+   "Des frissons après une longue séance",
+   "Des mains froides et pâles après la séance"
+  ],
+  [
+   "Arrêter l'apnée, appeler les secours, respirer de l'oxygène pur pendant le trajet si possible",
+   "Arrêter l'apnée, se reposer et boire de l'eau, et voir un médecin si ça dure une journée",
+   "Faire une plongée lente à la même profondeur pour recomprimer, puis appeler les secours",
+   "Respirer de l'oxygène pur et continuer si les symptômes disparaissent"
+  ],
+  [
+   "Temps en surface = 3 × temps de plongée",
+   "Temps en surface = 2 × temps de plongée",
+   "Temps en surface = 4 × temps de plongée",
+   "Temps en surface = 5 × temps de plongée"
+  ],
+  [
+   "3:30",
+   "2:20",
+   "4:40",
+   "7:00"
+  ],
+  [
+   "6 × temps de plongée",
+   "5 × temps de plongée",
+   "4 × temps de plongée",
+   "8 × temps de plongée"
+  ],
+  [
+   "Une plongée par 24 heures",
+   "Deux plongées par 24 heures",
+   "10 × temps de plongée",
+   "Une plongée par 12 heures"
+  ]
+ ]
+}

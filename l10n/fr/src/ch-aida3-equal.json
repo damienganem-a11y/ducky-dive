@@ -1,0 +1,481 @@
+{
+ "title": "Compensation : passer au Frenzel",
+ "tldr": "Inonde tes oreilles externes, sens la pression mais jamais la douleur, et passe du Valsalva au Frenzel : gorge verrouillée, ventre relâché, c'est la langue qui pousse. Relâche tout ce dont tu n'as pas besoin.",
+ "src": "Manuel ch. 6",
+ "numbers": [
+  [
+   "8–10 m",
+   "Là où le Valsalva ne marche plus en descente tête en bas"
+  ],
+  [
+   "≈ 2,5 cm",
+   "Diamètre des plus grands sinus"
+  ],
+  [
+   "5–7",
+   "Respirations détendues pour tenir l'étirement du cou"
+  ]
+ ],
+ "points": [
+  "<b>Oreille externe</b> : le conduit entre le tympan et l'extérieur. Il doit être <b>complètement rempli d'eau</b> : de l'air piégé rend la compensation plus difficile ou peut te blesser.",
+  "Une <b>cagoule</b> serrée peut retenir l'air : décolle-la légèrement au niveau des <b>tempes</b> avant chaque plongée, ou perce de petits trous au niveau des oreilles.",
+  "<b>Tympan</b> : souple, très sensible aux variations de pression. <b>Sentir la pression est utile</b> pour une bonne technique ; <b>douleur = arrête de descendre immédiatement</b>.",
+  "<b>Oreille moyenne</b> : l'espace d'air derrière le tympan. C'est elle que tu compenses.",
+  "Les <b>trompes d'Eustache</b> relient l'oreille moyenne au <b>nasopharynx</b>. Grâce à ce lien, les sinus se compensent normalement tout seuls quand tu compenses tes oreilles.",
+  "Les muscles autour des trompes les gardent <b>fermées par défaut</b> et les ouvrent quand tu <b>déglutis</b> (écoute le petit clic). Déglutir marche, mais c'est lent et seulement pour de petites variations. <b>Mains libres</b> = contracter ces muscles volontairement. Plus ils sont détendus, plus ça passe en douceur.",
+  "<b>Oreille interne (cochlée)</b> : organe de l'audition, au fond du crâne derrière les yeux. Elle est <b>remplie de liquide</b>, donc elle n'a pas besoin d'être compensée.",
+  "<b>Sinus</b> : cavités d'air reliées entre elles dans le crâne, les plus grandes d'environ <b>2,5 cm</b>. Remplies d'air = compressibles. Elles allègent le crâne et donnent de la résonance à la voix.",
+  "Ils sont tapissés d'une <b>muqueuse</b> couverte de <b>mucus</b>, qui humidifie l'air et piège les irritants. Chaque sinus se draine par un <b>ostium</b> étroit, surtout vers le nez. Une bonne <b>ventilation</b> permet au mucus frais de remplacer l'ancien.",
+  "Garde tes sinus dégagés : mouche-toi quelques fois par jour ; les nettoyages yogiques comme <b>kapalabhati</b> et <b>neti</b> aident.",
+  "<b>Ne rince pas tes sinus à l'eau de mer</b> : ce n'est pas une solution saline propre ; polluants, microbes et pathogènes font un vrai risque d'<b>infection</b>. De petites quantités par accident (comme les surfeurs), ça va ; le faire exprès, non.",
+  "Le <b>Valsalva</b> (pousser depuis les poumons) convient en bouteille et pour les plongées peu profondes du débutant, mais il lâche vers <b>8–10 m tête en bas</b> : le volume pulmonaire diminue et la pression augmente, et les muscles respiratoires ne sont pas faits pour ça. Dès AIDA3, <b>passe au Frenzel</b>.",
+  "<b>Apprendre le Frenzel :</b> respire calmement par le nez · <b>ferme ta gorge (glotte)</b> comme pour retenir ton souffle · pince ton nez · dis « <b>T</b> » ou « <b>K</b> » en poussant doucement avec la langue, en augmentant la pression progressivement. On l'appelle aussi <b>Marcante–Odaglia</b>.",
+  "Une tension abdominale = tu fais du Valsalva (ou un mélange). Test : la <b>main d'un binôme sur ton ventre</b> ; le moindre mouvement veut dire que ce n'est pas encore du Frenzel.",
+  "Le Frenzel est <b>plus relaxant et plus efficace</b> et marche bien plus profond, à peu près jusqu'à ce que les poumons approchent du VR. Au-delà, il te faut les outils d'AIDA4.",
+  "Les muscles des trompes sont reliés à la <b>mâchoire</b> et indirectement au <b>cou</b>, donc des étirements doux aident : oreille vers l'épaule avec le poids du bras, 5–7 respirations de chaque côté · rotations lentes de la tête, du menton à la clavicule · <b>série douce pour la mâchoire</b> (langue sortie puis ramenée le long du palais, cercles de la langue sur les lèvres, ouvrir/fermer, d'un côté à l'autre, avant/arrière, « <b>mâchonnement du chameau</b> »). La mâchoire est fragile : vas-y doucement.",
+  "<b>L'essentiel, quelle que soit la technique :</b> n'utilise que les muscles nécessaires et <b>relâche tous les autres</b>. Un cou, une mâchoire ou un ventre tendus sont des causes d'échec fréquentes.",
+  "En Frenzel, le <b>ventre reste complètement relâché</b> ; la pression vient seulement de la <b>langue (ou des joues)</b>, gorge verrouillée.",
+  "Un bruit de gorge en profondeur, le « <b>cri du mérou</b> », veut dire que tu contractes ton ventre. Concentre-toi pour relâcher le ventre, puis refais un Frenzel."
+ ],
+ "traps": [
+  "« Un peu de douleur dans les oreilles, c'est normal en profondeur. » Faux. La pression oui, la douleur jamais : arrête de descendre.",
+  "« L'oreille interne doit être compensée. » Faux. Elle est remplie de liquide. Tu compenses l'oreille moyenne.",
+  "« Rincer ses sinus à l'eau de mer, c'est naturel et propre. » Faux. Risque d'infection."
+ ],
+ "qs": [
+  {
+   "q": "Qu'est-ce qui doit remplir ton conduit auditif externe en apnée ?",
+   "a": [
+    "De l'eau, complètement",
+    "De l'air",
+    "Des bouchons d'oreille",
+    "Rien : la cagoule doit le fermer"
+   ],
+   "e": "De l'air restant dans l'oreille externe rend la compensation plus difficile ou peut causer une blessure."
+  },
+  {
+   "q": "Ta cagoule est très ajustée. Comment t'assurer que tes oreilles externes se remplissent d'eau ?",
+   "a": [
+    "Décoller légèrement la cagoule aux tempes avant chaque plongée, ou faire de petits trous au niveau des oreilles",
+    "Porter des bouchons d'oreille",
+    "Compenser plus fort",
+    "Arracher la cagoule d'un coup en profondeur"
+   ],
+   "e": "Laisse sortir l'air et entrer l'eau avant la plongée. Des petits trous au niveau des oreilles sont une alternative."
+  },
+  {
+   "q": "Quelle est la différence entre pression et douleur sur le tympan ?",
+   "a": [
+    "La pression t'aide à bien compenser ; la douleur veut dire arrêter de descendre immédiatement",
+    "Les deux sont normales",
+    "La douleur veut dire compenser plus fort et continuer",
+    "Il n'y a pas de différence"
+   ],
+   "e": "Une légère pression guide ta technique. La douleur est toujours une alarme."
+  },
+  {
+   "q": "Quelle partie de l'oreille compenses-tu vraiment ?",
+   "a": [
+    "L'oreille moyenne",
+    "L'oreille interne",
+    "L'oreille externe",
+    "La cochlée"
+   ],
+   "e": "L'espace d'air entre le tympan et l'oreille interne."
+  },
+  {
+   "q": "Que relient les trompes d'Eustache ?",
+   "a": [
+    "L'oreille moyenne et le nasopharynx",
+    "L'oreille externe et la bouche",
+    "L'oreille interne et le cerveau",
+    "Les sinus et les poumons"
+   ],
+   "e": "C'est grâce à ce lien que les sinus se compensent normalement tout seuls avec les oreilles."
+  },
+  {
+   "q": "Quel est l'état par défaut des trompes d'Eustache ?",
+   "a": [
+    "Fermées, maintenues closes par les muscles qui les entourent",
+    "Toujours ouvertes",
+    "Remplies d'eau",
+    "Remplies de mucus"
+   ],
+   "e": "Des muscles les ouvrent à certains moments, par exemple quand tu déglutis."
+  },
+  {
+   "q": "Pourquoi déglutir n'est-il pas idéal en apnée ?",
+   "a": [
+    "C'est lent et ça ne marche que pour de petites variations de pression",
+    "Ça fait perdre de l'air",
+    "Ça provoque des blocages inversés",
+    "C'est interdit en compétition"
+   ],
+   "e": "Ça ouvre bien les trompes (le petit clic), mais trop lentement pour la plongée."
+  },
+  {
+   "q": "Que veut dire « compensation mains libres » ?",
+   "a": [
+    "Contracter volontairement les muscles qui ouvrent les trompes d'Eustache",
+    "Compenser en Valsalva sans se pincer le nez",
+    "Ne pas compenser du tout",
+    "Laisser l'eau compenser pour toi"
+   ],
+   "e": "Un contrôle volontaire des muscles des trompes, sans avoir besoin de se pincer le nez."
+  },
+  {
+   "q": "Pourquoi l'oreille interne n'a-t-elle pas besoin d'être compensée ?",
+   "a": [
+    "Elle est remplie de liquide",
+    "Elle est protégée par le crâne",
+    "Elle est reliée aux poumons",
+    "Elle se compense par les yeux"
+   ],
+   "e": "Un liquide ne se comprime pas comme l'air."
+  },
+  {
+   "q": "Quelle taille font les plus grands sinus ?",
+   "a": [
+    "Environ 2,5 cm de diamètre",
+    "Environ 10 cm",
+    "Environ 1 mm",
+    "Environ 5 cm"
+   ],
+   "e": "C'est un système de cavités reliées, les plus grandes d'environ 2,5 cm."
+  },
+  {
+   "q": "Qu'est-ce que l'ostium d'un sinus ?",
+   "a": [
+    "L'ouverture étroite par laquelle il se draine",
+    "L'os qui l'entoure",
+    "La couche de mucus",
+    "Le nerf du sinus"
+   ],
+   "e": "Le vieux mucus s'écoule par là, surtout vers le nez."
+  },
+  {
+   "q": "À quoi sert le mucus des sinus ?",
+   "a": [
+    "À humidifier l'air inspiré et à piéger les irritants",
+    "À stocker de l'oxygène",
+    "À compenser les oreilles",
+    "À rien d'utile"
+   ],
+   "e": "Du mucus frais qui remplace l'ancien garde les sinus en bonne santé."
+  },
+  {
+   "q": "Quelles pratiques aident à garder les sinus bien ventilés ?",
+   "a": [
+    "Se moucher quelques fois par jour, kapalabhati, neti",
+    "Les rincer à l'eau de mer",
+    "Hyperventiler",
+    "Plonger enrhumé"
+   ],
+   "e": "Les techniques de nettoyage yogiques sont souvent enseignées dans les ateliers AIDA."
+  },
+  {
+   "q": "Pourquoi ne faut-il pas rincer ses sinus à l'eau de mer ?",
+   "a": [
+    "Elle contient des polluants et des microbes : risque d'infection",
+    "Elle est trop chaude",
+    "Elle assèche le mucus",
+    "Elle n'est pas assez salée"
+   ],
+   "e": "L'eau de mer est loin d'être une solution saline stérile."
+  },
+  {
+   "q": "Vers quelle profondeur le Valsalva cesse-t-il généralement de marcher en descente tête en bas ?",
+   "a": [
+    "8–10 m",
+    "2–3 m",
+    "20–25 m",
+    "40 m"
+   ],
+   "e": "Il repose sur la pression des poumons alors que leur volume diminue et que la pression augmente."
+  },
+  {
+   "q": "Pourquoi le Valsalva devient-il moins efficace avec la profondeur ?",
+   "a": [
+    "Il pousse l'air de poumons qui rétrécissent contre une pression qui monte ; les muscles respiratoires ne sont pas faits pour ça",
+    "L'eau devient plus froide",
+    "Les trompes d'Eustache s'allongent",
+    "Il utilise trop la langue"
+   ],
+   "e": "C'est pour ça que les élèves AIDA3 passent au Frenzel."
+  },
+  {
+   "q": "Quelle est la première étape pour trouver la manœuvre de Frenzel ?",
+   "a": [
+    "Respirer calmement par le nez, puis fermer la gorge",
+    "Prendre une énorme inspiration et pousser avec le ventre",
+    "Déglutir trois fois",
+    "Souffler par la bouche"
+   ],
+   "e": "Ensuite, pince-toi le nez et dis « T » ou « K » en poussant doucement avec la langue."
+  },
+  {
+   "q": "En Frenzel, qu'est-ce qui crée la pression ?",
+   "a": [
+    "La langue (ou les joues), gorge verrouillée",
+    "Le ventre",
+    "Le diaphragme",
+    "Les poumons"
+   ],
+   "e": "Le ventre reste complètement relâché."
+  },
+  {
+   "q": "Quel son prononces-tu en t'entraînant au Frenzel ?",
+   "a": [
+    "Un « T » ou un « K »",
+    "Un « M »",
+    "Un « O »",
+    "Un « S »"
+   ],
+   "e": "Ça aide à appuyer la langue contre sa position de verrouillage."
+  },
+  {
+   "q": "Quel est l'autre nom de la technique de Frenzel ?",
+   "a": [
+    "Marcante–Odaglia",
+    "Valsalva",
+    "Toynbee",
+    "Mouthfill"
+   ],
+   "e": "Le Frenzel est aussi appelé Marcante–Odaglia."
+  },
+  {
+   "q": "La main de ton binôme sur ton ventre sent un mouvement quand tu compenses. Qu'est-ce que ça veut dire ?",
+   "a": [
+    "Tu ne fais pas encore du Frenzel : sans doute du Valsalva ou un mélange",
+    "Frenzel parfait",
+    "Il te faut plus de lest",
+    "Tu hyperventiles"
+   ],
+   "e": "Le moindre mouvement du ventre veut dire que ce n'est pas du Frenzel pur."
+  },
+  {
+   "q": "Jusqu'à quelle profondeur le Frenzel peut-il t'emmener ?",
+   "a": [
+    "Progressivement, à peu près jusqu'à ce que tes poumons approchent du VR",
+    "Seulement jusqu'à 10 m",
+    "Sans limite de profondeur",
+    "Seulement jusqu'à 5 m"
+   ],
+   "e": "Au-delà, il te faut des outils plus fins enseignés en AIDA4."
+  },
+  {
+   "q": "Pourquoi les étirements du cou et de la mâchoire aident-ils à compenser ?",
+   "a": [
+    "Les muscles des trompes d'Eustache sont reliés à la mâchoire et indirectement au cou",
+    "Ils réchauffent l'oreille interne",
+    "Ils baissent le CO₂",
+    "Ils réduisent le VR"
+   ],
+   "e": "Des muscles de la mâchoire et du cou détendus rendent la compensation plus fluide."
+  },
+  {
+   "q": "Combien de temps tiens-tu l'étirement oreille vers l'épaule ?",
+   "a": [
+    "5–7 respirations détendues de chaque côté",
+    "30 secondes sans respirer",
+    "2 minutes de chaque côté",
+    "Une respiration"
+   ],
+   "e": "Laisse le poids du bras ajouter un léger étirement, ne tire jamais."
+  },
+  {
+   "q": "Qu'est-ce que le « mâchonnement du chameau » ?",
+   "a": [
+    "Faire tourner doucement la mâchoire en cercles, dans les deux sens",
+    "Mâcher un chewing-gum avant de plonger",
+    "Un coup de langue rapide",
+    "Un type de mouthfill"
+   ],
+   "e": "C'est la dernière partie de la série douce pour la mâchoire. La mâchoire est fragile."
+  },
+  {
+   "q": "Quelle que soit ta technique, sur quoi dois-tu te concentrer avant tout en compensant ?",
+   "a": [
+    "N'utiliser que les muscles nécessaires et relâcher tous les autres",
+    "Pousser aussi fort que possible",
+    "Ne compenser que tous les 5 m",
+    "Garder le cou tendu pour garder le contrôle"
+   ],
+   "e": "Un cou, une mâchoire ou un ventre tendus sont des causes d'échec fréquentes."
+  },
+  {
+   "q": "En profondeur, tu entends un bruit de ta gorge en faisant un Frenzel (le « cri du mérou »). Qu'est-ce que ça veut dire ?",
+   "a": [
+    "Tu contractes ton ventre : relâche-le et compense à nouveau",
+    "Ton tympan s'est rompu",
+    "Technique parfaite",
+    "Tu dois déglutir"
+   ],
+   "e": "Porte ton attention sur le ventre, relâche-le complètement, puis refais un Frenzel."
+  }
+ ],
+ "hard": [
+  [
+   "De l'eau, complètement",
+   "De l'air, retenu par la cagoule",
+   "De l'eau, mais seulement jusqu'au tympan",
+   "De l'air au début, puis de l'eau dès 10 m"
+  ],
+  [
+   "Décoller légèrement la cagoule aux tempes avant chaque plongée, ou faire de petits trous au niveau des oreilles",
+   "Serrer davantage la cagoule autour des oreilles pour qu'aucun air ne reste piégé dedans",
+   "Compenser plus souvent dans les premiers mètres, avant que la cagoule ne se comprime",
+   "Porter des bouchons ventilés sous la cagoule pour garder l'eau hors du conduit"
+  ],
+  [
+   "La pression t'aide à bien compenser ; la douleur veut dire arrêter de descendre immédiatement",
+   "La pression veut dire compenser plus tôt ; la douleur, compenser plus fort",
+   "La pression veut dire arrêter de descendre ; la douleur, remonter tout de suite",
+   "Les deux veulent dire arrêter de descendre tout de suite"
+  ],
+  [
+   "L'oreille moyenne",
+   "L'oreille externe",
+   "L'oreille interne",
+   "L'oreille moyenne et l'oreille interne"
+  ],
+  [
+   "L'oreille moyenne et le nasopharynx",
+   "L'oreille moyenne et les sinus",
+   "L'oreille interne et le nasopharynx",
+   "L'oreille externe et le nasopharynx"
+  ],
+  [
+   "Fermées, maintenues closes par les muscles qui les entourent",
+   "Ouvertes, fermées par des muscles quand tu déglutis",
+   "Fermées, ouvertes par la pression de la bouche",
+   "À moitié ouvertes, au repos"
+  ],
+  [
+   "C'est lent et ça ne marche que pour de petites variations de pression",
+   "Ça utilise les poumons et ne marche qu'au-dessus de 10 m",
+   "Ça pousse de l'air des poumons et gaspille de l'O₂",
+   "Ça contracte le ventre et la gorge"
+  ],
+  [
+   "Contracter volontairement les muscles qui ouvrent les trompes d'Eustache",
+   "Compenser en déglutissant, sans se pincer le nez du tout",
+   "Compenser en Frenzel, mais sans se pincer le nez",
+   "Laisser les trompes s'ouvrir toutes seules en descendant détendu"
+  ],
+  [
+   "Elle est remplie de liquide",
+   "Elle est reliée à l'oreille moyenne",
+   "Elle est protégée par le tympan",
+   "Elle se compense par les trompes d'Eustache"
+  ],
+  [
+   "Environ 2,5 cm de diamètre",
+   "Environ 5 cm de diamètre",
+   "Environ 1 cm de diamètre",
+   "Environ 4 cm de diamètre"
+  ],
+  [
+   "L'ouverture étroite par laquelle il se draine",
+   "La fine muqueuse qui tapisse le sinus",
+   "La paroi osseuse entre deux sinus",
+   "L'espace d'air à l'arrière du nez"
+  ],
+  [
+   "À humidifier l'air inspiré et à piéger les irritants",
+   "À humidifier l'air inspiré et à compenser les sinus",
+   "À réchauffer l'air inspiré et à stocker de l'O₂",
+   "À piéger les irritants et à lubrifier les trompes d'Eustache"
+  ],
+  [
+   "Se moucher quelques fois par jour, kapalabhati, neti",
+   "Se moucher fort avant chaque plongée, Valsalva, neti",
+   "Spray nasal avant chaque plongée, kapalabhati, neti",
+   "Kapalabhati, carpe, rinçage à l'eau de mer"
+  ],
+  [
+   "Elle contient des polluants et des microbes : risque d'infection",
+   "Elle est trop salée et assèche le mucus",
+   "Elle est trop froide et rétrécit les ostiums",
+   "Elle n'est pas stérile mais ça va si on rince après"
+  ],
+  [
+   "8–10 m",
+   "4–6 m",
+   "15–20 m",
+   "12–15 m"
+  ],
+  [
+   "Il pousse l'air de poumons qui rétrécissent contre une pression qui monte ; les muscles respiratoires ne sont pas faits pour ça",
+   "Il pousse l'air de poumons qui rétrécissent, mais la langue ne peut pas verrouiller la gorge en profondeur",
+   "La position tête en bas ferme les trompes d'Eustache",
+   "L'air dans la bouche se comprime et n'atteint plus les oreilles"
+  ],
+  [
+   "Respirer calmement par le nez, puis fermer la gorge",
+   "Respirer calmement par la bouche, puis fermer la gorge",
+   "Fermer la gorge, puis respirer calmement par le nez",
+   "Se pincer le nez, puis pousser doucement avec le ventre"
+  ],
+  [
+   "La langue (ou les joues), gorge verrouillée",
+   "La langue, gorge ouverte",
+   "Le diaphragme, gorge verrouillée",
+   "Les joues, nez ouvert"
+  ],
+  [
+   "Un « T » ou un « K »",
+   "Un « P » ou un « B »",
+   "Un « H » ou un « G »",
+   "Un « N » ou un « L »"
+  ],
+  [
+   "Marcante–Odaglia",
+   "Toynbee–Lowry",
+   "Valsalva–Edmonds",
+   "Lowry–Edmonds"
+  ],
+  [
+   "Tu ne fais pas encore du Frenzel : sans doute du Valsalva ou un mélange",
+   "Tu fais du Frenzel avec les joues au lieu de la langue",
+   "Tu fais du Frenzel mais ta gorge est ouverte",
+   "Tu fais une compensation mains libres"
+  ],
+  [
+   "Progressivement, à peu près jusqu'à ce que tes poumons approchent du VR",
+   "Progressivement, jusqu'à environ 20 m pour la plupart des gens",
+   "Jusqu'à environ 10 m, comme le Valsalva",
+   "Sans limite, tant que tu restes détendu"
+  ],
+  [
+   "Les muscles des trompes d'Eustache sont reliés à la mâchoire et indirectement au cou",
+   "Les muscles des trompes d'Eustache sont reliés à la langue et indirectement au cou",
+   "Ils détendent les sinus pour que les ostiums s'ouvrent",
+   "Ils détendent la gorge pour qu'elle se verrouille plus facilement"
+  ],
+  [
+   "5–7 respirations détendues de chaque côté",
+   "10–15 respirations détendues de chaque côté",
+   "2–3 respirations détendues de chaque côté",
+   "Une longue expiration de chaque côté"
+  ],
+  [
+   "Faire tourner doucement la mâchoire en cercles, dans les deux sens",
+   "Pousser doucement la mâchoire vers l'avant et l'arrière",
+   "Mâcher lentement, bouche fermée",
+   "Faire tourner la langue en cercles dans la bouche"
+  ],
+  [
+   "N'utiliser que les muscles nécessaires et relâcher tous les autres",
+   "Pousser assez fort pour sentir chaque oreille passer",
+   "Garder la gorge verrouillée et le cou ferme",
+   "Pousser régulièrement, jamais par à-coups"
+  ],
+  [
+   "Tu contractes ton ventre : relâche-le et compense à nouveau",
+   "Ta gorge n'est pas verrouillée : verrouille-la et compense à nouveau",
+   "Ta langue est trop en arrière : avance-la",
+   "Ton voile du palais est fermé : ouvre-le et compense à nouveau"
+  ]
+ ]
+}

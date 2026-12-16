@@ -1,0 +1,337 @@
+{
+ "title": "Il ciclo respiratorio",
+ "tldr": "Quattro fasi, a ogni tuffo: rilassamento → un respiro completo → apnea → respirazione di recupero. Nessuna «ventilazione» speciale. Un solo respiro lento in due tempi. Mai espirare sott'acqua. Finisci con 3 o più respiri di recupero e il segnale di OK.",
+ "src": "Manuale cap. 4",
+ "numbers": [
+  [
+   "4",
+   "Fasi del ciclo respiratorio"
+  ],
+  [
+   "10–15 min",
+   "Stretching e respirazione a secco prima di entrare in acqua"
+  ],
+  [
+   "1–2 min",
+   "Rilassamento in superficie prima di ogni tuffo"
+  ],
+  [
+   "1",
+   "Respiro completo: uno solo"
+  ],
+  [
+   "≥ 3",
+   "Respiri di recupero, poi il segnale di OK"
+  ]
+ ],
+ "points": [
+  "<b>Fase di rilassamento:</b> respirazione addominale al tuo ritmo naturale. Non cambiare profondità né velocità del respiro. Body scan, posto felice, ecc.",
+  "<b>Un respiro completo:</b> espira un po' più del solito → <b>tempo 1 pancia</b> → <b>tempo 2 petto</b> (costole), spalle morbide. Il rilassamento conta più della capacità. Lento, a labbra socchiuse come con una cannuccia.",
+  "Poi <b>chiudi la glottide</b> e lascia andare ogni tensione.",
+  "<b>Mai espirare sott'acqua.</b> Aria che esce = segno classico di sincope. Tienila fino alla superficie.",
+  "<b>L'apnea:</b> goditi l'inizio, poi arriva lo stimolo a respirare (CO₂). Osservalo con curiosità. Pianifica le contrazioni a piccoli passi («prima contrazione + contare fino a 10»).",
+  "L'apnea ricreativa <b>non serve a trovare il tuo limite</b>. Fermati finché ti senti ancora bene e in controllo.",
+  "Un'apnea finisce quando ti sei <b>ripreso</b>, non quando arrivi in superficie.",
+  "<b>Respirazione di recupero:</b> espirazione passiva (apri e lasci uscire l'aria) → inspirazione rapida, completa e forte (pensa «hope») → breve pausa → ripeti <b>almeno 3 volte</b> → <b>segnale di OK</b>.",
+  "Perché passiva? Soffiare forte spreca energia e butta via l'ossigeno ancora nei polmoni.",
+  "Durante il recupero: tieniti alla boa o al bordo, non parlare, niente boccaglio, maschera via solo dopo l'OK.",
+  "Fai la respirazione di recupero a <b>ogni</b> tuffo, anche quelli facili: se un giorno ti avvicini all'ipossia non riuscirai a pensare con lucidità e il corpo andrà col pilota automatico.",
+  "Attenzione a esercitarti con tanti respiri di recupero a terra senza un'apnea prima: a riposo diventano <b>iperventilazione</b> e ti gira la testa."
+ ],
+ "traps": [
+  "«Fai 3 respiri profondi prima del tuffo per fare il pieno.» No: un solo respiro completo, il bicchiere è già pieno.",
+  "«Soffia forte uscendo per buttare fuori la CO₂.» No: espirazione passiva, una forte butta via O₂ utile."
+ ],
+ "qs": [
+  {
+   "q": "Quali sono, in ordine, le quattro fasi del ciclo respiratorio in apnea?",
+   "a": [
+    "Rilassamento → un respiro completo → apnea → respirazione di recupero",
+    "Ventilazione → respiro completo → apnea → espirazione",
+    "Iperventilazione → apnea → recupero → rilassamento",
+    "Un respiro completo → rilassamento → apnea → respirazione di recupero"
+   ],
+   "e": "Rilassamento, un respiro completo, apnea, recupero. A ogni tuffo."
+  },
+  {
+   "q": "Serve una «ventilazione» speciale per ossigenare il corpo prima del tuffo?",
+   "a": [
+    "No, sei già quasi saturo; lo scopo è il rilassamento",
+    "Sì, almeno 2 minuti di respirazione profonda",
+    "Sì, ma solo in profondità",
+    "Solo in apnea statica"
+   ],
+   "e": "A riposo sei già al 96–99%. La preparazione serve al rilassamento fisico e mentale e alla concentrazione."
+  },
+  {
+   "q": "Come respirare nella fase di rilassamento in acqua?",
+   "a": [
+    "Respirazione addominale al tuo ritmo naturale, senza cambiare profondità né velocità",
+    "Respiri toracici profondi per allungare i polmoni",
+    "Respiri rapidi e superficiali per restare vigile",
+    "Lunghe espirazioni forzate per buttare fuori la CO₂"
+   ],
+   "e": "Fidati del tuo corpo. Cambiare apposta ampiezza o frequenza scivola facilmente nell'iperventilazione."
+  },
+  {
+   "q": "Quanto rilassarsi in superficie prima di ogni tuffo?",
+   "a": [
+    "Circa 1–2 minuti",
+    "Circa 10 secondi",
+    "Almeno 10 minuti",
+    "Esattamente 5 minuti"
+   ],
+   "e": "1–2 minuti in acqua prima di ogni tuffo. I 10–15 minuti sono lo stretching e la respirazione a secco prima della sessione."
+  },
+  {
+   "q": "In che ordine vanno i due tempi del respiro completo?",
+   "a": [
+    "Prima la pancia, poi il petto",
+    "Prima il petto, poi la pancia",
+    "Prima le spalle, poi la pancia",
+    "Pancia e petto esattamente insieme"
+   ],
+   "e": "Riempi la parte bassa dei polmoni con il diaframma, poi apri le costole. Inizia con un'espirazione un po' più profonda per fare spazio."
+  },
+  {
+   "q": "Qual è la priorità quando fai il respiro completo?",
+   "a": [
+    "Il rilassamento prima della capacità",
+    "Il volume massimo, a qualsiasi costo",
+    "La velocità: inspirare in meno di un secondo",
+    "Alzare le spalle per riempire la parte alta dei polmoni"
+   ],
+   "e": "Non forzare l'ultimo po' d'aria se crea tensione. Nei tuffi ricreativi non ti serve ogni goccia."
+  },
+  {
+   "q": "Quanti respiri completi fai prima dell'apnea?",
+   "a": [
+    "Uno",
+    "Tre",
+    "Quanti ne vuoi",
+    "Cinque, per saturare"
+   ],
+   "e": "Uno solo. Più respiri grandi non immagazzinano più ossigeno e portano all'iperventilazione."
+  },
+  {
+   "q": "Dopo il respiro completo, cosa chiudi per tenere l'aria dentro?",
+   "a": [
+    "La glottide",
+    "Le labbra",
+    "Il naso",
+    "Le trombe di Eustachio"
+   ],
+   "e": "Chiudi la glottide (la zona delle corde vocali), poi rilascia ogni tensione dei muscoli respiratori."
+  },
+  {
+   "q": "Perché non espirare mai durante un'apnea?",
+   "a": [
+    "Perdere aria è un segno classico di sincope, quindi il compagno lo leggerà come pericolo",
+    "Rende più difficile compensare",
+    "Aumenta il galleggiamento",
+    "È solo una regola di gara"
+   ],
+   "e": "Tieni l'aria fino alla superficie. Le eccezioni sono esercizi precisi concordati prima con istruttore e compagno."
+  },
+  {
+   "q": "Quando finisce davvero un'apnea?",
+   "a": [
+    "Quando hai ripreso a respirare (recupero fatto)",
+    "Quando la testa esce dall'acqua",
+    "Quando afferri la boa",
+    "Quando togli la maschera"
+   ],
+   "e": "La fine del tuffo è il momento più rischioso. È finita quando ti sei ripreso, non quando riemergi."
+  },
+  {
+   "q": "Qual è la tecnica corretta di respirazione di recupero?",
+   "a": [
+    "Espirazione passiva, poi inspirazione rapida, forte e completa, ripetuta almeno 3 volte",
+    "Espirazione forte e forzata, poi inspirazione lenta, 3 volte",
+    "Respirare normalmente nel boccaglio",
+    "Una grande espirazione, poi trattenere il respiro"
+   ],
+   "e": "Apri e lascia uscire l'aria passivamente, poi inspira veloce e a fondo (pensa «hope»), breve pausa, ripeti almeno 3 volte, poi il segnale di OK."
+  },
+  {
+   "q": "Perché l'espirazione di recupero è passiva e non forzata?",
+   "a": [
+    "Un'espirazione forte spreca energia e butta fuori l'ossigeno ancora nei polmoni",
+    "È più veloce",
+    "Aiuta a compensare le orecchie",
+    "Evita che entri acqua nel boccaglio"
+   ],
+   "e": "Devi solo fare spazio all'aria fresca, non svuotare i polmoni."
+  },
+  {
+   "q": "Numero minimo di respiri di recupero prima del segnale di OK?",
+   "a": [
+    "3",
+    "1",
+    "5",
+    "10"
+   ],
+   "e": "Almeno tre, e quanti ne servono."
+  },
+  {
+   "q": "Appena riemerso, dovresti…",
+   "a": [
+    "Tenerti alla boa, fare la respirazione di recupero, il segnale di OK, poi parlare o togliere la maschera",
+    "Togliere prima la maschera, poi respirare",
+    "Raccontare subito al compagno com'è andato il tuffo",
+    "Rimettere il boccaglio e riposare a faccia in giù"
+   ],
+   "e": "Prima il recupero. Nessuno sforzo inutile (tieniti alla boa), niente parole, niente boccaglio. Maschera via solo dopo l'OK."
+  },
+  {
+   "q": "Perché fare della respirazione di recupero un'abitudine anche nei tuffi facili?",
+   "a": [
+    "Se un giorno ti avvicini all'ipossia, il corpo la farà da solo anche se non riesci a pensare con lucidità",
+    "Fa colpo sull'istruttore",
+    "È richiesta solo in gara",
+    "Ti scalda"
+   ],
+   "e": "Vicino all'ipossia agisci col pilota automatico. Allena il pilota automatico."
+  },
+  {
+   "q": "Perché fare attenzione a esercitarsi con tanti respiri di recupero a terra senza un'apnea prima?",
+   "a": [
+    "Puoi facilmente iperventilare e avere capogiri",
+    "Danneggia il diaframma",
+    "Riduce per sempre la tolleranza alla CO₂",
+    "AIDA non lo permette"
+   ],
+   "e": "A riposo il corpo non ha bisogno di quei respiri grandi, quindi diventano iperventilazione."
+  },
+  {
+   "q": "Lo scopo dell'apnea ricreativa è…",
+   "a": [
+    "Godersi le sensazioni e allargare poco a poco la propria zona di comfort",
+    "Trovare il proprio limite assoluto a ogni sessione",
+    "Arrivare al primo segno di ipossia",
+    "Battere il proprio record a ogni tuffo"
+   ],
+   "e": "Sposta il limite più in là senza mai avvicinarti. I numeri arrivano da soli."
+  },
+  {
+   "q": "Un buon modo per progredire con le contrazioni è…",
+   "a": [
+    "Pianificare piccoli passi (es. prima contrazione + contare fino a 10) e fermarsi come previsto",
+    "Resistere finché non ce la fai più",
+    "Ignorarle del tutto e concentrarsi sul tempo",
+    "Espirare un po' a ogni contrazione"
+   ],
+   "e": "Dimostra a te stesso a ogni passo che stai bene, poi aggiungi un po'. Non deve mai diventare una lotta."
+  }
+ ],
+ "hard": [
+  [
+   "Rilassamento → un respiro completo → apnea → respirazione di recupero",
+   "Rilassamento → ventilazione → respiro completo → apnea → recupero",
+   "Un respiro completo → rilassamento → apnea → respirazione di recupero",
+   "Rilassamento → respiro completo → apnea → espirazione passiva"
+  ],
+  [
+   "No, sei già quasi saturo; lo scopo è il rilassamento",
+   "Sì, una breve: circa 30 secondi di respiri lenti e profondi",
+   "Solo in profondità, per caricare ossigeno in più",
+   "No, ma qualche respiro profondo aiuta ad abbassare il battito"
+  ],
+  [
+   "Respirazione addominale al tuo ritmo naturale, senza cambiare profondità né velocità",
+   "Respirazione addominale, un po' più lenta e profonda del solito",
+   "Respirazione toracica lenta per allungare i polmoni prima del tuffo",
+   "Espirazioni lunghe il doppio delle inspirazioni per abbassare la CO₂"
+  ],
+  [
+   "Circa 1–2 minuti",
+   "Circa 30 secondi",
+   "Circa 3–5 minuti",
+   "Finché il battito scende sotto 60"
+  ],
+  [
+   "Prima la pancia, poi il petto",
+   "Prima il petto, poi la pancia",
+   "Prima la pancia, poi il petto, poi le spalle",
+   "Pancia e petto insieme, in un solo movimento"
+  ],
+  [
+   "Il rilassamento prima della capacità",
+   "La capacità prima del rilassamento",
+   "La velocità prima della capacità",
+   "Riempire prima la parte alta dei polmoni"
+  ],
+  [
+   "Uno",
+   "Due",
+   "Tre",
+   "Uno, più una piccola aggiunta"
+  ],
+  [
+   "La glottide",
+   "Il palato molle",
+   "Le labbra",
+   "L'epiglottide"
+  ],
+  [
+   "Perdere aria è un segno classico di sincope, quindi il compagno lo leggerà come pericolo",
+   "Riduce il galleggiamento, quindi la risalita diventa molto più faticosa",
+   "Aumenta il rischio di squeeze polmonare in discesa",
+   "Accelera l'aumento della CO₂, quindi la prima contrazione arriva prima"
+  ],
+  [
+   "Quando hai ripreso a respirare (recupero fatto)",
+   "Quando la testa esce dall'acqua ed espiri",
+   "Quando fai il segnale di OK dopo il tuffo",
+   "Quando fai il primo respiro di recupero"
+  ],
+  [
+   "Espirazione passiva, poi inspirazione rapida, forte e completa, ripetuta almeno 3 volte",
+   "Espirazione forte, poi inspirazione rapida e completa, ripetuta almeno 3 volte",
+   "Espirazione passiva, poi inspirazione lenta e profonda, ripetuta almeno 3 volte",
+   "Espirazione passiva, poi inspirazione rapida e completa, una sola volta prima dell'OK"
+  ],
+  [
+   "Un'espirazione forte spreca energia e butta fuori l'ossigeno ancora nei polmoni",
+   "Un'espirazione forte abbassa troppo in fretta la pressione nei polmoni",
+   "Un'espirazione passiva trattiene CO₂ per innescare l'inspirazione successiva",
+   "Un'espirazione passiva tiene le vie aeree chiuse all'acqua"
+  ],
+  [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  [
+   "Tenerti alla boa, fare la respirazione di recupero, il segnale di OK, poi parlare o togliere la maschera",
+   "Respirazione di recupero, togliere la maschera, segnale di OK, poi tenersi alla boa",
+   "Tenersi alla boa, segnale di OK, poi respirazione di recupero e parlare",
+   "Respirazione di recupero, parlare con il compagno, poi segnale di OK"
+  ],
+  [
+   "Se un giorno ti avvicini all'ipossia, il corpo la farà da solo anche se non riesci a pensare con lucidità",
+   "Elimina la CO₂ più in fretta dopo ogni tuffo, così puoi tuffarti di nuovo molto prima",
+   "Allena il diaframma perché le contrazioni arrivino più tardi nei tuffi profondi",
+   "Tiene basso il battito tra un tuffo e l'altro, risparmiando ossigeno per il successivo"
+  ],
+  [
+   "Puoi facilmente iperventilare e avere capogiri",
+   "Ti abitua a espirare troppo forte",
+   "Perdi l'abitudine del segnale di OK",
+   "Riduce la tolleranza alla CO₂ col tempo"
+  ],
+  [
+   "Godersi le sensazioni e allargare poco a poco la propria zona di comfort",
+   "Arrivare alla prima contrazione in ogni apnea",
+   "Avvicinarsi poco a poco al proprio limite a ogni sessione",
+   "Resistere un po' più a lungo della sessione precedente"
+  ],
+  [
+   "Pianificare piccoli passi (es. prima contrazione + contare fino a 10) e fermarsi come previsto",
+   "Pianificare piccoli passi, e continuare se l'apnea va ancora bene",
+   "Resistere finché le contrazioni diventano forti, poi risalire",
+   "Annotare quando iniziano e cercare di ritardarle a ogni sessione"
+  ]
+ ]
+}

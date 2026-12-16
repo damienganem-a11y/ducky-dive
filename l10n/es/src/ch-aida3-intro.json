@@ -1,0 +1,376 @@
+{
+ "title": "AIDA3: el siguiente nivel",
+ "tldr": "AIDA2 te enseñó las bases con seguridad. AIDA3 te enseña a entrenar y progresar de forma sistemática. Regla de oro: el rendimiento viene de una buena técnica y del enfoque correcto, nunca de forzar más allá de tus límites.",
+ "src": "Manual cap. 1",
+ "numbers": [
+  [
+   "18+",
+   "Edad mínima (16 con permiso de padre, madre o tutor)"
+  ],
+  [
+   "3 · 2 · 4",
+   "Mínimo de clases teóricas · sesiones de piscina · sesiones en aguas abiertas"
+  ],
+  [
+   "30 m",
+   "Profundidad máxima del nivel AIDA3"
+  ],
+  [
+   "2:45 · 55 m · 24 m",
+   "Requisitos AIDA3: STA · DYNB · CWTB"
+  ],
+  [
+   "2:00 · 40 m · 12–20 m",
+   "Habilidades de convalidación para entrar en AIDA3: STA · DYNB · CWTB (como AIDA2)"
+  ],
+  [
+   "1 día",
+   "Duración mínima de una evaluación de convalidación (Crossover)"
+  ]
+ ],
+ "points": [
+  "AIDA3 es el curso <b>Advanced Freediver</b>: pasas de aprender los principios básicos a <b>entrenar y progresar de forma sistemática</b>.",
+  "Mentalidad: <b>el rendimiento debe venir del enfoque correcto y de la técnica</b>, nunca de ir más allá de tus límites.",
+  "AIDA es una referencia mundial en la enseñanza de la apnea desde <b>1992</b>, y sus materiales se revisan con regularidad (conocimientos, práctica de competición, investigación médica).",
+  "<b>Requisitos:</b> 18+ (16 con permiso de padre, madre o tutor) · AIDA2 <b>o</b> una evaluación de convalidación aprobada · declaración médica y exención de responsabilidad cuando corresponda.",
+  "<b>Curso:</b> mínimo 3 clases teóricas, 2 sesiones de piscina y 4 en aguas abiertas. Un <b>examen escrito tras la 3.ª clase teórica</b>, y luego el instructor repasa las respuestas contigo para cubrir cualquier laguna.",
+  "El manual <b>no</b> sustituye a las clases teóricas presenciales. Comentas lo que has entendido con las <b>Knowledge Reviews</b> (repasos) del final de cada capítulo.",
+  "<b>Evaluación de convalidación (Crossover):</b> para buceadores certificados por otra agencia, o apneístas, pescadores submarinos o deportistas con experiencia y sin título. Demuestras las habilidades de AIDA2: STA de más de 2 min, DYNB de más de 40 m, CWTB 12–20 m, una demo de FIM, y labores de compañero y rescate en todas las disciplinas.",
+  "Las habilidades deben mostrar una <b>técnica sólida</b>: llegar a −12 m no basta. Golpe de riñón eficaz, orientación en el cabo, hidrodinámica, aleteo, compensación, giro controlado y uso de la flotabilidad al subir.",
+  "Formato de la evaluación: mínimo <b>1 sesión en aula, 1 en piscina y 1 en aguas abiertas</b>, en al menos un día. ¿No estás listo? El instructor puede ofrecerte entrenamiento extra. Ni la evaluación ni las sesiones extra forman parte de AIDA3.",
+  "Una <b>tabla de equivalencias entre agencias</b> ayuda a los buceadores de otras agencias a encontrar su nivel (AIDA3 está junto a, p. ej., PADI/SSI Advanced o Molchanovs Wave 2).",
+  "<b>Declaración médica:</b> todo «NO» = adelante. Cualquier «SÍ» = autorización escrita de un médico <b>antes</b> del curso. Sé sincero, incluso con una operación menor o un asma leve. Lleva los papeles si viajas a una isla remota.",
+  "En algunos países las autodeclaraciones no tienen validez legal y puede que necesites un <b>certificado médico de aptitud deportiva</b>.",
+  "<b>Exención de responsabilidad:</b> se firma antes de cualquier actividad en el agua. Confirma que conoces los riesgos y aceptas tu <b>responsabilidad personal</b>. Los cursos AIDA tienen un historial de seguridad ejemplar desde hace más de 25 años.",
+  "<b>La escalera:</b> AIDA1 (10 m) · AIDA2 (20 m, STA 2:00, DYNB 40, CWTB 12) · AIDA3 (30 m, STA 2:45, DYNB 55, CWTB 24) · AIDA4 (38 m, STA 3:30, DYNB 70, CWTB 32, primeros auxilios). AIDA3 Pool: STA 2:45, DYNB 55."
+ ],
+ "traps": [
+  "«Llegar a −12 m basta para aprobar la convalidación». Falso. La técnica cuenta: golpe de riñón, hidrodinámica, compensación, giro, subida.",
+  "«La evaluación de convalidación es el primer día de AIDA3». Falso. La evaluación y el entrenamiento extra no forman parte del curso.",
+  "«El manual sustituye a las clases teóricas». Falso. Sigues comentando las Knowledge Reviews con tu instructor y haces un examen escrito."
+ ],
+ "qs": [
+  {
+   "q": "¿Cuál es el gran cambio de AIDA2 a AIDA3?",
+   "a": [
+    "Aprender a entrenar y progresar de forma sistemática",
+    "Aprender a bucear sin compañero",
+    "Pasar de aletas a monoaleta",
+    "Aprender a juzgar competiciones"
+   ],
+   "e": "AIDA1 y 2 se centran en las bases con seguridad. AIDA3 trata de entrenar y mejorar tus habilidades paso a paso, con seguridad."
+  },
+  {
+   "q": "Según el manual de AIDA3, ¿de dónde debe venir el rendimiento?",
+   "a": [
+    "Del enfoque correcto y de una técnica adecuada",
+    "De forzar un poco más allá de tus límites en cada sesión",
+    "De un entrenamiento máximo de tolerancia al CO₂",
+    "De llevar más lastre"
+   ],
+   "e": "El rendimiento sale de la técnica y del enfoque correcto, nunca de forzar más allá de tus límites."
+  },
+  {
+   "q": "¿Desde cuándo es AIDA una referencia mundial en la enseñanza de la apnea?",
+   "a": [
+    "Desde su fundación en 1992",
+    "Desde 2002",
+    "Desde 1974",
+    "Desde 2010"
+   ],
+   "e": "AIDA se fundó en 1992 y revisa sus materiales con los nuevos conocimientos y la investigación médica."
+  },
+  {
+   "q": "¿Cuál es la edad mínima para apuntarse a AIDA3?",
+   "a": [
+    "18 años, o 16 con permiso de padre, madre o tutor",
+    "16 sin condiciones",
+    "14 con permiso",
+    "21"
+   ],
+   "e": "18 años, o 16 con permiso de padre, madre o tutor."
+  },
+  {
+   "q": "¿Cuál de estos es un requisito para AIDA3?",
+   "a": [
+    "La certificación AIDA2 o una evaluación de convalidación AIDA aprobada",
+    "AIDA4 Master Freediver",
+    "Un certificado de primeros auxilios",
+    "Un título de buceo Open Water"
+   ],
+   "e": "Necesitas AIDA2 o una convalidación aprobada, además de la declaración médica y la exención cuando corresponda."
+  },
+  {
+   "q": "¿Cuál es la estructura mínima de un curso AIDA3?",
+   "a": [
+    "3 clases teóricas, 2 sesiones de piscina, 4 en aguas abiertas",
+    "2 clases teóricas, 2 de piscina, 2 en aguas abiertas",
+    "3 clases teóricas, 4 de piscina, 2 en aguas abiertas",
+    "1 clase teórica, 1 de piscina, 6 en aguas abiertas"
+   ],
+   "e": "Mínimo 3 clases teóricas, 2 sesiones de piscina y 4 en aguas abiertas."
+  },
+  {
+   "q": "¿Cuándo se hace el examen escrito de AIDA3?",
+   "a": [
+    "Después de la tercera clase teórica",
+    "Antes de la primera sesión de piscina",
+    "El último día en aguas abiertas",
+    "En línea antes de empezar el curso"
+   ],
+   "e": "El examen escrito llega tras la 3.ª clase teórica. Luego el instructor repasa las respuestas contigo."
+  },
+  {
+   "q": "¿Qué pasa cuando terminas el examen escrito?",
+   "a": [
+    "El instructor repasa las respuestas contigo para cubrir las lagunas",
+    "Solo recibes la nota, sin comentarios",
+    "Tienes que repetirlo una semana después",
+    "Se envía a la sede de AIDA para corregirlo"
+   ],
+   "e": "El instructor comenta el examen contigo para que no te falte ningún conocimiento."
+  },
+  {
+   "q": "¿Quién puede hacer la evaluación de convalidación de AIDA?",
+   "a": [
+    "Buceadores certificados por otra agencia, o apneístas, pescadores submarinos o deportistas con experiencia sin título",
+    "Solo quienes tienen AIDA1",
+    "Solo instructores AIDA de otros países",
+    "Cualquiera que haya suspendido el examen de AIDA3"
+   ],
+   "e": "Es para quien tiene el título de otra agencia o experiencia real sin título."
+  },
+  {
+   "q": "¿Qué habilidades debes demostrar en una convalidación para entrar en AIDA3?",
+   "a": [
+    "STA de más de 2 min, DYNB de más de 40 m, CWTB 12–20 m, demo de FIM, compañero y rescate",
+    "STA 2:45, DYNB 55 m, CWTB 24 m",
+    "STA 3:30, DYNB 70 m, CWTB 32 m",
+    "STA 1:30, DYNB 25 m, CWTB 10 m"
+   ],
+   "e": "Las mismas que para la certificación AIDA2: STA de más de 2:00, DYNB de más de 40 m, CWTB 12–20 m, una demo de FIM, y compañero y rescate en todas las disciplinas."
+  },
+  {
+   "q": "En una convalidación, un buceador llega a −12 m con un golpe de riñón desordenado y mala hidrodinámica. ¿Es suficiente?",
+   "a": [
+    "No: las habilidades deben mostrarse con una técnica sólida",
+    "Sí: lo que cuenta es la profundidad",
+    "Sí, si el tiempo de inmersión es suficiente",
+    "Solo si es en FIM"
+   ],
+   "e": "Golpe de riñón, orientación en el cabo, hidrodinámica, aleteo, compensación, giro y uso de la flotabilidad: todo cuenta."
+  },
+  {
+   "q": "¿Cuál es el formato mínimo de una evaluación de convalidación?",
+   "a": [
+    "1 sesión en aula, 1 en piscina y 1 en aguas abiertas, en al menos un día",
+    "Solo una sesión en aguas abiertas",
+    "Solo un examen escrito",
+    "3 días con un curso AIDA2 completo"
+   ],
+   "e": "Mínimo una sesión en aula, una en piscina o aguas confinadas y una en aguas abiertas, en al menos un día."
+  },
+  {
+   "q": "¿Forman parte del curso AIDA3 la evaluación de convalidación y las sesiones extra?",
+   "a": [
+    "No, ninguna de las dos",
+    "Sí, ambas cuentan como sesiones de AIDA3",
+    "Solo cuenta la evaluación",
+    "Solo cuenta el entrenamiento extra"
+   ],
+   "e": "Ambas ocurren antes del curso AIDA3 y fuera de él."
+  },
+  {
+   "q": "Has respondido «SÍ» a una pregunta de la declaración médica de AIDA. ¿Y ahora?",
+   "a": [
+    "Conseguir autorización escrita de un médico antes de empezar el curso",
+    "Decírselo al instructor el tercer día",
+    "Nada, es solo un trámite",
+    "Saltarte solo las sesiones en aguas abiertas"
+   ],
+   "e": "Cualquier SÍ exige autorización médica escrita de un médico cualificado antes del curso."
+  },
+  {
+   "q": "¿Debes mencionar un asma leve o una operación menor en la declaración médica aunque no aparezca en la lista?",
+   "a": [
+    "Sí, sé totalmente sincero para que el médico tenga toda la información",
+    "No, solo cuenta lo que está en la lista",
+    "Solo si fue el último año",
+    "Solo si el instructor lo pregunta"
+   ],
+   "e": "El manual te pide sinceridad en todo, incluso en lo que no aparece en la lista."
+  },
+  {
+   "q": "En algunos países las autodeclaraciones médicas no tienen validez legal. ¿Qué puedes necesitar a cambio?",
+   "a": [
+    "Un reconocimiento médico y un certificado de aptitud deportiva de un médico",
+    "Una carta de tu instructor anterior",
+    "Nada",
+    "Solo una exención firmada"
+   ],
+   "e": "Algunos países exigen un certificado médico de aptitud deportiva antes del curso."
+  },
+  {
+   "q": "¿Qué confirma la exención de responsabilidad de AIDA?",
+   "a": [
+    "Que conoces los riesgos de la apnea y aceptas tu responsabilidad personal",
+    "Que AIDA cubre todos los gastos médicos",
+    "Que el instructor responde de cualquier error tuyo",
+    "Que estás médicamente apto"
+   ],
+   "e": "Indica que conoces los riesgos y que la responsabilidad personal forma parte de una práctica segura."
+  },
+  {
+   "q": "¿Cuál es la profundidad máxima del nivel AIDA3?",
+   "a": [
+    "30 m",
+    "20 m",
+    "38 m",
+    "40 m"
+   ],
+   "e": "AIDA3 llega a 30 m. AIDA2 son 20 m y AIDA4, 38 m."
+  },
+  {
+   "q": "¿Cuáles son los requisitos en el agua de AIDA3?",
+   "a": [
+    "STA 2:45 · DYNB 55 m · CWTB 24 m",
+    "STA 2:00 · DYNB 40 m · CWTB 12 m",
+    "STA 3:30 · DYNB 70 m · CWTB 32 m",
+    "STA 3:00 · DYNB 50 m · CWTB 30 m"
+   ],
+   "e": "AIDA3: estática 2:45, dinámica con bialetas 55 m, peso constante con bialetas 24 m."
+  },
+  {
+   "q": "¿Cuáles son los requisitos de AIDA4?",
+   "a": [
+    "38 m máx. · STA 3:30 · DYNB 70 m · CWTB 32 m · primeros auxilios",
+    "30 m máx. · STA 2:45 · DYNB 55 m · CWTB 24 m",
+    "40 m máx. · STA 4:00 · DYNB 90 m · CWTB 40 m",
+    "35 m máx. · STA 3:00 · DYNB 60 m · CWTB 30 m"
+   ],
+   "e": "AIDA4 Master Freediver: 38 m máx., STA 3:30, DYNB 70, CWTB 32 y primeros auxilios."
+  }
+ ],
+ "hard": [
+  [
+   "Aprender a entrenar y progresar de forma sistemática",
+   "Aprender a bajar más con una mejor compensación",
+   "Aprender a dirigir un equipo de compañeros con seguridad",
+   "Aprender a gestionar estáticas más largas"
+  ],
+  [
+   "Del enfoque correcto y de una técnica adecuada",
+   "De un lastre correcto y un equipo adecuado",
+   "De entrenar con constancia y aumentar poco a poco la profundidad",
+   "De la relajación y una respuesta de inmersión fuerte"
+  ],
+  [
+   "Desde su fundación en 1992",
+   "Desde su fundación en 1996",
+   "Desde su fundación en 1988",
+   "Desde su primer campeonato del mundo en 1998"
+  ],
+  [
+   "18 años, o 16 con permiso de padre, madre o tutor",
+   "16, o 14 con permiso de padre, madre o tutor",
+   "18, sin excepciones",
+   "18, o 15 con permiso de padre, madre o tutor"
+  ],
+  [
+   "La certificación AIDA2 o una evaluación de convalidación AIDA aprobada",
+   "La certificación AIDA2 y un certificado de primeros auxilios",
+   "La certificación AIDA2 y al menos 20 inmersiones registradas",
+   "La certificación AIDA2 o un título Advanced de buceo con botella"
+  ],
+  [
+   "3 clases teóricas, 2 sesiones de piscina, 4 en aguas abiertas",
+   "3 clases teóricas, 3 de piscina, 3 en aguas abiertas",
+   "2 clases teóricas, 2 de piscina, 4 en aguas abiertas",
+   "3 clases teóricas, 2 de piscina, 3 en aguas abiertas"
+  ],
+  [
+   "Después de la tercera clase teórica",
+   "Después de la segunda clase teórica",
+   "Después de la última sesión de piscina",
+   "Antes de la primera sesión en aguas abiertas"
+  ],
+  [
+   "El instructor repasa las respuestas contigo para cubrir las lagunas",
+   "El instructor te da la nota y las preguntas falladas para repasarlas solo",
+   "Solo apruebas si sacas un 100 % tras el repaso",
+   "El instructor envía los resultados a AIDA antes de comentarlos"
+  ],
+  [
+   "Buceadores certificados por otra agencia, o apneístas, pescadores submarinos o deportistas con experiencia sin título",
+   "Solo buceadores certificados por otra agencia en un nivel equivalente",
+   "Solo pescadores submarinos y deportistas sin ningún título de apnea",
+   "Buceadores de otra agencia, pero solo si se certificaron en los últimos 2 años"
+  ],
+  [
+   "STA de más de 2 min, DYNB de más de 40 m, CWTB 12–20 m, demo de FIM, compañero y rescate",
+   "STA de más de 2 min, DYNB de más de 40 m, CWTB 12–20 m, sin rescate",
+   "STA de más de 2:45, DYNB de más de 55 m, CWTB 20–24 m, demo de FIM, compañero y rescate",
+   "STA de más de 1:30, DYNB de más de 25 m, CWTB 10–12 m, demo de FIM, compañero y rescate"
+  ],
+  [
+   "No: las habilidades deben mostrarse con una técnica sólida",
+   "Sí: la profundidad basta si el protocolo de superficie es limpio",
+   "No: la inmersión debe llegar al menos a −16 m",
+   "Sí, mientras el buceador suba relajado"
+  ],
+  [
+   "1 sesión en aula, 1 en piscina y 1 en aguas abiertas, en al menos un día",
+   "1 sesión en piscina y 1 en aguas abiertas, en al menos un día",
+   "1 sesión en aula, 1 en piscina y 1 en aguas abiertas, en al menos dos días",
+   "1 sesión en aula y 2 en aguas abiertas, en al menos un día"
+  ],
+  [
+   "No, ninguna de las dos",
+   "Sí, ambas cuentan como sesiones de AIDA3",
+   "Solo cuenta la evaluación",
+   "Solo cuenta el entrenamiento extra"
+  ],
+  [
+   "Conseguir autorización escrita de un médico antes de empezar el curso",
+   "Conseguir autorización escrita de un médico antes de las sesiones en aguas abiertas",
+   "Decírselo al instructor, que decide si puedes empezar",
+   "Firmar la exención para asumir la responsabilidad"
+  ],
+  [
+   "Sí, sé totalmente sincero para que el médico tenga toda la información",
+   "Solo el asma, porque la operación no es un riesgo en apnea",
+   "Solo si fue en los últimos 5 años",
+   "No, salvo que aún tomes medicación"
+  ],
+  [
+   "Un reconocimiento médico y un certificado de aptitud deportiva de un médico",
+   "Un reconocimiento de cualquier instructor de buceo cualificado",
+   "Un certificado de aptitud de tu federación nacional",
+   "Una nota del médico diciendo que no tienes problemas cardíacos"
+  ],
+  [
+   "Que conoces los riesgos de la apnea y aceptas tu responsabilidad personal",
+   "Que conoces los riesgos de la apnea y estás médicamente apto para bucear",
+   "Que aceptas los riesgos y el instructor responde de los errores",
+   "Que has leído el manual y aprobado el examen teórico"
+  ],
+  [
+   "30 m",
+   "24 m",
+   "32 m",
+   "35 m"
+  ],
+  [
+   "STA 2:45 · DYNB 55 m · CWTB 24 m",
+   "STA 2:45 · DYNB 50 m · CWTB 24 m",
+   "STA 3:00 · DYNB 55 m · CWTB 24 m",
+   "STA 2:45 · DYNB 55 m · CWTB 30 m"
+  ],
+  [
+   "38 m máx. · STA 3:30 · DYNB 70 m · CWTB 32 m · primeros auxilios",
+   "40 m máx. · STA 3:30 · DYNB 70 m · CWTB 32 m · primeros auxilios",
+   "38 m máx. · STA 3:30 · DYNB 75 m · CWTB 32 m · primeros auxilios",
+   "38 m máx. · STA 3:00 · DYNB 70 m · CWTB 30 m · primeros auxilios"
+  ]
+ ]
+}

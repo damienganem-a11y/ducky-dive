@@ -1,0 +1,617 @@
+{
+ "title": "Hipoxia, síncope y ED",
+ "tldr": "Un apneísta recreativo bien formado nunca se acerca a un síncope. El síncope en aguas someras llega en los últimos 10 m porque ahí la presión (y la ppO₂) se reduce a la mitad: ahí es donde te espera tu seguridad. Los apneístas también pueden sufrir ED: descansa 3× tu tiempo de inmersión.",
+ "src": "Manual cap. 8",
+ "numbers": [
+  [
+   "< 90 % / < 80 %",
+   "Hipoxemia clínica / hipoxemia grave"
+  ],
+  [
+   "45–50 %",
+   "SpO₂ a la que suele perderse el conocimiento en apnea"
+  ],
+  [
+   "0,21 bar",
+   "ppO₂ del aire en superficie (N₂ 0,79 bar)"
+  ],
+  [
+   "0,16–1,6 bar",
+   "Rango seguro de ppO₂ para las personas"
+  ],
+  [
+   "0,1 bar",
+   "ppO₂ por debajo de la cual la mayoría sufre un síncope"
+  ],
+  [
+   "−50 % / −25 %",
+   "Bajada de presión 10 m→superficie / 30 m→20 m"
+  ],
+  [
+   "10 m",
+   "Profundidad mínima a la que el apneísta de seguridad sale a tu encuentro"
+  ],
+  [
+   "3× / 6× / 1 cada 24 h",
+   "Intervalo en superficie: hasta 30 m / 30–55 m / más de 55 m"
+  ]
+ ],
+ "points": [
+  "Los síncopes son la razón principal por la que la apnea parece peligrosa al público. Con una buena formación, un apneísta recreativo <b>nunca debería acercarse a uno</b>. Una samba (<b>SM</b>) o un síncope (<b>BO</b>) indican una técnica, una autoconciencia o un entrenamiento insuficientes.",
+  "<b>Hipoxia</b>: el cuerpo o los tejidos no reciben suficiente O₂, normalmente por una presión parcial de O₂ baja en la sangre arterial.",
+  "SpO₂ normal 96–99 %. En clínica, <b>por debajo de 90 %</b> = hipoxemia, <b>por debajo de ~80 %</b> = grave. En apnea puedes bajar mucho más sin síntomas; el conocimiento se suele perder hacia el <b>45–50 %</b>.",
+  "<b>Hipoxia cerebral</b>: el flujo de sangre al cerebro es normal, pero la sangre lleva muy poco O₂.",
+  "Consecuencias: síncope, <b>lesión cerebral, muerte</b>. Cuentan tanto la gravedad como la duración; incluso una hipoxia «leve» repetida puede causar daños <b>acumulativos</b>.",
+  "<b>El síncope no tiene valor de entrenamiento.</b> El cerebro no se adapta a la falta de O₂ a base de síncopes. Evítalo a toda costa.",
+  "Hipoxia cerebral inicial: falla la memoria a corto plazo, problemas cognitivos, control motor reducido = <b>SM</b>, normalmente en superficie tras una inmersión.",
+  "<b>Isquemia</b>: no llega suficiente <b>riego sanguíneo</b> a un tejido (vasos contraídos u obstruidos). El O₂ de la sangre puede ser normal, pero el flujo no.",
+  "Para el cerebro, hipoxia o isquemia acaban igual: <b>llega menos O₂</b>. Causas de isquemia cerebral: <b>tensión baja</b>, <b>levantarse demasiado rápido</b>, <b>hiperventilación</b> (vasoconstricción cerebral), una <b>capucha apretada en el cuello</b>, una bolsa de aire bajo el traje, presión sobre el cuello. En apnea la más común es la <b>embolia gaseosa arterial (EGA)</b>.",
+  "<b>Ley de Dalton</b>: la presión total de una mezcla de gases = suma de las presiones parciales de cada gas. El aire en superficie: ~79 % N₂, 21 % O₂ → <b>0,79 bar y 0,21 bar</b>.",
+  "ppO₂ segura para las personas: más o menos de <b>0,16 a 1,6 bar</b>, según el tiempo de exposición.",
+  "<b>Síncope en aguas someras</b> (shallow water blackout, en el sentido de la apnea): pérdida de conocimiento por <b>hipoxia hacia el final de una inmersión</b>, causada o agravada por la <b>bajada de presión en el ascenso</b>. No es «cualquier síncope en aguas poco profundas».",
+  "En el descenso, la compresión <b>sube la ppO₂</b> en los pulmones: gradiente fuerte, el O₂ pasa con facilidad a la sangre y a los tejidos.",
+  "En el ascenso, la presión baja, la ppO₂ baja, el gradiente se aplana e incluso puede <b>invertirse</b>: el O₂ puede volver de los tejidos hacia los pulmones y al cerebro le falta.",
+  "La mayoría de la gente pierde el conocimiento por debajo de unos <b>0,1 bar de ppO₂</b>. Ejemplo: 0,18 bar a 10 m puede caer por debajo del umbral hacia los <b>4 m</b> de la superficie.",
+  "La bajada de presión relativa es mayor cerca de la superficie: 30→20 m = <b>−25 %</b>; 10 m→superficie = <b>−50 %</b>. En estática o dinámica (sin cambio de presión), el mismo consumo de O₂ te llevaría antes por debajo del nivel crítico.",
+  "Por eso los <b>últimos 10 m</b> del ascenso son los más críticos. AIDA: el <b>apneísta de seguridad sale a tu encuentro a 10 m como mínimo</b>; en inmersiones más profundas, más abajo, cubriendo más o menos el <b>último tercio</b> del ascenso. La mayoría de incidentes ocurren cerca de la superficie.",
+  "La seguridad en competición se enseña en los cursos <b>AIDA Competition Safety Freediver</b>.",
+  "La <b>ED</b> (enfermedad descompresiva) no es solo cosa del buceo con botella. Los apneístas también pueden sufrirla; la absorción de nitrógeno y la susceptibilidad varían mucho entre personas. La ED incluye la <b>EDC</b> y la <b>EGA</b> (se detallan en AIDA4).",
+  "Síntomas que notas: fatiga prolongada · dolor en brazos, piernas o tronco · mareo/vértigo · falta de aire o respiración dolorosa · entumecimiento, hormigueo, parálisis.",
+  "Signos que ve tu compañero: <b>erupción cutánea con manchas</b> · frotarse las articulaciones · tambalearse · ataques de tos · desplomarse · inconsciencia.",
+  "Cualquiera de ellos: <b>deja la apnea</b>, busca ayuda médica y <b>respira oxígeno puro</b> por el camino si hay.",
+  "<b>Intervalo en superficie, reglas prácticas:</b> hasta 30 m = <b>3× el tiempo de inmersión</b> (25 m en 1:10 → descanso 3:30) · 30–55 m = <b>6×</b> · más de 55 m = <b>una inmersión cada 24 h</b>. También cuentan el número de inmersiones, la forma física y la salud."
+ ],
+ "traps": [
+  "«Síncope en aguas someras = cualquier síncope en agua poco profunda, como una piscina.» En apnea no: es una hipoxia al final de la inmersión, provocada por la bajada de presión en el ascenso.",
+  "«Los síncopes repetidos entrenan al cerebro para soportar la falta de O₂.» Falso. Ningún valor de entrenamiento, un riesgo real de daño.",
+  "«La ED solo les pasa a los buceadores con botella.» Falso. Inmersiones profundas, largas o repetidas con poco descanso pueden causarla en apneístas."
+ ],
+ "qs": [
+  {
+   "q": "¿Qué te indica sufrir una SM o un síncope como apneísta recreativo?",
+   "a": [
+    "Una técnica, una autoconciencia o un entrenamiento insuficientes",
+    "Que has encontrado tu verdadero límite, enhorabuena",
+    "Que tu respuesta de inmersión funciona",
+    "Que deberías hacer más tablas de CO₂"
+   ],
+   "e": "Con una buena formación, nunca deberías acercarte a una pérdida de conocimiento hipóxica."
+  },
+  {
+   "q": "¿Qué es la hipoxia?",
+   "a": [
+    "Un aporte insuficiente de oxígeno al cuerpo o a sus tejidos",
+    "Demasiado CO₂ en la sangre",
+    "Muy poca sangre hacia el cerebro",
+    "Burbujas de nitrógeno en los tejidos"
+   ],
+   "e": "Normalmente por una presión parcial de O₂ baja en la sangre arterial."
+  },
+  {
+   "q": "¿Por debajo de qué saturación se considera hipoxemia en un entorno clínico?",
+   "a": [
+    "Por debajo del 90 %",
+    "Por debajo del 99 %",
+    "Por debajo del 50 %",
+    "Por debajo del 70 %"
+   ],
+   "e": "Por debajo del 90 % en clínica, por debajo de ~80 % es grave. Los apneístas bajan mucho más antes de tener síntomas."
+  },
+  {
+   "q": "¿Hacia qué saturación se suele perder el conocimiento en apnea?",
+   "a": [
+    "Hacia el 45–50 %",
+    "Hacia el 90 %",
+    "Hacia el 80 %",
+    "Hacia el 20 %"
+   ],
+   "e": "Varía con la fisiología de cada persona y las condiciones de la inmersión."
+  },
+  {
+   "q": "¿Qué es la hipoxia cerebral?",
+   "a": [
+    "Llega suficiente sangre al cerebro, pero lleva muy poco O₂",
+    "Llega muy poca sangre al cerebro",
+    "Demasiado O₂ en el cerebro",
+    "Una hemorragia cerebral"
+   ],
+   "e": "La circulación va bien; el problema es el contenido de oxígeno."
+  },
+  {
+   "q": "¿Por qué no sirve de nada provocarse un síncope a propósito?",
+   "a": [
+    "El cerebro no se adapta a la falta de O₂ con los síncopes, y es arriesgado",
+    "Ayuda al cerebro a adaptarse con el tiempo",
+    "Refuerza la respuesta de inmersión",
+    "Mejora la tolerancia al CO₂"
+   ],
+   "e": "El síncope no tiene valor de entrenamiento. Incluso una hipoxia leve repetida puede causar daños acumulativos."
+  },
+  {
+   "q": "¿Qué es la SM y cuándo suele aparecer?",
+   "a": [
+    "Una pérdida de control motor por hipoxia leve, normalmente en superficie tras una inmersión",
+    "Una pérdida de memoria en profundidad",
+    "Un calambre de los músculos respiratorios en el descenso",
+    "Un calambre en las piernas en el giro"
+   ],
+   "e": "Primeros signos de hipoxia cerebral: problemas de memoria, cognición y control motor."
+  },
+  {
+   "q": "¿Qué es la isquemia?",
+   "a": [
+    "Falta de riego sanguíneo a un tejido, por vasos contraídos u obstruidos",
+    "Poco oxígeno en la sangre",
+    "Demasiado CO₂",
+    "Una lesión del oído por presión"
+   ],
+   "e": "El oxígeno de la sangre puede ser normal, pero no llega suficiente sangre."
+  },
+  {
+   "q": "¿Cuál de estas cosas puede causar isquemia cerebral?",
+   "a": [
+    "Una capucha apretada alrededor del cuello",
+    "Bucear con un compañero",
+    "Una ventilación relajada",
+    "Beber agua"
+   ],
+   "e": "También: tensión baja, levantarse rápido, hiperventilación, una bolsa de aire bajo el traje, presión sobre el cuello."
+  },
+  {
+   "q": "¿Cómo puede la hiperventilación causar isquemia cerebral?",
+   "a": [
+    "El CO₂ bajo contrae los vasos sanguíneos del cerebro",
+    "Sube demasiado la tensión",
+    "Llena los pulmones de nitrógeno",
+    "Ralentiza el corazón"
+   ],
+   "e": "La vasoconstricción cerebral reduce el flujo de sangre al cerebro."
+  },
+  {
+   "q": "¿Cuál es la causa más común de isquemia cerebral en apnea?",
+   "a": [
+    "La embolia gaseosa arterial (EGA)",
+    "El agua fría",
+    "El azúcar bajo en sangre",
+    "Una máscara apretada"
+   ],
+   "e": "La EGA se detalla en AIDA4."
+  },
+  {
+   "q": "¿Qué dice la ley de Dalton?",
+   "a": [
+    "La presión total de una mezcla de gases es igual a la suma de las presiones parciales",
+    "El volumen es inversamente proporcional a la presión",
+    "El empuje es igual al peso desplazado",
+    "Los gases van de mayor a menor concentración"
+   ],
+   "e": "Cada gas se comporta como si ocupara él solo todo el volumen."
+  },
+  {
+   "q": "¿Cuáles son las presiones parciales de oxígeno y nitrógeno del aire en superficie?",
+   "a": [
+    "O₂ unos 0,21 bar, N₂ unos 0,79 bar",
+    "O₂ 1 bar, N₂ 0 bar",
+    "O₂ 0,79 bar, N₂ 0,21 bar",
+    "O₂ 0,5 bar, N₂ 0,5 bar"
+   ],
+   "e": "El aire tiene más o menos un 21 % de O₂ y un 79 % de N₂ a 1 bar."
+  },
+  {
+   "q": "¿Cuál es más o menos el rango seguro de presión parcial de oxígeno para las personas?",
+   "a": [
+    "Unos 0,16 a 1,6 bar",
+    "Unos 0,01 a 0,1 bar",
+    "Unos 2 a 5 bar",
+    "Unos 0,5 a 0,6 bar"
+   ],
+   "e": "El efecto también depende del tiempo de exposición."
+  },
+  {
+   "q": "En apnea, ¿qué significa «síncope en aguas someras» (shallow water blackout)?",
+   "a": [
+    "Una pérdida de conocimiento hipóxica hacia el final de una inmersión, causada o agravada por la bajada de presión en el ascenso",
+    "Cualquier síncope en una piscina",
+    "Un síncope causado por el frío",
+    "Un síncope por hiperventilar en superficie"
+   ],
+   "e": "El término tiene un significado preciso en apnea."
+  },
+  {
+   "q": "¿Qué le pasa a la presión parcial de O₂ en tus pulmones durante el descenso?",
+   "a": [
+    "Sube, lo que facilita el paso de O₂ a los tejidos",
+    "Baja",
+    "Se queda igual",
+    "Cae a cero"
+   ],
+   "e": "La compresión sube la ppO₂ y aumenta el gradiente de difusión."
+  },
+  {
+   "q": "¿Por qué el ascenso aumenta el riesgo de síncope?",
+   "a": [
+    "La bajada de presión reduce la ppO₂ y aplana, o incluso invierte, el gradiente de O₂",
+    "El nitrógeno sale de la sangre",
+    "El corazón se acelera",
+    "Los pulmones se encogen al subir"
+   ],
+   "e": "En los últimos metros el O₂ puede incluso volver de los tejidos hacia los pulmones."
+  },
+  {
+   "q": "¿Por debajo de qué ppO₂ pierde el conocimiento la mayoría de la gente?",
+   "a": [
+    "Unos 0,1 bar",
+    "Unos 0,21 bar",
+    "Unos 0,5 bar",
+    "Unos 1,6 bar"
+   ],
+   "e": "Un apneísta por encima de ese valor en profundidad puede caer de golpe por debajo al subir."
+  },
+  {
+   "q": "En el ejemplo del manual, una ppO₂ de 0,18 bar a 10 m puede caer por debajo del umbral crítico hacia…",
+   "a": [
+    "4 m de la superficie",
+    "9 m",
+    "15 m",
+    "Solo en superficie"
+   ],
+   "e": "Por eso el síncope es tan probable en los últimos metros."
+  },
+  {
+   "q": "Entre 10 m y la superficie, ¿cuánto baja la presión?",
+   "a": [
+    "Un 50 %",
+    "Un 25 %",
+    "Un 10 %",
+    "Un 75 %"
+   ],
+   "e": "De 2 bar a 1 bar. De 30 m (4 bar) a 20 m (3 bar) solo baja un 25 %."
+  },
+  {
+   "q": "De 30 m a 20 m, ¿cuánto baja la presión?",
+   "a": [
+    "Un 25 %",
+    "Un 50 %",
+    "Un 10 %",
+    "Un 33 %"
+   ],
+   "e": "4 bar → 3 bar. Mucho menos que la bajada del 50 % de los últimos 10 m."
+  },
+  {
+   "q": "¿Qué parte de una inmersión en apnea es la más crítica?",
+   "a": [
+    "Los últimos 10 metros del ascenso",
+    "El golpe de riñón",
+    "El giro en el fondo",
+    "Los primeros 10 metros del descenso"
+   ],
+   "e": "La mayoría de los incidentes, si los hay, ocurren cerca de la superficie."
+  },
+  {
+   "q": "Según los procedimientos AIDA, ¿a qué profundidad mínima debe encontrarse el apneísta de seguridad con el buceador?",
+   "a": [
+    "10 m",
+    "3 m",
+    "En superficie",
+    "Siempre a la mitad de la profundidad"
+   ],
+   "e": "En inmersiones más profundas, más abajo, cubriendo más o menos el último tercio del ascenso."
+  },
+  {
+   "q": "En inmersiones más profundas, ¿qué parte del ascenso debe acompañar el apneísta de seguridad?",
+   "a": [
+    "Más o menos el último tercio",
+    "Solo el último metro",
+    "Toda la inmersión desde la superficie",
+    "Nada, espera en superficie"
+   ],
+   "e": "El mínimo es 10 m; las inmersiones más profundas piden un punto de encuentro más profundo."
+  },
+  {
+   "q": "¿Qué serie de cursos AIDA enseña los protocolos de seguridad en competición?",
+   "a": [
+    "Los cursos AIDA Competition Safety Freediver",
+    "AIDA Monofin",
+    "AIDA Youth",
+    "AIDA Judge"
+   ],
+   "e": "Cursos especializados para una seguridad de competición puntera."
+  },
+  {
+   "q": "Verdadero o falso: la ED solo les pasa a quienes respiran gas comprimido.",
+   "a": [
+    "Falso: los apneístas también pueden sufrirla, con inmersiones profundas, largas o repetidas",
+    "Verdadero",
+    "Verdadero, salvo por debajo de 100 m",
+    "Falso, pero solo en piscina"
+   ],
+   "e": "La absorción de nitrógeno y la susceptibilidad varían mucho entre personas."
+  },
+  {
+   "q": "¿Qué dos mecanismos incluye la ED?",
+   "a": [
+    "La enfermedad por descompresión (EDC) y la embolia gaseosa arterial (EGA)",
+    "La hipoxia y la isquemia",
+    "El squeeze y el bloqueo inverso",
+    "La SM y el síncope"
+   ],
+   "e": "Ambos se tratan en detalle en AIDA4."
+  },
+  {
+   "q": "¿Qué síntoma puede indicar ED?",
+   "a": [
+    "Dolor en brazos, piernas o tronco, o entumecimiento y hormigueo localizados",
+    "Labios azules que se normalizan en pocas respiraciones",
+    "Una ligera presión en los oídos",
+    "Piernas pesadas durante una tabla de CO₂"
+   ],
+   "e": "También fatiga prolongada, mareo, respiración dolorosa, parálisis."
+  },
+  {
+   "q": "¿Qué signo podría ver un compañero en un buceador con ED?",
+   "a": [
+    "Una erupción cutánea con manchas o que se frota las articulaciones",
+    "Labios rojo intenso",
+    "Patadas rápidas",
+    "Una respiración tranquila y lenta"
+   ],
+   "e": "También tambaleo, ataques de tos, desplome, inconsciencia."
+  },
+  {
+   "q": "Sospechas una ED tras una sesión. ¿Qué haces?",
+   "a": [
+    "Dejar la apnea, buscar ayuda médica y respirar oxígeno puro por el camino si hay",
+    "Una inmersión poco profunda más para recomprimir",
+    "Ducha caliente y a dormir",
+    "Tomar un café y esperar"
+   ],
+   "e": "Parada inmediata, asistencia médica, oxígeno."
+  },
+  {
+   "q": "¿Qué regla de intervalo en superficie se aplica a inmersiones de hasta 30 m?",
+   "a": [
+    "Tiempo en superficie = 3 × tiempo de inmersión",
+    "Tiempo en superficie = 6 × tiempo de inmersión",
+    "Una inmersión cada 24 h",
+    "Tiempo en superficie = tiempo de inmersión"
+   ],
+   "e": "Las inmersiones de AIDA3 llegan a 30 m, así que se aplica 3×."
+  },
+  {
+   "q": "Has bajado a 25 m y la inmersión ha durado 1:10. ¿Cuál es tu intervalo mínimo en superficie?",
+   "a": [
+    "3:30",
+    "1:10",
+    "7:00",
+    "2:20"
+   ],
+   "e": "3 × 1:10 = 3:30."
+  },
+  {
+   "q": "¿Qué intervalo en superficie se aplica a inmersiones entre 30 y 55 m?",
+   "a": [
+    "6 × tiempo de inmersión",
+    "3 × tiempo de inmersión",
+    "Una inmersión cada 24 h",
+    "2 × tiempo de inmersión"
+   ],
+   "e": "Se trata en detalle en AIDA4."
+  },
+  {
+   "q": "¿Cuál es la regla para inmersiones de más de 55 m?",
+   "a": [
+    "Una inmersión cada 24 horas",
+    "6 × tiempo de inmersión",
+    "10 × tiempo de inmersión",
+    "Sin límite con oxígeno"
+   ],
+   "e": "Un gran margen de seguridad para las inmersiones profundas."
+  }
+ ],
+ "hard": [
+  [
+   "Una técnica, una autoconciencia o un entrenamiento insuficientes",
+   "Haber superado tus límites una vez, algo normal",
+   "Una respuesta de inmersión débil que necesita más entrenamiento",
+   "Solo un lastre mal ajustado"
+  ],
+  [
+   "Un aporte insuficiente de oxígeno al cuerpo o a sus tejidos",
+   "Un aporte insuficiente de sangre al cuerpo o a sus tejidos",
+   "Muy poco oxígeno solo en los pulmones",
+   "Muy poca hemoglobina en la sangre"
+  ],
+  [
+   "Por debajo del 90 %",
+   "Por debajo del 95 %",
+   "Por debajo del 85 %",
+   "Por debajo del 80 %"
+  ],
+  [
+   "Hacia el 45–50 %",
+   "Hacia el 60–65 %",
+   "Hacia el 30–35 %",
+   "Hacia el 70–75 %"
+  ],
+  [
+   "Llega suficiente sangre al cerebro, pero lleva muy poco O₂",
+   "Llega muy poca sangre al cerebro, pero lleva suficiente O₂",
+   "Llega muy poca sangre al cerebro, y lleva muy poco O₂",
+   "Llega suficiente O₂ al cerebro, pero no puede usarlo"
+  ],
+  [
+   "El cerebro no se adapta a la falta de O₂ con los síncopes, y es arriesgado",
+   "El cerebro se adapta, pero demasiado despacio para que compense el riesgo",
+   "Solo ayuda tras muchos síncopes, lo que es demasiado arriesgado",
+   "Baja tu tolerancia al CO₂"
+  ],
+  [
+   "Una pérdida de control motor por hipoxia leve, normalmente en superficie tras una inmersión",
+   "Una pérdida de control motor por hipoxia leve, normalmente en profundidad",
+   "Una pérdida de control motor por CO₂ alto, normalmente en superficie",
+   "Una pérdida de control muscular por frío, normalmente tras una sesión larga"
+  ],
+  [
+   "Falta de riego sanguíneo a un tejido, por vasos contraídos u obstruidos",
+   "Falta de oxígeno en la sangre, por aguantar la respiración",
+   "Falta de sangre en los pulmones, por el blood shift",
+   "Falta de glóbulos rojos, por el efecto bazo"
+  ],
+  [
+   "Una capucha apretada alrededor del cuello",
+   "Una correa de máscara demasiado apretada",
+   "CO₂ bajo tras una ventilación lenta",
+   "Un cinturón de lastre llevado en la cadera"
+  ],
+  [
+   "El CO₂ bajo contrae los vasos sanguíneos del cerebro",
+   "El CO₂ bajo dilata los vasos sanguíneos del cerebro",
+   "El O₂ alto contrae los vasos sanguíneos del cerebro",
+   "El O₂ bajo contrae los vasos sanguíneos del cerebro"
+  ],
+  [
+   "La embolia gaseosa arterial (EGA)",
+   "La hiperventilación",
+   "Una capucha o un lastre de cuello apretados",
+   "Una enfermedad por descompresión en la médula"
+  ],
+  [
+   "La presión total de una mezcla de gases es igual a la suma de las presiones parciales",
+   "La presión parcial de un gas es igual a la presión total por su volumen",
+   "La presión total de una mezcla de gases es igual a la de su gas principal",
+   "Un gas se disuelve en un líquido en proporción a su presión parcial"
+  ],
+  [
+   "O₂ unos 0,21 bar, N₂ unos 0,79 bar",
+   "O₂ unos 0,18 bar, N₂ unos 0,82 bar",
+   "O₂ unos 0,16 bar, N₂ unos 0,84 bar",
+   "O₂ unos 0,25 bar, N₂ unos 0,75 bar"
+  ],
+  [
+   "Unos 0,16 a 1,6 bar",
+   "Unos 0,10 a 1,4 bar",
+   "Unos 0,21 a 2,0 bar",
+   "Unos 0,16 a 1,0 bar"
+  ],
+  [
+   "Una pérdida de conocimiento hipóxica hacia el final de una inmersión, causada o agravada por la bajada de presión en el ascenso",
+   "Una pérdida de conocimiento hipóxica en agua de menos de 10 m, sea cual sea la causa",
+   "Una pérdida de conocimiento hipóxica en profundidad, causada por el aumento de presión",
+   "Una pérdida de conocimiento en superficie tras una inmersión, causada por CO₂ alto"
+  ],
+  [
+   "Sube, lo que facilita el paso de O₂ a los tejidos",
+   "Sube, lo que dificulta el paso de O₂ a los tejidos",
+   "Baja, lo que facilita el paso de O₂ a los tejidos",
+   "Se queda igual, porque la cantidad de O₂ no cambia"
+  ],
+  [
+   "La bajada de presión reduce la ppO₂ y aplana, o incluso invierte, el gradiente de O₂",
+   "La bajada de presión sube la ppO₂, así que el cerebro gasta O₂ más rápido",
+   "La bajada de presión reduce la ppCO₂ y retrasa las ganas de respirar",
+   "El esfuerzo de patalear hacia arriba gasta casi todo el O₂ que queda"
+  ],
+  [
+   "Unos 0,1 bar",
+   "Unos 0,16 bar",
+   "Unos 0,05 bar",
+   "Unos 0,3 bar"
+  ],
+  [
+   "4 m de la superficie",
+   "2 m de la superficie",
+   "6 m de la superficie",
+   "8 m de la superficie"
+  ],
+  [
+   "Un 50 %",
+   "Un 33 %",
+   "Un 40 %",
+   "Un 66 %"
+  ],
+  [
+   "Un 25 %",
+   "Un 33 %",
+   "Un 20 %",
+   "Un 50 %"
+  ],
+  [
+   "Los últimos 10 metros del ascenso",
+   "Los últimos 5 metros del ascenso",
+   "El giro y los primeros metros del ascenso",
+   "Los primeros 10 metros del ascenso"
+  ],
+  [
+   "10 m",
+   "5 m",
+   "15 m",
+   "A un tercio de la profundidad de la inmersión"
+  ],
+  [
+   "Más o menos el último tercio",
+   "Más o menos la última mitad",
+   "Más o menos el último cuarto",
+   "Solo los últimos 10 m, sea cual sea la profundidad"
+  ],
+  [
+   "Los cursos AIDA Competition Safety Freediver",
+   "Los cursos AIDA Instructor Trainer",
+   "El curso AIDA4 Master Freediver",
+   "Los cursos AIDA Competition Judge"
+  ],
+  [
+   "Falso: los apneístas también pueden sufrirla, con inmersiones profundas, largas o repetidas",
+   "Falso, pero solo en inmersiones de más de 55 m",
+   "Verdadero: los apneístas solo respiran aire en superficie",
+   "Falso, pero solo tras una inmersión con botella el mismo día"
+  ],
+  [
+   "La enfermedad por descompresión (EDC) y la embolia gaseosa arterial (EGA)",
+   "La enfermedad por descompresión (EDC) y el squeeze pulmonar",
+   "La embolia gaseosa arterial (EGA) y la hipoxia",
+   "La enfermedad por descompresión (EDC) y la narcosis por nitrógeno"
+  ],
+  [
+   "Dolor en brazos, piernas o tronco, o entumecimiento y hormigueo localizados",
+   "Dolor de oídos o de senos tras la inmersión",
+   "Un dolor de cabeza leve que pasa en pocas respiraciones",
+   "Muchas ganas de respirar al final de la inmersión"
+  ],
+  [
+   "Una erupción cutánea con manchas o que se frota las articulaciones",
+   "Labios azules que se normalizan tras entrar en calor",
+   "Tiritonas tras una sesión larga",
+   "Manos frías y pálidas tras la sesión"
+  ],
+  [
+   "Dejar la apnea, buscar ayuda médica y respirar oxígeno puro por el camino si hay",
+   "Dejar la apnea, descansar y beber agua, y ver a un médico si dura un día",
+   "Hacer una inmersión lenta a la misma profundidad para recomprimir, y luego pedir ayuda",
+   "Respirar oxígeno puro y seguir si los síntomas desaparecen"
+  ],
+  [
+   "Tiempo en superficie = 3 × tiempo de inmersión",
+   "Tiempo en superficie = 2 × tiempo de inmersión",
+   "Tiempo en superficie = 4 × tiempo de inmersión",
+   "Tiempo en superficie = 5 × tiempo de inmersión"
+  ],
+  [
+   "3:30",
+   "2:20",
+   "4:40",
+   "7:00"
+  ],
+  [
+   "6 × tiempo de inmersión",
+   "5 × tiempo de inmersión",
+   "4 × tiempo de inmersión",
+   "8 × tiempo de inmersión"
+  ],
+  [
+   "Una inmersión cada 24 horas",
+   "Dos inmersiones cada 24 horas",
+   "10 × tiempo de inmersión",
+   "Una inmersión cada 12 horas"
+  ]
+ ]
+}

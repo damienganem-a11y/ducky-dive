@@ -1,0 +1,481 @@
+{
+ "title": "Compensazione: passare alla Frenzel",
+ "tldr": "Allaga le orecchie esterne, senti la pressione ma mai il dolore, e passa dalla Valsalva alla Frenzel: gola bloccata, addome rilassato, è la lingua a spingere. Rilassa tutto ciò che non ti serve.",
+ "src": "Manuale cap. 6",
+ "numbers": [
+  [
+   "8–10 m",
+   "Dove la Valsalva smette di funzionare nelle discese a testa in giù"
+  ],
+  [
+   "≈ 2,5 cm",
+   "Diametro dei seni più grandi"
+  ],
+  [
+   "5–7",
+   "Respiri rilassati per mantenere l'allungamento del collo"
+  ]
+ ],
+ "points": [
+  "<b>Orecchio esterno</b>: il condotto tra il timpano e l'esterno. Deve essere <b>completamente pieno d'acqua</b>: l'aria intrappolata rende più difficile compensare o può farti male.",
+  "Un <b>cappuccio</b> aderente può trattenere l'aria: sollevalo un poco all'altezza delle <b>tempie</b> prima di ogni tuffo, oppure fai dei forellini all'altezza delle orecchie.",
+  "<b>Timpano</b>: flessibile, molto sensibile ai cambi di pressione. <b>Sentire la pressione è utile</b> per una buona tecnica; <b>dolore = smetti subito di scendere</b>.",
+  "<b>Orecchio medio</b>: lo spazio d'aria dietro il timpano. È questo che compensi.",
+  "Le <b>tube di Eustachio</b> collegano l'orecchio medio al <b>rinofaringe</b>. Grazie a questo collegamento, di norma i seni si compensano da soli quando compensi le orecchie.",
+  "I muscoli intorno alle tube le tengono <b>chiuse di default</b> e le aprono quando <b>deglutisci</b> (ascolta il piccolo clic). Deglutire funziona, ma è lento e solo per piccoli cambi. <b>A mani libere</b> = contrarre quei muscoli di proposito. Più sono rilassati, più va liscio.",
+  "<b>Orecchio interno (coclea)</b>: organo dell'udito, in profondità nel cranio dietro gli occhi. È <b>pieno di liquido</b>, quindi non va compensato.",
+  "<b>Seni paranasali</b>: cavità d'aria collegate nel cranio, le più grandi di circa <b>2,5 cm</b>. Piene d'aria = comprimibili. Alleggeriscono il cranio e danno risonanza alla voce.",
+  "Sono rivestiti di <b>mucosa</b> coperta di <b>muco</b>, che umidifica l'aria e trattiene gli irritanti. Ogni seno drena da un <b>ostio</b> stretto, soprattutto verso il naso. Una buona <b>ventilazione</b> fa sì che il muco fresco sostituisca quello vecchio.",
+  "Tieni i seni liberi: soffiati il naso qualche volta al giorno; le pulizie yogiche come <b>kapalabhati</b> e <b>neti</b> aiutano.",
+  "<b>Non lavare i seni con acqua di mare</b>: non è una soluzione salina pulita; inquinanti, microbi e patogeni comportano un vero rischio di <b>infezione</b>. Piccole quantità per caso (come i surfisti) vanno bene; farlo apposta no.",
+  "La <b>Valsalva</b> (spingere dai polmoni) va bene con le bombole e nelle immersioni poco profonde da principiante, ma cede verso gli <b>8–10 m a testa in giù</b>: il volume polmonare diminuisce e la pressione aumenta, e i muscoli respiratori non sono fatti per questo. Da AIDA3 in poi, <b>passa alla Frenzel</b>.",
+  "<b>Imparare la Frenzel:</b> respira con calma dal naso · <b>chiudi la gola (glottide)</b> come per trattenere il respiro · stringi il naso · di' «<b>T</b>» o «<b>K</b>», spingendo piano con la lingua e aumentando la pressione poco a poco. Si chiama anche <b>Marcante–Odaglia</b>.",
+  "Tensione addominale = stai facendo Valsalva (o un misto). Prova: la <b>mano di un compagno sulla pancia</b>; qualsiasi movimento significa che non è ancora Frenzel.",
+  "La Frenzel è <b>più rilassante ed efficace</b> e funziona molto più in profondità, più o meno fino a dove i polmoni si avvicinano al VR. Oltre servono gli strumenti di AIDA4.",
+  "I muscoli delle tube sono collegati alla <b>mandibola</b> e indirettamente al <b>collo</b>, quindi allungamenti delicati aiutano: orecchio verso la spalla con il peso del braccio, 5–7 respiri per lato · rotazioni lente della testa dal mento alla clavicola · <b>serie delicata per la mandibola</b> (lingua fuori e indietro lungo il palato, cerchi con la lingua sulle labbra, apri/chiudi, da un lato all'altro, avanti/indietro, «<b>masticata del cammello</b>»). La mandibola è delicata: vai piano.",
+  "<b>Il punto principale con qualsiasi tecnica:</b> usa solo i muscoli necessari e <b>rilassa tutti gli altri</b>. Collo, mandibola o pancia tesi sono cause frequenti di fallimento.",
+  "Con la Frenzel l'<b>addome resta completamente rilassato</b>; la pressione viene solo dalla <b>lingua (o dalle guance)</b> con la gola bloccata.",
+  "Un rumore dalla gola in profondità, il «<b>verso della cernia</b>», significa che stai contraendo l'addome. Concentrati sul rilassare la pancia, poi rifai la Frenzel."
+ ],
+ "traps": [
+  "«Un po' di dolore alle orecchie è normale in profondità.» Falso. Pressione sì, dolore mai: smetti di scendere.",
+  "«L'orecchio interno va compensato.» Falso. È pieno di liquido. Compensi l'orecchio medio.",
+  "«Lavare i seni con acqua di mare è naturale e pulito.» Falso. Rischio di infezione."
+ ],
+ "qs": [
+  {
+   "q": "Cosa deve riempire il condotto uditivo esterno in apnea?",
+   "a": [
+    "Acqua, completamente",
+    "Aria",
+    "Tappi per le orecchie",
+    "Niente: il cappuccio deve sigillarlo"
+   ],
+   "e": "L'aria rimasta nell'orecchio esterno rende più difficile compensare o può causare una lesione."
+  },
+  {
+   "q": "Il tuo cappuccio sigilla molto bene. Come ti assicuri che le orecchie esterne si riempiano d'acqua?",
+   "a": [
+    "Sollevare un poco il cappuccio alle tempie prima di ogni tuffo, o fare dei forellini all'altezza delle orecchie",
+    "Mettere i tappi",
+    "Compensare più forte",
+    "Strappare via il cappuccio in profondità"
+   ],
+   "e": "Fai uscire l'aria ed entrare l'acqua prima del tuffo. I forellini sopra le orecchie sono un'alternativa."
+  },
+  {
+   "q": "Che differenza c'è tra pressione e dolore sul timpano?",
+   "a": [
+    "La pressione ti aiuta a compensare bene; il dolore significa smettere subito di scendere",
+    "Sono normali entrambi",
+    "Il dolore significa compensare più forte e continuare",
+    "Non c'è differenza"
+   ],
+   "e": "Una pressione leggera guida la tua tecnica. Il dolore è sempre un allarme."
+  },
+  {
+   "q": "Quale parte dell'orecchio compensi davvero?",
+   "a": [
+    "L'orecchio medio",
+    "L'orecchio interno",
+    "L'orecchio esterno",
+    "La coclea"
+   ],
+   "e": "Lo spazio d'aria tra il timpano e l'orecchio interno."
+  },
+  {
+   "q": "Cosa collegano le tube di Eustachio?",
+   "a": [
+    "L'orecchio medio e il rinofaringe",
+    "L'orecchio esterno e la bocca",
+    "L'orecchio interno e il cervello",
+    "I seni e i polmoni"
+   ],
+   "e": "Grazie a questo collegamento di norma i seni si compensano da soli con le orecchie."
+  },
+  {
+   "q": "Qual è lo stato di default delle tube di Eustachio?",
+   "a": [
+    "Chiuse, tenute così dai muscoli intorno",
+    "Sempre aperte",
+    "Piene d'acqua",
+    "Piene di muco"
+   ],
+   "e": "I muscoli le aprono in certi momenti, per esempio quando deglutisci."
+  },
+  {
+   "q": "Perché deglutire non è ideale in apnea?",
+   "a": [
+    "È lento e funziona solo per piccoli cambi di pressione",
+    "Ti fa perdere aria",
+    "Provoca blocchi inversi",
+    "Non è permesso in gara"
+   ],
+   "e": "Apre davvero le tube (il piccolo clic), ma troppo lentamente per immergersi."
+  },
+  {
+   "q": "Cosa significa «compensazione a mani libere»?",
+   "a": [
+    "Contrarre di proposito i muscoli che aprono le tube di Eustachio",
+    "Compensare con la Valsalva senza stringere il naso",
+    "Non compensare affatto",
+    "Lasciare che sia l'acqua a compensare"
+   ],
+   "e": "Controllo volontario dei muscoli delle tube, senza bisogno di stringere il naso."
+  },
+  {
+   "q": "Perché l'orecchio interno non va compensato?",
+   "a": [
+    "È pieno di liquido",
+    "È protetto dal cranio",
+    "È collegato ai polmoni",
+    "Si compensa attraverso gli occhi"
+   ],
+   "e": "Un liquido non si comprime come l'aria."
+  },
+  {
+   "q": "Quanto sono grandi i seni più grandi?",
+   "a": [
+    "Circa 2,5 cm di diametro",
+    "Circa 10 cm",
+    "Circa 1 mm",
+    "Circa 5 cm"
+   ],
+   "e": "Sono un sistema di cavità collegate, le più grandi di circa 2,5 cm."
+  },
+  {
+   "q": "Che cos'è l'ostio di un seno?",
+   "a": [
+    "L'apertura stretta da cui drena",
+    "L'osso che lo circonda",
+    "Lo strato di muco",
+    "Il nervo del seno"
+   ],
+   "e": "Il muco vecchio drena da lì, soprattutto verso il naso."
+  },
+  {
+   "q": "A cosa serve il muco dei seni?",
+   "a": [
+    "Umidifica l'aria inspirata e trattiene gli irritanti",
+    "Immagazzina ossigeno",
+    "Compensa le orecchie",
+    "A niente di utile"
+   ],
+   "e": "Il muco fresco che sostituisce quello vecchio mantiene sani i seni."
+  },
+  {
+   "q": "Quali pratiche aiutano a tenere i seni ben ventilati?",
+   "a": [
+    "Soffiarsi il naso qualche volta al giorno, kapalabhati, neti",
+    "Lavarli con acqua di mare",
+    "Iperventilare",
+    "Immergersi raffreddati"
+   ],
+   "e": "Le tecniche di pulizia yogiche sono spesso insegnate nei workshop AIDA."
+  },
+  {
+   "q": "Perché non dovresti lavare i seni con acqua di mare?",
+   "a": [
+    "Contiene inquinanti e microbi: rischio di infezione",
+    "È troppo calda",
+    "Secca il muco",
+    "Non è abbastanza salata"
+   ],
+   "e": "L'acqua di mare è tutt'altro che una soluzione salina sterile."
+  },
+  {
+   "q": "Intorno a che profondità la Valsalva di solito smette di funzionare in una discesa a testa in giù?",
+   "a": [
+    "8–10 m",
+    "2–3 m",
+    "20–25 m",
+    "40 m"
+   ],
+   "e": "Si basa sulla pressione dei polmoni mentre il loro volume diminuisce e la pressione cresce."
+  },
+  {
+   "q": "Perché la Valsalva diventa meno efficace con la profondità?",
+   "a": [
+    "Spinge aria da polmoni che si rimpiccioliscono contro una pressione che sale; i muscoli respiratori non sono fatti per questo",
+    "L'acqua diventa più fredda",
+    "Le tube di Eustachio si allungano",
+    "Usa troppo la lingua"
+   ],
+   "e": "Per questo gli allievi AIDA3 passano alla Frenzel."
+  },
+  {
+   "q": "Qual è il primo passo per trovare la manovra di Frenzel?",
+   "a": [
+    "Respirare con calma dal naso, poi chiudere la gola",
+    "Fare un respiro enorme e spingere con la pancia",
+    "Deglutire tre volte",
+    "Soffiare fuori dalla bocca"
+   ],
+   "e": "Poi stringi il naso e di' «T» o «K», spingendo piano con la lingua."
+  },
+  {
+   "q": "Nella Frenzel, cosa genera la pressione?",
+   "a": [
+    "La lingua (o le guance), con la gola bloccata",
+    "L'addome",
+    "Il diaframma",
+    "I polmoni"
+   ],
+   "e": "L'addome resta completamente rilassato."
+  },
+  {
+   "q": "Che suono pronunci quando ti eserciti con la Frenzel?",
+   "a": [
+    "Una «T» o una «K»",
+    "Una «M»",
+    "Una «O»",
+    "Una «S»"
+   ],
+   "e": "Aiuta a premere la lingua contro la sua posizione di blocco."
+  },
+  {
+   "q": "Qual è un altro nome della tecnica di Frenzel?",
+   "a": [
+    "Marcante–Odaglia",
+    "Valsalva",
+    "Toynbee",
+    "Mouthfill"
+   ],
+   "e": "La Frenzel è nota anche come Marcante–Odaglia."
+  },
+  {
+   "q": "La mano del tuo compagno sulla tua pancia sente un movimento quando compensi. Cosa significa?",
+   "a": [
+    "Non stai ancora facendo la Frenzel: probabilmente Valsalva o un misto",
+    "Frenzel perfetta",
+    "Ti serve più zavorra",
+    "Stai iperventilando"
+   ],
+   "e": "Qualsiasi movimento dell'addome significa che non è Frenzel pura."
+  },
+  {
+   "q": "Fino a che profondità può portarti la Frenzel?",
+   "a": [
+    "Gradualmente, più o meno fino a dove i polmoni si avvicinano al VR",
+    "Solo fino a 10 m",
+    "Profondità illimitata",
+    "Solo fino a 5 m"
+   ],
+   "e": "Oltre servono strumenti più raffinati insegnati in AIDA4."
+  },
+  {
+   "q": "Perché gli allungamenti di collo e mandibola aiutano a compensare?",
+   "a": [
+    "I muscoli delle tube di Eustachio sono collegati alla mandibola e indirettamente al collo",
+    "Riscaldano l'orecchio interno",
+    "Abbassano la CO₂",
+    "Riducono il VR"
+   ],
+   "e": "Mandibola e collo rilassati rendono la compensazione più fluida."
+  },
+  {
+   "q": "Quanto mantieni l'allungamento orecchio verso la spalla?",
+   "a": [
+    "5–7 respiri rilassati per lato",
+    "30 secondi senza respirare",
+    "2 minuti per lato",
+    "Un respiro"
+   ],
+   "e": "Lascia che il peso del braccio aggiunga un allungamento leggero, non tirare mai."
+  },
+  {
+   "q": "Che cos'è la «masticata del cammello»?",
+   "a": [
+    "Ruotare piano la mandibola in cerchio, nei due sensi",
+    "Masticare una gomma prima di immergersi",
+    "Un colpo rapido di lingua",
+    "Un tipo di mouthfill"
+   ],
+   "e": "È l'ultima parte della serie delicata per la mandibola. La mandibola è delicata."
+  },
+  {
+   "q": "Qualunque tecnica usi, su cosa devi concentrarti soprattutto quando compensi?",
+   "a": [
+    "Usare solo i muscoli necessari e rilassare tutti gli altri",
+    "Spingere più forte che puoi",
+    "Compensare solo ogni 5 m",
+    "Tenere il collo teso per avere controllo"
+   ],
+   "e": "Collo, mandibola o pancia tesi sono cause frequenti di fallimento."
+  },
+  {
+   "q": "In profondità senti un rumore dalla gola mentre fai la Frenzel (il «verso della cernia»). Cosa significa?",
+   "a": [
+    "Stai contraendo l'addome: rilassalo e compensa di nuovo",
+    "Ti si è rotto il timpano",
+    "Tecnica perfetta",
+    "Devi deglutire"
+   ],
+   "e": "Porta l'attenzione sulla pancia, lasciala andare del tutto, poi rifai la Frenzel."
+  }
+ ],
+ "hard": [
+  [
+   "Acqua, completamente",
+   "Aria, trattenuta dal cappuccio",
+   "Acqua, ma solo fino al timpano",
+   "Aria all'inizio, poi acqua dai 10 m"
+  ],
+  [
+   "Sollevare un poco il cappuccio alle tempie prima di ogni tuffo, o fare dei forellini all'altezza delle orecchie",
+   "Stringere di più il cappuccio intorno alle orecchie perché dentro non resti aria",
+   "Compensare più spesso nei primi metri, prima che il cappuccio si comprima",
+   "Mettere tappi ventilati sotto il cappuccio per tenere l'acqua fuori dal condotto"
+  ],
+  [
+   "La pressione ti aiuta a compensare bene; il dolore significa smettere subito di scendere",
+   "La pressione significa compensare prima; il dolore, compensare più forte",
+   "La pressione significa smettere di scendere; il dolore, risalire subito",
+   "Entrambi significano smettere subito di scendere"
+  ],
+  [
+   "L'orecchio medio",
+   "L'orecchio esterno",
+   "L'orecchio interno",
+   "L'orecchio medio e quello interno"
+  ],
+  [
+   "L'orecchio medio e il rinofaringe",
+   "L'orecchio medio e i seni",
+   "L'orecchio interno e il rinofaringe",
+   "L'orecchio esterno e il rinofaringe"
+  ],
+  [
+   "Chiuse, tenute così dai muscoli intorno",
+   "Aperte, e i muscoli le chiudono quando deglutisci",
+   "Chiuse, e le apre la pressione della bocca",
+   "Semiaperte, a riposo"
+  ],
+  [
+   "È lento e funziona solo per piccoli cambi di pressione",
+   "Usa i polmoni e funziona solo sopra i 10 m",
+   "Spinge aria dai polmoni e spreca O₂",
+   "Contrae l'addome e la gola"
+  ],
+  [
+   "Contrarre di proposito i muscoli che aprono le tube di Eustachio",
+   "Compensare deglutendo, senza stringere affatto il naso",
+   "Compensare con la Frenzel, ma senza stringere il naso",
+   "Lasciare che le tube si aprano da sole scendendo rilassato"
+  ],
+  [
+   "È pieno di liquido",
+   "È collegato all'orecchio medio",
+   "È protetto dal timpano",
+   "Si compensa attraverso le tube di Eustachio"
+  ],
+  [
+   "Circa 2,5 cm di diametro",
+   "Circa 5 cm di diametro",
+   "Circa 1 cm di diametro",
+   "Circa 4 cm di diametro"
+  ],
+  [
+   "L'apertura stretta da cui drena",
+   "La sottile mucosa che riveste il seno",
+   "La parete ossea tra due seni",
+   "Lo spazio d'aria nella parte posteriore del naso"
+  ],
+  [
+   "Umidifica l'aria inspirata e trattiene gli irritanti",
+   "Umidifica l'aria inspirata e compensa i seni",
+   "Riscalda l'aria inspirata e immagazzina O₂",
+   "Trattiene gli irritanti e lubrifica le tube di Eustachio"
+  ],
+  [
+   "Soffiarsi il naso qualche volta al giorno, kapalabhati, neti",
+   "Soffiarsi forte il naso prima di ogni tuffo, Valsalva, neti",
+   "Spray nasale prima di ogni tuffo, kapalabhati, neti",
+   "Kapalabhati, carpa, lavaggio con acqua di mare"
+  ],
+  [
+   "Contiene inquinanti e microbi: rischio di infezione",
+   "È troppo salata e secca il muco",
+   "È troppo fredda e restringe gli osti",
+   "Non è sterile, ma va bene se poi sciacqui"
+  ],
+  [
+   "8–10 m",
+   "4–6 m",
+   "15–20 m",
+   "12–15 m"
+  ],
+  [
+   "Spinge aria da polmoni che si rimpiccioliscono contro una pressione che sale; i muscoli respiratori non sono fatti per questo",
+   "Spinge aria da polmoni che si rimpiccioliscono, ma la lingua non riesce a bloccare la gola in profondità",
+   "La posizione a testa in giù chiude le tube di Eustachio",
+   "L'aria nella bocca si comprime e non arriva più alle orecchie"
+  ],
+  [
+   "Respirare con calma dal naso, poi chiudere la gola",
+   "Respirare con calma dalla bocca, poi chiudere la gola",
+   "Chiudere la gola, poi respirare con calma dal naso",
+   "Stringere il naso, poi spingere piano con la pancia"
+  ],
+  [
+   "La lingua (o le guance), con la gola bloccata",
+   "La lingua, con la gola aperta",
+   "Il diaframma, con la gola bloccata",
+   "Le guance, con il naso aperto"
+  ],
+  [
+   "Una «T» o una «K»",
+   "Una «P» o una «B»",
+   "Una «H» o una «G»",
+   "Una «N» o una «L»"
+  ],
+  [
+   "Marcante–Odaglia",
+   "Toynbee–Lowry",
+   "Valsalva–Edmonds",
+   "Lowry–Edmonds"
+  ],
+  [
+   "Non stai ancora facendo la Frenzel: probabilmente Valsalva o un misto",
+   "Fai la Frenzel con le guance invece che con la lingua",
+   "Fai la Frenzel ma la gola è aperta",
+   "Fai la compensazione a mani libere"
+  ],
+  [
+   "Gradualmente, più o meno fino a dove i polmoni si avvicinano al VR",
+   "Gradualmente, fino a circa 20 m per la maggior parte delle persone",
+   "Fino a circa 10 m, come la Valsalva",
+   "Senza limiti, finché resti rilassato"
+  ],
+  [
+   "I muscoli delle tube di Eustachio sono collegati alla mandibola e indirettamente al collo",
+   "I muscoli delle tube di Eustachio sono collegati alla lingua e indirettamente al collo",
+   "Sciolgono i seni così che gli osti si aprano",
+   "Rilassano la gola così che si blocchi più facilmente"
+  ],
+  [
+   "5–7 respiri rilassati per lato",
+   "10–15 respiri rilassati per lato",
+   "2–3 respiri rilassati per lato",
+   "Una lunga espirazione per lato"
+  ],
+  [
+   "Ruotare piano la mandibola in cerchio, nei due sensi",
+   "Spingere piano la mandibola avanti e indietro",
+   "Masticare lentamente a bocca chiusa",
+   "Muovere la lingua in cerchio dentro la bocca"
+  ],
+  [
+   "Usare solo i muscoli necessari e rilassare tutti gli altri",
+   "Spingere abbastanza forte da sentire passare ogni orecchio",
+   "Tenere la gola bloccata e il collo fermo",
+   "Spingere in modo costante, mai a scatti"
+  ],
+  [
+   "Stai contraendo l'addome: rilassalo e compensa di nuovo",
+   "La gola non è bloccata: bloccala e compensa di nuovo",
+   "La lingua è troppo indietro: portala avanti",
+   "Il palato molle è chiuso: aprilo e compensa di nuovo"
+  ]
+ ]
+}

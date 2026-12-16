@@ -1,0 +1,691 @@
+{
+ "title": "Notions d'entraînement",
+ "tldr": "Trois types de tables : échauffement (préparer une tentative max), CO₂ (tolérance au CO₂) et O₂ (pas pour un entraînement en manque d'O₂ en loisir). Un seul objectif par table. Échauffe-toi avec un minimum d'effort des jambes (FIM). Table CO₂ : apnée fixe ≈ 50 % de ta statique max, récups qui raccourcissent. Ne t'entraîne jamais seul à l'apnée dans l'eau.",
+ "src": "Manuel ch. 9",
+ "numbers": [
+  [
+   "3 types",
+   "Échauffement · tolérance au CO₂ · tables O₂"
+  ],
+  [
+   "≈ 50 %",
+   "Durée d'apnée d'une table CO₂ en part de ta statique max"
+  ],
+  [
+   "8",
+   "Apnées dans une table CO₂ statique classique"
+  ],
+  [
+   "20",
+   "Répétitions dans l'exemple de table CO₂ dynamique (5 séries × 4)"
+  ],
+  [
+   "2:00 → 0:15",
+   "Récups de la table CO₂ statique, qui baissent de 15 s"
+  ],
+  [
+   "≈ 10 min",
+   "Temps dans l'eau avant une tentative max dans l'échauffement de compétition DYNB"
+  ]
+ ],
+ "points": [
+  "Les tables se ressemblent mais n'ont pas le même but : <b>échauffement</b> (préparer une tentative max), <b>tolérance au CO₂</b>, <b>entraînement O₂</b> (manque d'O₂, <b>pas</b> pour l'apnée loisir). Un <b>seul objectif principal par table</b> : ne mélange jamais un fort stress CO₂ avec une exposition au manque d'O₂.",
+  "Ne copie pas la table de quelqu'un d'autre : <b>construis la tienne</b> et ajuste-la au fil de tes progrès.",
+  "<b>Échauffement = « mode apnée »</b> : muscles détendus, rythme cardiaque posé, respiration calme. En mer : plongées lentes, peu profondes, courtes. En piscine : apnées courtes.",
+  "But principal : la <b>relaxation physique et mentale</b>, qui se renforcent l'une l'autre. Reste concentré sur le présent ; ça <b>déclenche aussi la réponse d'immersion</b>, dont les sensations arrivent alors plus en douceur.",
+  "<b>Visualisation</b> : répète chaque phase (canard, position, compensation, propulsion, remontée, respiration de récupération, signe). Certains athlètes de haut niveau s'échauffent à peine, mais ce n'est <b>ni enseigné ni recommandé en AIDA3</b>.",
+  "<b>Économiser les jambes</b> : en poids constant, le lactate dans les jambes (« jambes lourdes ») limite la fin de la plongée. Échauffe-toi avec un minimum d'effort des jambes : l'<b>immersion libre (FIM)</b> est à privilégier.",
+  "Un échauffement basé sur le temps peut ne pas correspondre à ta forme du jour. Prends la <b>première contraction</b> comme repère : elle arrive à un niveau de CO₂ assez constant. Le stress ou une mauvaise relaxation la font venir plus tôt, ce qui t'apprend aussi quelque chose.",
+  "Exemple d'échauffement STA : 3 min de relaxation → apnée jusqu'à la première contraction, ×3, puis <b>6 min</b> de relaxation → max.",
+  "<b>Partage le plan avec ton binôme</b> : il te guide pendant l'échauffement, te donne les repères de temps et annonce l'étape suivante.",
+  "Échauffement de compétition DYNB : l'essentiel de la relaxation se fait <b>à sec</b> avant ; dans l'eau seulement <b>~10 min</b> avant la tentative max (tu peux donc porter une combinaison fine). Par ex. STA à sec jusqu'à la 1re contraction · STA à sec 1re contraction +20 s · DYNB 25 m · 5 min · max. Autre option : <b>1 min de STA enchaînée directement sur 25 m de DYNB</b> sans respirer, puis une récupération complète.",
+  "Échauffement CWT avec descentes en FIM : FIM lente jusqu'à −10 m (ou la FN), remontée en tirant · FIM jusqu'à la FN, suspendu jusqu'à la 1re contraction · FIM jusqu'à la FN, suspendu jusqu'à la 1re contraction +20 s · 5 min · max. Utilise la contraction et un <b>compte à rebours mental</b> au lieu d'une montre.",
+  "Les échauffements deviennent souvent un rituel, mais n'en dépends pas : <b>la relaxation vient de l'intérieur</b>, pas de la table. En AIDA3, garde-les prudents, avec ton instructeur.",
+  "<b>Table CO₂</b> : le CO₂ monte à chaque apnée parce que les récups suffisent à recharger l'O₂ mais <b>pas à éliminer tout le CO₂</b>. Objectif : la tolérance au CO₂, physique et mentale. <b>Pas d'hypoxie.</b>",
+  "Statique (détendu) ou <b>dynamique</b> (nage, marche, footing, qui entraîne aussi la tolérance au lactate). <b>À sec</b> (lit, marche) ou dans l'eau. Dans l'eau : un binôme qualifié qui <b>surveille activement</b>, l'un plonge pendant que l'autre surveille. Côte à côte, ça ne suffit pas. Seul = <b>à sec uniquement</b>.",
+  "<b>Principe 1 :</b> durée d'apnée <b>constante</b>, récup qui <b>diminue</b>. <b>Principe 2 :</b> apnée ≈ <b>50 % de ta statique max</b> (max 3:20 → apnées de 1:40). Exemple : apnées de 2:00 avec récups 2:00, 1:45 … 0:15.",
+  "<b>Principe 3 :</b> environ <b>8 apnées</b> en statique. La dynamique produit plus de CO₂, donc des <b>efforts plus courts et plus de répétitions</b>, par ex. 25 m × 4 à chaque récup de 1:15, 1:00, 0:45, 0:30, 0:15 = <b>20 répétitions</b>.",
+  "Des applis peuvent générer les tables et donner des repères sonores, comme un binôme.",
+  "Les <b>tables à compter</b> utilisent des respirations ou des pas au lieu du temps. Une respiration complète est un volume net et reproductible, alors que 20 s de respiration courante ≠ 20 s de respirations complètes. Exemples : 8 → 1 respirations avec des apnées de 2:00 · footing 30→10 pas en respirant, 50 pas en apnée, ×4 chacun · marche en apnée (10 pas en respirant, 30 en apnée) · piscine : 5 respirations + 25 m, 4 respirations + 25 m…",
+  "<b>Ajuster</b> : change <b>une seule variable principale à la fois</b> (durée/distance de l'apnée, temps de récup, nombre de respirations, répétitions, intensité du mouvement). Récups plus courtes = plus de CO₂ ; plus de répétitions = plus de volume ; plus d'intensité = plus de CO₂ et de fatigue. S'arrêter à un repère de contraction personnalise la table mais dépend de la forme du jour. Reste contrôlé, détendu, et <b>pas une tentative max à chaque séance</b>.",
+  "Les <b>contractions</b> ne viennent pas que du diaphragme : les intercostaux et les abdominaux aussi, ressentis différemment selon les personnes. C'est la tentative automatique du corps de respirer, pilotée par le <b>tronc cérébral</b> à partir de signaux chimiques (acidité du CO₂, O₂ bas) et mécaniques (volume pulmonaire, activité musculaire). Le CO₂ est en général le premier déclencheur, mais la première contraction n'est <b>pas un repère fixe</b>.",
+  "Exercice de conscience : remarque où tu sens les contractions. À <b>volume pulmonaire plus bas</b> (expiration passive), elles arrivent plus tôt, ce qui simule en partie la profondeur (loi de Boyle).",
+  "<b>Tables O₂ traditionnelles</b> : les apnées ou distances <b>s'allongent</b>, la récup reste confortable. Objectif : s'habituer à des apnées plus longues, <b>pas</b> créer des états de manque d'O₂. Acceptable en loisir si on reste bien dans des limites non hypoxiques.",
+  "Ce n'est pas le miroir d'une table CO₂ : on ne peut pas baisser l'O₂ sans faire monter le CO₂. Une longue récup élimine les deux ; une récup courte = hypoxique <b>et</b> hypercapnique. Les apnées à faible volume (expiration passive, VR) amènent plus vite le manque d'O₂ mais sont avancées, uniquement encadrées. <b>Arrête bien avant tout symptôme hypoxique.</b>",
+  "L'entraînement hypoxique (tolérance au manque d'O₂) est risqué et <b>ne fait pas partie de l'apnée loisir</b>. Il n'y a <b>aucun gain</b> à des hypoxies, PCM ou syncopes répétées.",
+  "<b>Varie</b> : sans palmes, monopalme et autres disciplines rendent l'entraînement amusant et efficace, mais demandent une technique spécifique (par ex. les cours AIDA Monofin)."
+ ],
+ "traps": [
+  "« Une table CO₂ doit te pousser en hypoxie. » Faux. L'O₂ reste suffisant ; seul le CO₂ s'accumule.",
+  "« Dans une table CO₂ classique, les apnées s'allongent. » Faux. Les apnées restent fixes ; ce sont les récups qui raccourcissent. (Apnées plus longues = table O₂.)",
+  "« S'entraîner côte à côte en piscine, c'est une sécurité binôme. » Faux. L'un fait l'apnée, l'autre surveille activement."
+ ],
+ "qs": [
+  {
+   "q": "Quels sont les trois grands types de tables d'entraînement ?",
+   "a": [
+    "Échauffement, tolérance au CO₂, entraînement O₂",
+    "Statique, dynamique, profondeur",
+    "Facile, moyen, difficile",
+    "À sec, piscine, mer"
+   ],
+   "e": "Chaque table doit avoir un seul objectif principal."
+  },
+  {
+   "q": "Dans sa forme volontairement en manque d'O₂, quel type de table n'est pas utilisé en apnée loisir ?",
+   "a": [
+    "Les tables d'entraînement O₂ (manque d'oxygène)",
+    "Les tables d'échauffement",
+    "Les tables de tolérance au CO₂",
+    "Les tables CO₂ à compter"
+   ],
+   "e": "L'entraînement volontaire à la tolérance au manque d'O₂ ne fait pas partie de la pratique loisir."
+  },
+  {
+   "q": "Une table de loisir doit-elle combiner un fort stress CO₂ avec une exposition au manque d'O₂ ?",
+   "a": [
+    "Non : un seul objectif principal par table",
+    "Oui, ça fait gagner du temps",
+    "Seulement le week-end",
+    "Seulement en mer"
+   ],
+   "e": "Ne combine jamais volontairement les deux dans le même exercice de loisir."
+  },
+  {
+   "q": "Pourquoi ne pas simplement copier la table d'entraînement d'un apnéiste célèbre ?",
+   "a": [
+    "Une table doit correspondre à ton niveau et à tes caractéristiques ; construis la tienne",
+    "Elles sont protégées par le droit d'auteur",
+    "Elles sont toujours trop faciles",
+    "AIDA l'interdit"
+   ],
+   "e": "C'est rarement efficace. Conçois la tienne et ajuste-la au fil de tes progrès."
+  },
+  {
+   "q": "Quel est le but principal d'un échauffement avant une tentative max ?",
+   "a": [
+    "La relaxation physique et mentale, entrer en « mode apnée »",
+    "Fatiguer les jambes",
+    "Faire monter le CO₂ au maximum",
+    "Faire baisser l'O₂"
+   ],
+   "e": "Muscles détendus, rythme cardiaque posé, respiration calme. Ça déclenche aussi la réponse d'immersion."
+  },
+  {
+   "q": "Qu'est-ce que l'approche « économiser les jambes » ?",
+   "a": [
+    "S'échauffer avec un minimum d'effort des jambes pour qu'elles restent fraîches pour la tentative max",
+    "Ne jamais utiliser de palmes",
+    "S'étirer les jambes avant de plonger",
+    "Ne plonger qu'en monopalme"
+   ],
+   "e": "Le lactate dans les jambes limite les plongées en poids constant. C'est pour ça qu'on privilégie la FIM pour s'échauffer."
+  },
+  {
+   "q": "Quelle technique privilégier pour les plongées d'échauffement en profondeur ?",
+   "a": [
+    "L'immersion libre (FIM)",
+    "Le CWT avec un palmage puissant",
+    "Le CNF",
+    "Le poids variable"
+   ],
+   "e": "Tirer lentement le long du câble garde le reste du corps détendu et produit peu de lactate."
+  },
+  {
+   "q": "Pourquoi prendre la première contraction plutôt qu'un temps fixe dans un échauffement ?",
+   "a": [
+    "Elle arrive à un niveau de CO₂ assez constant, donc elle s'adapte à ta forme du jour",
+    "C'est plus facile à chronométrer",
+    "C'est obligatoire selon les règles AIDA",
+    "Elle veut dire que l'O₂ est bas"
+   ],
+   "e": "Une apnée de 3 minutes peut être facile un jour et difficile le lendemain."
+  },
+  {
+   "q": "Ta première contraction arrive bien plus tôt que d'habitude. Que peut-elle indiquer ?",
+   "a": [
+    "Du stress ou une relaxation insuffisante",
+    "Une meilleure tolérance au CO₂",
+    "Ta table est trop facile",
+    "L'hyperventilation marche"
+   ],
+   "e": "Cette variabilité t'apprend des choses utiles sur ton état du moment."
+  },
+  {
+   "q": "Dans l'exemple d'échauffement STA, combien de temps dure la relaxation avant la tentative max ?",
+   "a": [
+    "6 minutes",
+    "3 minutes",
+    "30 secondes",
+    "15 minutes"
+   ],
+   "e": "3 min de relaxation + apnée jusqu'à la première contraction, trois fois, puis 6 min avant la tentative max."
+  },
+  {
+   "q": "Que faire de ta table d'échauffement une fois préparée ?",
+   "a": [
+    "La partager et en discuter avec ton binôme, qui te guide pendant l'échauffement",
+    "La garder secrète",
+    "La publier en ligne",
+    "La donner au juge"
+   ],
+   "e": "Ton binôme te donne les repères de temps et annonce la répétition suivante."
+  },
+  {
+   "q": "Dans l'échauffement de compétition DYNB, combien de temps environ l'athlète est-il dans l'eau avant la tentative max ?",
+   "a": [
+    "Environ 10 minutes",
+    "Environ 45 minutes",
+    "Environ 1 minute",
+    "Environ 30 minutes"
+   ],
+   "e": "L'essentiel de la relaxation se fait à sec, donc une combinaison fine (ou aucune) est possible sans avoir froid."
+  },
+  {
+   "q": "Dans l'échauffement mixte STA–DYNB, qu'est-ce qui suit la statique d'1 minute ?",
+   "a": [
+    "25 m de DYNB sans respirer entre les deux",
+    "Trois respirations de récupération",
+    "5 minutes de repos",
+    "Une tentative max"
+   ],
+   "e": "Puis une récupération suffisante avant la tentative max."
+  },
+  {
+   "q": "Pendant un échauffement en descentes FIM, comment chronométrer le temps suspendu sans montre ?",
+   "a": [
+    "Avec la première contraction, puis un compte à rebours mental",
+    "En comptant tes battements de cœur",
+    "En demandant à un poisson",
+    "Au hasard"
+   ],
+   "e": "Un échauffement n'a pas besoin de précision : il a besoin de relaxation."
+  },
+  {
+   "q": "Quel est le risque d'un rituel d'échauffement trop rigide ?",
+   "a": [
+    "En devenir dépendant ; la relaxation vient de l'intérieur",
+    "Ça te rend trop détendu",
+    "C'est trop court",
+    "Il n'y en a aucun"
+   ],
+   "e": "Une bonne tentative max ne dépend pas d'une séquence d'échauffement parfaite."
+  },
+  {
+   "q": "Quel est le principe d'une table CO₂ ?",
+   "a": [
+    "Le CO₂ s'accumule d'apnée en apnée parce que les récups rechargent l'O₂ sans éliminer tout le CO₂",
+    "Chaque apnée fait encore baisser l'O₂",
+    "Les récups sont assez longues pour tout éliminer",
+    "Elle apprend à faire une syncope sans danger"
+   ],
+   "e": "Elle entraîne la tolérance au CO₂, physiquement et mentalement."
+  },
+  {
+   "q": "Une table CO₂ bien conçue doit-elle provoquer une hypoxie ?",
+   "a": [
+    "Non : l'O₂ reste suffisant",
+    "Oui, à la dernière apnée",
+    "Oui, c'est le but",
+    "Seulement dans les tables dynamiques"
+   ],
+   "e": "L'inconfort vient du CO₂ qui monte, alors que l'O₂ reste suffisant."
+  },
+  {
+   "q": "En plus de la tolérance au CO₂, qu'entraîne aussi une table CO₂ dynamique ?",
+   "a": [
+    "La tolérance musculaire au lactate",
+    "La compensation",
+    "La flottabilité",
+    "La visualisation"
+   ],
+   "e": "Être actif ajoute un stress lactique."
+  },
+  {
+   "q": "Tu veux t'entraîner à l'apnée seul chez toi. Où dois-tu le faire ?",
+   "a": [
+    "Hors de l'eau (à sec)",
+    "Dans la baignoire",
+    "Dans une ligne d'eau calme",
+    "En mer, dans peu d'eau"
+   ],
+   "e": "Tout entraînement à l'apnée seul se fait hors de l'eau."
+  },
+  {
+   "q": "En piscine, s'entraîner côte à côte avec un ami, est-ce suffisant ?",
+   "a": [
+    "Non : l'un fait l'apnée, l'autre surveille activement, puis vous échangez",
+    "Oui, si vous êtes proches",
+    "Oui, si le maître-nageur est là",
+    "Seulement pour la statique"
+   ],
+   "e": "Un binôme qualifié doit surveiller activement en permanence."
+  },
+  {
+   "q": "Quel est le premier principe d'une table CO₂ classique ?",
+   "a": [
+    "La durée d'apnée reste constante tandis que la récup diminue",
+    "La durée d'apnée augmente tandis que la récup reste constante",
+    "Les deux augmentent",
+    "Les deux diminuent"
+   ],
+   "e": "Apnée fixe, intervalles de respiration plus courts à chaque tour."
+  },
+  {
+   "q": "Ta statique max est de 3:20. Quelle durée d'apnée prendre pour ta première table CO₂ ?",
+   "a": [
+    "Environ 1:40",
+    "Environ 3:00",
+    "Environ 0:30",
+    "Environ 2:45"
+   ],
+   "e": "À peu près 50 % de ta statique max."
+  },
+  {
+   "q": "Combien d'apnées compte en général une table CO₂ statique classique ?",
+   "a": [
+    "Environ 8",
+    "Environ 3",
+    "Environ 20",
+    "Environ 50"
+   ],
+   "e": "Les tables dynamiques font plus de répétitions avec des efforts plus courts."
+  },
+  {
+   "q": "Dans l'exemple de table CO₂ statique du manuel, comment évoluent les récups ?",
+   "a": [
+    "De 2:00 à 0:15, en baissant de 15 s à chaque tour",
+    "De 0:15 à 2:00",
+    "Toujours 1:00",
+    "De 5:00 à 3:00"
+   ],
+   "e": "Avec des apnées fixées à 2:00."
+  },
+  {
+   "q": "Pourquoi les tables CO₂ dynamiques ont-elles plus de répétitions et des apnées plus courtes ?",
+   "a": [
+    "Être actif produit plus de CO₂ ; des efforts plus courts gardent la technique et la fatigue sous contrôle",
+    "Pour gagner du temps",
+    "Parce que les piscines sont courtes",
+    "Pour baisser l'O₂"
+   ],
+   "e": "Plus de tours laissent le CO₂ monter progressivement sans efforts trop exigeants."
+  },
+  {
+   "q": "Combien de répétitions compte l'exemple de table CO₂ dynamique du manuel ?",
+   "a": [
+    "20 (5 séries de 4 × 25 m)",
+    "8",
+    "10",
+    "40"
+   ],
+   "e": "Récup de 1:15, 1:00, 0:45, 0:30, 0:15, quatre longueurs à chaque fois."
+  },
+  {
+   "q": "Pourquoi les tables au nombre de respirations peuvent-elles être plus précises que celles au temps ?",
+   "a": [
+    "Une respiration complète est un volume défini, alors que 20 s de respiration peuvent déplacer des quantités d'air très différentes",
+    "Compter va plus vite",
+    "Les montres sont interdites sous l'eau",
+    "Elles durent toujours plus longtemps"
+   ],
+   "e": "20 s de respiration courante, c'est très différent de 20 s de respirations complètes."
+  },
+  {
+   "q": "Où les tables à compter sont-elles particulièrement pratiques ?",
+   "a": [
+    "Pour l'entraînement dynamique comme la marche ou le footing en apnée, où chronométrer est peu pratique",
+    "Seulement pour la statique sur un lit",
+    "Seulement en compétition",
+    "Seulement en profondeur"
+   ],
+   "e": "Par ex. respirer 10 pas, retenir 30 pas."
+  },
+  {
+   "q": "Quelle est la règle d'or pour ajuster une table CO₂ ?",
+   "a": [
+    "Changer une seule variable principale à la fois",
+    "Tout changer chaque semaine",
+    "Faire de chaque séance une tentative max",
+    "Raccourcir les récups et allonger les apnées en même temps"
+   ],
+   "e": "Garde-la contrôlée, reproductible et techniquement propre."
+  },
+  {
+   "q": "Quel changement augmente surtout l'accumulation de CO₂ dans une table ?",
+   "a": [
+    "Des récups plus courtes ou moins de respirations de récupération",
+    "Des récups plus longues",
+    "Moins de répétitions",
+    "Des mouvements plus lents"
+   ],
+   "e": "Plus de répétitions ajoutent du volume ; plus d'intensité ajoute du CO₂ et de la fatigue."
+  },
+  {
+   "q": "Quel est l'inconvénient d'arrêter chaque apnée à un repère de contraction ?",
+   "a": [
+    "Ça dépend davantage de la relaxation, du stress et de la forme du jour",
+    "C'est moins personnalisé",
+    "Ça provoque une hypoxie",
+    "Ce n'est pas autorisé"
+   ],
+   "e": "Ça personnalise la table mais la rend moins régulière."
+  },
+  {
+   "q": "Les contractions viennent-elles uniquement du diaphragme ?",
+   "a": [
+    "Non : les muscles intercostaux et abdominaux peuvent aussi être concernés",
+    "Oui, seulement du diaphragme",
+    "Seulement de la gorge",
+    "Seulement du cœur"
+   ],
+   "e": "Chacun les sent à des endroits différents, et ça varie avec le volume pulmonaire et la position."
+  },
+  {
+   "q": "Quelle partie du corps contrôle la respiration et déclenche les contractions ?",
+   "a": [
+    "Les centres respiratoires du tronc cérébral",
+    "Les poumons eux-mêmes",
+    "La rate",
+    "L'oreille interne"
+   ],
+   "e": "Ils combinent des signaux chimiques (acidité du CO₂, O₂ bas) et mécaniques (volume pulmonaire, activité musculaire)."
+  },
+  {
+   "q": "La première contraction est-elle un repère parfaitement fixe ?",
+   "a": [
+    "Non : le stress, la fatigue, le volume pulmonaire ou la position peuvent la modifier",
+    "Oui, toujours au même niveau de CO₂",
+    "Oui, toujours après 1 minute",
+    "Elle ne dépend que de l'O₂"
+   ],
+   "e": "Le CO₂ est en général le premier déclencheur, mais pas le seul."
+  },
+  {
+   "q": "Que deviennent les contractions après une expiration passive, par rapport à une inspiration complète ?",
+   "a": [
+    "Elles peuvent arriver plus tôt ou se ressentir différemment",
+    "Elles disparaissent",
+    "Elles arrivent toujours plus tard",
+    "Rien ne change"
+   ],
+   "e": "Un volume pulmonaire plus bas simule en partie la compression en profondeur."
+  },
+  {
+   "q": "Qu'est-ce qu'une table O₂ traditionnelle ?",
+   "a": [
+    "Les apnées ou distances s'allongent tandis que la récup reste confortable et complète",
+    "Les récups diminuent tandis que les apnées restent fixes",
+    "Hyperventiler entre les apnées",
+    "Respirer de l'oxygène pur"
+   ],
+   "e": "Objectif : s'habituer à des apnées plus longues, pas créer des états de manque d'O₂."
+  },
+  {
+   "q": "Pourquoi une table O₂ n'est-elle pas l'exact inverse d'une table CO₂ ?",
+   "a": [
+    "On ne peut pas baisser l'O₂ sans faire monter le CO₂ : des récups courtes la rendent hypoxique et hypercapnique",
+    "L'O₂ s'élimine plus vite que le CO₂",
+    "On ne peut pas mesurer l'oxygène",
+    "Elles sont identiques"
+   ],
+   "e": "De longues récups éliminent les deux gaz ; des courtes stressent les deux."
+  },
+  {
+   "q": "Si tu expérimentes des tables O₂ traditionnelles, quelle est la règle ?",
+   "a": [
+    "Toujours s'arrêter bien avant l'apparition de tout symptôme hypoxique",
+    "Pousser jusqu'à voir des étoiles",
+    "Les faire seul en piscine",
+    "Hyperventiler d'abord"
+   ],
+   "e": "Il n'y a aucun gain à des hypoxies, PCM ou syncopes répétées."
+  },
+  {
+   "q": "Pourquoi varier ton entraînement avec d'autres disciplines ?",
+   "a": [
+    "Ça rend l'entraînement plus amusant et plus efficace",
+    "Ça remplace la sécurité binôme",
+    "Ça dispense de s'échauffer",
+    "C'est obligatoire en AIDA3"
+   ],
+   "e": "Sans palmes, monopalme, etc. La plupart demandent un apprentissage technique spécifique."
+  }
+ ],
+ "hard": [
+  [
+   "Échauffement, tolérance au CO₂, entraînement O₂",
+   "Échauffement, tolérance au CO₂, récupération",
+   "Tolérance au CO₂, entraînement O₂, tentatives max",
+   "Échauffement, entraînement O₂, tolérance au lactate"
+  ],
+  [
+   "Les tables d'entraînement O₂ (manque d'oxygène)",
+   "Les tables CO₂ à compter",
+   "Les tables CO₂ dynamiques",
+   "Les tables d'échauffement avec un repère de contraction"
+  ],
+  [
+   "Non : un seul objectif principal par table",
+   "Oui, si les récups sont assez longues",
+   "Seulement pour les apnéistes expérimentés, à sec",
+   "Oui, tant qu'un binôme surveille"
+  ],
+  [
+   "Une table doit correspondre à ton niveau et à tes caractéristiques ; construis la tienne",
+   "Leurs tables sont conçues uniquement pour la profondeur",
+   "Leurs tables sont trop longues pour des apnéistes loisir",
+   "Leurs tables demandent un coach pour les ajuster chaque semaine"
+  ],
+  [
+   "La relaxation physique et mentale, entrer en « mode apnée »",
+   "Augmenter la tolérance au CO₂ juste avant la tentative max",
+   "Étirer les poumons pour augmenter la capacité vitale",
+   "Trouver ta flottabilité neutre du jour"
+  ],
+  [
+   "S'échauffer avec un minimum d'effort des jambes pour qu'elles restent fraîches pour la tentative max",
+   "S'échauffer avec des plongées courtes et faciles en palmes pour avoir les jambes souples",
+   "S'étirer les jambes au lieu de faire des plongées d'échauffement",
+   "S'échauffer uniquement en statique, sans plongée dynamique"
+  ],
+  [
+   "L'immersion libre (FIM)",
+   "Le CWTB avec un palmage lent",
+   "Le CNF avec de longues coulées",
+   "Le CWT en monopalme"
+  ],
+  [
+   "Elle arrive à un niveau de CO₂ assez constant, donc elle s'adapte à ta forme du jour",
+   "Elle arrive à un niveau d'O₂ assez constant, donc elle indique quand s'arrêter",
+   "Elle arrive toujours au même moment, donc c'est facile à reproduire",
+   "Elle marque le début de la réponse d'immersion"
+  ],
+  [
+   "Du stress ou une relaxation insuffisante",
+   "Une forte réponse d'immersion ce jour-là",
+   "Un O₂ bas à cause d'une mauvaise ventilation",
+   "Une meilleure tolérance au CO₂ que d'habitude"
+  ],
+  [
+   "6 minutes",
+   "4 minutes",
+   "8 minutes",
+   "10 minutes"
+  ],
+  [
+   "La partager et en discuter avec ton binôme, qui te guide pendant l'échauffement",
+   "La garder sur toi et te chronométrer toi-même",
+   "La donner à ton binôme, mais ne pas la changer si tu te sens mal",
+   "La suivre de mémoire pour rester détendu"
+  ],
+  [
+   "Environ 10 minutes",
+   "Environ 20 minutes",
+   "Environ 5 minutes",
+   "Environ 15 minutes"
+  ],
+  [
+   "25 m de DYNB sans respirer entre les deux",
+   "25 m de DYNB après une respiration de récupération",
+   "50 m de DYNB sans respirer entre les deux",
+   "2 minutes de repos, puis 25 m de DYNB"
+  ],
+  [
+   "Avec la première contraction, puis un compte à rebours mental",
+   "Avec un compte lent à partir du moment où tu t'arrêtes",
+   "Avec le nombre de tractions faites à la descente",
+   "Avec un nombre fixe de compensations"
+  ],
+  [
+   "En devenir dépendant ; la relaxation vient de l'intérieur",
+   "Ça fait trop monter ton CO₂ juste avant la tentative max",
+   "Ça te rend trop lent à démarrer le jour J",
+   "Ça fatigue tes jambes avant la tentative max"
+  ],
+  [
+   "Le CO₂ s'accumule d'apnée en apnée parce que les récups rechargent l'O₂ sans éliminer tout le CO₂",
+   "L'O₂ baisse d'apnée en apnée parce que les récups sont trop courtes pour le recharger",
+   "Le CO₂ s'accumule parce que les apnées s'allongent un peu à chaque tour",
+   "Le CO₂ et l'O₂ reviennent complètement à zéro entre les apnées, chaque apnée repart de zéro"
+  ],
+  [
+   "Non : l'O₂ reste suffisant",
+   "Seulement un peu, aux deux dernières apnées",
+   "Oui, une légère hypoxie en fait partie",
+   "Non, mais seulement si tu hyperventiles avant chaque apnée"
+  ],
+  [
+   "La tolérance musculaire au lactate",
+   "La compensation sous stress",
+   "Le profilage quand on est fatigué",
+   "Le contrôle de la flottabilité neutre"
+  ],
+  [
+   "Hors de l'eau (à sec)",
+   "Dans une baignoire, sur le dos",
+   "Dans une eau où tu as pied",
+   "En piscine, si quelqu'un est à côté"
+  ],
+  [
+   "Non : l'un fait l'apnée, l'autre surveille activement, puis vous échangez",
+   "Oui, si vous vous arrêtez tous les deux à la première contraction",
+   "Oui, si vous êtes dans la même ligne d'eau",
+   "Non : il faut une troisième personne au bord"
+  ],
+  [
+   "La durée d'apnée reste constante tandis que la récup diminue",
+   "La durée d'apnée augmente tandis que la récup diminue",
+   "La durée d'apnée reste constante tandis que la récup augmente",
+   "La récup reste constante tandis que la durée d'apnée augmente"
+  ],
+  [
+   "Environ 1:40",
+   "Environ 2:10",
+   "Environ 1:15",
+   "Environ 2:30"
+  ],
+  [
+   "Environ 8",
+   "Environ 5",
+   "Environ 12",
+   "Environ 15"
+  ],
+  [
+   "De 2:00 à 0:15, en baissant de 15 s à chaque tour",
+   "De 2:00 à 0:30, en baissant de 15 s à chaque tour",
+   "De 2:30 à 0:15, en baissant de 20 s à chaque tour",
+   "De 1:45 à 0:15, en baissant de 10 s à chaque tour"
+  ],
+  [
+   "Être actif produit plus de CO₂ ; des efforts plus courts gardent la technique et la fatigue sous contrôle",
+   "Être actif produit moins de CO₂, donc il faut plus de répétitions pour le même effet",
+   "Les piscines imposent des apnées courtes, donc plus de répétitions compensent le temps",
+   "Des apnées courtes gardent l'O₂ haut, donc plus de répétitions sont sans danger"
+  ],
+  [
+   "20 (5 séries de 4 × 25 m)",
+   "16 (4 séries de 4 × 25 m)",
+   "24 (6 séries de 4 × 25 m)",
+   "20 (4 séries de 5 × 25 m)"
+  ],
+  [
+   "Une respiration complète est un volume défini, alors que 20 s de respiration peuvent déplacer des quantités d'air très différentes",
+   "Compter les respirations te garde plus calme et plus concentré que regarder une montre",
+   "Compter les respirations garde ton CO₂ plus bas que des récups chronométrées de même durée",
+   "Un nombre de respirations raccourcit toujours la récup, donc la table est plus dure"
+  ],
+  [
+   "Pour l'entraînement dynamique comme la marche ou le footing en apnée, où chronométrer est peu pratique",
+   "Pour la statique en piscine, où on ne voit souvent pas de pendule",
+   "Pour la profondeur sur le câble, où chaque plongée est un peu différente",
+   "Pour les échauffements juste avant une compétition, pour rester calme"
+  ],
+  [
+   "Changer une seule variable principale à la fois",
+   "Changer les récups et les apnées ensemble, par petites étapes",
+   "Changer la table à chaque séance pour éviter les habitudes",
+   "Ajouter une apnée à chaque séance jusqu'à ce que ce soit dur"
+  ],
+  [
+   "Des récups plus courtes ou moins de respirations de récupération",
+   "Des apnées plus longues avec des récups plus longues",
+   "Plus de répétitions avec des récups plus longues",
+   "Des mouvements plus lents pendant les apnées"
+  ],
+  [
+   "Ça dépend davantage de la relaxation, du stress et de la forme du jour",
+   "Ça dépend davantage de ton niveau d'O₂ ce jour-là",
+   "Ça rend la table identique à chaque séance",
+   "Ça te pousse en hypoxie plus facilement qu'un temps fixe"
+  ],
+  [
+   "Non : les muscles intercostaux et abdominaux peuvent aussi être concernés",
+   "Non : la gorge et les muscles du cou peuvent aussi être concernés",
+   "Oui, le diaphragme est le seul muscle respiratoire",
+   "Non : elles viennent surtout de l'estomac"
+  ],
+  [
+   "Les centres respiratoires du tronc cérébral",
+   "Les centres respiratoires dans les poumons",
+   "Des chémorécepteurs dans le diaphragme",
+   "Le cortex cérébral"
+  ],
+  [
+   "Non : le stress, la fatigue, le volume pulmonaire ou la position peuvent la modifier",
+   "Oui, tant que tu es complètement détendu",
+   "Non : elle ne change qu'avec ton niveau d'O₂",
+   "Oui, elle devient fixe une fois qu'on est bien entraîné"
+  ],
+  [
+   "Elles peuvent arriver plus tôt ou se ressentir différemment",
+   "Elles arrivent toujours plus tard et sont plus légères",
+   "Elles ne changent pas : seul le CO₂ compte",
+   "Elles arrivent au même moment mais sont plus fortes"
+  ],
+  [
+   "Les apnées ou distances s'allongent tandis que la récup reste confortable et complète",
+   "Les apnées s'allongent tandis que les récups raccourcissent, tour après tour",
+   "Les apnées restent fixes tandis que les récups s'allongent, pour que l'O₂ se recharge complètement",
+   "Les apnées s'allongent, avec une courte hyperventilation entre les deux"
+  ],
+  [
+   "On ne peut pas baisser l'O₂ sans faire monter le CO₂ : des récups courtes la rendent hypoxique et hypercapnique",
+   "L'O₂ baisse plus vite que le CO₂ ne monte, donc c'est toujours bien plus dangereux",
+   "Les récups ne peuvent jamais être assez longues pour éliminer tout le CO₂ de la table",
+   "On ne peut pas mesurer l'O₂ à l'entraînement, donc on ne peut pas en concevoir une"
+  ],
+  [
+   "Toujours s'arrêter bien avant l'apparition de tout symptôme hypoxique",
+   "S'arrêter au tout premier symptôme hypoxique",
+   "Ne les faire que dans l'eau, avec un binôme qui surveille",
+   "S'arrêter dès que les contractions deviennent fortes"
+  ],
+  [
+   "Ça rend l'entraînement plus amusant et plus efficace",
+   "Ça réduit le besoin de tables CO₂",
+   "Ça remplace l'entraînement en profondeur quand la mer est mauvaise",
+   "Ça entraîne mieux la réponse d'immersion que l'apnée"
+  ]
+ ]
+}

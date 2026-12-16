@@ -1,0 +1,34 @@
+{
+ "boylei": {
+  "t": "Labo profondeur : ce que la pression fait à ton air",
+  "c": "Fais glisser la profondeur. Exemple : 6 L d'air dans tes poumons en surface."
+ },
+ "holdsim": {
+  "t": "Au cœur d'une apnée",
+  "c": "Appuie sur lecture ou fais glisser la frise. Puis essaie après une hyperventilation. Modèle illustratif, pas une vraie plongée."
+ },
+ "tablelab": {
+  "t": "Labo tables : échauffement, CO₂ ou O₂",
+  "c": "Choisis un type de table et règle ta statique max. Regarde ce qui change : l'apnée ou le repos."
+ },
+ "buoylab": {
+  "t": "Labo flottabilité",
+  "c": "Règle ta flottabilité neutre (ton lestage), puis déplace le plongeur. Flèches : poussée vers le haut, poids vers le bas."
+ },
+ "revblock": {
+  "t": "Problème à la remontée : que fais-tu ?",
+  "c": "Choisis ce que tu ressens et où tu es. Mini entraîneur de scénarios."
+ },
+ "mdrlab": {
+  "t": "Labo réponse d'immersion",
+  "c": "Choisis un plongeur et l'eau sur le visage, puis retiens ta respiration. Valeurs illustratives tirées des fourchettes du manuel."
+ },
+ "recovery": {
+  "t": "Entraîne-toi à la respiration de récupération",
+  "c": "Trois respirations de récupération, puis le signe OK. Une fois suffit à terre : en enchaîner beaucoup tourne à l'hyperventilation."
+ },
+ "safecheck": {
+  "t": "Contrôle de sécurité en statique, étape par étape",
+  "c": "Demande, réponse, confirmation. Parcours les deux méthodes."
+ }
+}

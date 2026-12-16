@@ -1,0 +1,34 @@
+{
+ "boylei": {
+  "t": "Laboratorio profondità: cosa fa la pressione alla tua aria",
+  "c": "Trascina la profondità. Esempio: 6 L d'aria nei polmoni in superficie."
+ },
+ "holdsim": {
+  "t": "Dentro un'apnea",
+  "c": "Premi play o trascina la linea del tempo. Poi provalo dopo aver iperventilato. Modello illustrativo, non un tuffo reale."
+ },
+ "tablelab": {
+  "t": "Laboratorio tabelle: riscaldamento, CO₂ o O₂",
+  "c": "Scegli un tipo di tabella e imposta la tua statica massima. Guarda cosa cambia: l'apnea o il recupero."
+ },
+ "buoylab": {
+  "t": "Laboratorio di galleggiamento",
+  "c": "Imposta il tuo assetto neutro (la zavorra), poi sposta l'apneista. Frecce: spinta verso l'alto, peso verso il basso."
+ },
+ "revblock": {
+  "t": "Problemi in risalita: cosa fai?",
+  "c": "Scegli cosa senti e dove sei. Mini allenatore di scenari."
+ },
+ "mdrlab": {
+  "t": "Laboratorio della risposta di immersione",
+  "c": "Scegli un apneista e l'acqua sul viso, poi trattieni il respiro. Valori illustrativi presi dagli intervalli del manuale."
+ },
+ "recovery": {
+  "t": "Esercitati nella respirazione di recupero",
+  "c": "Tre respiri di recupero, poi il segnale di OK. A terra basta una volta: farne tanti di fila diventa iperventilazione."
+ },
+ "safecheck": {
+  "t": "Controllo di sicurezza in statica, passo per passo",
+  "c": "Richiesta, risposta, conferma. Prova entrambi i metodi."
+ }
+}

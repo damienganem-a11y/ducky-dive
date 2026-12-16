@@ -1,0 +1,646 @@
+{
+ "title": "I polmoni in profondità",
+ "tldr": "Conosci i tuoi volumi polmonari. Scendendo, l'aria nei polmoni si riduce verso il volume residuo (VR): «l'elefante sul petto». Andare troppo a fondo troppo presto significa rischiare lo squeeze polmonare, una lesione grave. Immergiti rilassato, progredisci piano, mai più di 3 m oltre il tuo record.",
+ "src": "Manuale cap. 4",
+ "numbers": [
+  [
+   "≈ 500 ml",
+   "Volume corrente, 10–20 respiri al minuto a riposo"
+  ],
+  [
+   "3–5 L",
+   "Capacità vitale (CV) di un adulto sano"
+  ],
+  [
+   "≈ 25%",
+   "Volume residuo (VR) come quota della CPT"
+  ],
+  [
+   "≈ 50%",
+   "CFR come quota della CPT («tuffo in CFR» ≠ polmoni vuoti)"
+  ],
+  [
+   "5–7 L",
+   "Capacità polmonare totale (CPT)"
+  ],
+  [
+   "1 settimana",
+   "Pausa minima dopo uno squeeze polmonare, più il via libera medico"
+  ],
+  [
+   "3 m",
+   "Mai scendere più di 3 m oltre il tuo record attuale"
+  ]
+ ],
+ "points": [
+  "<b>Volume corrente (VC):</b> un respiro rilassato, ≈ <b>500 ml</b>, <b>10–20 volte al minuto</b>. Inspira con il diaframma; espira in modo passivo, solo rilassandoti.",
+  "<b>VRI:</b> l'aria in più che puoi inspirare dopo un'inspirazione rilassata. <b>VRE:</b> l'aria in più che puoi soffiare fuori dopo un'espirazione passiva.",
+  "<b>CV = VRI + VC + VRE</b>: il massimo di aria che puoi muovere in un respiro, <b>3–5 L</b>. Non è la tua capacità totale.",
+  "<b>VR:</b> l'aria che resta dopo un'espirazione <b>forzata</b>, ≈ <b>25% della CPT</b>. Si può misurare solo <b>indirettamente</b> (non puoi svuotare del tutto i polmoni). Stabilisce fin dove puoi ancora <b>compensare d'istinto</b>.",
+  "<b>CFR = VRE + VR</b>: l'aria che resta dopo un'espirazione <b>rilassata</b>. Sentila con un sospiro morbido «haaa» finché l'aria non si ferma. ≈ <b>50% della CPT</b>, quindi il «tuffo in CFR» (AIDA4) non è un tuffo a polmoni vuoti.",
+  "<b>Niente tuffi in VR / a polmoni vuoti</b> nel programma AIDA: troppo rischioso al di fuori di atleti molto allenati.",
+  "<b>CPT = CV + VR</b>, circa <b>5–7 L</b>. Uno spirometro semplice misura la CV; VR e CPT richiedono test specifici (pletismografia, diluizione di gas, lavaggio dell'azoto).",
+  "Aumenta la CV in 2 modi: una <b>vera inspirazione completa</b> (lenta, in 2 tempi) e <b>riducendo il VR</b> con allungamenti dei muscoli respiratori, soprattutto il diaframma.",
+  "Fase di rilassamento: lascia che il respiro si assesti da solo al <b>volume corrente</b>. Più sei rilassato, meno aria ti serve. Non forzarlo (vedi iperventilazione).",
+  "<b>Legge di Boyle:</b> il volume di un gas è inversamente proporzionale alla pressione assoluta. I polmoni sono più complessi di un palloncino (elasticità, blood shift, gabbia toracica) ma la seguono comunque.",
+  "Avvicinarsi al VR si sente come una pressione sul torace: «<b>l'elefante che ti cammina sul petto</b>». Vai piano, niente scatti, controlla la velocità (usa il cavo), adattati in settimane e mesi.",
+  "<b>Profondità limite</b> (failure depth) = dove la compressione dei polmoni si avvicina al VR e <b>la compensazione istintiva smette di funzionare</b>. Un confine fisiologico, non un tetto da sfondare. AIDA4 insegna tecniche per scendere di più in sicurezza.",
+  "<b>Barotrauma polmonare («squeeze polmonare»)</b>: lesione dei polmoni da pressione, di solito per una compressione eccessiva in profondità. Causa: <b>troppo a fondo, troppo presto</b>, ma anche <b>stress o freddo</b> (i muscoli non riescono a rilassarsi e allungarsi).",
+  "È una <b>lesione grave, potenzialmente mortale</b>. Ogni caso richiede un medico specializzato. <b>Non</b> è come uno stiramento; lesioni ripetute possono diventare croniche.",
+  "Con le bombole di solito è una sovradistensione in risalita (trattenendo il respiro). In apnea può succedere <b>in discesa</b> (compressione eccessiva) o in risalita dopo un precedente stress polmonare.",
+  "Il tessuto danneggiato lascia <b>passare liquido negli alveoli</b>, il che ostacola lo scambio di gas.",
+  "<b>Sintomi:</b> senso di oppressione al torace che non passa · <b>respiro sibilante</b> · fiato corto che dura · stimolo a tossire · <b>liquido rosa e schiumoso</b> · stanchezza che non passa.",
+  "<b>Emergenza:</b> smetti subito di immergerti, <b>anche come compagno</b>, niente sforzi (tirare il cavo, portare zavorra) · niente tosse forzata: tossisci piano, sputa nel palmo, controlla se c'è sangue/schiuma rosa · respiri lenti e poco profondi · avvisa il compagno, muoviti piano · <b>respira ossigeno</b> se disponibile · vai dal medico.",
+  "Smetti di immergerti per <b>almeno una settimana</b> (di più se grave) e ottieni il <b>via libera medico</b> prima di tornare.",
+  "Prevenzione: <b>consapevolezza di te</b> prima dei numeri (alcuni campioni con molti record non hanno mai avuto uno squeeze) · <b>immergiti rilassato o non immergerti</b> · <b>stressato o con i brividi? Fermati</b>, salta il tuffo, avvisa il compagno.",
+  "Allena i muscoli respiratori in <b>forza e flessibilità</b>. Allunga gli intercostali. <b>Non combinare mai la carpa con allungamenti a polmoni pieni</b>: è collegato a danni polmonari a lungo termine. La carpa non serve per scendere in profondità.",
+  "<b>Uddiyana bandha</b> allunga il diaframma e riduce il VR: riscaldati · piedi più larghi delle spalle, piegati in avanti, mani sulle cosce · espira a fondo, chiudi le vie aeree · porta l'ombelico dentro e verso l'alto · il torace si espande, il diaframma sale · tieni un attimo · rilassa · riapri le vie aeree, respira piano · ripeti. Si può fare anche seduti.",
+  "<b>Vira lentamente e con grazia</b> in profondità. Niente movimenti bruschi o «di apertura» come la <b>virata a paracadute</b>.",
+  "Progredisci <b>a piccoli passi</b>, ripeti i tuffi a una profondità che gestisci, inizia ogni sessione con <b>tuffi di riscaldamento</b> (attivano il blood shift). Mai più di <b>3 m oltre il tuo record</b>."
+ ],
+ "traps": [
+  "«Il tuffo in CFR è un tuffo a polmoni vuoti.» Falso. In CFR i polmoni contengono circa il 50% della CPT.",
+  "«La profondità limite è una barriera da superare con lo sforzo.» Falso. È un confine fisiologico dove la compensazione istintiva smette di funzionare.",
+  "«Uno squeeze polmonare è come uno stiramento, continua piano.» Falso. Fermati almeno una settimana e ottieni il via libera medico."
+ ],
+ "qs": [
+  {
+   "q": "Qual è il volume corrente tipico di un adulto a riposo?",
+   "a": [
+    "Circa 500 ml",
+    "Circa 50 ml",
+    "Circa 2 litri",
+    "Circa 5 litri"
+   ],
+   "e": "Un respiro rilassato è circa 500 ml, 10–20 volte al minuto."
+  },
+  {
+   "q": "Come deve avvenire l'espirazione nella respirazione corrente rilassata?",
+   "a": [
+    "In modo passivo, solo rilassandoti",
+    "Con forza, usando l'addome",
+    "Solo a labbra socchiuse",
+    "Con una pausa alla fine"
+   ],
+   "e": "Inspira con il diaframma; lascia che l'espirazione avvenga da sola."
+  },
+  {
+   "q": "Che cos'è il volume di riserva espiratoria (VRE)?",
+   "a": [
+    "Il massimo di aria che puoi espirare dopo un'espirazione passiva",
+    "L'aria che inspiri a riposo",
+    "L'aria che resta sempre nei polmoni",
+    "L'aria inspirata dopo un'espirazione completa"
+   ],
+   "e": "Il VRE è quello che puoi ancora soffiare fuori dopo un'espirazione rilassata."
+  },
+  {
+   "q": "Quale formula dà la capacità vitale?",
+   "a": [
+    "CV = VRI + VC + VRE",
+    "CV = CPT + VR",
+    "CV = VRE + VR",
+    "CV = VC × respiri al minuto"
+   ],
+   "e": "Capacità vitale = riserva inspiratoria + volume corrente + riserva espiratoria."
+  },
+  {
+   "q": "Qual è la capacità vitale della maggior parte degli adulti sani?",
+   "a": [
+    "3–5 litri",
+    "0,5–1 litro",
+    "8–10 litri",
+    "1–2 litri"
+   ],
+   "e": "3–5 L secondo sesso, corporatura ed età."
+  },
+  {
+   "q": "Che cos'è il volume residuo (VR)?",
+   "a": [
+    "L'aria che resta nei polmoni dopo un'espirazione forzata massima",
+    "L'aria che resta dopo un'espirazione rilassata",
+    "L'aria che inspiri in un respiro",
+    "La capacità polmonare totale"
+   ],
+   "e": "Il VR è quello che non riesci a soffiare fuori. In media il 25% della CPT."
+  },
+  {
+   "q": "In media, quale quota della capacità polmonare totale è il volume residuo?",
+   "a": [
+    "Circa il 25%",
+    "Circa il 5%",
+    "Circa il 50%",
+    "Circa il 75%"
+   ],
+   "e": "Il VR è circa un quarto della CPT."
+  },
+  {
+   "q": "Perché il VR non si può misurare con un semplice spirometro?",
+   "a": [
+    "Non puoi svuotare del tutto i polmoni, quindi si misura solo indirettamente",
+    "Cambia ogni secondo",
+    "È troppo grande",
+    "Gli spirometri misurano solo la CO₂"
+   ],
+   "e": "La spirometria di base misura la CV. VR e CPT richiedono test specifici come la pletismografia o la diluizione di gas."
+  },
+  {
+   "q": "Perché il VR è così importante in apnea?",
+   "a": [
+    "Determina fin dove puoi ancora compensare d'istinto",
+    "Fissa il tuo tempo in statica",
+    "Controlla la frequenza cardiaca",
+    "Decide la tua zavorra"
+   ],
+   "e": "Vicino al VR la compensazione normale smette di funzionare."
+  },
+  {
+   "q": "Che cos'è la capacità funzionale residua (CFR)?",
+   "a": [
+    "L'aria che resta dopo un'espirazione rilassata (VRE + VR)",
+    "L'aria che resta dopo un'espirazione forzata",
+    "La CV meno il VC",
+    "L'aria di un respiro completo"
+   ],
+   "e": "CFR = VRE + VR. Trovala con un sospiro rilassato «haaa» finché l'aria non si ferma."
+  },
+  {
+   "q": "Più o meno, quanto sono pieni i polmoni in CFR?",
+   "a": [
+    "Circa il 50% della CPT",
+    "Quasi vuoti",
+    "Circa il 10% della CPT",
+    "Circa il 90% della CPT"
+   ],
+   "e": "Per questo il «tuffo in CFR» (AIDA4) non è un tuffo a polmoni vuoti."
+  },
+  {
+   "q": "I tuffi in VR / a polmoni vuoti fanno parte del programma AIDA?",
+   "a": [
+    "No, mai",
+    "Sì, da AIDA3",
+    "Sì, solo in piscina",
+    "Solo durante i riscaldamenti"
+   ],
+   "e": "Il tuffo in VR è potenzialmente pericoloso; AIDA non lo include nel suo programma."
+  },
+  {
+   "q": "Qual è la capacità polmonare totale della maggior parte degli adulti sani?",
+   "a": [
+    "5–7 litri",
+    "2–3 litri",
+    "10–12 litri",
+    "3–4 litri"
+   ],
+   "e": "CPT = CV + VR, circa 5–7 L."
+  },
+  {
+   "q": "Quali sono i due modi più efficaci per aumentare la capacità vitale?",
+   "a": [
+    "Una vera inspirazione completa, e ridurre il VR allungando il diaframma",
+    "Carpa e iperventilazione",
+    "Corsa e nuoto",
+    "Tabelle CO₂ e tabelle O₂"
+   ],
+   "e": "Riempiti del tutto con un'inspirazione lenta in due tempi, e abbassa il VR allungando i muscoli respiratori."
+  },
+  {
+   "q": "Durante la fase di rilassamento prima di un'apnea, come devi respirare?",
+   "a": [
+    "Lasciando che il respiro si assesti da solo al volume corrente",
+    "Con respiri rapidi e profondi",
+    "Alternando respiri piccoli e grandi",
+    "Solo con la bocca, con forza"
+   ],
+   "e": "Più sei rilassato, meno aria ti serve. Non intervenire."
+  },
+  {
+   "q": "Cosa dice la legge di Boyle?",
+   "a": [
+    "Il volume di un gas è inversamente proporzionale alla pressione assoluta",
+    "Il volume di un gas aumenta con la pressione",
+    "La pressione di un gas dipende solo dalla temperatura",
+    "Ogni gas si comporta in modo indipendente in una miscela"
+   ],
+   "e": "Pressione doppia, volume dimezzato. I polmoni la seguono fino a un certo punto."
+  },
+  {
+   "q": "Quale sensazione ti dice che ti stai avvicinando alla profondità del tuo VR?",
+   "a": [
+    "Una pressione sul torace: «l'elefante che ti cammina sul petto»",
+    "Formicolio alle dita",
+    "Un fischio nelle orecchie",
+    "Calore alle gambe"
+   ],
+   "e": "Una pressione crescente sulla parte alta del torace. Avvicinati con grande attenzione."
+  },
+  {
+   "q": "Come devi avvicinarti alla profondità del tuo VR?",
+   "a": [
+    "Piano e con fluidità, controllando la velocità, adattandoti in settimane e mesi",
+    "In fretta, per togliersi il pensiero",
+    "Con una virata a paracadute",
+    "Solo dopo aver iperventilato"
+   ],
+   "e": "Niente scatti, usa il cavo per controllare la velocità, progredisci per gradi."
+  },
+  {
+   "q": "Che cos'è la «profondità limite» (failure depth)?",
+   "a": [
+    "La profondità dove la compressione dei polmoni si avvicina al VR e la compensazione istintiva smette di funzionare",
+    "La profondità dove hai una sincope",
+    "Il tuo record più profondo",
+    "La profondità dove la risposta di immersione si ferma"
+   ],
+   "e": "Un confine fisiologico e meccanico, non un tetto da sfondare con lo sforzo."
+  },
+  {
+   "q": "Qual è la causa più tipica di barotrauma polmonare in apnea?",
+   "a": [
+    "Scendere troppo a fondo, troppo presto",
+    "Compensare troppo spesso",
+    "Immergersi in acqua calda",
+    "Usare pinne a pala lunga"
+   ],
+   "e": "Progredire più in fretta di quanto il corpo si sia adattato."
+  },
+  {
+   "q": "Quali fattori possono causare uno squeeze polmonare anche in apneisti esperti?",
+   "a": [
+    "Stress o freddo, che impediscono ai muscoli del torace di rilassarsi e allungarsi",
+    "Una zavorra giusta",
+    "Una discesa lenta",
+    "Immergersi con un compagno"
+   ],
+   "e": "Entrambi creano tensione. Sii abbastanza attento da interrompere prima che si formi una pressione negativa eccessiva."
+  },
+  {
+   "q": "Come va trattato uno squeeze polmonare?",
+   "a": [
+    "Come una lesione grave, sempre con un medico specializzato",
+    "Come uno stiramento: continuare con tuffi poco profondi",
+    "Con una doccia calda",
+    "Facendo la carpa prima del tuffo successivo"
+   ],
+   "e": "Può avere conseguenze gravi o mortali. Non prenderlo mai alla leggera."
+  },
+  {
+   "q": "Con le bombole il barotrauma polmonare di solito avviene in risalita trattenendo il respiro. In apnea può avvenire anche…",
+   "a": [
+    "In discesa, per una compressione eccessiva dei polmoni",
+    "Solo in superficie",
+    "Solo in piscina",
+    "Solo con la monopinna"
+   ],
+   "e": "In apnea lo squeeze può avvenire in discesa, o in risalita dopo un precedente stress polmonare."
+  },
+  {
+   "q": "Quale di questi è un sintomo di squeeze polmonare dopo la risalita?",
+   "a": [
+    "Tossire un liquido rosa e schiumoso",
+    "Un fischio in un orecchio",
+    "Formicolio alle labbra",
+    "Solo unghie blu"
+   ],
+   "e": "Anche: oppressione al torace che non passa, respiro sibilante, fiato corto che dura, stanchezza insolita."
+  },
+  {
+   "q": "Dopo un tuffo il tuo compagno ha il respiro sibilante e un'oppressione al torace che non passa. Cosa deve fare?",
+   "a": [
+    "Smettere subito di immergersi, anche come compagno, e avviare la procedura di emergenza",
+    "Un tuffo facile per verificare",
+    "Tossire forte per liberare i polmoni",
+    "Recuperare il cavo per scaldarsi"
+   ],
+   "e": "Stop a ogni tuffo e sforzo, solo tosse leggera, respiro calmo, ossigeno se disponibile, medico."
+  },
+  {
+   "q": "Cosa devi fare se hai bisogno di tossire dopo un sospetto squeeze polmonare?",
+   "a": [
+    "Tossire piano, sputare nel palmo e controllare se c'è sangue o schiuma rosa",
+    "Tossire più forte che puoi",
+    "Ingoiare",
+    "Trattenere il respiro per far passare lo stimolo"
+   ],
+   "e": "Evita la tosse forzata. Controlla cosa esce."
+  },
+  {
+   "q": "Perché respirare ossigeno dopo un sospetto squeeze polmonare?",
+   "a": [
+    "Il liquido nei polmoni ostacola lo scambio di gas; l'O₂ migliora l'ossigenazione",
+    "Elimina l'azoto",
+    "Ferma il sanguinamento",
+    "Scalda i polmoni"
+   ],
+   "e": "L'ossigeno aiuta l'ossigenazione e può ridurre la stanchezza."
+  },
+  {
+   "q": "Dopo uno squeeze polmonare, per quanto tempo minimo devi smettere di immergerti?",
+   "a": [
+    "Almeno una settimana, con il via libera medico",
+    "Un giorno",
+    "Fino alla sessione successiva",
+    "Tre mesi in ogni caso"
+   ],
+   "e": "Almeno una settimana, forse di più. Un medico ti dà il via libera per tornare."
+  },
+  {
+   "q": "Quale consiglio aiuta a evitare lo squeeze polmonare?",
+   "a": [
+    "Immergiti rilassato o non immergerti",
+    "Immergiti sempre al freddo per temprarti",
+    "Combina carpa e allungamenti",
+    "Fai la virata a paracadute"
+   ],
+   "e": "Rilassamento, consapevolezza, fermarsi se stressati o con i brividi, allungamenti, virate lente, progressione graduale."
+  },
+  {
+   "q": "Inizi a tremare durante una sessione di profondità. Cosa fai?",
+   "a": [
+    "Smetti di immergerti ed esci a scaldarti",
+    "Scendi più a fondo per scaldarti",
+    "Fai un ultimo tentativo massimo",
+    "Iperventili per scaldarti"
+   ],
+   "e": "Brividi = tensione = rischio più alto. Fermati."
+  },
+  {
+   "q": "Cosa dice il manuale sul combinare la carpa con allungamenti a polmoni pieni?",
+   "a": [
+    "Da evitare: è collegato a danni del tessuto polmonare a lungo termine",
+    "È il modo migliore per aumentare la CV",
+    "È obbligatorio in AIDA3",
+    "È sicuro se fatto ogni giorno"
+   ],
+   "e": "La carpa non serve per scendere in profondità e può essere dannosa se combinata con gli allungamenti."
+  },
+  {
+   "q": "A cosa serve uddiyana bandha?",
+   "a": [
+    "Ad allungare il diaframma per ridurre il VR",
+    "A compensare le orecchie",
+    "A scaldare le gambe",
+    "Ad abbassare la CO₂"
+   ],
+   "e": "Una tecnica yoga fatta dopo un'espirazione completa a vie aeree chiuse: porti l'ombelico dentro e verso l'alto."
+  },
+  {
+   "q": "In uddiyana bandha, cosa fai dopo aver espirato a fondo e chiuso le vie aeree?",
+   "a": [
+    "Porti l'ombelico verso la colonna, poi verso l'alto verso il torace",
+    "Inspiri più in fretta che puoi",
+    "Spingi fuori la pancia",
+    "Deglutisci più volte"
+   ],
+   "e": "Il torace si espande mentre il diaframma sale. Tieni un attimo, rilassa, riapri le vie aeree."
+  },
+  {
+   "q": "Come devi virare in profondità vicino al tuo VR?",
+   "a": [
+    "Lentamente e con grazia, niente virata a paracadute",
+    "Con una capriola rapida",
+    "Lasciando il cavo",
+    "Aprendo bene le braccia per fermarti"
+   ],
+   "e": "Evita movimenti bruschi o «di apertura»."
+  },
+  {
+   "q": "Al massimo, quanto più a fondo del tuo record attuale dovresti tentare?",
+   "a": [
+    "3 metri",
+    "1 metro",
+    "5 metri",
+    "10 metri"
+   ],
+   "e": "Non tentare mai tuffi più di 3 m oltre il tuo record personale attuale."
+  },
+  {
+   "q": "Perché iniziare ogni sessione di profondità con tuffi di riscaldamento?",
+   "a": [
+    "Per entrare in modalità apnea e attivare il blood shift",
+    "Per bruciare CO₂",
+    "Per stancare le gambe",
+    "Per provare il cavo"
+   ],
+   "e": "I riscaldamenti lasciano adattare corpo e mente e attivano la risposta di immersione, blood shift compreso."
+  }
+ ],
+ "hard": [
+  [
+   "Circa 500 ml",
+   "Circa 1 litro",
+   "Circa 250 ml",
+   "Circa 1,5 litri"
+  ],
+  [
+   "In modo passivo, solo rilassandoti",
+   "In modo attivo, con una leggera spinta della pancia",
+   "In modo passivo, con una breve pausa prima dell'inspirazione successiva",
+   "In modo attivo, a labbra leggermente socchiuse"
+  ],
+  [
+   "Il massimo di aria che puoi espirare dopo un'espirazione passiva",
+   "Il massimo di aria che puoi inspirare dopo un'inspirazione passiva",
+   "L'aria che resta nei polmoni dopo un'espirazione passiva",
+   "Il massimo di aria che puoi espirare dopo un'inspirazione completa"
+  ],
+  [
+   "CV = VRI + VC + VRE",
+   "CV = VRI + VC + VRE + VR",
+   "CV = CPT − VRE",
+   "CV = VRI + VRE + VR"
+  ],
+  [
+   "3–5 litri",
+   "2–3 litri",
+   "5–7 litri",
+   "6–8 litri"
+  ],
+  [
+   "L'aria che resta nei polmoni dopo un'espirazione forzata massima",
+   "L'aria che resta nei polmoni dopo un'espirazione rilassata e passiva",
+   "L'aria in più che puoi espirare dopo un'espirazione rilassata",
+   "L'aria che resta nelle vie aeree e non arriva mai agli alveoli"
+  ],
+  [
+   "Circa il 25%",
+   "Circa il 15%",
+   "Circa il 35%",
+   "Circa il 40%"
+  ],
+  [
+   "Non puoi svuotare del tutto i polmoni, quindi si misura solo indirettamente",
+   "Si riduce con la profondità, quindi va misurato sott'acqua",
+   "Varia troppo con la postura per essere misurato",
+   "Fa parte dello spazio morto, che gli spirometri ignorano"
+  ],
+  [
+   "Determina fin dove puoi ancora compensare d'istinto",
+   "Determina quanto O₂ hai per il tuffo",
+   "Determina la profondità del tuo assetto neutro",
+   "Determina quanto in fretta parte il blood shift"
+  ],
+  [
+   "L'aria che resta dopo un'espirazione rilassata (VRE + VR)",
+   "L'aria che resta dopo un'espirazione forzata (solo il VR)",
+   "L'aria che resta dopo un'espirazione rilassata (VC + VR)",
+   "L'aria che puoi ancora espirare dopo un'espirazione rilassata (VRE)"
+  ],
+  [
+   "Circa il 50% della CPT",
+   "Circa il 25% della CPT",
+   "Circa il 70% della CPT",
+   "Circa il 35% della CPT"
+  ],
+  [
+   "No, mai",
+   "Solo da AIDA4",
+   "Solo in piscina, con un istruttore",
+   "Solo in FIM sopra i 10 m"
+  ],
+  [
+   "5–7 litri",
+   "4–5 litri",
+   "7–9 litri",
+   "3–5 litri"
+  ],
+  [
+   "Una vera inspirazione completa, e ridurre il VR allungando il diaframma",
+   "La carpa per allungare i polmoni, e ridurre il VR allungando il diaframma",
+   "Una vera inspirazione completa, e aumentare il VR con allungamenti dei polmoni",
+   "Carpa ogni giorno, e allungamenti a polmoni pieni"
+  ],
+  [
+   "Lasciando che il respiro si assesti da solo al volume corrente",
+   "Un po' più profondo del volume corrente, lentamente",
+   "Con respiri lenti e completi, riempiendo del tutto i polmoni",
+   "Un po' più veloce del normale per abbassare la CO₂"
+  ],
+  [
+   "Il volume di un gas è inversamente proporzionale alla pressione assoluta",
+   "Il volume di un gas è proporzionale alla pressione assoluta",
+   "Il volume di un gas è inversamente proporzionale alla profondità in metri",
+   "La pressione di un gas è proporzionale alla temperatura"
+  ],
+  [
+   "Una pressione sul torace: «l'elefante che ti cammina sul petto»",
+   "Uno stimolo a respirare improvviso e forte sul fondo",
+   "Pressione dietro gli occhi e nei seni",
+   "Fastidio alla gola quando provi a compensare"
+  ],
+  [
+   "Piano e con fluidità, controllando la velocità, adattandoti in settimane e mesi",
+   "Piano e con fluidità, aggiungendo circa 5 m a ogni sessione",
+   "In caduta libera a tutta velocità, adattandoti in poche settimane",
+   "Solo dopo la carpa, così l'aria in più protegge i polmoni"
+  ],
+  [
+   "La profondità dove la compressione dei polmoni si avvicina al VR e la compensazione istintiva smette di funzionare",
+   "La profondità dove la Valsalva smette di funzionare, circa 10 m per quasi tutti",
+   "La profondità dove il blood shift inizia a riempire i polmoni di sangue",
+   "La profondità dove inizia la caduta libera e smetti di pinneggiare"
+  ],
+  [
+   "Scendere troppo a fondo, troppo presto",
+   "Virare troppo in fretta in profondità",
+   "Compensare troppo forte con la Valsalva",
+   "Immergersi con troppa zavorra"
+  ],
+  [
+   "Stress o freddo, che impediscono ai muscoli del torace di rilassarsi e allungarsi",
+   "Stanchezza o disidratazione, che rendono il sangue più denso",
+   "Una discesa lenta, che tiene i polmoni compressi più a lungo",
+   "L'iperventilazione, che indebolisce il blood shift"
+  ],
+  [
+   "Come una lesione grave, sempre con un medico specializzato",
+   "Come una lesione grave, ma solo se si vede sangue",
+   "Come un piccolo stiramento, a meno che non duri più di un giorno",
+   "Solo con il riposo: guarisce sempre da solo"
+  ],
+  [
+   "In discesa, per una compressione eccessiva dei polmoni",
+   "In discesa, per aver compensato troppo forte",
+   "In risalita, per l'aria che si espande nei polmoni",
+   "Alla virata, per un arresto brusco"
+  ],
+  [
+   "Tossire un liquido rosa e schiumoso",
+   "Un dolore sordo a un orecchio",
+   "Formicolio a mani e labbra",
+   "Un forte stimolo a respirare in superficie"
+  ],
+  [
+   "Smettere subito di immergersi, anche come compagno, e avviare la procedura di emergenza",
+   "Smettere subito di immergersi, ma continuare a fare da compagno agli altri dalla superficie",
+   "Riposare 30 minuti in barca, poi decidere per il tuffo successivo",
+   "Respirare piano in superficie finché l'oppressione non passa"
+  ],
+  [
+   "Tossire piano, sputare nel palmo e controllare se c'è sangue o schiuma rosa",
+   "Tossire con decisione una volta per liberare le vie aeree, poi cercare sangue",
+   "Evitare di tossire a ogni costo e ingoiare",
+   "Tossire in acqua così il compagno può controllare"
+  ],
+  [
+   "Il liquido nei polmoni ostacola lo scambio di gas; l'O₂ migliora l'ossigenazione",
+   "L'ossigeno accelera la guarigione del tessuto polmonare lesionato",
+   "L'ossigeno elimina l'azoto assorbito durante il tuffo",
+   "L'ossigeno abbassa la CO₂ che si accumula nei polmoni lesionati"
+  ],
+  [
+   "Almeno una settimana, con il via libera medico",
+   "Almeno tre giorni, con il via libera medico",
+   "Almeno una settimana, poi riprendere da dove avevi lasciato",
+   "Almeno un mese, senza bisogno di via libera"
+  ],
+  [
+   "Immergiti rilassato o non immergerti",
+   "Fai sempre la carpa prima dei tuffi profondi",
+   "Scendi più veloce per limitare il tempo vicino al VR",
+   "Fai allungamenti a polmoni pieni prima di ogni tuffo"
+  ],
+  [
+   "Smetti di immergerti ed esci a scaldarti",
+   "Fai qualche tuffo poco profondo per scaldarti",
+   "Resti in superficie e riprendi dopo qualche minuto",
+   "Fai i tuffi successivi meno profondi e più brevi"
+  ],
+  [
+   "Da evitare: è collegato a danni del tessuto polmonare a lungo termine",
+   "Va bene, ma solo sotto gli occhi di un istruttore",
+   "Va fatto solo dopo la sessione di profondità, mai prima",
+   "È sicuro purché ti limiti a 5 carpe"
+  ],
+  [
+   "Ad allungare il diaframma per ridurre il VR",
+   "Ad allungare il diaframma per aumentare il VR",
+   "Ad allungare gli intercostali per aumentare la CPT",
+   "A rilassare la gola prima della Frenzel"
+  ],
+  [
+   "Porti l'ombelico verso la colonna, poi verso l'alto verso il torace",
+   "Spingi l'ombelico in fuori, poi lo porti verso il torace",
+   "Porti l'ombelico dentro, poi lo spingi giù verso il bacino",
+   "Porti l'ombelico verso la colonna, poi inspiri un poco"
+  ],
+  [
+   "Lentamente e con grazia, niente virata a paracadute",
+   "Con una capriola rapida per risparmiare tempo sul fondo",
+   "Lentamente, aprendo le braccia per fermarti come un paracadute",
+   "Afferrando forte il cavo e tirandoti per girare"
+  ],
+  [
+   "3 metri",
+   "2 metri",
+   "5 metri",
+   "4 metri"
+  ],
+  [
+   "Per entrare in modalità apnea e attivare il blood shift",
+   "Per entrare in modalità apnea e alzare la tolleranza alla CO₂",
+   "Per trovare l'AN e abbassare la frequenza cardiaca",
+   "Per allungare i polmoni e aumentare il VR"
+  ]
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "title": "Canard, palmage, virage",
+ "tldr": "Relaxation → inspiration complète → tuba hors de la bouche → pré-équilibrage → canard (s'allonger, se plier, tirer, équilibrer, palmer). Palme depuis les hanches, jambes tendues. Tête neutre. Virage en culbute avant. Une fois viré, remonte jusqu'au bout. Glisse les derniers mètres.",
+ "src": "Manuel ch. 6",
+ "numbers": [
+  [
+   "~5 m",
+   "La profondeur où peut t'emmener un bon canard avant de palmer"
+  ],
+  [
+   "5 + 5",
+   "5 étapes de préparation, 5 étapes de canard"
+  ],
+  [
+   "1 traction",
+   "Traction franche mais douce sur le câble après le virage"
+  ]
+ ],
+ "points": [
+  "<b>Préparation :</b> relaxation → une inspiration complète → <b>tuba hors de la bouche</b> → <b>pré-équilibrage</b> → canard.",
+  "<b>Canard :</b> 1) allonge-toi en surface 2) plie-toi à la taille (90°) 3) traction de bras en brasse jusqu'aux cuisses 4) équilibre 5) palme (une fois les palmes sous l'eau).",
+  "Pourquoi pré-équilibrer : un bon canard t'emmène à <b>~5 m</b> avant de palmer, et tes mains sont occupées par la traction, donc impossible d'équilibrer en plein mouvement.",
+  "Tête <b>alignée</b> avec le corps, regard vers le bas, le long du câble, jamais vers là où tu vas.",
+  "Le <b>palmage</b> part des <b>hanches</b> (fléchisseurs vers l'avant, fessiers vers l'arrière), jambes presque tendues. Erreur classique : le <b>pédalage</b> (depuis le genou). Garde-le symétrique.",
+  "Développe force et souplesse des fléchisseurs de hanche avec du <b>travail en salle + de l'entraînement en piscine (apnée dynamique)</b>.",
+  "<b>Pendant la descente :</b> hydrodynamisme, équilibrage, relaxation. Le coude de la main qui pince reste près de la poitrine.",
+  "<b>Virage :</b> attrape le câble <b>pouce vers le haut</b>, <b>culbute avant</b> (sans cambrer le dos ni bomber la poitrine), laisse passer ton corps, <b>une traction</b>, puis palme vers le haut.",
+  "Tu as viré tôt et ton oreille passe soudain ? <b>Ne redescends pas.</b> Termine la remontée.",
+  "<b>Flottabilité (Archimède) :</b> flottant en haut, plus lourd quand la combi et le corps se compriment. Palme fort pour quitter la surface et décoller du fond, relâche au milieu, <b>glisse</b> les derniers mètres. Ne bascule pas la tête en arrière pour regarder en haut : ça freine beaucoup.",
+  "Surface : attrape la bouée, ≥3 respirations de récupération, <b>signe OK</b> (cercle pouce + index). Le <b>pouce levé</b> en plongée = « je veux remonter »."
+ ],
+ "traps": [
+  "« On palme juste après s'être plié. » Non : traction de bras, équilibrage, puis palmage une fois les palmes sous l'eau.",
+  "« Pouce levé veut dire ça va. » Non : ça veut dire « on remonte ». Utilise le signe OK."
+ ],
+ "qs": [
+  {
+   "q": "Quelle est la bonne séquence de préparation avant un canard ?",
+   "a": [
+    "Relaxation → inspiration complète → tuba hors de la bouche → pré-équilibrage → canard",
+    "Inspiration complète → relaxation → pré-équilibrage → tuba hors de la bouche → canard",
+    "Tuba hors de la bouche → relaxation → canard → inspiration complète",
+    "Pré-équilibrage → hyperventilation → inspiration complète → canard"
+   ],
+   "e": "Relaxe-toi, inspire, retire le tuba, équilibre une fois en surface, et c'est parti."
+  },
+  {
+   "q": "Pourquoi pré-équilibrer en surface ?",
+   "a": [
+    "Un bon canard peut t'emmener à ~5 m avant de palmer, et tes mains sont occupées",
+    "Ça remplace l'équilibrage pendant la descente",
+    "Ça pousse plus d'O₂ dans le sang",
+    "Ce n'est utile qu'avec une cagoule"
+   ],
+   "e": "Ça te donne une marge pour que les premiers mètres ne fassent pas mal."
+  },
+  {
+   "q": "Quelle est la bonne séquence du canard ?",
+   "a": [
+    "S'allonger → se plier à la taille → traction de bras → équilibrer → palmer",
+    "Se plier → palmer → traction de bras → équilibrer",
+    "Traction de bras → s'allonger → palmer → se plier",
+    "Palmer → se plier → équilibrer → traction de bras"
+   ],
+   "e": "Fais-le en un seul mouvement fluide, sans pause."
+  },
+  {
+   "q": "Quand commencer à palmer pendant un canard ?",
+   "a": [
+    "Après la traction de bras et l'équilibrage, une fois vertical avec les palmes sous l'eau",
+    "Juste après s'être plié à la taille",
+    "Avant de se plier, à fond",
+    "Seulement après 5 m"
+   ],
+   "e": "Palmer avec les palmes en l'air ne sert à rien."
+  },
+  {
+   "q": "D'où doit partir un bon palmage ?",
+   "a": [
+    "Des hanches",
+    "Des genoux",
+    "Des chevilles",
+    "Du bas du dos"
+   ],
+   "e": "Les fléchisseurs de hanche amènent la jambe vers l'avant, les fessiers la ramènent. Le reste de la jambe transmet le mouvement."
+  },
+  {
+   "q": "Qu'est-ce que le « pédalage » ?",
+   "a": [
+    "Une erreur classique : palmer depuis le genou au lieu de la hanche",
+    "Une technique avancée en monopalme",
+    "Le bon palmage pour les palmes courtes",
+    "Une technique de sauvetage"
+   ],
+   "e": "Jambes, genoux, chevilles et pieds doivent rester presque tendus."
+  },
+  {
+   "q": "Sur quelles trois choses te concentrer pendant la descente ?",
+   "a": [
+    "Hydrodynamisme, équilibrage, relaxation",
+    "Vitesse, profondeur, temps",
+    "Regarder le fond, palmer fort, compter",
+    "Expirer, tirer sur le câble, respirer"
+   ],
+   "e": "Vois la descente comme une statique, plus le palmage et l'équilibrage."
+  },
+  {
+   "q": "Pendant la descente, où regarder ?",
+   "a": [
+    "Droit devant le long du câble, la tête alignée avec le corps",
+    "Vers le fond où tu vas",
+    "Vers la surface",
+    "De chaque côté, pour les poissons"
+   ],
+   "e": "Les apnéistes ne regardent jamais là où ils vont. Regarder en bas ou en haut freine et crispe la nuque."
+  },
+  {
+   "q": "Comment attraper le câble pour le virage au fond ?",
+   "a": [
+    "Pouce vers le haut, vers le ciel",
+    "Pouce vers le bas",
+    "À deux mains, paumes jointes",
+    "En enroulant la corde autour du poignet"
+   ],
+   "e": "Pouce vers le haut, tu peux culbuter vers l'avant sans te tordre le bras."
+  },
+  {
+   "q": "Pourquoi un virage en culbute avant ?",
+   "a": [
+    "Il évite de cambrer le dos ou de trop ouvrir la poitrine, ce qui peut blesser en profondeur",
+    "Il est plus rapide",
+    "C'est obligatoire en compétition",
+    "Il aide à équilibrer"
+   ],
+   "e": "Protège tes poumons et ton dos en profondeur."
+  },
+  {
+   "q": "Après le virage, comment démarrer la remontée ?",
+   "a": [
+    "Laisser le corps dépasser le point de prise, donner une traction franche mais douce, puis palmer",
+    "Tirer main sur main sur 5 m",
+    "Palmer tout de suite sans tirer",
+    "Tirer fort plusieurs fois"
+   ],
+   "e": "Une traction, tu lâches, puis tu palmes."
+  },
+  {
+   "q": "Tu as viré tôt à cause de tes oreilles. En remontant, une oreille passe soudain. Faut-il redescendre ?",
+   "a": [
+    "Non, une fois viré, tu remontes jusqu'à la surface",
+    "Oui, profites-en",
+    "Oui, mais seulement 2–3 m",
+    "Seulement si ton binôme est d'accord par signe"
+   ],
+   "e": "Les changements de direction brusques risquent de te blesser, allongent la plongée, cassent ta concentration et désorientent ton binôme."
+  },
+  {
+   "q": "Pourquoi te sens-tu plus lourd en descendant ?",
+   "a": [
+    "Le corps et la combinaison se compriment et déplacent moins d'eau, donc tu flottes moins",
+    "L'eau devient plus dense",
+    "La ceinture de lest devient plus lourde",
+    "Tes poumons se remplissent de vapeur d'eau"
+   ],
+   "e": "Archimède : moins de volume déplacé = moins de flottabilité."
+  },
+  {
+   "q": "À quel moment de la plongée faut-il palmer le plus fort ?",
+   "a": [
+    "Pour quitter la surface et décoller du fond",
+    "Au milieu de la descente",
+    "Dans les 5 derniers mètres avant la surface",
+    "Régulièrement tout du long"
+   ],
+   "e": "Tu flottes le plus en haut et tu es le plus lourd au fond. Relâche entre les deux et glisse les derniers mètres."
+  },
+  {
+   "q": "Basculer la tête en arrière pour regarder en haut pendant la remontée…",
+   "a": [
+    "Augmente nettement la résistance à l'avancement",
+    "T'aide à remonter plus vite",
+    "Est nécessaire pour vérifier ton binôme",
+    "Aide à équilibrer"
+   ],
+   "e": "Garde la tête alignée. Tu sais où est la surface."
+  },
+  {
+   "q": "À quoi ressemble le signe OK et que veut-il dire ?",
+   "a": [
+    "Pouce et index en cercle, les autres doigts tendus : « je vais bien »",
+    "Pouce levé : « je vais bien »",
+    "Main à plat qui s'agite : « je vais bien »",
+    "Index pointé vers le haut : « je remonte »"
+   ],
+   "e": "En plongée, le pouce levé veut dire « je veux remonter » ou « on remonte »."
+  },
+  {
+   "q": "Comment développer la force et la souplesse des fléchisseurs de hanche pour le palmage ?",
+   "a": [
+    "Travail en salle plus entraînement en piscine (apnée dynamique)",
+    "Seulement des plongées en profondeur en milieu naturel",
+    "Courir de longues distances",
+    "Des tables d'apnée statique"
+   ],
+   "e": "L'apnée dynamique en piscine est l'outil de référence pour travailler la technique."
+  }
+ ],
+ "hard": [
+  [
+   "Relaxation → inspiration complète → tuba hors de la bouche → pré-équilibrage → canard",
+   "Relaxation → tuba hors de la bouche → inspiration complète → pré-équilibrage → canard",
+   "Relaxation → inspiration complète → pré-équilibrage → tuba hors de la bouche → canard",
+   "Inspiration complète → relaxation → tuba hors de la bouche → pré-équilibrage → canard"
+  ],
+  [
+   "Un bon canard peut t'emmener à ~5 m avant de palmer, et tes mains sont occupées",
+   "Ça permet de sauter les deux premiers équilibrages de la descente",
+   "Ça laisse aux trompes d'Eustache le temps de s'ouvrir avant que la pression monte",
+   "Ça vérifie que ton masque est étanche avant de quitter la surface"
+  ],
+  [
+   "S'allonger → se plier à la taille → traction de bras → équilibrer → palmer",
+   "S'allonger → traction de bras → se plier à la taille → équilibrer → palmer",
+   "Se plier à la taille → s'allonger → traction de bras → palmer → équilibrer",
+   "S'allonger → se plier à la taille → équilibrer → palmer → traction de bras"
+  ],
+  [
+   "Après la traction de bras et l'équilibrage, une fois vertical avec les palmes sous l'eau",
+   "Juste après la traction de bras, pendant que les jambes montent encore",
+   "Dès que la tête est sous l'eau, pour faire descendre les jambes",
+   "Après les 2–3 premiers mètres, une fois que tu te sens neutre"
+  ],
+  [
+   "Des hanches",
+   "Des genoux",
+   "Des hanches et des genoux à parts égales",
+   "Du bas du dos"
+  ],
+  [
+   "Une erreur classique : palmer depuis le genou au lieu de la hanche",
+   "Une erreur classique : palmer depuis la hanche, jambes tendues",
+   "Un exercice pour renforcer les fléchisseurs de hanche en piscine",
+   "Le bon palmage dans les derniers mètres avant la surface"
+  ],
+  [
+   "Hydrodynamisme, équilibrage, relaxation",
+   "Hydrodynamisme, vitesse, relaxation",
+   "Équilibrage, compter, relaxation",
+   "Hydrodynamisme, équilibrage, palmer fort"
+  ],
+  [
+   "Droit devant le long du câble, la tête alignée avec le corps",
+   "Légèrement vers le bas, vers les mètres de câble suivants",
+   "Vers le fond, pour voir ce qui arrive",
+   "Tes mains sur le câble"
+  ],
+  [
+   "Pouce vers le haut, vers le ciel",
+   "Pouce vers le bas, vers le fond",
+   "Paume vers toi, doigts autour du câble",
+   "À deux mains, l'une au-dessus de l'autre"
+  ],
+  [
+   "Il évite de cambrer le dos ou de trop ouvrir la poitrine, ce qui peut blesser en profondeur",
+   "Il garde la tête haute pour que les trompes d'Eustache restent ouvertes au fond",
+   "C'est le virage le plus rapide, ce qui économise l'oxygène en profondeur",
+   "Il garde les yeux sur le câble pour ne jamais le perdre"
+  ],
+  [
+   "Laisser le corps dépasser le point de prise, donner une traction franche mais douce, puis palmer",
+   "Donner deux tractions franches pour prendre de la vitesse, puis palmer",
+   "Pousser sur la plaque de fond avec la main, puis palmer fort",
+   "Palmer tout de suite sans toucher le câble : une traction gaspille de l'O₂"
+  ],
+  [
+   "Non, une fois viré, tu remontes jusqu'à la surface",
+   "Oui, mais seulement de quelques mètres, pour rééquilibrer",
+   "Oui, si tu te sens encore bien et qu'il te reste de l'air",
+   "Seulement après un signe clair à ton binôme en surface"
+  ],
+  [
+   "Le corps et la combinaison se compriment et déplacent moins d'eau, donc tu flottes moins",
+   "Le corps et la combinaison se compriment, donc tu pèses vraiment plus",
+   "Tes poumons se compriment, donc l'eau devient plus dense autour de toi",
+   "L'eau devient plus dense avec la profondeur et te pousse davantage vers le bas"
+  ],
+  [
+   "Pour quitter la surface et décoller du fond",
+   "Au début de la descente et dans les 10 derniers mètres",
+   "Au milieu de la descente et de la remontée",
+   "Régulièrement pendant toute la plongée"
+  ],
+  [
+   "Augmente nettement la résistance à l'avancement",
+   "Réduit légèrement la résistance à l'avancement",
+   "T'aide à vérifier ton binôme",
+   "T'aide à équilibrer pendant la remontée"
+  ],
+  [
+   "Pouce et index en cercle, les autres doigts tendus : « je vais bien »",
+   "Pouce et index en cercle, les autres doigts tendus : « prêt à plonger »",
+   "Pouce levé, les autres doigts fermés en poing : « je vais bien, tout va bien »",
+   "Pouce et index en cercle, les autres doigts pliés : « je vais bien »"
+  ],
+  [
+   "Travail en salle plus entraînement en piscine (apnée dynamique)",
+   "Seulement de l'entraînement en piscine (apnée dynamique)",
+   "Des tables de statique plus des étirements",
+   "Des plongées en profondeur en milieu naturel avec des palmes longues"
+  ]
+ ]
+}

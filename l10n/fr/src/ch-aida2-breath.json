@@ -1,0 +1,337 @@
+{
+ "title": "Le cycle respiratoire",
+ "tldr": "Quatre phases, à chaque plongée : relaxation → une inspiration complète → apnée → respiration de récupération. Pas de « ventilation » spéciale. Une seule inspiration lente en deux temps. Ne jamais expirer sous l'eau. Finir par 3 respirations de récupération ou plus et un signe OK.",
+ "src": "Manuel ch. 4",
+ "numbers": [
+  [
+   "4",
+   "Phases du cycle respiratoire"
+  ],
+  [
+   "10–15 min",
+   "Étirements et respiration à sec avant d'entrer dans l'eau"
+  ],
+  [
+   "1–2 min",
+   "Relaxation en surface avant chaque plongée"
+  ],
+  [
+   "1",
+   "Inspiration complète : une seule"
+  ],
+  [
+   "≥ 3",
+   "Respirations de récupération, puis le signe OK"
+  ]
+ ],
+ "points": [
+  "<b>Phase de relaxation :</b> respiration abdominale à ton rythme naturel. Ne change ni l'amplitude ni la vitesse. Scan corporel, endroit agréable, etc.",
+  "<b>Une inspiration complète :</b> expire un peu plus que d'habitude → <b>temps 1 le ventre</b> → <b>temps 2 la poitrine</b> (côtes), épaules souples. La relaxation prime sur la capacité. Lentement, lèvres pincées comme avec une paille.",
+  "Puis <b>ferme la glotte</b> et relâche toute tension.",
+  "<b>N'expire jamais sous l'eau.</b> De l'air qui s'échappe = signe classique de syncope. Garde-le jusqu'à la surface.",
+  "<b>L'apnée :</b> profite du début, puis l'envie de respirer arrive (CO₂). Observe-la avec curiosité. Planifie les contractions par petites étapes (« première contraction + compter jusqu'à 10 »).",
+  "L'apnée de loisir <b>ne consiste pas à trouver ta limite</b>. Arrête-toi tant que tu te sens encore bien et maître de toi.",
+  "Une apnée se termine quand tu as <b>récupéré</b>, pas quand tu sors la tête de l'eau.",
+  "<b>Respiration de récupération :</b> expiration passive (tu ouvres, l'air sort) → inspiration rapide, complète et forte (pense « hope ») → courte pause → recommence <b>au moins 3 fois</b> → <b>signe OK</b>.",
+  "Pourquoi passive ? Souffler fort gaspille de l'énergie et rejette l'oxygène encore présent dans tes poumons.",
+  "Pendant la récupération : tiens la bouée ou le bord, ne parle pas, pas de tuba, masque retiré seulement après le OK.",
+  "Fais la respiration de récupération à <b>chaque</b> plongée, même facile : si un jour tu t'approches de l'hypoxie, tu ne pourras plus réfléchir clairement et ton corps passera en pilote automatique.",
+  "Attention si tu t'entraînes à faire plein de respirations de récupération à terre sans apnée avant : au repos, elles deviennent de l'<b>hyperventilation</b> et tu as la tête qui tourne."
+ ],
+ "traps": [
+  "« Prends 3 grandes inspirations avant de plonger pour faire le plein. » Non : une seule inspiration complète, le verre est déjà plein.",
+  "« Souffle fort en sortant pour évacuer le CO₂. » Non : expiration passive, une expiration forte jette de l'O₂ utile."
+ ],
+ "qs": [
+  {
+   "q": "Quelles sont, dans l'ordre, les quatre phases du cycle respiratoire en apnée ?",
+   "a": [
+    "Relaxation → une inspiration complète → apnée → respiration de récupération",
+    "Ventilation → inspiration complète → apnée → expiration",
+    "Hyperventilation → apnée → récupération → relaxation",
+    "Une inspiration complète → relaxation → apnée → respiration de récupération"
+   ],
+   "e": "Relaxation, une inspiration complète, apnée, récupération. À chaque plongée."
+  },
+  {
+   "q": "Une « ventilation » spéciale est-elle nécessaire pour oxygéner le corps avant de plonger ?",
+   "a": [
+    "Non, tu es déjà presque saturé ; le but, c'est la relaxation",
+    "Oui, au moins 2 minutes de respiration profonde",
+    "Oui, mais seulement pour la profondeur",
+    "Seulement pour l'apnée statique"
+   ],
+   "e": "Au repos tu es déjà à 96–99 %. La préparation sert à la relaxation physique et mentale et à la concentration."
+  },
+  {
+   "q": "Comment respirer pendant la phase de relaxation dans l'eau ?",
+   "a": [
+    "Respiration abdominale à ton rythme naturel, sans changer l'amplitude ni la vitesse",
+    "De grandes inspirations thoraciques pour étirer les poumons",
+    "Des respirations rapides et superficielles pour rester alerte",
+    "De longues expirations forcées pour évacuer le CO₂"
+   ],
+   "e": "Fais confiance à ton corps. Changer volontairement l'amplitude ou la fréquence glisse facilement vers la surventilation."
+  },
+  {
+   "q": "Combien de temps te relaxer en surface avant chaque plongée ?",
+   "a": [
+    "Environ 1–2 minutes",
+    "Environ 10 secondes",
+    "Au moins 10 minutes",
+    "Exactement 5 minutes"
+   ],
+   "e": "1–2 minutes dans l'eau avant chaque plongée. Les 10–15 minutes, c'est l'étirement et la respiration à sec avant la séance."
+  },
+  {
+   "q": "Dans quel ordre se font les deux temps de l'inspiration complète ?",
+   "a": [
+    "D'abord le ventre, puis la poitrine",
+    "D'abord la poitrine, puis le ventre",
+    "D'abord les épaules, puis le ventre",
+    "Ventre et poitrine exactement en même temps"
+   ],
+   "e": "Remplis le bas des poumons avec le diaphragme, puis ouvre les côtes. Commence par une expiration un peu plus profonde pour faire de la place."
+  },
+  {
+   "q": "Quelle est la priorité quand tu prends ton inspiration complète ?",
+   "a": [
+    "La relaxation avant la capacité",
+    "Le volume maximum, quoi qu'il en coûte",
+    "La vitesse : inspirer en moins d'une seconde",
+    "Lever les épaules pour remplir le haut des poumons"
+   ],
+   "e": "Ne force pas le dernier peu d'air si ça crée de la tension. Tu n'as pas besoin de chaque goutte pour des plongées de loisir."
+  },
+  {
+   "q": "Combien d'inspirations complètes prends-tu avant l'apnée ?",
+   "a": [
+    "Une",
+    "Trois",
+    "Autant que tu veux",
+    "Cinq, pour saturer"
+   ],
+   "e": "Une seule. Plus de grandes inspirations ne stockent pas plus d'oxygène et mènent à l'hyperventilation."
+  },
+  {
+   "q": "Après ton inspiration complète, que fermes-tu pour garder l'air ?",
+   "a": [
+    "La glotte",
+    "Les lèvres",
+    "Le nez",
+    "Les trompes d'Eustache"
+   ],
+   "e": "Ferme la glotte (au niveau des cordes vocales), puis relâche toute tension dans les muscles respiratoires."
+  },
+  {
+   "q": "Pourquoi ne jamais expirer pendant une apnée ?",
+   "a": [
+    "Perdre de l'air est un signe classique de syncope, ton binôme le lira comme un danger",
+    "Ça rend l'équilibrage plus difficile",
+    "Ça augmente ta flottabilité",
+    "C'est seulement une règle de compétition"
+   ],
+   "e": "Garde l'air jusqu'à la surface. Les exceptions sont des exercices précis convenus avant avec l'instructeur et le binôme."
+  },
+  {
+   "q": "Quand une apnée se termine-t-elle vraiment ?",
+   "a": [
+    "Quand tu as repris ta respiration (récupération faite)",
+    "Quand ta tête sort de l'eau",
+    "Quand tu attrapes la bouée",
+    "Quand tu retires ton masque"
+   ],
+   "e": "La fin de la plongée est le moment le plus risqué. C'est fini quand tu as récupéré, pas quand tu sors la tête de l'eau."
+  },
+  {
+   "q": "Quelle est la bonne technique de respiration de récupération ?",
+   "a": [
+    "Expiration passive, puis inspiration rapide, forte et complète, répétées au moins 3 fois",
+    "Expiration forcée, puis inspiration lente, 3 fois",
+    "Respirer normalement dans le tuba",
+    "Une grande expiration, puis retenir sa respiration"
+   ],
+   "e": "Ouvre et laisse sortir l'air passivement, puis inspire vite et à fond (pense « hope »), courte pause, recommence au moins 3 fois, puis le signe OK."
+  },
+  {
+   "q": "Pourquoi l'expiration de récupération est-elle passive plutôt que forcée ?",
+   "a": [
+    "Une expiration forte gaspille de l'énergie et rejette l'oxygène encore dans tes poumons",
+    "C'est plus rapide",
+    "Ça aide à équilibrer les oreilles",
+    "Ça empêche l'eau d'entrer dans le tuba"
+   ],
+   "e": "Tu dois juste faire de la place pour de l'air frais, pas vider tes poumons."
+  },
+  {
+   "q": "Nombre minimum de respirations de récupération avant le signe OK ?",
+   "a": [
+    "3",
+    "1",
+    "5",
+    "10"
+   ],
+   "e": "Au moins trois, et autant que nécessaire."
+  },
+  {
+   "q": "Juste après être sorti de l'eau, tu dois…",
+   "a": [
+    "Tenir la bouée, faire ta respiration de récupération, le signe OK, puis parler ou retirer ton masque",
+    "Retirer d'abord ton masque, puis respirer",
+    "Raconter tout de suite ta plongée à ton binôme",
+    "Remettre ton tuba et te reposer face dans l'eau"
+   ],
+   "e": "La récupération d'abord. Aucun effort inutile (tiens la bouée), pas de parole, pas de tuba. Masque retiré seulement après le OK."
+  },
+  {
+   "q": "Pourquoi faire de la respiration de récupération une habitude, même après une plongée facile ?",
+   "a": [
+    "Si un jour tu approches de l'hypoxie, ton corps le fera automatiquement même si tu ne peux plus réfléchir clairement",
+    "Ça impressionne l'instructeur",
+    "Ce n'est exigé qu'en compétition",
+    "Ça réchauffe"
+   ],
+   "e": "Proche de l'hypoxie, tu agis en pilote automatique. Entraîne ce pilote automatique."
+  },
+  {
+   "q": "Pourquoi faire attention en t'entraînant à faire beaucoup de respirations de récupération à terre sans apnée avant ?",
+   "a": [
+    "Tu peux facilement hyperventiler et avoir la tête qui tourne",
+    "Ça abîme le diaphragme",
+    "Ça réduit définitivement la tolérance au CO₂",
+    "AIDA l'interdit"
+   ],
+   "e": "Au repos, ton corps n'a pas besoin de ces grandes inspirations, elles deviennent donc de la surventilation."
+  },
+  {
+   "q": "Le but de l'apnée de loisir, c'est…",
+   "a": [
+    "Profiter des sensations et agrandir peu à peu ta zone de confort",
+    "Trouver ta limite absolue à chaque séance",
+    "Atteindre le premier signe d'hypoxie",
+    "Battre ton record à chaque plongée"
+   ],
+   "e": "Repousse ta limite sans jamais t'en approcher. Les chiffres viennent en bonus."
+  },
+  {
+   "q": "Une bonne façon de progresser avec les contractions, c'est…",
+   "a": [
+    "Planifier de petites étapes (par ex. première contraction + compter jusqu'à 10) et s'arrêter au plan",
+    "Tenir jusqu'à ne plus pouvoir",
+    "Les ignorer complètement et se concentrer sur le temps",
+    "Expirer un peu à chaque contraction"
+   ],
+   "e": "Prouve-toi à chaque étape que tout va bien, puis ajoute un peu. Ne laisse jamais ça devenir un combat."
+  }
+ ],
+ "hard": [
+  [
+   "Relaxation → une inspiration complète → apnée → respiration de récupération",
+   "Relaxation → ventilation → inspiration complète → apnée → récupération",
+   "Une inspiration complète → relaxation → apnée → respiration de récupération",
+   "Relaxation → inspiration complète → apnée → expiration passive"
+  ],
+  [
+   "Non, tu es déjà presque saturé ; le but, c'est la relaxation",
+   "Oui, une courte : environ 30 secondes d'inspirations lentes et profondes",
+   "Seulement pour la profondeur, pour charger de l'oxygène en plus",
+   "Non, mais quelques grandes inspirations aident à baisser le rythme cardiaque"
+  ],
+  [
+   "Respiration abdominale à ton rythme naturel, sans changer l'amplitude ni la vitesse",
+   "Respiration abdominale, un peu plus lente et profonde que d'habitude",
+   "Respiration thoracique lente pour étirer les poumons avant la plongée",
+   "Des expirations deux fois plus longues que les inspirations pour baisser le CO₂"
+  ],
+  [
+   "Environ 1–2 minutes",
+   "Environ 30 secondes",
+   "Environ 3–5 minutes",
+   "Jusqu'à ce que ton cœur passe sous 60"
+  ],
+  [
+   "D'abord le ventre, puis la poitrine",
+   "D'abord la poitrine, puis le ventre",
+   "D'abord le ventre, puis la poitrine, puis les épaules",
+   "Ventre et poitrine ensemble, en un seul mouvement"
+  ],
+  [
+   "La relaxation avant la capacité",
+   "La capacité avant la relaxation",
+   "La vitesse avant la capacité",
+   "Remplir d'abord le haut des poumons"
+  ],
+  [
+   "Une",
+   "Deux",
+   "Trois",
+   "Une, plus un petit complément"
+  ],
+  [
+   "La glotte",
+   "Le voile du palais",
+   "Les lèvres",
+   "L'épiglotte"
+  ],
+  [
+   "Perdre de l'air est un signe classique de syncope, ton binôme le lira comme un danger",
+   "Ça réduit ta flottabilité, donc la remontée devient bien plus dure",
+   "Ça augmente le risque d'œdème pulmonaire à la descente",
+   "Ça accélère la montée du CO₂, donc la première contraction arrive tôt"
+  ],
+  [
+   "Quand tu as repris ta respiration (récupération faite)",
+   "Quand ta tête sort de l'eau et que tu expires",
+   "Quand tu fais le signe OK après la plongée",
+   "Quand tu prends ta première respiration de récupération"
+  ],
+  [
+   "Expiration passive, puis inspiration rapide, forte et complète, répétées au moins 3 fois",
+   "Expiration forte, puis inspiration rapide et complète, répétées au moins 3 fois",
+   "Expiration passive, puis inspiration lente et profonde, répétées au moins 3 fois",
+   "Expiration passive, puis inspiration rapide et complète, faite une seule fois avant le OK"
+  ],
+  [
+   "Une expiration forte gaspille de l'énergie et rejette l'oxygène encore dans tes poumons",
+   "Une expiration forte fait baisser trop vite la pression dans les poumons",
+   "Une expiration passive garde du CO₂ pour déclencher l'inspiration suivante",
+   "Une expiration passive garde les voies respiratoires fermées à l'eau"
+  ],
+  [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  [
+   "Tenir la bouée, faire ta respiration de récupération, le signe OK, puis parler ou retirer ton masque",
+   "Respiration de récupération, retirer le masque, signe OK, puis tenir la bouée",
+   "Tenir la bouée, signe OK, puis respiration de récupération et parler",
+   "Respiration de récupération, parler à ton binôme, puis signe OK"
+  ],
+  [
+   "Si un jour tu approches de l'hypoxie, ton corps le fera automatiquement même si tu ne peux plus réfléchir clairement",
+   "Elle évacue plus vite le CO₂ après chaque plongée, donc tu peux replonger bien plus tôt",
+   "Elle entraîne le diaphragme pour que les contractions arrivent plus tard sur les plongées profondes",
+   "Elle garde le cœur lent entre les plongées, ce qui économise l'oxygène pour la suivante"
+  ],
+  [
+   "Tu peux facilement hyperventiler et avoir la tête qui tourne",
+   "Ça t'habitue à expirer trop fort",
+   "Tu perds l'habitude du signe OK",
+   "Ça réduit ta tolérance au CO₂ avec le temps"
+  ],
+  [
+   "Profiter des sensations et agrandir peu à peu ta zone de confort",
+   "Atteindre ta première contraction à chaque apnée",
+   "Te rapprocher peu à peu de ta limite à chaque séance",
+   "Tenir un peu plus longtemps qu'à la séance précédente"
+  ],
+  [
+   "Planifier de petites étapes (par ex. première contraction + compter jusqu'à 10) et s'arrêter au plan",
+   "Planifier de petites étapes, et continuer si l'apnée se passe encore bien",
+   "Tenir jusqu'à ce que les contractions deviennent fortes, puis remonter",
+   "Noter quand elles commencent et viser à les retarder à chaque séance"
+  ]
+ ]
+}

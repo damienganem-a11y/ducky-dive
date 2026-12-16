@@ -1,0 +1,313 @@
+{
+ "title": "Fisiología: el CO₂ manda",
+ "tldr": "Las ganas de respirar vienen de la subida del CO₂, no de la bajada del O₂. El CO₂ es tu indicador de alerta temprana. Hiperventilar apaga el indicador sin añadir combustible, y así es como la gente sufre un síncope sin aviso.",
+ "src": "Manual cap. 3",
+ "numbers": [
+  [
+   "96–99 %",
+   "Saturación normal de O₂ en sangre en reposo: ya está lleno"
+  ],
+  [
+   "~30 000",
+   "Bronquiolos por pulmón"
+  ],
+  [
+   "0 O₂ extra",
+   "Lo que la hiperventilación añade a tus reservas"
+  ]
+ ],
+ "points": [
+  "<b>Recorrido del aire:</b> nariz/boca → tráquea → 2 bronquios → bronquiolos → <b>alvéolos</b> (donde ocurre el intercambio de gases).",
+  "El <b>O₂</b> viaja unido a la <b>hemoglobina</b> (glóbulos rojos). El <b>CO₂</b> viaja sobre todo <b>disuelto en el plasma</b> (como en un refresco).",
+  "<b>Diafragma</b> = músculo principal de la respiración (respiración abdominal). Los intercostales y los músculos accesorios ayudan en las respiraciones grandes.",
+  "<b>Inspirar = activo. Espirar = pasivo</b> cuando estás relajado (simplemente sueltas).",
+  "El CO₂ hace la sangre más ácida (pH más bajo) → quimiorreceptores del tronco encefálico y de los cuerpos aórticos y carotídeos → respiras más.",
+  "<b>Contracciones</b> = músculos respiratorios intentando expulsar el CO₂. Información, no una emergencia, no falta de O₂.",
+  "<b>Analogía:</b> O₂ = el combustible del depósito, CO₂ = el indicador de combustible.",
+  "<b>Hiperventilación</b> = respirar más de lo que tu actividad necesita. Causa n.º 1 de accidentes en apnea recreativa. Sube el pulso, reduce el riego sanguíneo al cerebro y manda la sangre a las extremidades.",
+  "Señales de hiperventilación: hormigueo, mareo, sensación de cabeza ligera, euforia, labios dormidos, sabor metálico, manos semiparalizadas → aborta y relájate hasta que pase.",
+  "¿<b>Oyes respirar a tu compañero</b> por el extremo del tubo antes de bucear? Eso es sobreventilar: recuérdale que se relaje y que alargue la relajación hasta que el sonido desaparezca.",
+  "Formas seguras de bucear más tiempo: <b>tolerancia al CO₂, relajación, técnica</b>.",
+  "Las <b>apneas en seco a solas</b> solo están bien tumbado en una cama o esterilla, sin nada cerca de la cara (ni almohadas ni mantas) y <b>sin pinza de nariz</b>. Cualquier apnea en el agua necesita compañero, también en la bañera."
+ ],
+ "traps": [
+  "«La hiperventilación carga oxígeno extra». FALSO. No puedes llenar un vaso que ya está lleno. Solo baja el CO₂.",
+  "«Las contracciones significan que te estás quedando sin oxígeno». FALSO. Son una señal del CO₂."
+ ],
+ "qs": [
+  {
+   "q": "¿Qué desencadena principalmente las ganas de respirar?",
+   "a": [
+    "La subida del CO₂ en la sangre",
+    "La bajada del O₂ en la sangre",
+    "La reducción del volumen pulmonar",
+    "La subida del nitrógeno"
+   ],
+   "e": "La respiración se regula sobre todo por el CO₂. Hay sensores de O₂, pero se activan mucho más tarde, cerca de tu límite."
+  },
+  {
+   "q": "¿Dónde ocurre el intercambio de gases en los pulmones?",
+   "a": [
+    "En los alvéolos",
+    "En la tráquea",
+    "En los bronquios",
+    "En el diafragma"
+   ],
+   "e": "Los alvéolos (las «hojas» del árbol bronquial) intercambian CO₂ y O₂ con los capilares."
+  },
+  {
+   "q": "¿En qué orden recorre el aire las vías respiratorias al inspirar?",
+   "a": [
+    "Boca/nariz → tráquea → bronquios → bronquiolos → alvéolos",
+    "Boca/nariz → bronquios → tráquea → alvéolos → bronquiolos",
+    "Boca/nariz → alvéolos → bronquiolos → bronquios",
+    "Tráquea → boca → bronquiolos → bronquios → alvéolos"
+   ],
+   "e": "Del tubo grande a los sacos diminutos: tráquea, dos bronquios principales, bronquiolos que se ramifican y alvéolos."
+  },
+  {
+   "q": "¿Cómo se transporta la mayor parte del oxígeno en la sangre?",
+   "a": [
+    "Unido a la hemoglobina de los glóbulos rojos",
+    "Disuelto en el plasma",
+    "Almacenado en los alvéolos",
+    "Pegado a moléculas de CO₂"
+   ],
+   "e": "El O₂ va sobre la hemoglobina. El que va sobre todo disuelto en el plasma es el CO₂."
+  },
+  {
+   "q": "¿Cómo circula la mayor parte del CO₂ por el cuerpo?",
+   "a": [
+    "Disuelto en el plasma sanguíneo",
+    "Unido a la hemoglobina",
+    "Almacenado en los músculos",
+    "Llevado por los glóbulos blancos"
+   ],
+   "e": "Como el gas disuelto en una lata de refresco. Hace la sangre más ácida, y tu cerebro lo detecta."
+  },
+  {
+   "q": "¿Cuál es el músculo principal de la respiración?",
+   "a": [
+    "El diafragma",
+    "Los músculos intercostales",
+    "Los abdominales",
+    "El trapecio"
+   ],
+   "e": "El diafragma se aplana al contraerse: mete el aire y empuja la barriga hacia fuera (respiración abdominal)."
+  },
+  {
+   "q": "En una respiración relajada, la espiración debe ser…",
+   "a": [
+    "Pasiva: simplemente sueltas los músculos respiratorios",
+    "Activa: empujas el aire con fuerza",
+    "Solo por la nariz",
+    "Igual de larga que la inspiración"
+   ],
+   "e": "Inspirar es activo; espirar es simplemente soltar."
+  },
+  {
+   "q": "¿Cuál es la saturación de oxígeno típica de una persona sana en reposo?",
+   "a": [
+    "96–99 %",
+    "80–85 %",
+    "70–75 %",
+    "Exactamente 100 %, solo tras una ventilación"
+   ],
+   "e": "Ya estás prácticamente lleno. Por eso no tiene sentido una ventilación especial «para cargar O₂»."
+  },
+  {
+   "q": "Hiperventilar antes de una inmersión…",
+   "a": [
+    "Baja el CO₂ sin añadir O₂ útil, así que pierdes tus señales de aviso",
+    "Aumenta mucho el oxígeno almacenado",
+    "Baja tu pulso y te relaja",
+    "Aumenta el riego sanguíneo al cerebro"
+   ],
+   "e": "Quitas el «indicador» del CO₂ y puedes sufrir un síncope sin aviso. Además, el pulso sube y llega menos sangre al cerebro."
+  },
+  {
+   "q": "¿Cuál NO es un efecto de la hiperventilación?",
+   "a": [
+    "Más oxígeno almacenado para la inmersión",
+    "Pulso más alto",
+    "Menos riego sanguíneo al cerebro",
+    "Más sangre hacia las extremidades"
+   ],
+   "e": "No añade oxígeno útil. Los otros tres son inconvenientes reales y hacen que gastes O₂ más rápido."
+  },
+  {
+   "q": "¿Cuál es, según el manual, la causa más común de accidentes en la apnea recreativa?",
+   "a": [
+    "Sobreventilar (hiperventilación)",
+    "No conseguir compensar",
+    "El agua fría",
+    "Un lastre mal ajustado"
+   ],
+   "e": "Sobreventilar anula los avisos del CO₂ y lleva directamente a síncopes sin aviso."
+  },
+  {
+   "q": "¿Cuál es un síntoma de hiperventilación?",
+   "a": [
+    "Hormigueo en los dedos y entumecimiento alrededor de la boca",
+    "Contracciones fuertes del diafragma",
+    "Labios azules y pulso lento",
+    "Unas ganas fuertes de respirar"
+   ],
+   "e": "También: mareo, cabeza ligera, euforia, sabor metálico, manos semiparalizadas. Si los notas, aborta y relájate."
+  },
+  {
+   "q": "Oyes claramente a tu compañero respirar por el tubo antes de bucear. Deberías…",
+   "a": [
+    "Recordarle que se relaje y que alargue la relajación hasta que el sonido desaparezca",
+    "Dejarle ir, significa que está bien oxigenado",
+    "Decirle que respire más rápido para terminar la ventilación",
+    "Hacerle la señal de OK"
+   ],
+   "e": "Una respiración audible es una señal de alarma de sobreventilación."
+  },
+  {
+   "q": "¿Qué son las contracciones durante una apnea?",
+   "a": [
+    "Movimientos involuntarios de los músculos respiratorios que intentan expulsar el CO₂",
+    "Una señal de oxígeno peligrosamente bajo",
+    "Calambres por el agua fría",
+    "Una señal de que debes subir de inmediato"
+   ],
+   "e": "Son información del centro respiratorio de tu cerebro, no una alarma. Relájate con ellas."
+  },
+  {
+   "q": "En la analogía del coche, el CO₂ es…",
+   "a": [
+    "El indicador de combustible",
+    "El combustible del depósito",
+    "El motor",
+    "Los frenos"
+   ],
+   "e": "O₂ = el combustible que no ves. CO₂ = el indicador que lees para saber cuándo parar."
+  },
+  {
+   "q": "¿Qué tres cosas alargan tus inmersiones de forma segura?",
+   "a": [
+    "Tolerancia al CO₂, relajación, técnica",
+    "Hiperventilación, gran inspiración, velocidad",
+    "Más lastre, aletas más largas, más respiraciones",
+    "Forzar más allá de las contracciones, fuerza de voluntad, velocidad"
+   ],
+   "e": "Acostúmbrate al CO₂ y gasta menos O₂ con relajación y una técnica eficiente."
+  },
+  {
+   "q": "Practicar apneas en seco a solas en casa es aceptable si…",
+   "a": [
+    "Estás tumbado en una cama o esterilla, sin almohadas cerca, y sin pinza de nariz",
+    "Estás sentado en una silla con pinza de nariz",
+    "Lo haces en la bañera con alguien en la habitación de al lado",
+    "Lo cronometras con un temporizador junto a la bañera"
+   ],
+   "e": "En seco y tumbado con las vías respiratorias despejadas está bien a solas. Cualquier apnea en el agua necesita compañero, también en la bañera."
+  }
+ ],
+ "hard": [
+  [
+   "La subida del CO₂ en la sangre",
+   "La bajada del O₂ en la sangre",
+   "La subida de la acidez por el ácido láctico",
+   "La reducción del volumen pulmonar en profundidad"
+  ],
+  [
+   "En los alvéolos",
+   "En los bronquiolos",
+   "En los capilares de los bronquios",
+   "En las venas pulmonares"
+  ],
+  [
+   "Boca/nariz → tráquea → bronquios → bronquiolos → alvéolos",
+   "Boca/nariz → tráquea → bronquiolos → bronquios → alvéolos",
+   "Boca/nariz → faringe → bronquios → tráquea → alvéolos",
+   "Boca/nariz → laringe → bronquiolos → tráquea → alvéolos"
+  ],
+  [
+   "Unido a la hemoglobina de los glóbulos rojos",
+   "Disuelto en el plasma y liberado en los tejidos",
+   "Unido a la mioglobina de los glóbulos rojos",
+   "Como bicarbonato en el plasma"
+  ],
+  [
+   "Disuelto en el plasma sanguíneo",
+   "Unido a la hemoglobina de los glóbulos rojos",
+   "Unido a la mioglobina de los músculos",
+   "Almacenado en los alvéolos hasta la espiración"
+  ],
+  [
+   "El diafragma",
+   "Los intercostales externos",
+   "Los abdominales",
+   "Los intercostales internos"
+  ],
+  [
+   "Pasiva: simplemente sueltas los músculos respiratorios",
+   "Activa: un empuje suave con los abdominales",
+   "Pasiva al principio y luego activa para vaciar los pulmones",
+   "El doble de larga que la inspiración, controlada"
+  ],
+  [
+   "96–99 %",
+   "90–94 %",
+   "88–92 %",
+   "100 %, siempre"
+  ],
+  [
+   "Baja el CO₂ sin añadir O₂ útil, así que pierdes tus señales de aviso",
+   "Añade algo de O₂ y baja el CO₂, así que las inmersiones son más largas y seguras",
+   "Sube mucho el O₂ en sangre, lo que retrasa las ganas de respirar",
+   "Baja el CO₂ y el O₂ a la vez, así que las señales de aviso llegan antes"
+  ],
+  [
+   "Más oxígeno almacenado para la inmersión",
+   "Pulso más alto",
+   "Menos riego sanguíneo al cerebro",
+   "Hormigueo en los dedos"
+  ],
+  [
+   "Sobreventilar (hiperventilación)",
+   "Bucear sin compañero",
+   "Forzar más allá de las contracciones",
+   "Un lastre mal ajustado en profundidad"
+  ],
+  [
+   "Hormigueo en los dedos y entumecimiento alrededor de la boca",
+   "Contracciones que empiezan antes de lo habitual",
+   "Ganas fuertes de respirar justo después de la inspiración completa",
+   "Pulso más lento y manos calientes"
+  ],
+  [
+   "Recordarle que se relaje y que alargue la relajación hasta que el sonido desaparezca",
+   "Dejarle bucear: una ventilación audible indica buena oxigenación",
+   "Pedirle que vaya más despacio pero con la misma profundidad",
+   "Decirle que haga ya la inspiración completa antes de cansarse"
+  ],
+  [
+   "Movimientos involuntarios de los músculos respiratorios que intentan expulsar el CO₂",
+   "Movimientos involuntarios que avisan de que el oxígeno ya está peligrosamente bajo",
+   "Espasmos involuntarios del diafragma causados por la compresión de los pulmones",
+   "Movimientos voluntarios que debes reprimir para ahorrar oxígeno"
+  ],
+  [
+   "El indicador de combustible",
+   "El combustible del depósito",
+   "La temperatura del motor",
+   "El velocímetro"
+  ],
+  [
+   "Tolerancia al CO₂, relajación, técnica",
+   "Pulmones más grandes, relajación, técnica",
+   "Tolerancia al CO₂, una ventilación más larga, técnica",
+   "Relajación, ignorar las contracciones, técnica"
+  ],
+  [
+   "Estás tumbado en una cama o esterilla, sin almohadas cerca, y sin pinza de nariz",
+   "Estás tumbado en una cama con pinza de nariz para estar relajado",
+   "Estás sentado recto en una silla sin nada cerca de la cara",
+   "Alguien en la habitación de al lado viene a verte cada minuto"
+  ]
+ ]
+}

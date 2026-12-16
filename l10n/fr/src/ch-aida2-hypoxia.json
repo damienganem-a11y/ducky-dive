@@ -1,0 +1,225 @@
+{
+ "title": "Hypoxie : PCM et syncope",
+ "tldr": "Hypoxie = pas assez d'O₂. PCM : la « samba » saccadée, toujours conscient. Syncope : on éteint la lumière. Les deux arrivent surtout en surface ou juste avant, à la fin de la plongée. Les signes d'alerte de l'hypoxie arrivent bien trop tard pour s'y fier. Toute PCM ou syncope = fini pour la journée + comprendre pourquoi.",
+ "src": "Manuel ch. 7.1–7.3",
+ "numbers": [
+  [
+   "Reste de la journée",
+   "Plus de plongée après une PCM ou une syncope (repos ~24 h, envisager un médecin)"
+  ],
+  [
+   "0",
+   "Bénéfice d'entraînement d'une syncope"
+  ]
+ ],
+ "points": [
+  "<b>Hypoxie</b> = O₂ trop bas pour maintenir les fonctions mentales et physiques normales. Le principal risque en apnée, et elle ne devrait pas exister en apnée de loisir.",
+  "<b>PCM (perte de contrôle moteur)</b>, alias <b>« samba »</b> : mouvements saccadés et désordonnés des yeux, de la tête, des membres. Réactivité réduite, <b>pas inconscient</b>. Souvent en surface à la fin d'une plongée. Sévère → impossible de garder les voies respiratoires hors de l'eau.",
+  "<b>Syncope (BO)</b> : perte de connaissance due au manque d'O₂, vers la fin de l'apnée ou juste après. Le cerveau coupe le non-essentiel pour garder l'O₂ pour les organes vitaux. Elle peut arriver dans <b>toutes</b> les disciplines, en piscine aussi.",
+  "<b>Signes d'alerte avant une syncope :</b> sifflements d'oreilles, chaleur (« couverture chaude »), plongée qui semble soudain plus facile, vision en tunnel, pensées floues, picotements (« fourmis »).",
+  "Ils arrivent <b>tout près</b> de la syncope et sont subtils. Ne t'en sers <b>jamais</b> pour doser une plongée. Si tu les remarques : interromps et préviens ton binôme.",
+  "Causes : hyperventilation, stress, se sentir mal, mauvaise technique (souvent un mélange).",
+  "Après toute PCM ou syncope : <b>arrête pour la journée</b>, repose-toi (~24 h), envisage un médecin, <b>analyse pourquoi</b> avec un instructeur.",
+  "Une syncope n'a <b>aucun bénéfice d'entraînement</b>. Des records ont été battus par des athlètes qui n'ont jamais fait de syncope."
+ ],
+ "traps": [
+  "« De fortes contractions sont un signe d'hypoxie. » Non, c'est le CO₂. Les signes d'hypoxie, ce sont les sifflements, la chaleur, la vision en tunnel…",
+  "« Un apnéiste en PCM est inconscient. » Non : ça, c'est une syncope. PCM = conscient mais en train de perdre le contrôle."
+ ],
+ "qs": [
+  {
+   "q": "Qu'est-ce que l'hypoxie ?",
+   "a": [
+    "Pas assez d'oxygène pour maintenir les fonctions mentales et physiques normales",
+    "Trop de CO₂ dans le sang",
+    "De l'eau qui entre dans les poumons",
+    "Des bulles d'azote dans le sang"
+   ],
+   "e": "C'est le principal risque en apnée. Elle peut mener à une PCM ou à une syncope."
+  },
+  {
+   "q": "Une PCM se caractérise par…",
+   "a": [
+    "Des mouvements saccadés et désordonnés avec une réactivité réduite, mais sans perte de connaissance complète",
+    "Une perte de connaissance complète",
+    "De fortes contractions du diaphragme",
+    "Une douleur aux oreilles en profondeur"
+   ],
+   "e": "Surnommée « samba ». Elle peut passer en quelques secondes ou évoluer en syncope."
+  },
+  {
+   "q": "Quel surnom les apnéistes donnent-ils à la PCM ?",
+   "a": [
+    "La samba",
+    "Le tango",
+    "L'eau peu profonde",
+    "Le tremblement"
+   ],
+   "e": "Parce que les mouvements saccadés ressemblent à une danse désordonnée."
+  },
+  {
+   "q": "Qu'est-ce qu'une syncope (BO) ?",
+   "a": [
+    "Une perte de connaissance due au manque d'oxygène, vers la fin d'une apnée ou juste après",
+    "Un évanouissement dû à l'eau froide",
+    "Une crise de panique sous l'eau",
+    "Une perte de vision due au placage de masque"
+   ],
+   "e": "Le cerveau coupe la conscience et le mouvement pour garder l'O₂ pour les organes vitaux."
+  },
+  {
+   "q": "Où une syncope peut-elle arriver ?",
+   "a": [
+    "Dans toutes les disciplines, en piscine comme en mer",
+    "Seulement en profondeur, sous 20 m",
+    "Seulement en apnée statique",
+    "Seulement en milieu naturel"
+   ],
+   "e": "C'est pour ça que toute apnée dans l'eau demande un binôme qualifié."
+  },
+  {
+   "q": "Lequel est un signe d'alerte possible d'une syncope imminente ?",
+   "a": [
+    "La vision en tunnel ou des sifflements d'oreilles",
+    "La première contraction",
+    "Une forte envie de respirer",
+    "Se sentir plus lourd en profondeur"
+   ],
+   "e": "Aussi : une sensation de chaleur, une plongée qui semble soudain plus facile, des pensées floues, des picotements."
+  },
+  {
+   "q": "Lequel n'est PAS un signe d'alerte typique d'une syncope imminente ?",
+   "a": [
+    "De fortes contractions du diaphragme",
+    "Une sensation de chaleur qui part de la nuque",
+    "La plongée qui semble soudain plus facile",
+    "Des pensées floues, répéter le même décompte"
+   ],
+   "e": "Les contractions sont un signal du CO₂ et arrivent bien plus tôt."
+  },
+  {
+   "q": "Peux-tu te fier aux sensations d'hypoxie pour décider quand finir une plongée ?",
+   "a": [
+    "Non : elles sont subtiles et arrivent extrêmement près de la syncope",
+    "Oui, c'est leur rôle",
+    "Oui, une fois certifié AIDA2",
+    "Seulement en apnée statique"
+   ],
+   "e": "Sers-toi des sensations du CO₂ pour doser tes plongées. Si tu remarques des signes d'hypoxie, interromps immédiatement."
+  },
+  {
+   "q": "Ton binôme a fait une PCM. Quelle suite pour lui aujourd'hui ?",
+   "a": [
+    "Arrêter de plonger pour le reste de la journée et comprendre pourquoi",
+    "Se reposer 15 minutes, puis faire une plongée facile",
+    "Continuer mais rester moins profond",
+    "Faire une plongée profonde pour reprendre confiance"
+   ],
+   "e": "Même règle après une syncope : fini pour la journée, repos (~24 h), envisager un médecin."
+  },
+  {
+   "q": "Faire des syncopes améliore-t-il ton entraînement ?",
+   "a": [
+    "Non, aucun bénéfice, seulement du risque",
+    "Oui, ça augmente ta tolérance à l'hypoxie",
+    "Oui, si c'est encadré",
+    "Seulement pour les athlètes de compétition"
+   ],
+   "e": "Un vieux mythe. Des records ont été battus sans une seule syncope."
+  },
+  {
+   "q": "Laquelle peut être une cause de PCM ?",
+   "a": [
+    "L'hyperventilation, le stress, se sentir mal ou une mauvaise technique",
+    "Équilibrer trop souvent",
+    "Plonger avec un binôme",
+    "Porter une combinaison"
+   ],
+   "e": "Souvent une combinaison de facteurs. Analyse-la avec ton instructeur."
+  },
+  {
+   "q": "Où les premiers signes d'hypoxie apparaissent-ils souvent ?",
+   "a": [
+    "En surface, à la fin d'une plongée",
+    "Tout au début de la descente",
+    "Pendant la phase de relaxation",
+    "Seulement au virage, au fond"
+   ],
+   "e": "C'est pour ça que le binôme surveille la sortie de si près."
+  }
+ ],
+ "hard": [
+  [
+   "Pas assez d'oxygène pour maintenir les fonctions mentales et physiques normales",
+   "Trop de CO₂ pour maintenir les fonctions mentales et physiques normales",
+   "Un taux d'oxygène sanguin sous 90 %, avec ou sans symptômes",
+   "L'envie de respirer qui vient d'un manque d'oxygène"
+  ],
+  [
+   "Des mouvements saccadés et désordonnés avec une réactivité réduite, mais sans perte de connaissance complète",
+   "Une brève perte de connaissance de quelques secondes, précédée de mouvements saccadés",
+   "De fortes contractions avec un palmage désordonné dans les derniers mètres",
+   "Une perte de connaissance complète en surface, après une plongée longue ou profonde"
+  ],
+  [
+   "La samba",
+   "Le tango",
+   "La rumba",
+   "La secousse"
+  ],
+  [
+   "Une perte de connaissance due au manque d'oxygène, vers la fin d'une apnée ou juste après",
+   "Une perte de connaissance due à un excès de CO₂, vers la fin d'une apnée",
+   "Une perte de connaissance due au manque d'oxygène, surtout au fond de la plongée",
+   "Une perte de contrôle moteur due au manque d'oxygène, en surface"
+  ],
+  [
+   "Dans toutes les disciplines, en piscine comme en mer",
+   "Dans toutes les disciplines, mais surtout en profondeur",
+   "Seulement en milieu naturel, rarement en piscine",
+   "Seulement après une plongée dure ou profonde"
+  ],
+  [
+   "La vision en tunnel ou des sifflements d'oreilles",
+   "Des contractions de plus en plus fortes",
+   "Une forte envie de respirer",
+   "Une brûlure dans les muscles des jambes"
+  ],
+  [
+   "De fortes contractions du diaphragme",
+   "Une sensation de chaleur qui part de la nuque",
+   "La plongée qui semble soudain plus facile",
+   "Des pensées floues, répéter le même décompte"
+  ],
+  [
+   "Non : elles sont subtiles et arrivent extrêmement près de la syncope",
+   "Seulement une fois que tu as appris à les reconnaître à l'entraînement",
+   "Oui, si tu remontes dès que tu les sens",
+   "Seulement en statique, où l'aide est juste à côté"
+  ],
+  [
+   "Arrêter de plonger pour le reste de la journée et comprendre pourquoi",
+   "Se reposer au moins 30 minutes, puis seulement des plongées faciles",
+   "Arrêter les plongées profondes pour la journée, les petites profondeurs ça va",
+   "S'arrêter une heure, puis plonger avec une relaxation plus longue"
+  ],
+  [
+   "Non, aucun bénéfice, seulement du risque",
+   "Seulement si ça arrive en statique avec un binôme",
+   "Non, mais une PCM de temps en temps est un signal utile",
+   "Oui, le corps s'adapte au manque d'oxygène avec le temps"
+  ],
+  [
+   "L'hyperventilation, le stress, se sentir mal ou une mauvaise technique",
+   "Une longue relaxation, un palmage lent, une descente calme",
+   "Une phase de relaxation trop longue avant la plongée",
+   "Plonger après un repas ou après avoir bu de l'eau"
+  ],
+  [
+   "En surface, à la fin d'une plongée",
+   "Au fond, avant le virage",
+   "Dans les 5 derniers mètres de la remontée",
+   "Dans les premières secondes de la plongée"
+  ]
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "title": "Compensazione",
+ "tldr": "+1 bar ogni 10 m. Gli spazi aerei si riducono (Boyle). Compensa orecchie, seni e maschera presto, spesso e con delicatezza, mai con il dolore. La Valsalva si ferma verso gli 8–10 m, quindi impara la Frenzel. Polmoni: rilassati e lasciali comprimere.",
+ "src": "Manuale cap. 5",
+ "numbers": [
+  [
+   "+1 bar / 10 m",
+   "Aumento della pressione in acqua"
+  ],
+  [
+   "2 bar a 10 m",
+   "3 bar a 20 m, 4 bar a 30 m"
+  ],
+  [
+   "½ volume",
+   "Volume d'aria a 10 m rispetto alla superficie"
+  ],
+  [
+   "8–10 m",
+   "Limite pratico della Valsalva"
+  ],
+  [
+   "24 h",
+   "Vai da un otorino entro 24 h se qualcosa non andava nelle orecchie"
+  ]
+ ],
+ "points": [
+  "<b>Legge di Boyle:</b> a temperatura costante, il volume di un gas è inversamente proporzionale alla pressione assoluta.",
+  "<b>Compensare</b> = aggiungere aria negli spazi aerei (orecchie, seni, maschera) per mantenerne costante il volume.",
+  "Esempio: un palloncino da 6 L in superficie → 3 L a 10 m (2 bar) → <b>2 L a 20 m</b> (3 bar).",
+  "Sensazione di pressione = compensa. <b>Dolore = fermati</b>, il timpano è troppo teso.",
+  "Fastidio a <b>fronte, guance o intorno al naso</b> = un seno che non compensa (cavità ossee rigide). <b>Interrompi la discesa.</b>",
+  "<b>Maschera:</b> soffia un po' d'aria dal naso. <b>Orecchie e seni</b> di solito compensano insieme.",
+  "<b>Polmoni:</b> nessuna compensazione attiva, tieni petto e pancia rilassati e lasciali ridursi. Non forzare mai con un fastidio al petto.",
+  "In <b>risalita</b> di solito non serve fare nulla: l'aria esce da sola.",
+  "<b>Valsalva:</b> chiudi il naso, spingi con i polmoni (pancia e petto in tensione). Va bene con le bombole, poco efficace oltre ~8–10 m in apnea.",
+  "<b>Frenzel:</b> glottide chiusa, <b>lingua = pistone</b>. Funziona anche a polmoni vuoti con la pancia morbida. Il «coltellino svizzero».",
+  "<b>Senza mani</b> = BTV (Béance Tubaire Volontaire) / VTO (apertura tubarica volontaria). Comoda ma meno affidabile.",
+  "<b>Per facilitarla:</b> resta in salute (non immergerti congestionato), niente decongestionanti senza prescrizione, evita latticini, alcol, caffeina, zuccheri, cibi grassi o piccanti, collo neutro (mento un po' su va bene), allunga collo e mandibola, <b>allaga il cappuccio</b> (l'aria intrappolata tra timpano e cappuccio stretto blocca la compensazione e può farti male), rallenta, tieniti al cavo.",
+  "Congestionato? Aspetta che compensare torni facile <b>a terra</b> prima di immergerti.",
+  "<b>Il rilassamento è necessario ma non sufficiente.</b> Rilassato e ancora bloccato? Di solito è la tecnica (coordinazione muscolare) o la salute.",
+  "Non riesce? Fermati, aspetta, riprova. <b>Mai scendere più in profondità senza una compensazione riuscita.</b>",
+  "Dopo: asciuga le orecchie, berretto in barca, <b>niente cotton fioc</b>."
+ ],
+ "traps": [
+  "«Si compensa quando inizia a fare male.» No: al primo accenno di pressione, o anche prima.",
+  "«Devi compensare i polmoni.» No: li lasci comprimere."
+ ],
+ "qs": [
+  {
+   "q": "Qual è la pressione assoluta a 10 m di profondità?",
+   "a": [
+    "2 bar",
+    "1 bar",
+    "3 bar",
+    "10 bar"
+   ],
+   "e": "1 bar di atmosfera + 1 bar d'acqua ogni 10 m."
+  },
+  {
+   "q": "Qual è la pressione assoluta a 20 m?",
+   "a": [
+    "3 bar",
+    "2 bar",
+    "4 bar",
+    "20 bar"
+   ],
+   "e": "1 (superficie) + 2 (20 m d'acqua) = 3 bar."
+  },
+  {
+   "q": "La legge di Boyle dice che, a temperatura costante, il volume di un gas è…",
+   "a": [
+    "Inversamente proporzionale alla pressione assoluta",
+    "Direttamente proporzionale alla pressione assoluta",
+    "Indipendente dalla pressione",
+    "Proporzionale al quadrato della profondità"
+   ],
+   "e": "La pressione raddoppia → il volume si dimezza."
+  },
+  {
+   "q": "Un palloncino contiene 6 L in superficie. Che volume ha a 20 m?",
+   "a": [
+    "2 L",
+    "3 L",
+    "4 L",
+    "1,5 L"
+   ],
+   "e": "3 bar a 20 m → 6 ÷ 3 = 2 L."
+  },
+  {
+   "q": "Rispetto alla superficie, il volume d'aria nei polmoni a 10 m è circa…",
+   "a": [
+    "La metà",
+    "Lo stesso",
+    "Il doppio",
+    "Un quarto"
+   ],
+   "e": "2 bar → volume diviso per 2. Il cambiamento relativo più grande avviene nei primi 10 m."
+  },
+  {
+   "q": "Cosa significa compensare?",
+   "a": [
+    "Aggiungere aria negli spazi aerei per mantenerne il volume quando la pressione sale",
+    "Espirare per ridurre il volume polmonare",
+    "Adattare la tua velocità di discesa a quella del compagno",
+    "Far uscire aria dalla maschera per affondare più in fretta"
+   ],
+   "e": "Spingi un po' d'aria in più in orecchie, seni e maschera perché non vengano schiacciati."
+  },
+  {
+   "q": "Quando compensare le orecchie?",
+   "a": [
+    "Alla prima sensazione di pressione, o anche prima",
+    "Quando senti un leggero dolore",
+    "Ogni 5 m con un ritmo fisso e basta",
+    "Solo sul fondo"
+   ],
+   "e": "Presto, spesso e con delicatezza. Il dolore significa che il timpano è già troppo teso."
+  },
+  {
+   "q": "Come compensi i polmoni durante la discesa?",
+   "a": [
+    "Non lo fai attivamente: rilassi petto e pancia e li lasci comprimere",
+    "Con una manovra di Valsalva",
+    "Prendendo un sorso d'aria in più a 10 m",
+    "Espirando lentamente"
+   ],
+   "e": "I polmoni «compensano» riducendosi. Evita tensione, sforzi e movimenti forzati in profondità."
+  },
+  {
+   "q": "Come compensi la maschera?",
+   "a": [
+    "Soffiando un po' d'aria dal naso dentro la maschera",
+    "Sollevando il facciale per far entrare acqua",
+    "Chiudendo il naso e soffiando forte",
+    "Premendo di più la maschera sul viso"
+   ],
+   "e": "Giusto l'aria che serve a mantenerne il volume, senza far uscire bolle."
+  },
+  {
+   "q": "In apnea la Valsalva di solito è sconsigliata oltre circa…",
+   "a": [
+    "8–10 m",
+    "3 m",
+    "20 m",
+    "30 m"
+   ],
+   "e": "Va bene con le bombole, in orizzontale. A testa in giù con un solo respiro fatica. Impara la Frenzel."
+  },
+  {
+   "q": "Nella tecnica Frenzel, la pressione è generata…",
+   "a": [
+    "Dalla lingua, che fa da pistone",
+    "Dal diaframma",
+    "Dagli addominali",
+    "Deglutendo più volte"
+   ],
+   "e": "Glottide chiusa, naso chiuso, la lingua spinge l'aria della bocca verso la cavità nasale."
+  },
+  {
+   "q": "Come capisci che stai facendo la Frenzel e non la Valsalva?",
+   "a": [
+    "Riesci a compensare con la pancia morbida, anche dopo un'espirazione completa",
+    "Petto e pancia si irrigidiscono quando spingi",
+    "Devi soffiare forte",
+    "Riesci solo a polmoni pieni"
+   ],
+   "e": "La Valsalva usa i muscoli respiratori (senti tensione a pancia e petto). La Frenzel no."
+  },
+  {
+   "q": "Quale tecnica è soprannominata il «coltellino svizzero» della compensazione in apnea?",
+   "a": [
+    "Frenzel",
+    "Valsalva",
+    "Senza mani / BTV",
+    "Mouthfill"
+   ],
+   "e": "Sicura, efficace e senza il limite di profondità della Valsalva."
+  },
+  {
+   "q": "BTV / VTO indica…",
+   "a": [
+    "La compensazione senza mani (apertura volontaria delle trombe di Eustachio)",
+    "Un tipo di stringinaso",
+    "Una variante della Valsalva",
+    "Una lesione dell'orecchio"
+   ],
+   "e": "Béance Tubaire Volontaire / Voluntary Tubal Opening: alcuni muscoli aprono le trombe senza creare pressione."
+  },
+  {
+   "q": "In risalita, cosa devi fare di solito per le orecchie?",
+   "a": [
+    "Niente: l'aria che si espande esce da sola",
+    "Compensare spesso come in discesa",
+    "Una Valsalva ogni 5 m",
+    "Deglutire per chiudere le trombe"
+   ],
+   "e": "In condizioni normali l'aria trova da sola la via d'uscita."
+  },
+  {
+   "q": "Senti fastidio a fronte o guance mentre scendi. Dovresti…",
+   "a": [
+    "Interrompere la discesa: un seno potrebbe non compensare",
+    "Compensare più forte",
+    "Accelerare per superarlo",
+    "Ignorarlo, è normale"
+   ],
+   "e": "I seni sono cavità ossee rigide. Forzare significa rischiare un barotrauma."
+  },
+  {
+   "q": "La compensazione non riesce a 8 m. La mossa migliore?",
+   "a": [
+    "Fermarti, tenerti al cavo, rilassarti e riprovare; se ancora non va, girarti e risalire",
+    "Continuare, più giù si sbloccherà",
+    "Compensare il più forte possibile",
+    "Passare a una Valsalva veloce e continuare"
+   ],
+   "e": "Mai scendere più in profondità senza una compensazione riuscita. Più giù è ancora più difficile."
+  },
+  {
+   "q": "Sei congestionato per un raffreddore. Cosa fai?",
+   "a": [
+    "Non ti immergi; aspetti di riuscire a compensare facilmente a terra",
+    "Prendi un decongestionante e ti immergi",
+    "Ti immergi ma resti sopra i 10 m",
+    "Usi la Valsalva invece della Frenzel"
+   ],
+   "e": "L'aria può restare intrappolata e causare lesioni. Nessun farmaco senza prescrizione del medico."
+  },
+  {
+   "q": "Quali cibi il manuale consiglia di evitare prima di immergersi per aiutare la compensazione?",
+   "a": [
+    "Latticini, alcol, caffeina, zuccheri, cibi molto grassi o piccanti",
+    "Frutta e verdura",
+    "Acqua ed elettroliti",
+    "Riso e pasta"
+   ],
+   "e": "Possono aumentare muco e infiammazione o seccare le vie aeree."
+  },
+  {
+   "q": "Miglior posizione della testa per compensare in discesa?",
+   "a": [
+    "Neutra, magari con il mento un po' su",
+    "Guardando verso il fondo",
+    "Mento stretto al petto",
+    "Testa molto inclinata all'indietro"
+   ],
+   "e": "Una leggera estensione del collo spesso richiede meno pressione. Gli apneisti non guardano dove vanno."
+  },
+  {
+   "q": "Perché allagare il cappuccio e l'orecchio esterno prima di scendere?",
+   "a": [
+    "L'aria intrappolata tra il timpano e un cappuccio stretto rende difficile compensare e può causare lesioni",
+    "Tiene calde le orecchie",
+    "Migliora l'idrodinamica",
+    "Serve al computer subacqueo"
+   ],
+   "e": "Lascia entrare l'acqua intorno alle orecchie prima di scendere."
+  },
+  {
+   "q": "Dopo un tuffo qualcosa non andava nell'orecchio (dolore, fischio, sensazione di orecchio pieno). Il manuale suggerisce…",
+   "a": [
+    "Di parlarne con l'istruttore e valutare un otorino entro 24 h",
+    "Di immergerti di nuovo per «resettare» l'orecchio",
+    "Di pulirlo con un cotton fioc",
+    "Di aspettare una settimana e poi decidere"
+   ],
+   "e": "Per le lesioni dell'orecchio i tempi contano. Non sottovalutare dolore, acufene o sensazione di orecchio pieno."
+  },
+  {
+   "q": "Quale affermazione su rilassamento e compensazione è vera?",
+   "a": [
+    "Il rilassamento è necessario ma non sufficiente: conta anche la tecnica",
+    "Il rilassamento da solo risolve sempre la compensazione",
+    "La tensione aiuta a compensare più forte",
+    "Non hanno relazione"
+   ],
+   "e": "Se sei rilassato e fai ancora fatica, di solito è la tecnica o un problema di salute."
+  }
+ ],
+ "hard": [
+  [
+   "2 bar",
+   "1 bar",
+   "3 bar",
+   "1,5 bar"
+  ],
+  [
+   "3 bar",
+   "2 bar",
+   "4 bar",
+   "2,5 bar"
+  ],
+  [
+   "Inversamente proporzionale alla pressione assoluta",
+   "Inversamente proporzionale alla profondità",
+   "Direttamente proporzionale alla pressione assoluta",
+   "Inversamente proporzionale al quadrato della pressione"
+  ],
+  [
+   "2 L",
+   "3 L",
+   "1,5 L",
+   "4 L"
+  ],
+  [
+   "La metà",
+   "Due terzi",
+   "Un terzo",
+   "Un quarto"
+  ],
+  [
+   "Aggiungere aria negli spazi aerei per mantenerne il volume quando la pressione sale",
+   "Far uscire aria dagli spazi aerei perché la pressione resti uguale a quella esterna",
+   "Aggiungere aria ai polmoni perché mantengano il volume di superficie",
+   "Tenere la pressione nella maschera più bassa di quella esterna"
+  ],
+  [
+   "Alla prima sensazione di pressione, o anche prima",
+   "Al primo leggero dolore, poi a ogni metro",
+   "Ogni 3–5 m con un ritmo fisso, qualunque cosa senti",
+   "Appena senti la prima contrazione"
+  ],
+  [
+   "Non lo fai attivamente: rilassi petto e pancia e li lasci comprimere",
+   "Con una piccola Valsalva delicata ogni pochi metri",
+   "Tenendo la glottide aperta perché l'aria vada ai polmoni",
+   "Soffiando un po' d'aria nella maschera mentre scendi"
+  ],
+  [
+   "Soffiando un po' d'aria dal naso dentro la maschera",
+   "Soffiando piano a naso chiuso, come per le orecchie",
+   "Premendo la maschera sul viso e deglutendo",
+   "Espirando un po' dalla bocca nella maschera"
+  ],
+  [
+   "8–10 m",
+   "5 m",
+   "15 m",
+   "20 m"
+  ],
+  [
+   "Dalla lingua, che fa da pistone",
+   "Dal diaframma, a glottide chiusa",
+   "Dalle guance, che spingono l'aria verso il naso",
+   "Dai muscoli della gola, deglutendo"
+  ],
+  [
+   "Riesci a compensare con la pancia morbida, anche dopo un'espirazione completa",
+   "Riesci a compensare con la pancia tesa e i polmoni pieni",
+   "Senti il petto stringersi un po' quando spingi",
+   "Riesci a compensare solo a bocca aperta"
+  ],
+  [
+   "Frenzel",
+   "Valsalva",
+   "Senza mani / BTV",
+   "Toynbee"
+  ],
+  [
+   "La compensazione senza mani (apertura volontaria delle trombe di Eustachio)",
+   "La compensazione deglutendo a naso chiuso (Toynbee)",
+   "Una variante della Frenzel che usa il palato molle invece della lingua",
+   "La compensazione con la bocca piena d'aria (mouthfill)"
+  ],
+  [
+   "Niente: l'aria che si espande esce da sola",
+   "Compensare delicatamente ogni pochi metri",
+   "Deglutire una volta ogni pochi metri",
+   "Espirare un po' dal naso mentre sali"
+  ],
+  [
+   "Interrompere la discesa: un seno potrebbe non compensare",
+   "Compensare le orecchie più spesso: il dolore dovrebbe passare",
+   "Guardare in alto per aprire i seni, poi continuare a scendere",
+   "Rallentare e continuare a compensare finché passa"
+  ],
+  [
+   "Fermarti, tenerti al cavo, rilassarti e riprovare; se ancora non va, girarti e risalire",
+   "Risalire di un paio di metri, riprovare una volta, poi riscendere",
+   "Passare alla Valsalva per un paio di metri, poi tornare alla Frenzel",
+   "Fermarti, riprovare più forte finché si apre, poi continuare"
+  ],
+  [
+   "Non ti immergi; aspetti di riuscire a compensare facilmente a terra",
+   "Ti immergi solo in acque basse e smetti al primo segno di difficoltà",
+   "Usi uno spray nasale, poi ti immergi con calma",
+   "Ti immergi, ma compensando solo senza mani"
+  ],
+  [
+   "Latticini, alcol, caffeina, zuccheri, cibi molto grassi o piccanti",
+   "Latticini, carne rossa, glutine e bevande gassate",
+   "Solo alcol e caffeina",
+   "Zuccheri, sale, verdure crude e agrumi"
+  ],
+  [
+   "Neutra, magari con il mento un po' su",
+   "Neutra, magari con il mento un po' giù",
+   "Mento stretto al petto",
+   "Guardando verso il fondo"
+  ],
+  [
+   "L'aria intrappolata tra il timpano e un cappuccio stretto rende difficile compensare e può causare lesioni",
+   "L'acqua nel cappuccio tiene caldo l'orecchio esterno, e questo tiene aperte le trombe di Eustachio",
+   "L'acqua nel cappuccio evita che scivoli durante la discesa",
+   "L'aria nel cappuccio aggiunge galleggiamento alla testa e ti inclina all'indietro"
+  ],
+  [
+   "Di parlarne con l'istruttore e valutare un otorino entro 24 h",
+   "Di andare da un otorino entro una settimana se non è ancora passato",
+   "Di aspettare 24 h e immergerti di nuovo piano se la sensazione è passata",
+   "Di fare una Valsalva delicata per provare l'orecchio, poi decidere"
+  ],
+  [
+   "Il rilassamento è necessario ma non sufficiente: conta anche la tecnica",
+   "Il rilassamento è la cosa principale: la tecnica viene dopo",
+   "La tecnica è necessaria ma il rilassamento è facoltativo",
+   "Il rilassamento aiuta le orecchie ma non i seni"
+  ]
+ ]
+}

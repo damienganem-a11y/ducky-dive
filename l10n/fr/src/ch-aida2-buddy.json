@@ -1,0 +1,396 @@
+{
+ "title": "Le système de binôme",
+ "tldr": "Le premier niveau de sécurité, c'est toi ; le deuxième, ton binôme. Un en haut, un en bas. Le binôme toujours au tuba. Statique : demande → réponse → confirmation. Profondeur : surveille la tension du câble, va à la rencontre de l'apnéiste, accompagne-le sur les 10 derniers mètres, face à lui, ~1 m en dessous. La sortie est le moment le plus dangereux. Si tu penses devoir agir, agis.",
+ "src": "Manuel ch. 7.4–7.8",
+ "numbers": [
+  [
+   "10 derniers m",
+   "Accompagnement minimum à la remontée (⅓ de la profondeur au-delà de 30 m)"
+  ],
+  [
+   "~1 m en dessous",
+   "Position de l'apnéiste de sécurité, face à face"
+  ],
+  [
+   "1 main",
+   "Distance entre la tête de l'apnéiste en statique et le bord"
+  ],
+  [
+   "3 étapes",
+   "Contrôle en statique : demande → réponse → confirmation"
+  ]
+ ],
+ "points": [
+  "<b>Niveau 1 de la sécurité = toi</b> (en bonne santé, prudent, bon matériel et bonne technique). <b>Niveau 2 = ton binôme.</b>",
+  "La plupart des accidents arrivent en <b>loisir</b> (surtout en chasse sous-marine), le plus souvent chez des apnéistes <b>seuls</b>.",
+  "Un <b>maître-nageur n'est pas un binôme</b>.",
+  "Le binôme <b>utilise toujours un tuba</b>, reste proche et prend ta plongée aussi au sérieux que la sienne.",
+  "<b>Un en haut, un en bas</b>, toujours avec une bouée. Annonce ton plan à ton binôme avant chaque plongée : temps, profondeur, pause éventuelle au fond.",
+  "<b>Contrôles en statique :</b> demande (binôme) → réponse (apnéiste) → confirmation (binôme). Verbal (lever l'index, calcul simple) ou non verbal (pression sur l'épaule droite → index droit levé). Confirme en non verbal en <b>répétant le signal deux fois</b>. Évite le signe OK comme réponse : une main relâchée qui coule y ressemble.",
+  "Plan de statique : <b>contrôle, contact, temps, parole, séquence</b>. Garde le même rôle pour toute une table.",
+  "<b>Dynamique :</b> idéalement dans l'eau avec un tuba, un peu en retrait, palmes courtes. Surveille la sortie.",
+  "<b>Profondeur :</b> rotation des binômes, surveille la tension du câble depuis la surface, laisse de l'avance, descends pour <b>accompagner les 10 derniers mètres</b>. Astuce en loisir : pars quand tu sens le virage et tu le croiseras vers la moitié de la remontée. Position <b>devant, ~1 m en dessous</b>. Ta plongée de sécurité doit être <b>facile</b> pour toi.",
+  "<b>Signes de difficulté :</b> palmage modifié, <b>accélération</b> vers la fin, <b>regard vague</b>, <b>expiration</b>, difficultés en surface. Prise du câble : calme et coordonné = peut-être une crampe, remontée contrôlée, surveille de près ; agité ou désordonné = remonte-le tout de suite. (De petites bulles autour de la tête à la remontée = air résiduel de l'équilibrage, c'est normal.)",
+  "<b>Si tu penses devoir agir, agis.</b> Mieux vaut une fois de trop qu'une fois de moins."
+ ],
+ "traps": [
+  "« L'apnéiste accélère à la fin = il est en forme. » Non, c'est un signe de détresse.",
+  "« Réponds à un contrôle en statique avec le signe OK. » Mieux vaut pas, c'est ambigu. Utilise l'index."
+ ],
+ "qs": [
+  {
+   "q": "Quel est le premier niveau de sécurité en apnée ?",
+   "a": [
+    "Toi : ton propre comportement responsable",
+    "Ton binôme",
+    "L'instructeur",
+    "Le maître-nageur"
+   ],
+   "e": "Plonger en bonne santé et avec prudence, avec du bon matériel et une bonne technique. Le binôme est le niveau deux."
+  },
+  {
+   "q": "Où se produisent la plupart des accidents et des décès en apnée ?",
+   "a": [
+    "En loisir, comme la chasse sous-marine, surtout chez des apnéistes seuls",
+    "En compétition, en quête de records",
+    "En piscine surveillée",
+    "Pendant les cours AIDA"
+   ],
+   "e": "La plupart pourraient être évités en ne plongeant pas seul."
+  },
+  {
+   "q": "Un maître-nageur peut-il être ton binôme d'apnée ?",
+   "a": [
+    "Non, il surveille beaucoup de monde et risque de ne pas reconnaître un accident d'apnée",
+    "Oui, si on lui dit que tu fais de l'apnée",
+    "Oui, dans les petits bassins",
+    "Seulement pour la statique"
+   ],
+   "e": "Il te faut l'attention dédiée d'une personne qualifiée."
+  },
+  {
+   "q": "Qu'est-ce qu'un binôme doit toujours utiliser quand il surveille depuis la surface ?",
+   "a": [
+    "Un tuba",
+    "Un pince-nez",
+    "De longues palmes en carbone",
+    "Seulement un ordinateur de plongée"
+   ],
+   "e": "Pour respirer calmement face dans l'eau, surveiller et préparer sa plongée de sécurité."
+  },
+  {
+   "q": "La règle « un en haut, un en bas » signifie…",
+   "a": [
+    "Un seul apnéiste plonge à la fois pendant que l'autre surveille depuis la surface",
+    "L'un descend profond, l'autre reste à faible profondeur",
+    "Les deux plongent ensemble, l'un un peu au-dessus",
+    "On alterne séances en piscine et en mer"
+   ],
+   "e": "On échange les rôles une fois l'apnéiste revenu à la bouée et OK."
+  },
+  {
+   "q": "Avant chaque plongée sur le câble, tu dois annoncer à ton binôme…",
+   "a": [
+    "Ta profondeur prévue, ton temps estimé et toute pause au fond",
+    "Rien, il surveillera de toute façon",
+    "Seulement ta profondeur visée",
+    "Ton record personnel"
+   ],
+   "e": "Un plan clair permet à ton binôme de bien caler sa plongée de sécurité."
+  },
+  {
+   "q": "Quelles sont les trois étapes d'un contrôle de sécurité en statique ?",
+   "a": [
+    "Demande (binôme) → réponse (apnéiste) → confirmation (binôme)",
+    "Demande (apnéiste) → réponse (binôme) → arrêt",
+    "Tapoter → parler → chronométrer",
+    "Pression → signe OK → remontée"
+   ],
+   "e": "La confirmation rassure l'apnéiste pour qu'il reste détendu."
+  },
+  {
+   "q": "Comment un binôme doit-il confirmer un contrôle non verbal ?",
+   "a": [
+    "En répétant deux fois le signal convenu (par ex. double pression)",
+    "En disant « OK » fort",
+    "Avec un pouce levé",
+    "En tapant une fois sur la tête"
+   ],
+   "e": "Le doubler évite de confondre une confirmation avec une nouvelle demande de contrôle."
+  },
+  {
+   "q": "Pourquoi éviter le signe OK pour répondre à un contrôle en statique ?",
+   "a": [
+    "Une main relâchée qui coule vers le fond peut ressembler à un signe OK",
+    "Il est réservé aux compétitions",
+    "Il est trop long à former",
+    "Les juges ne l'acceptent pas"
+   ],
+   "e": "Choisis quelque chose de clair, comme lever l'index."
+  },
+  {
+   "q": "En statique, à quelle distance du bord la tête de l'apnéiste doit-elle idéalement se trouver ?",
+   "a": [
+    "Environ une main",
+    "Environ 1 m",
+    "Collée au bord",
+    "Environ 2 m"
+   ],
+   "e": "Le binôme le maintient en place, main ferme ou légère prise sur la combinaison, selon la préférence de l'apnéiste."
+  },
+  {
+   "q": "Pendant une séance de statique, les rôles binôme/apnéiste doivent…",
+   "a": [
+    "Rester les mêmes pendant toute une table avant d'échanger",
+    "Changer après chaque apnée",
+    "Être tirés à pile ou face à chaque fois",
+    "Peu importe, les deux peuvent plonger ensemble"
+   ],
+   "e": "C'est plus facile de rester concentré dans chaque rôle."
+  },
+  {
+   "q": "Quel est le moment le plus délicat de toute plongée ?",
+   "a": [
+    "La sortie, la fin de la plongée",
+    "Le canard",
+    "La phase de relaxation",
+    "Le virage au fond"
+   ],
+   "e": "L'hypoxie se manifeste à la fin. Reste proche et observe."
+  },
+  {
+   "q": "Pour être binôme sur un record personnel en dynamique, le meilleur dispositif est…",
+   "a": [
+    "Dans l'eau avec un tuba, en suivant un peu en retrait",
+    "En marchant au bord du bassin",
+    "En nageant juste au-dessus de l'apnéiste, palmes contre palmes",
+    "En attendant au mur d'arrivée"
+   ],
+   "e": "Reste un peu en retrait, hors du chemin, surtout aux virages. Des palmes courtes aident."
+  },
+  {
+   "q": "En profondeur, sur quelle distance accompagner l'apnéiste à la remontée ?",
+   "a": [
+    "Au moins les 10 derniers mètres (ou ⅓ de la profondeur au-delà de 30 m)",
+    "Seulement les 2 derniers mètres",
+    "Toute la plongée depuis la surface",
+    "Depuis la plaque de fond"
+   ],
+   "e": "Pendant les cours, l'instructeur peut ajuster les distances."
+  },
+  {
+   "q": "Astuce en profondeur, en loisir : quand peux-tu commencer ta plongée de sécurité ?",
+   "a": [
+    "Quand tu sens le virage de l'apnéiste sur le câble, pour le croiser vers la moitié de sa remontée",
+    "Quand il quitte la surface",
+    "Quand il refait surface",
+    "Quand tu ne le vois plus"
+   ],
+   "e": "Ça marche pour les profondeurs de loisir, pas pour les plongées profondes de compétition."
+  },
+  {
+   "q": "Où l'apnéiste de sécurité doit-il se placer en allant à la rencontre de l'apnéiste ?",
+   "a": [
+    "Devant lui, environ 1 m en dessous",
+    "Juste derrière lui",
+    "Au-dessus de lui",
+    "À côté de lui, à 2 m"
+   ],
+   "e": "Vue dégagée sur ses yeux et intervention facile."
+  },
+  {
+   "q": "Ton binôme te demande une plongée de sécurité plus profonde que ce qui est confortable pour toi. Tu…",
+   "a": [
+    "Refuses : une plongée de sécurité doit être facile pour toi",
+    "Acceptes et tu te dépasses",
+    "Acceptes mais sans inspiration complète",
+    "Demandes à un inconnu de la faire"
+   ],
+   "e": "Il te faut une grande marge pour pouvoir intervenir."
+  },
+  {
+   "q": "Un apnéiste accélère à la fin de la remontée. Qu'est-ce que ça suggère ?",
+   "a": [
+    "Une possible détresse : l'envie d'arriver vite en surface",
+    "Il se sent très bien",
+    "Une technique normale, ça économise de l'oxygène",
+    "Il veut t'impressionner"
+   ],
+   "e": "Accélérer brûle de l'O₂ et produit du CO₂. Un apnéiste expérimenté ralentit."
+  },
+  {
+   "q": "Tu retrouves ton binôme à la remontée et son regard semble vague. Tu…",
+   "a": [
+    "Le considères comme un signe fort de difficulté et te tiens prêt à intervenir",
+    "Fais un signe pour attirer son attention, puis tu pars",
+    "L'ignores, c'est le masque",
+    "Tapotes ses palmes"
+   ],
+   "e": "Face à face, regarde les yeux. Un regard qui « passe à travers toi » est un signal d'alarme."
+  },
+  {
+   "q": "Un apnéiste attrape le câble pendant une remontée en CWT, calme et coordonné. Que se passe-t-il le plus probablement ?",
+   "a": [
+    "Peut-être une crampe et une remontée contrôlée : pas forcément une urgence, mais surveille de près",
+    "Une syncope certaine",
+    "Il enfreint une règle de compétition, ignore-le",
+    "Il équilibre"
+   ],
+   "e": "S'il semble agité ou désordonné, aide-le à remonter immédiatement."
+  },
+  {
+   "q": "Tu vois de petites bulles autour de la tête de ton binôme pendant une remontée profonde. C'est…",
+   "a": [
+    "En général de l'air résiduel de l'équilibrage qui se dilate, rien d'inquiétant",
+    "Un signe certain de syncope",
+    "Une fuite du masque à corriger en profondeur",
+    "Une expiration volontaire"
+   ],
+   "e": "Une expiration visible, c'est différent : c'est un signal d'alerte sérieux."
+  },
+  {
+   "q": "Ton instinct te dit qu'une personne en randonnée palmée à côté est peut-être en difficulté, mais personne d'autre ne réagit. Tu…",
+   "a": [
+    "Agis : mieux vaut aider une fois de trop qu'une fois de moins",
+    "Attends le maître-nageur",
+    "Attends de voir si ça empire",
+    "Filmes pour montrer à l'instructeur"
+   ],
+   "e": "Les apnéistes formés sont rares. Que les autres ne réagissent pas n'est pas une raison pour te retenir."
+  }
+ ],
+ "hard": [
+  [
+   "Toi : ton propre comportement responsable",
+   "Ton binôme : il surveille chacune de tes plongées",
+   "Ton instructeur, qui fixe le plan de plongée",
+   "L'équipe de sécurité sur le bateau ou le bord"
+  ],
+  [
+   "En loisir, comme la chasse sous-marine, surtout chez des apnéistes seuls",
+   "En loisir, surtout avec un binôme non formé",
+   "En compétition, surtout dans les disciplines de profondeur",
+   "En piscine, surtout pendant l'entraînement en dynamique"
+  ],
+  [
+   "Non, il surveille beaucoup de monde et risque de ne pas reconnaître un accident d'apnée",
+   "Oui, si tu le préviens avant chaque apnée pour qu'il te surveille",
+   "Oui, pour la statique seulement, puisque tu restes au même endroit",
+   "Seulement s'il a aussi un niveau d'apnée, quel qu'il soit"
+  ],
+  [
+   "Un tuba",
+   "Une longe",
+   "Un ordinateur de plongée",
+   "Un pince-nez"
+  ],
+  [
+   "Un seul apnéiste plonge à la fois pendant que l'autre surveille depuis la surface",
+   "Un apnéiste descend pendant que l'autre le suit jusqu'à mi-chemin",
+   "Chacun fait une plongée, puis le binôme échange pour le tour suivant",
+   "Un seul binôme plonge sur un câble à la fois, les deux descendant ensemble"
+  ],
+  [
+   "Ta profondeur prévue, ton temps estimé et toute pause au fond",
+   "Ta profondeur prévue et ton record personnel",
+   "Ton temps estimé et comment tu te sens",
+   "Ta profondeur prévue et rien d'autre"
+  ],
+  [
+   "Demande (binôme) → réponse (apnéiste) → confirmation (binôme)",
+   "Demande (apnéiste) → réponse (binôme) → confirmation (apnéiste)",
+   "Demande (binôme) → réponse (apnéiste) → deuxième demande (binôme)",
+   "Réponse (apnéiste) → demande (binôme) → confirmation (apnéiste)"
+  ],
+  [
+   "En répétant deux fois le signal convenu (par ex. double pression)",
+   "En répétant une fois le signal convenu, plus fermement",
+   "En tapotant deux fois le dos de l'apnéiste",
+   "En disant « OK » clairement, près de l'oreille de l'apnéiste"
+  ],
+  [
+   "Une main relâchée qui coule vers le fond peut ressembler à un signe OK",
+   "Une main sous l'eau est difficile à voir depuis le bord",
+   "En statique, le signe OK veut dire « je remonte »",
+   "L'apnéiste risque de bouger et de casser son apnée"
+  ],
+  [
+   "Environ une main",
+   "Environ une longueur de bras",
+   "Collée au bord",
+   "Environ 50 cm"
+  ],
+  [
+   "Rester les mêmes pendant toute une table avant d'échanger",
+   "Changer après chaque apnée",
+   "Changer à la moitié de la table",
+   "Changer dès que l'apnéiste se sent fatigué"
+  ],
+  [
+   "La sortie, la fin de la plongée",
+   "Le virage au fond",
+   "Les premiers mètres de la descente",
+   "Le canard"
+  ],
+  [
+   "Dans l'eau avec un tuba, en suivant un peu en retrait",
+   "Dans l'eau avec un tuba, en nageant devant",
+   "En marchant au bord du bassin, à la hauteur de l'apnéiste",
+   "Dans l'eau au mur opposé, en attendant"
+  ],
+  [
+   "Au moins les 10 derniers mètres (ou ⅓ de la profondeur au-delà de 30 m)",
+   "Au moins les 5 derniers mètres (ou ¼ de la profondeur au-delà de 30 m)",
+   "Au moins les 10 derniers mètres (ou ½ de la profondeur au-delà de 30 m)",
+   "Au moins les 15 derniers mètres, quelle que soit la profondeur"
+  ],
+  [
+   "Quand tu sens le virage de l'apnéiste sur le câble, pour le croiser vers la moitié de sa remontée",
+   "Quand l'apnéiste atteint le fond, pour le retrouver au fond",
+   "Quand tu le vois commencer à remonter, pour le croiser dans les 5 derniers mètres",
+   "Quand son temps atteint la moitié du temps de plongée prévu"
+  ],
+  [
+   "Devant lui, environ 1 m en dessous",
+   "Devant lui, à hauteur des yeux",
+   "Derrière lui, environ 1 m en dessous",
+   "À côté de lui, à environ 1 m"
+  ],
+  [
+   "Refuses : une plongée de sécurité doit être facile pour toi",
+   "Acceptes, mais seulement avec une relaxation plus longue",
+   "Acceptes, mais tu le retrouves un peu moins profond que prévu",
+   "Acceptes si tu as déjà fait cette profondeur"
+  ],
+  [
+   "Une possible détresse : l'envie d'arriver vite en surface",
+   "Une bonne forme : il palme plus fort pour sortir",
+   "C'est normal : l'apnéiste s'allège près de la surface",
+   "La flottabilité positive qui prend le relais dans les derniers mètres"
+  ],
+  [
+   "Le considères comme un signe fort de difficulté et te tiens prêt à intervenir",
+   "Te rapproches et vérifies à nouveau quelques mètres plus haut",
+   "Fais le signe OK et attends calmement sa réponse",
+   "Le prends par le bras et le remontes droit à la surface"
+  ],
+  [
+   "Peut-être une crampe et une remontée contrôlée : pas forcément une urgence, mais surveille de près",
+   "Probablement une PCM qui commence : remonte-le tout de suite",
+   "Clairement un signe de manque d'oxygène : lance la procédure de sauvetage",
+   "Probablement un problème d'équilibrage : rien à surveiller"
+  ],
+  [
+   "En général de l'air résiduel de l'équilibrage qui se dilate, rien d'inquiétant",
+   "En général le signe que l'apnéiste expire : tiens-toi prêt à agir",
+   "En général de l'air qui fuit du masque : fais-lui signe",
+   "En général un signe de PCM : rapproche-toi"
+  ],
+  [
+   "Agis : mieux vaut aider une fois de trop qu'une fois de moins",
+   "L'observes une minute pour être sûr d'abord",
+   "Préviens le maître-nageur le plus proche et continues d'observer",
+   "Demandes à quelqu'un à côté s'il l'a vu aussi"
+  ]
+ ]
+}

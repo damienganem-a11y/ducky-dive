@@ -1,0 +1,257 @@
+{
+ "title": "Disciplinas",
+ "tldr": "Piscina: STA (tiempo), DYN (monoaleta), DYNB (bialetas), DNF (sin aletas). Profundidad: FIM (tirar del cabo), CWT (monoaleta), CWTB (bialetas), CNF (sin aletas). Fuera de competición: VWT (bajada en trineo, subida por tus propios medios) y NLT (bajada en trineo, subida con globo, ya abandonada por AIDA).",
+ "src": "Manual cap. 9",
+ "numbers": [
+  [
+   "1 tirón",
+   "Permitido en el cabo en peso constante (en el giro)"
+  ],
+  [
+   "≤ 5 m",
+   "Profundidad máxima del agua para hacer dinámica en aguas abiertas (y sin olas ni corriente)"
+  ]
+ ],
+ "points": [
+  "<b>STA</b> (apnea estática): boca abajo, inmóvil, en superficie. Se mide en <b>tiempo</b>. La más fácil de entrenar, incluso en seco.",
+  "<b>DYN</b> = dinámica con <b>monoaleta</b>. <b>DYNB</b> = dinámica con <b>bialetas</b>. <b>DNF</b> = dinámica <b>sin aletas</b> (braza). Distancia horizontal con una sola inspiración.",
+  "La dinámica suele presentarse en AIDA2. Ideal para la postura, el aleteo y la tolerancia al CO₂.",
+  "<b>FIM</b> (inmersión libre): te impulsas tirando del cabo hacia abajo y hacia arriba. Sin aletas en competición (se permiten en los cursos por seguridad). Genial para calentar, relajarse y controlar bien la compensación.",
+  "<b>CWT</b> = peso constante con <b>monoaleta</b>. <b>CWTB</b> = <b>bialetas</b>. <b>CNF</b> = <b>sin aletas</b> (la más «pura»).",
+  "<b>Peso constante</b> = todo el lastre con el que bajas lo vuelves a subir. Solo <b>un tirón</b> del cabo, en el giro.",
+  "<b>VWT</b> (peso variable): bajada en trineo lastrado, subida por tus propios medios (aleteando o tirando). Se reconocen récords, <b>sin competiciones</b>.",
+  "<b>NLT</b> (no limits): bajada en trineo, subida con globo o dispositivo de elevación. El gran azul. AIDA la ha <b>abandonado</b> por seguridad."
+ ],
+ "traps": [
+  "«DYN = bialetas». No: hoy DYN es monoaleta. Bialetas = DYNB.",
+  "«Peso constante significa no llevar lastre». No: significa subir lo que has bajado."
+ ],
+ "qs": [
+  {
+   "q": "¿Qué es la apnea estática (STA)?",
+   "a": [
+    "Contener la respiración boca abajo en superficie, sin moverse",
+    "Bajar por un cabo sin aletas",
+    "Nadar bajo el agua en horizontal",
+    "Contener la respiración en el fondo de una piscina"
+   ],
+   "e": "El rendimiento se mide en tiempo."
+  },
+  {
+   "q": "DYNB significa…",
+   "a": [
+    "Apnea dinámica con bialetas",
+    "Apnea dinámica sin flotabilidad",
+    "Dinámica con monoaleta",
+    "Inmersión en profundidad con bialetas"
+   ],
+   "e": "DYN es ahora monoaleta. DNF es sin aletas."
+  },
+  {
+   "q": "¿Cuál es hoy la diferencia entre DYN y DYNB?",
+   "a": [
+    "DYN es monoaleta, DYNB es bialetas",
+    "DYN es en piscina, DYNB en aguas abiertas",
+    "DYN es sin aletas, DYNB con bialetas",
+    "Ninguna diferencia"
+   ],
+   "e": "AIDA las separó cuando la dinámica con bialetas se hizo popular."
+  },
+  {
+   "q": "La DNF es…",
+   "a": [
+    "Dinámica sin aletas: nado horizontal con brazos y piernas (braza)",
+    "Profundidad sin aletas",
+    "Did not finish, no terminó",
+    "Dinámica con pinza de nariz"
+   ],
+   "e": "Técnicamente exigente, no suele ser el centro de los cursos."
+  },
+  {
+   "q": "En inmersión libre (FIM), el apneísta…",
+   "a": [
+    "Tira de sí mismo hacia abajo y hacia arriba a lo largo del cabo",
+    "Baja aleteando con bialetas",
+    "Baja en un trineo lastrado",
+    "Contiene la respiración en superficie"
+   ],
+   "e": "Sin aletas en competición, aunque en los cursos puedes llevarlas por seguridad."
+  },
+  {
+   "q": "¿Por qué la FIM es una gran forma de empezar una sesión de profundidad?",
+   "a": [
+    "Tirones lentos y relajados con un control fino de la velocidad, ideal para compensar y entrar en «modo apnea»",
+    "Es la forma más rápida de bajar",
+    "No necesita compañero",
+    "Es la que más CO₂ quema"
+   ],
+   "e": "Mínimo esfuerzo, mucho control."
+  },
+  {
+   "q": "La CWTB es…",
+   "a": [
+    "Peso constante con bialetas",
+    "Peso constante con monoaleta",
+    "Peso constante sin aletas",
+    "Peso constante con un lastre"
+   ],
+   "e": "CWT = monoaleta, CNF = sin aletas."
+  },
+  {
+   "q": "¿Qué significa «peso constante»?",
+   "a": [
+    "Todo el lastre con el que bajas tiene que subir contigo",
+    "No llevas ningún lastre",
+    "Llevas el mismo lastre en cada inmersión",
+    "Un trineo lleva un peso constante"
+   ],
+   "e": "Históricamente se opone al «peso variable», en el que el lastre se deja en el fondo."
+  },
+  {
+   "q": "¿Cuántos tirones del cabo se permiten en las disciplinas de peso constante?",
+   "a": [
+    "Uno, en el giro",
+    "Ninguno",
+    "Tres",
+    "Los que hagan falta"
+   ],
+   "e": "Puedes tocarlo para orientarte sin impulsarte. Agarrarlo en otro momento está permitido por seguridad, pero en competición te descalifica."
+  },
+  {
+   "q": "¿Cuál considera mucha gente la forma más «pura» de la apnea?",
+   "a": [
+    "CNF (peso constante sin aletas)",
+    "NLT (no limits)",
+    "DYN",
+    "VWT"
+   ],
+   "e": "Solo tu propio cuerpo te lleva abajo y de vuelta."
+  },
+  {
+   "q": "En peso variable (VWT), el apneísta…",
+   "a": [
+    "Baja con un trineo lastrado y vuelve por sus propios medios",
+    "Baja y sube con trineo y globo",
+    "Baja solo aleteando",
+    "Baja y sube tirando del cabo"
+   ],
+   "e": "AIDA reconoce récords individuales, pero el VWT no está en las competiciones."
+  },
+  {
+   "q": "¿Cuál es la postura actual de AIDA sobre el No Limits (NLT)?",
+   "a": [
+    "Abandonado por completo por motivos de seguridad",
+    "Disciplina principal del campeonato del mundo",
+    "Solo permitido en piscina",
+    "Reconocido en competición"
+   ],
+   "e": "Bajada en trineo, subida con globo. Famoso por El gran azul, pero de riesgo extremo."
+  },
+  {
+   "q": "La dinámica en aguas abiertas es posible si el agua es…",
+   "a": [
+    "Poco profunda (≤ ~5 m), sin olas ni corrientes y con visibilidad razonable",
+    "Más profunda de 10 m",
+    "Movida pero clara",
+    "Cualquier condición con lanyard"
+   ],
+   "e": "Una playa resguardada o una laguna sirven."
+  },
+  {
+   "q": "¿Qué disciplina es la más fácil de entrenar en cualquier sitio, incluso en seco?",
+   "a": [
+    "Apnea estática",
+    "CNF",
+    "FIM",
+    "VWT"
+   ],
+   "e": "Las piscinas la permiten más a menudo y puedes entrenarla en seco."
+  }
+ ],
+ "hard": [
+  [
+   "Contener la respiración boca abajo en superficie, sin moverse",
+   "Contener la respiración boca abajo en superficie, aleteando suave en el sitio",
+   "Contener la respiración en una piscina, sentado en el fondo",
+   "Contener la respiración boca arriba en superficie, sin moverse"
+  ],
+  [
+   "Apnea dinámica con bialetas",
+   "Apnea dinámica sin aletas",
+   "Apnea en profundidad con bialetas",
+   "Apnea dinámica, lastrada en el fondo"
+  ],
+  [
+   "DYN es monoaleta, DYNB es bialetas",
+   "DYN es bialetas, DYNB es monoaleta",
+   "DYN es con cualquier aleta, DYNB solo con bialetas",
+   "DYN es sin aletas, DYNB con bialetas"
+  ],
+  [
+   "Dinámica sin aletas: nado horizontal con brazos y piernas (braza)",
+   "Profundidad sin aletas: nado vertical con brazos y piernas (braza)",
+   "Dinámica sin aletas: nado horizontal solo con las piernas (patada de delfín)",
+   "Dinámica sin aletas: avance horizontal tirando de un cabo con los brazos"
+  ],
+  [
+   "Tira de sí mismo hacia abajo y hacia arriba a lo largo del cabo",
+   "Baja tirando del cabo y sube aleteando con aletas",
+   "Baja nadando sin aletas y sube tirando del cabo",
+   "Baja tirando del cabo y lo suben de vuelta"
+  ],
+  [
+   "Tirones lentos y relajados con un control fino de la velocidad, ideal para compensar y entrar en «modo apnea»",
+   "Tirones rápidos y potentes que calientan brazos y piernas antes de las inmersiones más profundas con aletas",
+   "Tirones lentos y relajados que te mantienen más tiempo abajo para entrenar la tolerancia al CO₂",
+   "En FIM no hace falta compensar, así que te centras solo en la relajación y la respiración"
+  ],
+  [
+   "Peso constante con bialetas",
+   "Peso constante con monoaleta",
+   "Peso constante con bialetas y trineo",
+   "Peso constante sin aletas"
+  ],
+  [
+   "Todo el lastre con el que bajas tiene que subir contigo",
+   "Tienes que soltar el lastre en el fondo y subir más ligero",
+   "Llevas la misma cantidad de lastre en cada inmersión de la sesión",
+   "Tienes que tener flotabilidad neutra en superficie"
+  ],
+  [
+   "Uno, en el giro",
+   "Ninguno, ni siquiera en el giro",
+   "Dos: uno para frenar y otro para girar",
+   "Uno en el giro y otro para empezar la subida"
+  ],
+  [
+   "CNF (peso constante sin aletas)",
+   "FIM (inmersión libre)",
+   "CWTB (peso constante con bialetas)",
+   "STA (apnea estática)"
+  ],
+  [
+   "Baja con un trineo lastrado y vuelve por sus propios medios",
+   "Baja con un trineo lastrado y vuelve con un globo",
+   "Baja con lastre extra y lo suelta en el fondo",
+   "Baja por sus propios medios y vuelve arrastrado por un contrapeso"
+  ],
+  [
+   "Abandonado por completo por motivos de seguridad",
+   "Permitido solo en intentos de récord, no en competición",
+   "Permitido solo con un buzo de seguridad adicional",
+   "Reconocido en competición hasta 100 m"
+  ],
+  [
+   "Poco profunda (≤ ~5 m), sin olas ni corrientes y con visibilidad razonable",
+   "Poco profunda (≤ ~10 m), con olas suaves permitidas y buena visibilidad",
+   "Lo bastante profunda (≥ ~5 m) para alejarte de las olas de superficie",
+   "De cualquier profundidad, si un lanyard te une a un cabo horizontal"
+  ],
+  [
+   "Apnea estática",
+   "Dinámica sin aletas",
+   "Inmersión libre",
+   "Dinámica con bialetas"
+  ]
+ ]
+}

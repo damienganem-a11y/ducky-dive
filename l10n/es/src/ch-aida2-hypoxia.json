@@ -1,0 +1,225 @@
+{
+ "title": "Hipoxia: SM y síncope",
+ "tldr": "Hipoxia = no hay suficiente O₂. SM: la «samba» a sacudidas, todavía consciente. Síncope: se apagan las luces. Ambos suelen ocurrir en la superficie o cerca, al final de la inmersión. Las señales de aviso de la hipoxia llegan demasiado tarde para fiarse de ellas. Cualquier SM o síncope = se acabó el día + averiguar por qué.",
+ "src": "Manual cap. 7.1–7.3",
+ "numbers": [
+  [
+   "Resto del día",
+   "Nada más de bucear tras una SM o un síncope (descansa ~24 h, plantéate ir al médico)"
+  ],
+  [
+   "0",
+   "Beneficio de entrenamiento de un síncope"
+  ]
+ ],
+ "points": [
+  "<b>Hipoxia</b> = O₂ demasiado bajo para mantener las funciones mentales y físicas normales. El principal riesgo en apnea, y no debería existir en la apnea recreativa.",
+  "<b>SM (pérdida de control motor, LMC en inglés)</b>, alias <b>«samba»</b>: movimientos bruscos y descoordinados de ojos, cabeza y extremidades. Menor capacidad de respuesta, <b>no inconsciente</b>. A menudo en superficie al final de la inmersión. Grave → no puede mantener las vías respiratorias fuera del agua.",
+  "<b>Síncope (BO)</b>: pérdida de conocimiento por falta de O₂, cerca del final de la apnea o justo después. El cerebro apaga lo no esencial para guardar el O₂ para los órganos vitales. Puede pasar en <b>cualquier</b> disciplina, también en piscina.",
+  "<b>Señales de aviso antes de un síncope:</b> pitidos en los oídos, calor («manta caliente»), la inmersión parece de repente más fácil, visión de túnel, pensamientos confusos, hormigueo.",
+  "Llegan <b>muy cerca</b> del síncope y son sutiles. <b>Nunca</b> las uses para calcular una inmersión. Si las notas: aborta y avisa a tu compañero.",
+  "Causas: hiperventilación, estrés, encontrarse mal, mala técnica (a menudo una mezcla).",
+  "Tras cualquier SM o síncope: <b>para el resto del día</b>, descansa (~24 h), plantéate ir al médico, <b>analiza por qué</b> con un instructor.",
+  "Un síncope <b>no tiene ningún beneficio de entrenamiento</b>. Se han batido récords sin haber sufrido nunca un síncope."
+ ],
+ "traps": [
+  "«Las contracciones fuertes son un signo de hipoxia». No, eso es el CO₂. Los signos de hipoxia son pitidos, calor, visión de túnel…",
+  "«Un apneísta con SM está inconsciente». No: eso es un síncope. SM = consciente pero perdiendo el control."
+ ],
+ "qs": [
+  {
+   "q": "¿Qué es la hipoxia?",
+   "a": [
+    "No tener suficiente oxígeno para mantener las funciones mentales y físicas normales",
+    "Demasiado CO₂ en la sangre",
+    "Agua que entra en los pulmones",
+    "Burbujas de nitrógeno en la sangre"
+   ],
+   "e": "Es el principal riesgo en apnea. Puede llevar a una SM o a un síncope."
+  },
+  {
+   "q": "Una SM se caracteriza por…",
+   "a": [
+    "Movimientos bruscos y descoordinados con menor capacidad de respuesta, pero sin pérdida total del conocimiento",
+    "Pérdida total del conocimiento",
+    "Contracciones fuertes del diafragma",
+    "Dolor de oídos en profundidad"
+   ],
+   "e": "Apodada «samba». Puede pasar en segundos o evolucionar a un síncope."
+  },
+  {
+   "q": "¿Cómo llaman los apneístas a la SM?",
+   "a": [
+    "Samba",
+    "Tango",
+    "Aguas someras",
+    "El temblequeo"
+   ],
+   "e": "Porque los movimientos bruscos parecen un baile descoordinado."
+  },
+  {
+   "q": "¿Qué es un síncope (BO)?",
+   "a": [
+    "Pérdida de conocimiento por falta de oxígeno, cerca del final de una apnea o justo después",
+    "Un desmayo por el agua fría",
+    "Un ataque de pánico bajo el agua",
+    "Pérdida de visión por squeeze de máscara"
+   ],
+   "e": "El cerebro apaga la consciencia y el movimiento para guardar el O₂ para los órganos vitales."
+  },
+  {
+   "q": "¿Dónde puede ocurrir un síncope?",
+   "a": [
+    "En cualquier disciplina, en piscina o en el mar",
+    "Solo en inmersiones profundas, por debajo de 20 m",
+    "Solo en apnea estática",
+    "Solo en aguas abiertas"
+   ],
+   "e": "Por eso cualquier apnea en el agua necesita un compañero cualificado."
+  },
+  {
+   "q": "¿Cuál es una posible señal de aviso de un síncope inminente?",
+   "a": [
+    "Visión de túnel o pitidos en los oídos",
+    "La primera contracción",
+    "Unas ganas fuertes de respirar",
+    "Sentirse más pesado en profundidad"
+   ],
+   "e": "También: calor, la inmersión parece de repente más fácil, pensamientos confusos, hormigueo."
+  },
+  {
+   "q": "¿Cuál NO es una señal típica de un síncope inminente?",
+   "a": [
+    "Contracciones fuertes del diafragma",
+    "Una sensación de calor que sube desde el cuello",
+    "La inmersión parece de repente más fácil",
+    "Pensamientos confusos, repetir la misma cuenta"
+   ],
+   "e": "Las contracciones son una señal del CO₂ y llegan mucho antes."
+  },
+  {
+   "q": "¿Puedes fiarte de las sensaciones de hipoxia para decidir cuándo terminar una inmersión?",
+   "a": [
+    "No: son sutiles y aparecen extremadamente cerca del síncope",
+    "Sí, para eso están",
+    "Sí, una vez que tienes AIDA2",
+    "Solo en apnea estática"
+   ],
+   "e": "Usa las sensaciones del CO₂ para medir tus inmersiones. Si notas signos de hipoxia, aborta de inmediato."
+  },
+  {
+   "q": "Tu compañero ha tenido una SM. ¿Qué toca hoy?",
+   "a": [
+    "Dejar de bucear el resto del día y averiguar por qué",
+    "Descansar 15 minutos y hacer una inmersión fácil",
+    "Seguir pero menos profundo",
+    "Hacer una inmersión profunda para recuperar la confianza"
+   ],
+   "e": "La misma regla tras un síncope: se acabó el día, descanso (~24 h), plantearse ir al médico."
+  },
+  {
+   "q": "¿Sufrir síncopes mejora tu entrenamiento?",
+   "a": [
+    "No, no hay ningún beneficio, solo riesgo",
+    "Sí, aumenta tu tolerancia a la hipoxia",
+    "Sí, si está supervisado",
+    "Solo para atletas de competición"
+   ],
+   "e": "Un viejo mito. Se han batido récords sin un solo síncope."
+  },
+  {
+   "q": "¿Cuál puede ser una causa de SM?",
+   "a": [
+    "Hiperventilación, estrés, encontrarse mal o mala técnica",
+    "Compensar demasiado a menudo",
+    "Bucear con compañero",
+    "Llevar traje de neopreno"
+   ],
+   "e": "A menudo es una combinación. Analízala con tu instructor."
+  },
+  {
+   "q": "¿Dónde suelen aparecer los primeros signos de hipoxia?",
+   "a": [
+    "En superficie, al final de la inmersión",
+    "Justo al empezar el descenso",
+    "Durante la fase de relajación",
+    "Solo en el giro del fondo"
+   ],
+   "e": "Por eso el compañero vigila tan de cerca la salida."
+  }
+ ],
+ "hard": [
+  [
+   "No tener suficiente oxígeno para mantener las funciones mentales y físicas normales",
+   "Demasiado CO₂ para mantener las funciones mentales y físicas normales",
+   "Oxígeno en sangre por debajo del 90 %, con o sin síntomas",
+   "Las ganas de respirar que provoca la falta de oxígeno"
+  ],
+  [
+   "Movimientos bruscos y descoordinados con menor capacidad de respuesta, pero sin pérdida total del conocimiento",
+   "Una breve pérdida de conocimiento de unos segundos, precedida de movimientos bruscos",
+   "Contracciones fuertes con aleteo descoordinado en los últimos metros",
+   "Una pérdida total del conocimiento en superficie, tras una inmersión larga o profunda"
+  ],
+  [
+   "Samba",
+   "Tango",
+   "Rumba",
+   "Sacudida"
+  ],
+  [
+   "Pérdida de conocimiento por falta de oxígeno, cerca del final de una apnea o justo después",
+   "Pérdida de conocimiento por exceso de CO₂, cerca del final de una apnea",
+   "Pérdida de conocimiento por falta de oxígeno, sobre todo en el fondo de la inmersión",
+   "Pérdida de control motor por falta de oxígeno, en superficie"
+  ],
+  [
+   "En cualquier disciplina, en piscina o en el mar",
+   "En cualquier disciplina, pero sobre todo en profundidad",
+   "Solo en aguas abiertas, rara vez en piscina",
+   "Solo después de una inmersión dura o profunda"
+  ],
+  [
+   "Visión de túnel o pitidos en los oídos",
+   "Contracciones cada vez más fuertes",
+   "Unas ganas fuertes de respirar",
+   "Ardor en los músculos de las piernas"
+  ],
+  [
+   "Contracciones fuertes del diafragma",
+   "Una sensación de calor que sube desde el cuello",
+   "La inmersión parece de repente más fácil",
+   "Pensamientos confusos, repetir la misma cuenta"
+  ],
+  [
+   "No: son sutiles y aparecen extremadamente cerca del síncope",
+   "Solo cuando hayas aprendido a reconocerlas entrenando",
+   "Sí, si subes en cuanto las notas",
+   "Solo en estática, donde la ayuda está al lado"
+  ],
+  [
+   "Dejar de bucear el resto del día y averiguar por qué",
+   "Descansar al menos 30 minutos y luego solo inmersiones fáciles",
+   "Dejar las inmersiones profundas por hoy, las someras están bien",
+   "Parar una hora y luego bucear con una relajación más larga"
+  ],
+  [
+   "No, no hay ningún beneficio, solo riesgo",
+   "Solo si ocurre en estática con un compañero",
+   "No, pero una SM de vez en cuando es una señal útil",
+   "Sí, el cuerpo se adapta con el tiempo a la falta de oxígeno"
+  ],
+  [
+   "Hiperventilación, estrés, encontrarse mal o mala técnica",
+   "Una relajación larga, un aleteo lento, un descenso tranquilo",
+   "Una fase de relajación demasiado larga antes de la inmersión",
+   "Bucear después de comer o de beber agua"
+  ],
+  [
+   "En superficie, al final de la inmersión",
+   "En el fondo, antes del giro",
+   "En los últimos 5 m de la subida",
+   "En los primeros segundos de la inmersión"
+  ]
+ ]
+}
