@@ -1,0 +1,313 @@
+{
+ "title": "Physiologie : c'est le CO₂ qui commande",
+ "tldr": "L'envie de respirer vient de la hausse du CO₂, pas de la baisse de l'O₂. Le CO₂ est ta jauge d'alerte. L'hyperventilation éteint la jauge sans remettre de carburant, et c'est comme ça qu'on fait une syncope sans prévenir.",
+ "src": "Manuel ch. 3",
+ "numbers": [
+  [
+   "96–99 %",
+   "Saturation normale du sang en O₂ au repos : déjà plein"
+  ],
+  [
+   "~30 000",
+   "Bronchioles par poumon"
+  ],
+  [
+   "0 O₂ en plus",
+   "Ce que l'hyperventilation ajoute à tes réserves"
+  ]
+ ],
+ "points": [
+  "<b>Trajet de l'air :</b> nez/bouche → trachée → 2 bronches → bronchioles → <b>alvéoles</b> (où se font les échanges gazeux).",
+  "L'<b>O₂</b> voyage lié à l'<b>hémoglobine</b> (globules rouges). Le <b>CO₂</b> voyage surtout <b>dissous dans le plasma</b> (comme dans un soda).",
+  "<b>Diaphragme</b> = principal muscle respiratoire (respiration abdominale). Les intercostaux et les muscles accessoires aident pour les grandes inspirations.",
+  "<b>Inspirer = actif. Expirer = passif</b> quand on est relâché (on laisse simplement aller).",
+  "Le CO₂ rend le sang plus acide (pH plus bas) → chimiorécepteurs du tronc cérébral, des corps aortiques et carotidiens → tu respires davantage.",
+  "<b>Contractions</b> = muscles respiratoires qui essaient d'évacuer le CO₂. Une information, pas une urgence, pas un manque d'O₂.",
+  "<b>Analogie :</b> O₂ = le carburant dans le réservoir, CO₂ = la jauge.",
+  "<b>Hyperventilation</b> = respirer plus que ce que ton activité demande. Cause n° 1 des accidents en apnée de loisir. Elle augmente la fréquence cardiaque, réduit l'afflux de sang au cerveau et envoie le sang vers les extrémités.",
+  "Signes d'hyperventilation : picotements, vertiges, tête légère, euphorie, lèvres engourdies, goût métallique, mains à demi paralysées → interromps, relaxe-toi jusqu'à ce que ça passe.",
+  "Tu <b>entends ton binôme respirer</b> au bout de son tuba avant une plongée ? C'est de la surventilation : rappelle-lui de se relaxer et de prolonger la relaxation jusqu'à ce que le bruit disparaisse.",
+  "Les façons sûres de plonger plus longtemps : <b>tolérance au CO₂, relaxation, technique</b>.",
+  "Les <b>apnées à sec en solo</b> sont acceptables seulement allongé sur un lit ou un tapis, rien près du visage (ni oreiller ni couverture), et <b>sans pince-nez</b>. Toute apnée dans l'eau demande un binôme, baignoire comprise."
+ ],
+ "traps": [
+  "« L'hyperventilation fait le plein d'oxygène. » FAUX. On ne peut pas remplir un verre déjà plein. Elle ne fait que baisser le CO₂.",
+  "« Les contractions veulent dire que tu manques d'oxygène. » FAUX. C'est un signal du CO₂."
+ ],
+ "qs": [
+  {
+   "q": "Qu'est-ce qui déclenche principalement l'envie de respirer ?",
+   "a": [
+    "La hausse du CO₂ dans le sang",
+    "La baisse de l'O₂ dans le sang",
+    "Le volume pulmonaire qui diminue",
+    "La hausse de l'azote"
+   ],
+   "e": "La respiration est surtout régulée par le CO₂. Les capteurs d'O₂ existent mais réagissent bien plus tard, près de ta limite."
+  },
+  {
+   "q": "Où se font les échanges gazeux dans les poumons ?",
+   "a": [
+    "Dans les alvéoles",
+    "Dans la trachée",
+    "Dans les bronches",
+    "Dans le diaphragme"
+   ],
+   "e": "Les alvéoles (les « feuilles » de l'arbre bronchique) échangent CO₂ et O₂ avec les capillaires."
+  },
+  {
+   "q": "Dans quel ordre l'air traverse-t-il les voies respiratoires quand tu inspires ?",
+   "a": [
+    "Bouche/nez → trachée → bronches → bronchioles → alvéoles",
+    "Bouche/nez → bronches → trachée → alvéoles → bronchioles",
+    "Bouche/nez → alvéoles → bronchioles → bronches",
+    "Trachée → bouche → bronchioles → bronches → alvéoles"
+   ],
+   "e": "Du gros tuyau aux minuscules sacs : trachée, deux bronches principales, bronchioles qui se ramifient, puis alvéoles."
+  },
+  {
+   "q": "Comment la majeure partie de l'oxygène est-elle transportée dans le sang ?",
+   "a": [
+    "Liée à l'hémoglobine des globules rouges",
+    "Dissoute dans le plasma",
+    "Stockée dans les alvéoles",
+    "Attachée aux molécules de CO₂"
+   ],
+   "e": "L'O₂ voyage sur l'hémoglobine. C'est le CO₂ qui est surtout dissous dans le plasma."
+  },
+  {
+   "q": "Comment la majeure partie du CO₂ circule-t-elle dans le corps ?",
+   "a": [
+    "Dissoute dans le plasma sanguin",
+    "Liée à l'hémoglobine",
+    "Stockée dans les muscles",
+    "Portée par les globules blancs"
+   ],
+   "e": "Comme le gaz dissous dans une canette de soda. Il rend le sang plus acide, ce que ton cerveau détecte."
+  },
+  {
+   "q": "Quel est le principal muscle respiratoire ?",
+   "a": [
+    "Le diaphragme",
+    "Les muscles intercostaux",
+    "Les abdominaux",
+    "Le trapèze"
+   ],
+   "e": "Le diaphragme s'aplatit en se contractant : il fait entrer l'air et pousse le ventre vers l'extérieur (respiration abdominale)."
+  },
+  {
+   "q": "Dans une respiration détendue, l'expiration doit être…",
+   "a": [
+    "Passive : tu relâches simplement les muscles respiratoires",
+    "Active : tu pousses l'air fort",
+    "Uniquement par le nez",
+    "Aussi longue que l'inspiration"
+   ],
+   "e": "L'inspiration est active, l'expiration consiste juste à lâcher."
+  },
+  {
+   "q": "Quelle est la saturation en oxygène typique du sang d'une personne en bonne santé au repos ?",
+   "a": [
+    "96–99 %",
+    "80–85 %",
+    "70–75 %",
+    "Exactement 100 %, seulement après une ventilation"
+   ],
+   "e": "Tu es déjà pratiquement plein. C'est pour ça qu'une ventilation spéciale « pour charger l'O₂ » n'a pas de sens."
+  },
+  {
+   "q": "L'hyperventilation avant une plongée…",
+   "a": [
+    "Baisse le CO₂ sans ajouter d'O₂ utile, donc tu perds tes signaux d'alerte",
+    "Augmente nettement l'oxygène stocké",
+    "Baisse ta fréquence cardiaque et te détend",
+    "Augmente l'afflux de sang au cerveau"
+   ],
+   "e": "Tu supprimes la « jauge » du CO₂ et tu peux faire une syncope sans prévenir. En plus : cœur plus rapide et moins de sang au cerveau."
+  },
+  {
+   "q": "Lequel n'est PAS un effet de l'hyperventilation ?",
+   "a": [
+    "Plus d'oxygène stocké pour la plongée",
+    "Une fréquence cardiaque plus élevée",
+    "Moins de sang qui arrive au cerveau",
+    "Plus de sang vers les extrémités"
+   ],
+   "e": "Elle n'ajoute pas d'oxygène utile. Les trois autres sont de vrais inconvénients et te font brûler l'O₂ plus vite."
+  },
+  {
+   "q": "Selon le manuel, quelle est la cause la plus fréquente d'accidents en apnée de loisir ?",
+   "a": [
+    "La surventilation (hyperventilation)",
+    "L'échec de l'équilibrage",
+    "L'eau froide",
+    "Un mauvais lestage"
+   ],
+   "e": "La surventilation coupe les alertes du CO₂ et mène droit aux syncopes sans prévenir."
+  },
+  {
+   "q": "Lequel est un symptôme d'hyperventilation ?",
+   "a": [
+    "Des picotements dans les doigts et un engourdissement autour de la bouche",
+    "De fortes contractions du diaphragme",
+    "Des lèvres bleues et un pouls lent",
+    "Une forte envie de respirer"
+   ],
+   "e": "Aussi : vertiges, tête légère, euphorie, goût métallique, mains à demi paralysées. Si tu les remarques, interromps et relaxe-toi."
+  },
+  {
+   "q": "Tu entends nettement ton binôme respirer dans son tuba avant une plongée. Tu dois…",
+   "a": [
+    "Lui rappeler de se relaxer et de prolonger la relaxation jusqu'à ce que le bruit disparaisse",
+    "Le laisser y aller, ça veut dire qu'il est bien oxygéné",
+    "Lui dire de respirer plus vite pour finir sa ventilation",
+    "Lui faire le signe OK"
+   ],
+   "e": "Une respiration qu'on entend est un signal d'alarme de surventilation."
+  },
+  {
+   "q": "Que sont les contractions pendant une apnée ?",
+   "a": [
+    "Des mouvements involontaires des muscles respiratoires qui essaient d'évacuer le CO₂",
+    "Un signe d'oxygène dangereusement bas",
+    "Des crampes dues à l'eau froide",
+    "Le signe qu'il faut remonter immédiatement"
+   ],
+   "e": "C'est une information du centre respiratoire de ton cerveau, pas une alarme. Relâche-toi dedans."
+  },
+  {
+   "q": "Dans l'analogie de la voiture, le CO₂ est…",
+   "a": [
+    "La jauge de carburant",
+    "Le carburant dans le réservoir",
+    "Le moteur",
+    "Les freins"
+   ],
+   "e": "O₂ = le carburant que tu ne vois pas. CO₂ = la jauge que tu lis pour savoir quand t'arrêter."
+  },
+  {
+   "q": "Quelles sont les trois choses qui allongent tes plongées en toute sécurité ?",
+   "a": [
+    "Tolérance au CO₂, relaxation, technique",
+    "Hyperventilation, grande inspiration, vitesse",
+    "Plus de lest, palmes plus longues, plus d'inspirations",
+    "Forcer malgré les contractions, volonté pure, vitesse"
+   ],
+   "e": "Habitue-toi au CO₂, et consomme moins d'O₂ grâce à la relaxation et à une technique efficace."
+  },
+  {
+   "q": "S'entraîner seul à l'apnée à sec chez soi est acceptable si…",
+   "a": [
+    "Tu es allongé sur un lit ou un tapis, sans oreiller autour, et sans pince-nez",
+    "Tu es assis sur une chaise avec un pince-nez",
+    "Tu le fais dans la baignoire avec quelqu'un dans la pièce d'à côté",
+    "Tu chronomètres avec un minuteur posé près de la baignoire"
+   ],
+   "e": "À sec et allongé, voies respiratoires dégagées : c'est OK seul. Toute apnée dans l'eau demande un binôme, baignoire comprise."
+  }
+ ],
+ "hard": [
+  [
+   "La hausse du CO₂ dans le sang",
+   "La baisse de l'O₂ dans le sang",
+   "L'acidité qui monte à cause de l'acide lactique",
+   "Le volume pulmonaire qui diminue en profondeur"
+  ],
+  [
+   "Dans les alvéoles",
+   "Dans les bronchioles",
+   "Dans les capillaires des bronches",
+   "Dans les veines pulmonaires"
+  ],
+  [
+   "Bouche/nez → trachée → bronches → bronchioles → alvéoles",
+   "Bouche/nez → trachée → bronchioles → bronches → alvéoles",
+   "Bouche/nez → pharynx → bronches → trachée → alvéoles",
+   "Bouche/nez → larynx → bronchioles → trachée → alvéoles"
+  ],
+  [
+   "Liée à l'hémoglobine des globules rouges",
+   "Dissoute dans le plasma, puis libérée dans les tissus",
+   "Liée à la myoglobine des globules rouges",
+   "Transportée sous forme de bicarbonate dans le plasma"
+  ],
+  [
+   "Dissoute dans le plasma sanguin",
+   "Liée à l'hémoglobine des globules rouges",
+   "Liée à la myoglobine des muscles",
+   "Stockée dans les alvéoles jusqu'à l'expiration"
+  ],
+  [
+   "Le diaphragme",
+   "Les intercostaux externes",
+   "Les abdominaux",
+   "Les intercostaux internes"
+  ],
+  [
+   "Passive : tu relâches simplement les muscles respiratoires",
+   "Active : une légère poussée avec les abdominaux",
+   "Passive au début, puis active pour vider les poumons",
+   "Deux fois plus longue que l'inspiration, contrôlée"
+  ],
+  [
+   "96–99 %",
+   "90–94 %",
+   "88–92 %",
+   "100 %, toujours"
+  ],
+  [
+   "Baisse le CO₂ sans ajouter d'O₂ utile, donc tu perds tes signaux d'alerte",
+   "Ajoute un peu d'O₂ et baisse le CO₂, donc les plongées sont plus longues et plus sûres",
+   "Augmente beaucoup l'O₂ du sang, ce qui retarde l'envie de respirer",
+   "Baisse le CO₂ et l'O₂ ensemble, donc les signaux d'alerte arrivent plus tôt"
+  ],
+  [
+   "Plus d'oxygène stocké pour la plongée",
+   "Une fréquence cardiaque plus élevée",
+   "Moins de sang qui arrive au cerveau",
+   "Des picotements dans les doigts"
+  ],
+  [
+   "La surventilation (hyperventilation)",
+   "Plonger sans binôme",
+   "Forcer malgré les contractions",
+   "Un mauvais lestage en profondeur"
+  ],
+  [
+   "Des picotements dans les doigts et un engourdissement autour de la bouche",
+   "Des contractions qui commencent plus tôt que d'habitude",
+   "Une forte envie de respirer juste après l'inspiration complète",
+   "Un cœur plus lent et des mains chaudes"
+  ],
+  [
+   "Lui rappeler de se relaxer et de prolonger la relaxation jusqu'à ce que le bruit disparaisse",
+   "Le laisser plonger : une ventilation audible montre une bonne oxygénation",
+   "Lui demander de ralentir mais de garder la même amplitude",
+   "Lui dire de prendre son inspiration complète maintenant, avant de se fatiguer"
+  ],
+  [
+   "Des mouvements involontaires des muscles respiratoires qui essaient d'évacuer le CO₂",
+   "Des mouvements involontaires qui signalent un oxygène désormais dangereusement bas",
+   "Des spasmes involontaires du diaphragme dus à la compression des poumons",
+   "Des mouvements volontaires à réprimer pour économiser l'oxygène"
+  ],
+  [
+   "La jauge de carburant",
+   "Le carburant dans le réservoir",
+   "La température du moteur",
+   "Le compteur de vitesse"
+  ],
+  [
+   "Tolérance au CO₂, relaxation, technique",
+   "De plus grands poumons, relaxation, technique",
+   "Tolérance au CO₂, une ventilation plus longue, technique",
+   "Relaxation, ignorer les contractions, technique"
+  ],
+  [
+   "Tu es allongé sur un lit ou un tapis, sans oreiller autour, et sans pince-nez",
+   "Tu es allongé sur un lit avec un pince-nez pour rester détendu",
+   "Tu es assis bien droit sur une chaise, rien près du visage",
+   "Quelqu'un dans la pièce d'à côté vient te voir chaque minute"
+  ]
+ ]
+}

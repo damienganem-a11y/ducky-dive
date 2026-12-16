@@ -1,0 +1,237 @@
+{
+ "title": "La apnea y las bases de AIDA",
+ "tldr": "La apnea empieza en el segundo en que contienes la respiración en el agua, piscina y bañera incluidas. Ahí entran en juego todas las reglas de seguridad. Regla número uno, para siempre: nunca bucees solo.",
+ "src": "Manual cap. 1–2",
+ "numbers": [
+  [
+   "1992",
+   "Fundación de AIDA (nacida en Francia, con sede legal en Suiza)"
+  ],
+  [
+   "200 m / 300 m",
+   "Requisito de natación: 200 m sin parar sin aletas O 300 m con máscara, aletas y tubo"
+  ],
+  [
+   "1 año",
+   "Plazo máximo para terminar un curso con otro instructor"
+  ],
+  [
+   "20 m",
+   "Profundidad máxima que AIDA recomienda a un buceador AIDA2"
+  ],
+  [
+   "75 %",
+   "Nota mínima del examen teórico (más 2:00 STA, 40 m DYNB y 12 m CWTB en el agua)"
+  ]
+ ],
+ "points": [
+  "<b>AIDA</b> = Association Internationale pour le Développement de l'Apnée. Sin ánimo de lucro, organiza los campeonatos del mundo y los récords.",
+  "<b>Apnea</b> viene del griego y significa «sin respirar». En inglés se dice freediving.",
+  "<b>Las 4 reglas de oro:</b> nunca bucees solo (compañero cualificado) · relájate antes de la apnea · lleva el lastre correcto · nunca vayas más allá de tus límites.",
+  "AIDA1 <b>no</b> es obligatorio: AIDA2 ya lo incluye.",
+  "Declaración médica: todo «NO» = puedes empezar (según el país). Cualquier «SÍ» = autorización escrita de un médico <b>antes</b> del curso.",
+  "<b>Relajación</b> es probablemente la palabra más importante de la apnea.",
+  "¿Quieres conocer a la comunidad de apnea de tu zona? <b>Hazte voluntario en eventos y competiciones de AIDA</b>.",
+  "Las marcas son una <b>consecuencia</b> de bucear bien, no el objetivo. Obsesionarse con el rendimiento lleva a conductas peligrosas."
+ ],
+ "traps": [
+  "«Un socorrista vigilando la piscina cuenta como compañero». Falso. Necesitas un compañero dedicado y cualificado.",
+  "«Tienes que terminar con el mismo instructor». Falso. Cualquier instructor, en el plazo de un año."
+ ],
+ "qs": [
+  {
+   "q": "Técnicamente, ¿cuándo empieza la apnea?",
+   "a": [
+    "En cuanto contienes la respiración en el agua",
+    "Cuando bajas a más de 5 m",
+    "Cuando empiezas a aletear bajo la superficie",
+    "Después de tu primera contracción"
+   ],
+   "e": "Toda apnea en el agua es apnea, también en piscinas y bañeras. Por eso todas las reglas de seguridad se aplican desde ese momento."
+  },
+  {
+   "q": "¿Cuál es la regla número uno de una apnea segura?",
+   "a": [
+    "Nunca bucear solo: siempre con un compañero cualificado",
+    "Hiperventilar siempre un poco antes de bucear",
+    "No bajar nunca a más de 10 m",
+    "Llevar siempre cinturón de lastre"
+   ],
+   "e": "Bucear solo es la mayor causa de muertes en apnea. Cada apnea necesita dos personas: el apneísta y su compañero."
+  },
+  {
+   "q": "¿Qué significan las siglas AIDA?",
+   "a": [
+    "Association Internationale pour le Développement de l'Apnée",
+    "American Institute of Diving and Apnea",
+    "Apnea International Diving Academy",
+    "Association of International Deep Athletes"
+   ],
+   "e": "Nombre francés; en español: Asociación Internacional para el Desarrollo de la Apnea."
+  },
+  {
+   "q": "¿En qué año se fundó AIDA y dónde tiene hoy su sede legal?",
+   "a": [
+    "1992, Suiza",
+    "1992, Francia",
+    "2002, Suiza",
+    "1985, Italia"
+   ],
+   "e": "Nació en Francia en 1992 y hoy tiene su sede legal en Suiza."
+  },
+  {
+   "q": "¿Cuál es el requisito de natación para AIDA2?",
+   "a": [
+    "200 m sin parar sin aletas, o 300 m con máscara, aletas y tubo",
+    "100 m sin aletas, o 200 m con aletas",
+    "Solo 400 m con máscara, aletas y tubo",
+    "No hay prueba de natación, solo una apnea"
+   ],
+   "e": "200 m sin aletas o 300 m con máscara, aletas y tubo, ambos sin parar."
+  },
+  {
+   "q": "¿Necesitas AIDA1 antes de hacer AIDA2?",
+   "a": [
+    "No, AIDA2 ya incluye AIDA1",
+    "Sí, siempre",
+    "Solo para la versión de profundidad de AIDA2",
+    "Solo si no tienes experiencia en buceo con botella"
+   ],
+   "e": "AIDA1 existe pero no es obligatorio: su contenido está incluido en AIDA2."
+  },
+  {
+   "q": "Empiezas AIDA2 con un instructor. ¿Puedes terminarlo con otro?",
+   "a": [
+    "Sí, siempre que continúes en el plazo de un año",
+    "No, tiene que ser el mismo instructor",
+    "Sí, pero tienes que empezar el curso de cero",
+    "Solo si ambos son Master Instructors"
+   ],
+   "e": "Cambiar está permitido. La única condición: continuar tu formación en el plazo de un año."
+  },
+  {
+   "q": "¿Cuál de estas NO es una de las cuatro reglas básicas de seguridad?",
+   "a": [
+    "Hacer unas cuantas respiraciones grandes para cargar oxígeno antes de bucear",
+    "Relajarse antes de contener la respiración",
+    "Llevar el lastre correcto",
+    "No ir nunca más allá de tus límites"
+   ],
+   "e": "Las cuatro reglas: nunca bucear solo, relajarse primero, lastre correcto, no forzar tus límites. Las grandes respiraciones «para cargar oxígeno» son hiperventilación, y es peligrosa."
+  },
+  {
+   "q": "Respondes SÍ a una pregunta de la declaración médica de AIDA. ¿Qué pasa?",
+   "a": [
+    "Necesitas una autorización médica escrita de un médico antes de empezar",
+    "Puedes empezar pero debes decírselo a tu compañero",
+    "Haces solo la parte de piscina",
+    "Nada, es solo una autodeclaración"
+   ],
+   "e": "Cualquier SÍ significa que un médico debe autorizarte por escrito antes de que empiece el curso."
+  },
+  {
+   "q": "¿Qué palabra considera el manual probablemente la más importante de la apnea?",
+   "a": [
+    "Relajación",
+    "Profundidad",
+    "Oxígeno",
+    "Rendimiento"
+   ],
+   "e": "Menos actividad física y mental = menos O2 consumido y menos CO2 producido. Todo se basa en la relajación."
+  },
+  {
+   "q": "¿Qué significa «apnea»?",
+   "a": [
+    "Sin respirar",
+    "Agua profunda",
+    "Quedarse quieto",
+    "Bajo presión"
+   ],
+   "e": "Del griego «apnoia», sin respiración."
+  },
+  {
+   "q": "¿Cuál es una buena forma de conectar con la comunidad de apnea de tu zona?",
+   "a": [
+    "Hacerse voluntario en eventos y competiciones de AIDA",
+    "Bucear solo en los spots locales para conocer gente",
+    "Seguir solo a atletas en redes sociales",
+    "Apuntarse únicamente a clubes de buceo con botella"
+   ],
+   "e": "Las organizaciones nacionales de AIDA funcionan con voluntarios: ayudar en eventos es la vía de entrada que sugiere el manual."
+  }
+ ],
+ "hard": [
+  [
+   "En cuanto contienes la respiración en el agua",
+   "En cuanto la cabeza pasa bajo la superficie",
+   "Cuando pasas los primeros metros de profundidad",
+   "Cuando llega la primera contracción de la apnea"
+  ],
+  [
+   "Nunca bucear solo: siempre con un compañero cualificado",
+   "Nunca bucear sin el lanyard enganchado al cabo",
+   "Nunca bucear sin una fase completa de relajación antes",
+   "Nunca bajar más que tu compañero"
+  ],
+  [
+   "Association Internationale pour le Développement de l'Apnée",
+   "Association Internationale des Disciplines de l'Apnée",
+   "Association Internationale pour la Diffusion de l'Apnée",
+   "Académie Internationale pour le Développement de l'Apnée"
+  ],
+  [
+   "1992, Suiza",
+   "1992, Francia",
+   "1996, Suiza",
+   "1996, Francia"
+  ],
+  [
+   "200 m sin parar sin aletas, o 300 m con máscara, aletas y tubo",
+   "300 m sin parar sin aletas, o 400 m con máscara, aletas y tubo",
+   "200 m sin aletas, o 300 m con aletas, con descansos en la pared",
+   "100 m sin parar sin aletas, o 200 m con máscara, aletas y tubo"
+  ],
+  [
+   "No, AIDA2 ya incluye AIDA1",
+   "No, pero antes hay que aprobar la teoría de AIDA1",
+   "Sí, salvo que tengas un título de buceo con botella",
+   "Sí, AIDA1 es el primer módulo de AIDA2"
+  ],
+  [
+   "Sí, siempre que continúes en el plazo de un año",
+   "Sí, siempre que continúes en un plazo de seis meses",
+   "Sí, pero solo con un instructor de la misma escuela",
+   "No, el curso debe terminar con el mismo instructor"
+  ],
+  [
+   "Hacer unas cuantas respiraciones grandes para cargar oxígeno antes de bucear",
+   "Relajarse por completo antes de cada apnea, siempre",
+   "Llevar el lastre para flotar tras una espiración completa",
+   "No ir nunca más allá de tus límites, aunque te sientas genial"
+  ],
+  [
+   "Necesitas una autorización médica escrita de un médico antes de empezar",
+   "Necesitas autorización médica solo antes de las sesiones de profundidad",
+   "Puedes empezar la teoría pero no la piscina ni el mar",
+   "Debes comunicarlo a tu instructor, que decide"
+  ],
+  [
+   "Relajación",
+   "Seguridad",
+   "Compañero",
+   "Técnica"
+  ],
+  [
+   "Sin respirar",
+   "Sin aire",
+   "Contener la respiración",
+   "Ausencia de oxígeno"
+  ],
+  [
+   "Hacerse voluntario en eventos y competiciones de AIDA",
+   "Asistir como observador a cursos de instructor AIDA",
+   "Seguir el entrenamiento del representante nacional de AIDA",
+   "Entrar en el ranking de atletas AIDA como principiante"
+  ]
+ ]
+}

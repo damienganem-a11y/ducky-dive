@@ -1,0 +1,257 @@
+{
+ "title": "Discipline",
+ "tldr": "Piscina: STA (tempo), DYN (monopinna), DYNB (bipinne), DNF (senza pinne). Profondità: FIM (tirarsi sul cavo), CWT (monopinna), CWTB (bipinne), CNF (senza pinne). Fuori gara: VWT (giù con la slitta, su con le proprie forze) e NLT (giù con la slitta, su con il pallone, ormai abbandonato da AIDA).",
+ "src": "Manuale cap. 9",
+ "numbers": [
+  [
+   "1 trazione",
+   "Consentita sul cavo in assetto costante (alla virata)"
+  ],
+  [
+   "≤ 5 m",
+   "Profondità massima dell'acqua per fare dinamica in acque libere (e niente onde né corrente)"
+  ]
+ ],
+ "points": [
+  "<b>STA</b> (apnea statica): a faccia in giù, immobile, in superficie. Si misura in <b>tempo</b>. La più facile da allenare, anche a secco.",
+  "<b>DYN</b> = dinamica con <b>monopinna</b>. <b>DYNB</b> = dinamica con <b>bipinne</b>. <b>DNF</b> = dinamica <b>senza pinne</b> (rana). Distanza orizzontale con un solo respiro.",
+  "La dinamica di solito si introduce in AIDA2. Ottima per assetto, pinneggiata e tolleranza alla CO₂.",
+  "<b>FIM</b> (immersione libera): ti tiri giù e su lungo il cavo. Senza pinne in gara (pinne consentite nei corsi per sicurezza). Ottima per riscaldarsi, rilassarsi e controllare bene la compensazione.",
+  "<b>CWT</b> = assetto costante con <b>monopinna</b>. <b>CWTB</b> = <b>bipinne</b>. <b>CNF</b> = <b>senza pinne</b> (la più «pura»).",
+  "<b>Assetto costante</b> = tutta la zavorra con cui scendi la riporti su. Solo <b>una trazione</b> sul cavo, alla virata.",
+  "<b>VWT</b> (assetto variabile): giù con una slitta zavorrata, su con le proprie forze (pinneggiando o tirando). Record riconosciuti, <b>niente gare</b>.",
+  "<b>NLT</b> (no limits): giù con la slitta, su con pallone o dispositivo di risalita. Le Grand Bleu. AIDA lo ha <b>abbandonato</b> per sicurezza."
+ ],
+ "traps": [
+  "«DYN = bipinne.» No: oggi DYN è monopinna. Bipinne = DYNB.",
+  "«Assetto costante significa senza zavorra.» No: significa riportare su quello che hai portato giù."
+ ],
+ "qs": [
+  {
+   "q": "Cos'è l'apnea statica (STA)?",
+   "a": [
+    "Trattenere il respiro a faccia in giù in superficie, senza muoversi",
+    "Scendere lungo un cavo senza pinne",
+    "Nuotare sott'acqua in orizzontale",
+    "Trattenere il respiro sul fondo di una piscina"
+   ],
+   "e": "La prestazione si misura in tempo."
+  },
+  {
+   "q": "DYNB significa…",
+   "a": [
+    "Apnea dinamica con bipinne",
+    "Apnea dinamica senza galleggiamento",
+    "Dinamica con monopinna",
+    "Tuffo in profondità con bipinne"
+   ],
+   "e": "DYN ora è monopinna. DNF è senza pinne."
+  },
+  {
+   "q": "Qual è oggi la differenza tra DYN e DYNB?",
+   "a": [
+    "DYN è monopinna, DYNB è bipinne",
+    "DYN è in piscina, DYNB in acque libere",
+    "DYN è senza pinne, DYNB con bipinne",
+    "Nessuna differenza"
+   ],
+   "e": "AIDA le ha separate quando la dinamica con bipinne è diventata popolare."
+  },
+  {
+   "q": "La DNF è…",
+   "a": [
+    "Dinamica senza pinne: nuoto orizzontale con braccia e gambe (rana)",
+    "Profondità senza pinne",
+    "Did not finish, ritirato",
+    "Dinamica con stringinaso"
+   ],
+   "e": "Tecnicamente impegnativa, di solito non è al centro dei corsi."
+  },
+  {
+   "q": "In immersione libera (FIM), l'apneista…",
+   "a": [
+    "Si tira giù e su lungo il cavo",
+    "Scende pinneggiando con le bipinne",
+    "Scende su una slitta zavorrata",
+    "Trattiene il respiro in superficie"
+   ],
+   "e": "Senza pinne in gara, anche se nei corsi puoi indossarle per sicurezza."
+  },
+  {
+   "q": "Perché la FIM è un ottimo modo per iniziare una sessione in profondità?",
+   "a": [
+    "Trazioni lente e rilassate con un controllo fine della velocità, ideale per compensare ed entrare in «modalità apnea»",
+    "È il modo più veloce per scendere",
+    "Non serve un compagno",
+    "È quella che brucia più CO₂"
+   ],
+   "e": "Sforzo minimo, tanto controllo."
+  },
+  {
+   "q": "La CWTB è…",
+   "a": [
+    "Assetto costante con bipinne",
+    "Assetto costante con monopinna",
+    "Assetto costante senza pinne",
+    "Assetto costante con una zavorra"
+   ],
+   "e": "CWT = monopinna, CNF = senza pinne."
+  },
+  {
+   "q": "Cosa significa «assetto costante»?",
+   "a": [
+    "Tutta la zavorra con cui scendi deve risalire con te",
+    "Non indossi nessuna zavorra",
+    "Indossi la stessa zavorra in ogni tuffo",
+    "Una slitta porta un peso costante"
+   ],
+   "e": "Storicamente si contrappone all'«assetto variabile», in cui la zavorra resta sul fondo."
+  },
+  {
+   "q": "Quante trazioni sul cavo sono consentite nelle discipline in assetto costante?",
+   "a": [
+    "Una, alla virata",
+    "Nessuna",
+    "Tre",
+    "Quante servono"
+   ],
+   "e": "Puoi toccarlo per orientarti senza spingerti. Afferrarlo in altri momenti è permesso per sicurezza, ma in gara squalifica."
+  },
+  {
+   "q": "Quale disciplina molti considerano la forma più «pura» di apnea?",
+   "a": [
+    "CNF (assetto costante senza pinne)",
+    "NLT (no limits)",
+    "DYN",
+    "VWT"
+   ],
+   "e": "Solo il tuo corpo ti porta giù e ti riporta su."
+  },
+  {
+   "q": "In assetto variabile (VWT), l'apneista…",
+   "a": [
+    "Scende con una slitta zavorrata e risale con le proprie forze",
+    "Scende e risale con slitta e pallone",
+    "Scende solo pinneggiando",
+    "Si tira giù e su lungo il cavo"
+   ],
+   "e": "AIDA riconosce i record individuali ma il VWT non è nelle gare."
+  },
+  {
+   "q": "Qual è la posizione attuale di AIDA sul No Limits (NLT)?",
+   "a": [
+    "Abbandonato del tutto per motivi di sicurezza",
+    "Disciplina principale dei campionati del mondo",
+    "Consentito solo in piscina",
+    "Riconosciuto in gara"
+   ],
+   "e": "Giù con la slitta, su con il pallone. Famoso grazie a Le Grand Bleu, ma a rischio estremo."
+  },
+  {
+   "q": "La dinamica in acque libere è possibile se l'acqua è…",
+   "a": [
+    "Bassa (≤ ~5 m), senza onde né correnti e con una visibilità ragionevole",
+    "Più profonda di 10 m",
+    "Mossa ma limpida",
+    "In qualsiasi condizione con un lanyard"
+   ],
+   "e": "Va bene una spiaggia riparata o una laguna."
+  },
+  {
+   "q": "Quale disciplina è la più facile da allenare ovunque, anche a secco?",
+   "a": [
+    "Apnea statica",
+    "CNF",
+    "FIM",
+    "VWT"
+   ],
+   "e": "Le piscine la permettono più spesso, e puoi allenarla a secco, sulla terraferma."
+  }
+ ],
+ "hard": [
+  [
+   "Trattenere il respiro a faccia in giù in superficie, senza muoversi",
+   "Trattenere il respiro a faccia in giù in superficie, pinneggiando piano sul posto",
+   "Trattenere il respiro in piscina, seduti sul fondo",
+   "Trattenere il respiro a pancia in su in superficie, senza muoversi"
+  ],
+  [
+   "Apnea dinamica con bipinne",
+   "Apnea dinamica senza pinne",
+   "Apnea in profondità con bipinne",
+   "Apnea dinamica, zavorrata sul fondo"
+  ],
+  [
+   "DYN è monopinna, DYNB è bipinne",
+   "DYN è bipinne, DYNB è monopinna",
+   "DYN è con qualsiasi pinna, DYNB solo con bipinne",
+   "DYN è senza pinne, DYNB con bipinne"
+  ],
+  [
+   "Dinamica senza pinne: nuoto orizzontale con braccia e gambe (rana)",
+   "Profondità senza pinne: nuoto verticale con braccia e gambe (rana)",
+   "Dinamica senza pinne: nuoto orizzontale con le sole gambe (delfino)",
+   "Dinamica senza pinne: trazione orizzontale lungo un cavo con le braccia"
+  ],
+  [
+   "Si tira giù e su lungo il cavo",
+   "Si tira giù lungo il cavo e risale pinneggiando",
+   "Scende nuotando senza pinne e risale tirandosi sul cavo",
+   "Si tira giù lungo il cavo e viene riportato su"
+  ],
+  [
+   "Trazioni lente e rilassate con un controllo fine della velocità, ideale per compensare ed entrare in «modalità apnea»",
+   "Trazioni veloci e potenti che scaldano braccia e gambe prima dei tuffi più profondi con le pinne",
+   "Trazioni lente e rilassate che ti tengono giù più a lungo per allenare la tolleranza alla CO₂",
+   "In FIM non serve compensare, quindi ti concentri solo su rilassamento e respirazione"
+  ],
+  [
+   "Assetto costante con bipinne",
+   "Assetto costante con monopinna",
+   "Assetto costante con bipinne e slitta",
+   "Assetto costante senza pinne"
+  ],
+  [
+   "Tutta la zavorra con cui scendi deve risalire con te",
+   "Devi lasciare la zavorra sul fondo e risalire più leggero",
+   "Indossi la stessa quantità di zavorra in ogni tuffo della sessione",
+   "Devi essere in assetto neutro in superficie"
+  ],
+  [
+   "Una, alla virata",
+   "Nessuna, nemmeno alla virata",
+   "Due: una per fermarsi e una per girarsi",
+   "Una alla virata e una per iniziare la risalita"
+  ],
+  [
+   "CNF (assetto costante senza pinne)",
+   "FIM (immersione libera)",
+   "CWTB (assetto costante con bipinne)",
+   "STA (apnea statica)"
+  ],
+  [
+   "Scende con una slitta zavorrata e risale con le proprie forze",
+   "Scende con una slitta zavorrata e risale con un pallone",
+   "Scende con zavorra extra e la lascia sul fondo",
+   "Scende con le proprie forze e risale tirato da un contrappeso"
+  ],
+  [
+   "Abbandonato del tutto per motivi di sicurezza",
+   "Consentito solo nei tentativi di record, non in gara",
+   "Consentito solo con un apneista di sicurezza in più",
+   "Riconosciuto in gara fino a 100 m"
+  ],
+  [
+   "Bassa (≤ ~5 m), senza onde né correnti e con una visibilità ragionevole",
+   "Bassa (≤ ~10 m), con onde leggere ammesse e buona visibilità",
+   "Abbastanza profonda (≥ ~5 m) da stare lontano dalle onde di superficie",
+   "Di qualsiasi profondità, se un lanyard ti collega a un cavo orizzontale"
+  ],
+  [
+   "Apnea statica",
+   "Dinamica senza pinne",
+   "Immersione libera",
+   "Dinamica con bipinne"
+  ]
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "title": "Sauvetage, réduction des risques et ADD",
+ "tldr": "Sauvetage de syncope = SAFE (Surface, Airways = voies respiratoires, Facial Equipment = équipement facial retiré), puis BTT (Blow, Tap, Talk = souffler, tapoter, parler) pendant 10–15 s, puis jusqu'à 5 insufflations, et sans respiration au bout de ~30 s : appel à l'aide + RCP + secours. Intervalle en surface ≥ 3× le temps de plongée. Règles des 12 h / 24 h avec la plongée bouteille. Ne prends jamais d'air à un plongeur bouteille en profondeur.",
+ "src": "Manuel ch. 7.9–7.11",
+ "numbers": [
+  [
+   "10–15 s",
+   "Durée max du cycle BTT avant les insufflations"
+  ],
+  [
+   "2",
+   "Insufflations dès la surface si la syncope a eu lieu sous l'eau"
+  ],
+  [
+   "Jusqu'à 5",
+   "Insufflations après le BTT"
+  ],
+  [
+   "~30 s",
+   "Pas de respiration après BTT + insufflations → aide, RCP, secours"
+  ],
+  [
+   "3×",
+   "Intervalle minimum en surface par rapport au temps de plongée (plongées < 30 m)"
+  ],
+  [
+   "12 h / 24 h",
+   "Apnée après 1 plongée bouteille / après plusieurs plongées ou des paliers"
+  ],
+  [
+   "12 h",
+   "Avant la plongée bouteille après l'apnée"
+  ],
+  [
+   "20 m",
+   "Profondeur max pour AIDA2 · longe vivement conseillée au-delà de 20 m ou visibilité < 10 m"
+  ],
+  [
+   "10 derniers m",
+   "Être en flottabilité positive à la remontée"
+  ]
+ ],
+ "points": [
+  "<b>Sauvetage d'une PCM :</b> maintiens les voies respiratoires hors de l'eau → retire l'équipement facial si besoin + souffle sur le visage → guide la respiration de récupération → vérifie s'il y a des blessures → plus de plongée aujourd'hui.",
+  "<b>Sauvetage d'une syncope, SAFE :</b> <b>S</b>urface (approche par derrière ; au-delà de quelques mètres, largue <b>les deux</b> ceintures de lest ; <b>prise en sandwich</b> : la main dominante pince le nez et la paume ferme la bouche, l'autre main derrière la tête ; remonte calmement) → <b>A</b>irways, voies respiratoires hors de l'eau → retire l'<b>É</b>quipement <b>F</b>acial.",
+  "Syncope sous l'eau ? <b>2 insufflations</b> dès que tu arrives en surface.",
+  "<b>BTT :</b> <b>Blow</b>, souffle fort sur les yeux et le nez (le plus efficace, pas sur la joue) → <b>Tap</b>, tapote doucement les joues (pas près des oreilles) → <b>Talk</b>, parle : « Pierre, respire ! ». 10–15 s max.",
+  "Puis <b>jusqu'à 5 insufflations</b> : bouche-à-nez de préférence (paume sur la bouche). Pas de respiration au bout de ~30 s → <b>appel à l'aide, RCP, secours</b>.",
+  "<b>Réduction des risques :</b> binôme · progressivité et prudence · relaxation · respiration de récupération à chaque plongée · technique · <b>hydratation</b> (l'immersion coupe la soif) · lestage correct · <b>tuba hors de la bouche</b> · bouée · longe · s'entraîner aux sauvetages.",
+  "<b>Vérif du lestage :</b> après une expiration complète en surface, tu ne dois pas couler (la tête peut s'enfoncer un peu). Flottabilité positive sur les 10 derniers mètres.",
+  "<b>Tuba hors de la bouche</b> avant de descendre : pas de chemin direct pour l'eau vers les voies respiratoires en cas de syncope.",
+  "<b>ADD</b> (accident de décompression, ou DCI en anglais ; la maladie de décompression en est un type) : les apnéistes n'y sont pas immunisés. Le risque augmente avec la fréquence, la profondeur et la durée des plongées.",
+  "Exemple d'intervalle en surface : une plongée de <b>1:20</b> → au moins <b>4:00</b> en surface (3 × 80 s). Ça vaut aussi avant une plongée de sécurité.",
+  "AIDA recommande vivement une <b>formation aux premiers secours</b>. Les instructeurs doivent la renouveler <b>au moins tous les 2 ans</b>.",
+  "<b>N'accepte jamais l'air d'un plongeur bouteille en profondeur</b> : risque de surpression pulmonaire. « Non, merci ! »"
+ ],
+ "traps": [
+  "« Gifle-le fort pour le réveiller. » Non : tapote doucement. Souffler est l'étape la plus efficace.",
+  "« Après une plongée bouteille, tu peux faire de l'apnée tout de suite. » Non : 12 h (24 h après plusieurs plongées ou des paliers)."
+ ],
+ "qs": [
+  {
+   "q": "Que signifie SAFE dans un sauvetage de syncope ?",
+   "a": [
+    "Surface, Airways, Facial Equipment : remonter, voies respiratoires hors de l'eau, retirer l'équipement facial",
+    "Stop, Assess, Float, Evacuate : s'arrêter, évaluer, flotter, évacuer",
+    "Secure, Alert, Free airways, Exhale : sécuriser, alerter, libérer les voies, expirer",
+    "Surface, Assist, Flag, Emergency : remonter, assister, signaler, urgence"
+   ],
+   "e": "Ensuite, enchaîne avec Blow–Tap–Talk."
+  },
+  {
+   "q": "Que signifie BTT ?",
+   "a": [
+    "Blow, Tap, Talk : souffler, tapoter, parler",
+    "Breathe, Turn, Tow : respirer, tourner, remorquer",
+    "Buoy, Tow, Talk : bouée, remorquer, parler",
+    "Blow, Tow, Tap : souffler, remorquer, tapoter"
+   ],
+   "e": "Souffle sur le visage, tapote les joues, parle-lui en l'appelant par son prénom."
+  },
+  {
+   "q": "Quelle étape du BTT est la plus efficace ?",
+   "a": [
+    "Souffler sur les yeux et le nez",
+    "Tapoter les joues",
+    "Parler à l'apnéiste",
+    "Elles se valent"
+   ],
+   "e": "C'est pour ça qu'il faut d'abord retirer l'équipement facial."
+  },
+  {
+   "q": "Où souffler pendant le BTT ?",
+   "a": [
+    "Fort et directement autour des yeux et du nez",
+    "De côté sur la joue",
+    "Dans l'oreille",
+    "Sur la nuque"
+   ],
+   "e": "Souffler sur la joue n'a presque aucun effet."
+  },
+  {
+   "q": "Comment tapoter pendant le BTT ?",
+   "a": [
+    "Doucement sur les deux joues, loin des oreilles",
+    "Une grosse gifle sur une joue",
+    "Sur le front",
+    "Sur la poitrine"
+   ],
+   "e": "Franc mais doux. Près des oreilles, ça peut désorienter, surtout avec une cagoule."
+  },
+  {
+   "q": "Combien de temps au maximum poursuivre le cycle BTT avant les insufflations ?",
+   "a": [
+    "10–15 secondes",
+    "1 minute",
+    "2 minutes",
+    "5 secondes"
+   ],
+   "e": "Ensuite, jusqu'à cinq insufflations."
+  },
+  {
+   "q": "La syncope a eu lieu sous l'eau. Une fois en surface et l'équipement facial retiré, tu dois…",
+   "a": [
+    "Faire deux insufflations",
+    "Commencer la RCP immédiatement",
+    "Attendre 30 s en observant",
+    "Lui retirer sa combinaison"
+   ],
+   "e": "Deux insufflations, puis le BTT."
+  },
+  {
+   "q": "Quelle méthode d'insufflation est en général la plus efficace avec un apnéiste en hypoxie ?",
+   "a": [
+    "Le bouche-à-nez (la paume ferme la bouche)",
+    "Le bouche-à-bouche",
+    "Par le tuba",
+    "À travers le masque"
+   ],
+   "e": "C'est la méthode préférée lors des sauvetages en compétition."
+  },
+  {
+   "q": "Pas de respiration autonome après BTT + insufflations (~30 s). Et ensuite ?",
+   "a": [
+    "Appeler à l'aide, commencer la RCP, contacter les secours",
+    "Refaire le BTT pendant encore 5 minutes",
+    "Le mettre en position latérale de sécurité dans l'eau et attendre",
+    "Lui donner l'air riche en oxygène d'une bouteille de plongée"
+   ],
+   "e": "Si possible, envoie quelqu'un d'autre appeler pendant que tu t'occupes de l'apnéiste."
+  },
+  {
+   "q": "Pour secourir un apnéiste en syncope à plusieurs mètres de profondeur, tu dois d'abord…",
+   "a": [
+    "Arriver par derrière, larguer les deux ceintures de lest, puis sécuriser les voies respiratoires (prise en sandwich)",
+    "Attraper ses palmes et tirer vite vers le haut",
+    "Lui retirer son masque en profondeur",
+    "Attendre qu'il remonte tout seul"
+   ],
+   "e": "Larguer le lest facilite la remontée. Remonte calmement : toi aussi, tu es en apnée."
+  },
+  {
+   "q": "Dans la prise « en sandwich », ta main dominante…",
+   "a": [
+    "Pince le nez et ferme la bouche avec la paume",
+    "Tient l'arrière de la tête",
+    "Tient la ceinture de lest",
+    "Tire sur le câble"
+   ],
+   "e": "L'autre main soutient l'arrière de la tête. Une légère inclinaison vers l'avant aide à garder l'étanchéité."
+  },
+  {
+   "q": "Sauvetage d'une PCM : laquelle n'est PAS une bonne étape ?",
+   "a": [
+    "Le laisser faire une plongée facile de plus pour récupérer",
+    "Le tenir pour garder ses voies respiratoires hors de l'eau",
+    "Le guider dans sa respiration de récupération",
+    "Vérifier s'il est blessé"
+   ],
+   "e": "Plus de plongée ce jour-là."
+  },
+  {
+   "q": "Quelle profondeur maximale AIDA conseille-t-elle à un apnéiste certifié AIDA2 ?",
+   "a": [
+    "20 m",
+    "12 m",
+    "30 m",
+    "40 m"
+   ],
+   "e": "Ne plonge pas au-delà de la profondeur de ta certification."
+  },
+  {
+   "q": "Quelle est la règle de base du lestage en surface ?",
+   "a": [
+    "Après une expiration complète, tu ne dois pas couler (la tête peut s'enfoncer un peu)",
+    "Après une inspiration complète, tu dois couler lentement",
+    "Tu dois être neutre à 1 m",
+    "Tu dois couler avec les poumons à moitié pleins"
+   ],
+   "e": "Fais ce « test d'expiration » avant chaque séance."
+  },
+  {
+   "q": "À la remontée, sur combien de mètres au moins dois-tu être en flottabilité positive ?",
+   "a": [
+    "Les 10 derniers mètres",
+    "Les 2 derniers mètres",
+    "Les 30 derniers mètres",
+    "Seulement en surface"
+   ],
+   "e": "La dernière partie de la remontée est la plus à risque de syncope."
+  },
+  {
+   "q": "Pourquoi retirer le tuba de la bouche avant de descendre ?",
+   "a": [
+    "Pour que l'eau n'ait pas de chemin direct vers tes voies respiratoires en cas de syncope",
+    "Pour équilibrer plus facilement",
+    "Parce qu'il freine",
+    "C'est seulement une règle de compétition"
+   ],
+   "e": "Ça évite aussi l'habitude de souffler fort dans le tuba en surface, qui augmente le risque de syncope."
+  },
+  {
+   "q": "Pourquoi l'hydratation demande-t-elle une attention particulière en apnée ?",
+   "a": [
+    "L'immersion augmente la perte de liquide et coupe la soif",
+    "L'eau te rend plus lourd",
+    "La soif déclenche les contractions",
+    "La déshydratation facilite l'équilibrage"
+   ],
+   "e": "C'est la diurèse d'immersion. Bois même sans avoir soif."
+  },
+  {
+   "q": "Quand la longe est-elle vivement recommandée ?",
+   "a": [
+    "Au-delà de 20 m, avec une visibilité inférieure à 10 m, ou hors de vue de ton binôme",
+    "Seulement en compétition",
+    "Seulement en piscine",
+    "Seulement au-delà de 40 m"
+   ],
+   "e": "Recommandée sur le câble en général, vivement dans ces cas-là."
+  },
+  {
+   "q": "Quel est l'intervalle minimum en surface pour des plongées de type AIDA2 (moins de 30 m) ?",
+   "a": [
+    "Au moins 3× le temps de la plongée précédente",
+    "Au moins 1× le temps de plongée",
+    "Au moins 10 minutes dans tous les cas",
+    "Autant de minutes que de mètres"
+   ],
+   "e": "Plongée d'1 minute → au moins 3 minutes, même avant une plongée de sécurité peu profonde."
+  },
+  {
+   "q": "Ta dernière plongée a duré 1 min 20 s. Temps minimum en surface avant la suivante ?",
+   "a": [
+    "4 minutes",
+    "2 minutes",
+    "1 min 20 s",
+    "10 minutes"
+   ],
+   "e": "3 × 80 s = 240 s = 4 minutes."
+  },
+  {
+   "q": "Combien de temps attendre pour faire de l'apnée après une seule plongée bouteille ?",
+   "a": [
+    "Au moins 12 heures",
+    "Au moins 1 heure",
+    "Au moins 48 heures",
+    "Pas besoin d'attendre"
+   ],
+   "e": "24 h après plusieurs plongées bouteille ou des plongées avec paliers. Et attends que tout signe d'interdiction de vol ait disparu."
+  },
+  {
+   "q": "Combien de temps attendre pour faire de l'apnée après plusieurs plongées bouteille ou des plongées avec paliers ?",
+   "a": [
+    "Au moins 24 heures",
+    "Au moins 12 heures",
+    "Au moins 6 heures",
+    "Au moins 72 heures"
+   ],
+   "e": "C'est la règle prudente."
+  },
+  {
+   "q": "Combien de temps attendre avant une plongée bouteille après de l'apnée ?",
+   "a": [
+    "Au moins 12 heures",
+    "Pas d'attente",
+    "Au moins 1 heure",
+    "Au moins 48 heures"
+   ],
+   "e": "Ton ordinateur de plongée ne connaît pas l'azote de tes apnées."
+  },
+  {
+   "q": "Un ami en plongée bouteille près de ta bouée te propose son détendeur à 10 m. Tu…",
+   "a": [
+    "Refuses : risque de surpression pulmonaire",
+    "Prends deux respirations, puis continues",
+    "Le prends seulement si tu manques d'air",
+    "Acceptes, c'est sans danger si tu expires en remontant"
+   ],
+   "e": "N'accepte jamais d'air en profondeur pendant une apnée. « Non, merci ! »"
+  },
+  {
+   "q": "Quels sont les principaux facteurs de risque d'ADD en apnée ?",
+   "a": [
+    "La fréquence, la profondeur et la durée des plongées",
+    "Seulement la température de l'eau",
+    "Utiliser une monopalme",
+    "Équilibrer trop souvent"
+   ],
+   "e": "Des intervalles courts et des plongées profondes et longues augmentent le risque."
+  },
+  {
+   "q": "À quelle fréquence les instructeurs AIDA doivent-ils renouveler leur formation aux premiers secours ?",
+   "a": [
+    "Au moins tous les 2 ans",
+    "Tous les 5 ans",
+    "Tous les ans",
+    "Jamais, une fois suffit"
+   ],
+   "e": "AIDA recommande aussi vivement une formation aux premiers secours pour les élèves."
+  }
+ ],
+ "hard": [
+  [
+   "Surface, Airways, Facial Equipment : remonter, voies respiratoires hors de l'eau, retirer l'équipement facial",
+   "Surface, Airways, Float, Evaluate : remonter, voies respiratoires, flotter, évaluer",
+   "Support, Airways, Facial Equipment, Evaluate : soutenir, voies respiratoires, équipement facial, évaluer",
+   "Surface, Assess, Facial Equipment, Exhale : remonter, évaluer, équipement facial, expirer"
+  ],
+  [
+   "Blow, Tap, Talk : souffler, tapoter, parler",
+   "Blow, Touch, Talk : souffler, toucher, parler",
+   "Breathe, Tap, Talk : respirer, tapoter, parler",
+   "Blow, Tap, Tow : souffler, tapoter, remorquer"
+  ],
+  [
+   "Souffler sur les yeux et le nez",
+   "Tapoter les joues",
+   "Parler à l'apnéiste",
+   "Souffler dans la bouche"
+  ],
+  [
+   "Fort et directement autour des yeux et du nez",
+   "Fort sur la bouche et le menton",
+   "Doucement sur le front et les joues",
+   "Fort sur le côté du visage et les oreilles"
+  ],
+  [
+   "Doucement sur les deux joues, loin des oreilles",
+   "Doucement sur une joue, près de l'oreille",
+   "Fort sur les deux joues pour déclencher un réflexe",
+   "Doucement sur le front et le menton"
+  ],
+  [
+   "10–15 secondes",
+   "20–30 secondes",
+   "5–10 secondes",
+   "30–45 secondes"
+  ],
+  [
+   "Faire deux insufflations",
+   "Faire le BTT pendant 10–15 secondes",
+   "Vérifier la respiration pendant 10 secondes",
+   "Faire cinq insufflations"
+  ],
+  [
+   "Le bouche-à-nez (la paume ferme la bouche)",
+   "Le bouche-à-bouche (les doigts pincent le nez)",
+   "Le bouche-à-bouche à travers le tuba",
+   "Le bouche-à-nez à travers le masque"
+  ],
+  [
+   "Appeler à l'aide, commencer la RCP, contacter les secours",
+   "Refaire deux insufflations et le BTT pendant une minute de plus",
+   "Le remorquer jusqu'au bord, puis commencer les insufflations",
+   "Le mettre en position latérale de sécurité et appeler à l'aide"
+  ],
+  [
+   "Arriver par derrière, larguer les deux ceintures de lest, puis sécuriser les voies respiratoires (prise en sandwich)",
+   "Arriver par derrière, sécuriser les voies respiratoires, puis larguer les deux ceintures",
+   "Arriver par devant, larguer sa ceinture, puis sécuriser les voies respiratoires",
+   "Arriver par derrière, lui retirer son masque, puis sécuriser les voies respiratoires"
+  ],
+  [
+   "Pince le nez et ferme la bouche avec la paume",
+   "Tient le menton levé et garde la bouche fermée",
+   "Tient l'arrière de la tête contre ton épaule",
+   "Pince le nez et maintient la mâchoire ouverte"
+  ],
+  [
+   "Le laisser faire une plongée facile de plus pour récupérer",
+   "Le tenir pour garder ses voies respiratoires hors de l'eau",
+   "Le guider dans sa respiration de récupération",
+   "Vérifier s'il est blessé"
+  ],
+  [
+   "20 m",
+   "15 m",
+   "24 m",
+   "30 m"
+  ],
+  [
+   "Après une expiration complète, tu ne dois pas couler (la tête peut s'enfoncer un peu)",
+   "Après une inspiration complète, tu ne dois pas couler (la tête peut s'enfoncer un peu)",
+   "Après une expiration complète, tu dois couler lentement",
+   "Après une expiration normale, tu dois flotter la tête hors de l'eau"
+  ],
+  [
+   "Les 10 derniers mètres",
+   "Les 5 derniers mètres",
+   "Les 15 derniers mètres",
+   "Les 20 derniers mètres"
+  ],
+  [
+   "Pour que l'eau n'ait pas de chemin direct vers tes voies respiratoires en cas de syncope",
+   "Pour ne pas avaler d'eau en équilibrant en profondeur",
+   "Pour que le tuba ne tire pas sur la sangle du masque en profondeur",
+   "Pour que ton binôme voie que tu vas plonger"
+  ],
+  [
+   "L'immersion augmente la perte de liquide et coupe la soif",
+   "L'immersion et le froid augmentent tous les deux la soif",
+   "La déshydratation augmente ta tolérance au CO₂",
+   "L'immersion ralentit la perte de liquide mais donne soif"
+  ],
+  [
+   "Au-delà de 20 m, avec une visibilité inférieure à 10 m, ou hors de vue de ton binôme",
+   "Au-delà de 30 m, avec une visibilité inférieure à 5 m, ou de nuit",
+   "Au-delà de 20 m, ou avec du courant, quelle que soit la visibilité",
+   "Au-delà de 10 m, avec une visibilité inférieure à 15 m, ou en eau froide"
+  ],
+  [
+   "Au moins 3× le temps de la plongée précédente",
+   "Au moins 2× le temps de la plongée précédente",
+   "Au moins 4× le temps de la plongée précédente",
+   "Au moins 3 minutes, quel que soit le temps de plongée"
+  ],
+  [
+   "4 minutes",
+   "2 min 40 s",
+   "5 min 20 s",
+   "3 minutes"
+  ],
+  [
+   "Au moins 12 heures",
+   "Au moins 6 heures",
+   "Au moins 24 heures",
+   "Au moins 4 heures"
+  ],
+  [
+   "Au moins 24 heures",
+   "Au moins 12 heures",
+   "Au moins 48 heures",
+   "Au moins 18 heures"
+  ],
+  [
+   "Au moins 12 heures",
+   "Au moins 6 heures",
+   "Au moins 24 heures",
+   "Pas besoin d'attendre"
+  ],
+  [
+   "Refuses : risque de surpression pulmonaire",
+   "Refuses : risque de narcose à l'azote",
+   "Acceptes si tu expires pendant toute la remontée",
+   "Acceptes seulement en surface, jamais en profondeur"
+  ],
+  [
+   "La fréquence, la profondeur et la durée des plongées",
+   "Seulement la profondeur, pour les plongées au-delà de 40 m",
+   "Équilibrer trop souvent et les longues relaxations",
+   "L'eau froide et un repas copieux avant de plonger"
+  ],
+  [
+   "Au moins tous les 2 ans",
+   "Au moins tous les 3 ans",
+   "Au moins tous les ans",
+   "Au moins tous les 4 ans"
+  ]
+ ]
+}

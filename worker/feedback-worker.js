@@ -23,7 +23,7 @@ The student was asked a question and answered OUT LOUD in their own words (the t
 You get the question, the reference answer from the AIDA manual, and an explanation from the manual.
 Judge only the freediving content against the reference. Do not add facts that are not in the reference or the explanation unless they are basic, uncontroversial safety facts.
 Be encouraging but honest: a vague or partly wrong answer is not "correct".
-Write in the same language the student used (French or English). Keep every item short: one sentence.
+Write the feedback in the language named in the request (the app's language). Keep every item short: one sentence.
 Never give medical advice beyond what the manual says.`;
 
 const SCHEMA = {
@@ -41,8 +41,9 @@ const SCHEMA = {
 };
 
 const STT_MODEL = "@cf/openai/whisper-large-v3-turbo";
-const TTS_MODEL = "@cf/deepgram/aura-1";
-const TTS_VOICE = "asteria";
+// Natural voices on Workers AI: English (Aura 1) and Spanish (Aura 2). French and Italian are read by the device voice in the app.
+const TTS = { en: { model: "@cf/deepgram/aura-1", speaker: "asteria" }, es: { model: "@cf/deepgram/aura-2-es", speaker: "carina" } };
+const LANGS = { en: "English", fr: "French", es: "Spanish", it: "Italian" };
 
 const hits = new Map(); // best-effort per-visitor counter (per worker instance)
 function over(kind, ip, max) {
@@ -107,13 +108,15 @@ export default {
     if (path === "/tts") {
       if (!env.AI) return json({ error: "Voice isn't enabled on the server." }, 503, h);
       if (over("tts", ip, 600)) return json({ error: "Daily limit reached." }, 429, h);
-      let t; try { t = clip((await request.json()).text, 900).trim(); } catch { t = ""; }
+      let t, l; try { const b = await request.json(); t = clip(b.text, 900).trim(); l = String(b.lang || "en").slice(0, 2); } catch { t = ""; }
       if (!t) return json({ error: "no text" }, 400, h);
-      const cache = caches.default, key = new Request("https://tts.cache/" + TTS_VOICE + "/" + encodeURIComponent(t));
+      const v = TTS[l];
+      if (!v) return json({ error: "No server voice for this language." }, 400, h);
+      const cache = caches.default, key = new Request("https://tts.cache/" + v.speaker + "/" + encodeURIComponent(t));
       let res = await cache.match(key);
       if (!res) {
         try {
-          const r = await env.AI.run(TTS_MODEL, { text: t, speaker: TTS_VOICE, encoding: "mp3" }, { returnRawResponse: true });
+          const r = await env.AI.run(v.model, { text: t, speaker: v.speaker, encoding: "mp3" }, { returnRawResponse: true });
           const audio = await r.arrayBuffer();
           res = new Response(audio, { headers: { "Content-Type": "audio/mpeg", "Cache-Control": "public, max-age=2592000" } });
           await cache.put(key, res.clone());
@@ -129,10 +132,10 @@ export default {
 
     let b;
     try { b = await request.json(); } catch { return json({ error: "bad json" }, 400, h); }
-    const q = clip(b.q, 600), ref = clip(b.ref, 600), expl = clip(b.e, 1500), said = clip(b.said, 3000);
+    const q = clip(b.q, 600), ref = clip(b.ref, 600), expl = clip(b.e, 1500), said = clip(b.said, 3000), lang = LANGS[String(b.lang || "").slice(0, 2)] || "";
     if (!q || !ref || said.trim().length < 3) return json({ error: "missing question or answer" }, 400, h);
 
-    const user = `QUESTION: ${q}\n\nREFERENCE ANSWER (AIDA manual): ${ref}\n\nEXPLANATION (AIDA manual): ${expl || "(none)"}\n\nSTUDENT'S SPOKEN ANSWER (transcript):\n"""${said}"""`;
+    const user = `QUESTION: ${q}\n\nREFERENCE ANSWER (AIDA manual): ${ref}\n\nEXPLANATION (AIDA manual): ${expl || "(none)"}\n\nSTUDENT'S SPOKEN ANSWER (transcript):\n"""${said}"""\n\nFEEDBACK LANGUAGE: ${lang || "the language the student used"}`;
 
     const r = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",

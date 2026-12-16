@@ -1,0 +1,507 @@
+{
+ "title": "Flottabilité et chute libre",
+ "tldr": "Ton lestage, c'est maintenant ton affaire. Flottabilité neutre vers un tiers de la profondeur visée (au moins ~10 m). Au-delà, tu es en chute libre : reste profilé, tête neutre, détendu. Ne te surleste jamais pour cacher une technique faible.",
+ "src": "Manuel ch. 5",
+ "numbers": [
+  [
+   "⅓",
+   "Règle simple : flottabilité neutre à environ un tiers de la profondeur visée"
+  ],
+  [
+   "≈ 10 m",
+   "Profondeur minimale sûre de flottabilité neutre pour les plongées à moins de 30 m"
+  ],
+  [
+   "10 → 1",
+   "Compte à rebours mental pour tester la flottabilité neutre"
+  ],
+  [
+   "≈ 4 battements",
+   "Battements en plus après la FN avant de démarrer la chute libre"
+  ],
+  [
+   "20 / 25 / 15 m",
+   "30 m en CWTB : battements forts / battements détendus / sans effort"
+  ]
+ ],
+ "points": [
+  "Être <b>trop lourd</b> est dangereux (on coule, la remontée est dure). Être <b>trop léger</b> n'est pas sûr pour autant : tu gaspilles de l'énergie à lutter contre la flottabilité à la descente.",
+  "En AIDA2, l'instructeur s'occupait du lestage. En AIDA3, c'est <b>toi</b> qui en es responsable, et tu apprends à utiliser la chute libre.",
+  "<b>Archimède :</b> un objet immergé reçoit une poussée vers le haut égale au <b>poids de l'eau qu'il déplace</b>. Deux forces agissent sur toi : ton poids vers le bas, la poussée vers le haut.",
+  "<b>Flottabilité neutre (FN) :</b> poids = poussée. Tu restes à la même profondeur sans effort.",
+  "<b>Trouver ta FN :</b> FIM jusqu'à la profondeur estimée · tiens le câble avec un anneau « OK » entre pouce et index · lâche l'autre main et détends-toi complètement, laisse le corps dériver et tourner · compte de <b>10 à 1</b> · tu montes = trop haut, descends ; tu coules = trop bas, remonte · ajuste d'environ <b>une longueur de bras</b> et recommence. Utilise tes plongées d'échauffement pour ça.",
+  "Règle ta FN selon la <b>profondeur visée</b> de la séance : trop haute (au-dessus de −10 m) = remontée dure ; trop profonde (au-delà de −20 m) = descente dure.",
+  "Règle simple : FN à environ <b>⅓ de la profondeur visée</b>. Ça compte vraiment au-delà de 30 m ; pour des plongées moins profondes, garde la FN à un minimum sûr d'environ <b>−10 m</b>.",
+  "<b>Une FN haute ne remplace pas la technique.</b> Tu as du mal à quitter la surface ? Corrige ton <b>canard</b>. Se surlester pour cacher une technique faible est dangereux.",
+  "Contrôle de sécurité : en surface, tu dois <b>encore flotter après une expiration complète</b>. Réussir ne prouve pas que ton lestage est bon, mais échouer veut dire que tu es nettement surlesté.",
+  "<b>Chute libre :</b> plus profond que la FN, l'air de tes poumons et de ta combinaison se comprime, la poussée diminue, le poids l'emporte → tu coules sans effort.",
+  "Palme ou tire pour prendre de la vitesse ; près de la FN, la même vitesse demande moins d'effort ; encore quelques mouvements et tu <b>glisses sans propulsion</b>.",
+  "La chute libre est une phase <b>passive</b>, comme une statique : concentre-toi sur le <b>profilage et la compensation</b>. Corps vertical, <b>tête dans l'alignement</b> du corps. Distrait ? Reviens à ta routine de relaxation.",
+  "Regarder vers le bas crée une <b>forme de banane</b> → tu passes à l'horizontale → posture en « parachute » qui te freine, comme un parachutiste.",
+  "<b>Direction (Sunnex & Trubridge) :</b> plan sagittal (moitiés gauche/droite) = basculer vers l'avant contre le câble ou vers l'arrière en s'en éloignant, à cause du poids devant/derrière ou d'une tension des jambes. Le haut du corps flotte plus : du poids près de la tête (par ex. un <b>lest de cou</b>) stabilise, comme une flèche. Corrige par de petits ajustements de la tête et du cou, regard sur le câble.",
+  "Plan frontal (moitiés avant/arrière) = dériver d'un côté, à cause d'une ceinture mal équilibrée ou d'une tension asymétrique : tu vois le câble se décaler d'un côté. <b>Corrige la cause</b>, tôt. En CNF/FIM : tourne un pied vers l'extérieur comme un gouvernail (pied droit → tu vas à droite). En CWT les palmes stabilisent ; avec une monopalme, tendre davantage une jambe t'envoie du côté <b>opposé</b>.",
+  "Remontée : d'abord tu luttes contre la flottabilité négative (battements/tractions forts, profilé), ça devient plus facile près de la FN, puis les poumons se dilatent et tu <b>remontes en flottant</b> : arrête de bouger.",
+  "<b>Économise l'oxygène :</b> seulement l'effort nécessaire pour garder ta vitesse. 30 m en CWTB avec la FN à 10 m : battements forts 0–10 m, on relâche 10–20 m, chute libre 20–30 m, battements forts 30–20 m, on relâche 20–5 m, on flotte 5–0 m. Seulement ~20 m en force, ~25 m en relâchant, ~15 m sans effort.",
+  "<b>Inconfort en chute libre ?</b> Arrête-toi tout de suite, attrape le câble, détends-toi, remonte en contrôle. Plonge à la sensation, pas aux chiffres.",
+  "<b>S'entraîner à la chute libre :</b> compte tes battements jusqu'à la FN, ajoute-en environ <b>4</b> (en comptant une jambe), arrête, profile-toi, observe ta vitesse. Elle doit rester à peu près la même ; si elle chute beaucoup, tu t'es arrêté <b>trop tôt</b> : ajoute deux battements la fois suivante.",
+  "Profilé ≠ rigide : <b>détendu et aligné</b>, yeux fermés ou regard posé sur le câble.",
+  "<b>Épaisseur de combinaison (Matsuno) :</b> une combinaison plus épaisse demande plus de lest pour la même FN → plus de flottabilité en surface (départ plus dur), plus négatif en profondeur (chute libre plus rapide, début de remontée plus dur). Une combinaison plus fine = écart de flottabilité plus faible. Le lestage concerne <b>toute la plongée</b>, pas seulement la profondeur de FN."
+ ],
+ "traps": [
+  "« Si je suis un peu léger, je suis en sécurité. » Pas forcément : tu forces à la descente et tu gaspilles de l'oxygène.",
+  "« Je n'arrive pas à descendre depuis la surface ? J'ajoute du lest. » Faux. Améliore ton canard. Se surlester est dangereux.",
+  "« Flotter après une expiration complète prouve que mon lestage est parfait. » Faux. Ça montre seulement que tu n'es pas fortement surlesté."
+ ],
+ "qs": [
+  {
+   "q": "Pourquoi être « trop léger » n'est-il pas forcément sûr ?",
+   "a": [
+    "Tu forces à la descente et gaspilles de l'énergie à lutter contre la flottabilité",
+    "Tu vas couler trop vite",
+    "Ça provoque un barotraumatisme de l'oreille",
+    "Ça déclenche la diurèse d'immersion"
+   ],
+   "e": "Une flottabilité positive excessive veut dire plus de travail et de fatigue sur la première moitié de la plongée."
+  },
+  {
+   "q": "Que dit le principe d'Archimède ?",
+   "a": [
+    "Un objet immergé est poussé vers le haut par une force égale au poids du fluide déplacé",
+    "Le volume d'un gaz est divisé par deux quand la pression double",
+    "La pression totale est la somme des pressions partielles",
+    "Les gaz vont de la concentration forte vers la faible"
+   ],
+   "e": "Cette poussée s'oppose à ton poids."
+  },
+  {
+   "q": "Qu'est-ce que la flottabilité neutre ?",
+   "a": [
+    "Ton poids égale la poussée : tu restes à la même profondeur sans effort",
+    "Tu flottes en surface après une expiration complète",
+    "Tu coules lentement depuis la surface",
+    "Tu n'as besoin d'aucun lest"
+   ],
+   "e": "Tu ne remontes pas et tu ne coules pas."
+  },
+  {
+   "q": "Quand tu testes ta flottabilité neutre sur le câble, comment le tiens-tu ?",
+   "a": [
+    "Avec un anneau « OK » pouce-index autour du câble, l'autre main lâchée",
+    "À deux mains, fermement",
+    "Pas du tout",
+    "Avec les pieds"
+   ],
+   "e": "Ensuite, détends-toi complètement et laisse le corps dériver et tourner librement."
+  },
+  {
+   "q": "Pendant le test de FN, tu comptes de 10 à 1 et tu dérives vers le haut. Qu'est-ce que ça veut dire ?",
+   "a": [
+    "Tu es au-dessus de ta FN : tire un peu plus profond",
+    "Tu es sous ta FN : remonte",
+    "Tu es parfaitement neutre",
+    "Il te faut plus de lest"
+   ],
+   "e": "Tu montes = trop haut. Déplace-toi d'environ une longueur de bras et recommence."
+  },
+  {
+   "q": "Quand tu ajustes pendant le test de FN, de combien te déplaces-tu sur le câble ?",
+   "a": [
+    "Environ une longueur de bras",
+    "Environ 5 m",
+    "Environ 10 cm",
+    "Environ 3 m"
+   ],
+   "e": "Par petits pas d'environ une longueur de bras, puis tu recomptes."
+  },
+  {
+   "q": "Quel est un bon moment pour chercher ta flottabilité neutre ?",
+   "a": [
+    "Pendant tes plongées d'échauffement",
+    "Pendant ta tentative max",
+    "Pendant une table CO₂",
+    "Seulement en piscine"
+   ],
+   "e": "Ça peut prendre plusieurs plongées ; les échauffements sont idéaux."
+  },
+  {
+   "q": "Quel est le problème si ta FN est trop haute, par ex. au-dessus de −10 m ?",
+   "a": [
+    "La remontée demande plus d'effort",
+    "La descente demande plus d'effort",
+    "Tu ne peux pas compenser",
+    "La chute libre commence trop profond"
+   ],
+   "e": "Trop haute = lourd en profondeur = remontée plus dure. Trop profonde (au-delà de −20 m) = descente plus dure."
+  },
+  {
+   "q": "Quelle est la règle simple pour régler la flottabilité neutre ?",
+   "a": [
+    "Environ un tiers de ta profondeur visée",
+    "La moitié de ta profondeur visée",
+    "En surface",
+    "À ta profondeur visée"
+   ],
+   "e": "Environ ⅓ de la profondeur visée ; pour des plongées moins profondes, garde un minimum sûr d'environ −10 m."
+  },
+  {
+   "q": "Pour des plongées à moins de 30 m environ, où garde-t-on en général la FN ?",
+   "a": [
+    "À un minimum sûr d'environ −10 m",
+    "À −3 m",
+    "À −25 m",
+    "À la plaque du fond"
+   ],
+   "e": "La règle du ⅓ compte surtout au-delà de 30 m. Moins profond, garde environ −10 m."
+  },
+  {
+   "q": "À chaque plongée, tu as du mal à quitter la surface. Quelle est la bonne correction ?",
+   "a": [
+    "Travailler la technique de ton canard",
+    "Ajouter du lest",
+    "Mettre la FN à −3 m",
+    "Hyperventiler d'abord"
+   ],
+   "e": "Se surlester pour compenser la technique est dangereux."
+  },
+  {
+   "q": "Quel contrôle simple en surface te dit que tu n'es pas fortement surlesté ?",
+   "a": [
+    "Tu flottes encore après une expiration complète",
+    "Tu coules après une inspiration complète",
+    "Tu flottes poumons pleins",
+    "Ton binôme peut te soulever"
+   ],
+   "e": "Si tu commences à couler après une expiration complète, tu es dangereusement lourd. Réussir ne prouve pas pour autant un lestage parfait."
+  },
+  {
+   "q": "Pourquoi commences-tu à couler tout seul (chute libre) une fois plus profond que ta FN ?",
+   "a": [
+    "L'air des poumons et de la combinaison se comprime, donc la poussée baisse et le poids l'emporte",
+    "L'eau devient plus dense",
+    "Le réflexe d'immersion t'attire vers le bas",
+    "Ta ceinture de lest devient plus lourde"
+   ],
+   "e": "Moins de volume = moins de poussée."
+  },
+  {
+   "q": "Sur quoi dois-tu te concentrer pendant la chute libre ?",
+   "a": [
+    "Le profilage et la compensation, en restant détendu",
+    "Palmer plus fort",
+    "Regarder la plaque en bas",
+    "Tenir le câble fermement"
+   ],
+   "e": "C'est une phase passive, comme une apnée statique."
+  },
+  {
+   "q": "Pourquoi garder la tête dans l'alignement du corps en chute libre ?",
+   "a": [
+    "Regarder vers le bas crée une forme de banane qui te freine, jusqu'à une posture en « parachute »",
+    "Ça aide à compenser en Valsalva",
+    "Regarder vers le bas te fait descendre plus vite",
+    "C'est seulement pour les photos"
+   ],
+   "e": "Tête alignée = vertical et profilé."
+  },
+  {
+   "q": "En chute libre, tu bascules sans cesse vers l'avant contre le câble. Comment corriges-tu ?",
+   "a": [
+    "Par de petits ajustements de la tête et du cou, regard sur le câble",
+    "En palmant fort d'une jambe",
+    "En attrapant le câble à deux mains",
+    "En regardant la surface"
+   ],
+   "e": "Les déviations sagittales se corrigent par de légers ajustements de la tête et du cou ; du poids près de la tête aide."
+  },
+  {
+   "q": "Pourquoi du poids près de la tête (par ex. un lest de cou) stabilise-t-il la chute libre ?",
+   "a": [
+    "Le haut du corps flotte plus ; du poids près de la tête agit comme sur une flèche bien équilibrée",
+    "Ça aide la compensation",
+    "Ça réchauffe le cou",
+    "Ça t'allège en profondeur"
+   ],
+   "e": "La tête en bas avec une poitrine qui flotte, c'est instable, comme une flèche aux plumes trop lourdes."
+  },
+  {
+   "q": "En chute libre, tu dérives sans cesse d'un côté. Que fais-tu en premier ?",
+   "a": [
+    "Trouver et corriger la cause, par ex. une ceinture mal équilibrée ou une tension asymétrique",
+    "Compenser en nageant de côté",
+    "L'ignorer",
+    "Ajouter du lest"
+   ],
+   "e": "Les déviations frontales se corrigent à la source, tôt."
+  },
+  {
+   "q": "En FIM ou CNF, comment aller vers la droite pendant la chute libre ?",
+   "a": [
+    "Tourner légèrement le pied droit vers l'extérieur, comme un gouvernail",
+    "Tourner la tête à gauche",
+    "Lever le bras gauche",
+    "Palmer avec la jambe gauche"
+   ],
+   "e": "Plus de traînée d'un côté te fait tourner vers ce côté."
+  },
+  {
+   "q": "Avec une monopalme, tendre une jambe un peu plus que l'autre t'envoie…",
+   "a": [
+    "Du côté opposé",
+    "Du même côté",
+    "Tout droit vers le bas, plus vite",
+    "En arrière, loin du câble"
+   ],
+   "e": "Avec une monopalme, l'effet va du côté opposé."
+  },
+  {
+   "q": "À la remontée, quand peux-tu arrêter de bouger ?",
+   "a": [
+    "Une fois passé la FN, quand l'air des poumons qui se dilate te fait remonter",
+    "Juste après le virage",
+    "Seulement en surface",
+    "Jamais"
+   ],
+   "e": "Après la FN, encore quelques mouvements, puis tu remontes sans effort en flottant."
+  },
+  {
+   "q": "Dans l'exemple du manuel, 30 m en CWTB avec la FN à 10 m, quelle phase est en chute libre ?",
+   "a": [
+    "La descente de 20 à 30 m",
+    "La descente de 0 à 10 m",
+    "La remontée de 30 à 20 m",
+    "La remontée de 5 à 0 m"
+   ],
+   "e": "0–10 battements forts, 10–20 on relâche, 20–30 chute libre ; puis 30–20 forts, 20–5 on relâche, 5–0 on flotte."
+  },
+  {
+   "q": "Dans ce même exemple à 30 m, combien de mètres environ sont palmés en force ?",
+   "a": [
+    "Environ 20 m",
+    "Environ 60 m",
+    "Environ 5 m",
+    "Environ 45 m"
+   ],
+   "e": "~20 m en force, ~25 m en relâchant, ~15 m sans effort. Bien moins qu'une nage horizontale de 60 m."
+  },
+  {
+   "q": "Tu ressens un inconfort pendant la chute libre. Que fais-tu ?",
+   "a": [
+    "Arrêter la descente tout de suite, attraper le câble, te détendre, remonter en contrôle",
+    "Continuer, c'est presque le fond",
+    "Palmer plus fort pour atteindre la plaque",
+    "Faire un virage en parachute"
+   ],
+   "e": "Plonge à la sensation, pas aux chiffres."
+  },
+  {
+   "q": "Comment commences-tu à entraîner ta chute libre en CWTB ?",
+   "a": [
+    "Compter les battements jusqu'à la FN, en ajouter environ 4, puis arrêter et rester profilé",
+    "Arrêter de palmer à 2 m",
+    "Palmer jusqu'à la plaque",
+    "Démarrer la chute libre pile à la FN"
+   ],
+   "e": "Compte une seule jambe pour être régulier, puis observe ta vitesse."
+  },
+  {
+   "q": "Quand tu arrêtes de palmer, ta vitesse chute beaucoup. Qu'est-ce que ça veut dire ?",
+   "a": [
+    "Tu t'es arrêté trop tôt : ajoute deux battements la prochaine fois",
+    "Tu es surlesté",
+    "Ta FN est trop profonde",
+    "Chute libre parfaite"
+   ],
+   "e": "La vitesse doit rester à peu près la même qu'en palmant."
+  },
+  {
+   "q": "Que veut dire « profilé » en chute libre ?",
+   "a": [
+    "Détendu et aligné, pas rigide",
+    "Tous les muscles contractés",
+    "Bras écartés pour l'équilibre",
+    "Jambes fléchies pour freiner"
+   ],
+   "e": "La tension gaspille de l'énergie. Reste détendu, tête alignée, yeux fermés ou regard posé sur le câble."
+  },
+  {
+   "q": "Par rapport à une combinaison fine (même profondeur de FN), une combinaison épaisse te rend…",
+   "a": [
+    "Plus flottant au départ, plus négatif en profondeur",
+    "Moins flottant au départ, plus flottant en profondeur",
+    "Exactement pareil tout du long",
+    "Neutre partout"
+   ],
+   "e": "Plus de néoprène compressible = écart de flottabilité plus grand : départ plus dur, chute libre plus rapide, début de remontée plus dur."
+  }
+ ],
+ "hard": [
+  [
+   "Tu forces à la descente et gaspilles de l'énergie à lutter contre la flottabilité",
+   "Tu forces à la remontée et gaspilles de l'énergie à la fin",
+   "Tu ne peux pas atteindre la chute libre, donc tu ne peux pas compenser",
+   "Tu remontes trop vite en surface et risques la syncope"
+  ],
+  [
+   "Un objet immergé est poussé vers le haut par une force égale au poids du fluide déplacé",
+   "Un objet immergé est poussé vers le haut par une force égale à son propre poids",
+   "Un objet immergé est poussé vers le haut par une force égale au volume du fluide déplacé",
+   "Un objet immergé est poussé vers le haut par une force qui augmente avec la profondeur"
+  ],
+  [
+   "Ton poids égale la poussée : tu restes à la même profondeur sans effort",
+   "Ton poids égale la poussée : tu flottes en surface après une expiration",
+   "Ton poids dépasse un peu la poussée : tu coules lentement",
+   "Ton poids égale la pression de l'eau à cette profondeur"
+  ],
+  [
+   "Avec un anneau « OK » pouce-index autour du câble, l'autre main lâchée",
+   "D'une main qui serre légèrement le câble, l'autre main sur la longe",
+   "Avec les deux mains formant un anneau lâche autour du câble",
+   "Longe attachée et les deux mains lâchées"
+  ],
+  [
+   "Tu es au-dessus de ta FN : tire un peu plus profond",
+   "Tu es sous ta FN : remonte un peu",
+   "Tu es au-dessus de ta FN : il te faut plus de lest",
+   "Tu es sous ta FN : il te faut moins de lest"
+  ],
+  [
+   "Environ une longueur de bras",
+   "Environ deux longueurs de bras",
+   "Environ 50 cm",
+   "Environ 1–2 m"
+  ],
+  [
+   "Pendant tes plongées d'échauffement",
+   "Pendant ta première tentative max de la journée",
+   "Pendant ta dernière plongée de la séance",
+   "En surface, avant toute plongée"
+  ],
+  [
+   "La remontée demande plus d'effort",
+   "La descente demande plus d'effort",
+   "Tu ne peux pas atteindre la chute libre du tout",
+   "Ton virage au fond devient plus difficile"
+  ],
+  [
+   "Environ un tiers de ta profondeur visée",
+   "Environ la moitié de ta profondeur visée",
+   "Environ un quart de ta profondeur visée",
+   "Environ deux tiers de ta profondeur visée"
+  ],
+  [
+   "À un minimum sûr d'environ −10 m",
+   "À un minimum sûr d'environ −5 m",
+   "À environ −15 m",
+   "À un tiers de la profondeur, même si c'est moins de −10 m"
+  ],
+  [
+   "Travailler la technique de ton canard",
+   "Ajouter un tout petit peu de lest",
+   "Palmer plus fort dans les premiers mètres",
+   "Mettre la FN un peu plus haut"
+  ],
+  [
+   "Tu flottes encore après une expiration complète",
+   "Tu flottes après une inspiration complète",
+   "Tu coules lentement après une expiration complète",
+   "Tu restes à l'horizontale en surface sans palmer"
+  ],
+  [
+   "L'air des poumons et de la combinaison se comprime, donc la poussée baisse et le poids l'emporte",
+   "La densité de l'eau augmente, donc le même poids tire plus",
+   "L'air des poumons et de la combinaison se dilate, donc la poussée baisse",
+   "Le blood shift ajoute du poids à ta poitrine"
+  ],
+  [
+   "Le profilage et la compensation, en restant détendu",
+   "Le profilage et des battements lents et réguliers",
+   "Tenir le câble et compenser à chaque mètre",
+   "Regarder la plaque pour juger ta vitesse"
+  ],
+  [
+   "Regarder vers le bas crée une forme de banane qui te freine, jusqu'à une posture en « parachute »",
+   "Regarder vers le bas ferme les trompes d'Eustache et gêne la compensation",
+   "Regarder vers le bas te fait basculer vers l'avant contre le câble",
+   "Regarder vers le bas augmente la traînée du masque"
+  ],
+  [
+   "Par de petits ajustements de la tête et du cou, regard sur le câble",
+   "Par de petits mouvements des bras, regard vers le fond",
+   "Par de petits battements d'une palme, regard sur le câble",
+   "Par de petites rotations des épaules, regard vers le bas"
+  ],
+  [
+   "Le haut du corps flotte plus ; du poids près de la tête agit comme sur une flèche bien équilibrée",
+   "Le bas du corps flotte plus ; du poids près de la tête soulève les jambes",
+   "Le haut du corps flotte moins ; du poids près de la tête ajoute de la vitesse",
+   "Ça aide à garder la tête baissée et le cou détendu"
+  ],
+  [
+   "Trouver et corriger la cause, par ex. une ceinture mal équilibrée ou une tension asymétrique",
+   "Te recentrer avec un petit gouvernail du pied, et faire pareil à chaque plongée",
+   "Tenir légèrement le câble d'une main pour rester près de lui",
+   "Tourner la tête de l'autre côté pour rééquilibrer ton corps"
+  ],
+  [
+   "Tourner légèrement le pied droit vers l'extérieur, comme un gouvernail",
+   "Tourner légèrement le pied gauche vers l'extérieur, comme un gouvernail",
+   "Tourner légèrement la tête vers la droite",
+   "Baisser légèrement l'épaule droite"
+  ],
+  [
+   "Du côté opposé",
+   "Du même côté",
+   "En arrière, loin du câble",
+   "En avant, contre le câble"
+  ],
+  [
+   "Une fois passé la FN, quand l'air des poumons qui se dilate te fait remonter",
+   "Une fois à mi-profondeur, quelle que soit ta FN",
+   "Une fois repassé la profondeur de chute libre en remontant",
+   "Dès que l'envie de respirer arrive"
+  ],
+  [
+   "La descente de 20 à 30 m",
+   "La descente de 10 à 30 m",
+   "La descente de 15 à 30 m",
+   "La descente de 10 à 20 m"
+  ],
+  [
+   "Environ 20 m",
+   "Environ 30 m",
+   "Environ 10 m",
+   "Environ 40 m"
+  ],
+  [
+   "Arrêter la descente tout de suite, attraper le câble, te détendre, remonter en contrôle",
+   "Ralentir en écartant les bras, puis continuer doucement",
+   "Compenser encore, et continuer si ça passe",
+   "Faire demi-tour tout de suite et palmer fort vers la surface"
+  ],
+  [
+   "Compter les battements jusqu'à la FN, en ajouter environ 4, puis arrêter et rester profilé",
+   "Compter les battements jusqu'à la FN, puis arrêter et rester profilé",
+   "Compter les battements jusqu'au fond, puis en faire moitié moins la fois suivante",
+   "Compter les battements jusqu'à la FN, en ajouter environ 10, puis arrêter"
+  ],
+  [
+   "Tu t'es arrêté trop tôt : ajoute deux battements la prochaine fois",
+   "Tu t'es arrêté trop tard : enlève deux battements",
+   "Tu es sous-lesté : ajoute du lest",
+   "Ta position de tête est mauvaise : regarde vers le bas"
+  ],
+  [
+   "Détendu et aligné, pas rigide",
+   "Tendu et droit, pas détendu",
+   "Détendu, avec les bras légèrement écartés",
+   "Aligné, avec les genoux légèrement fléchis"
+  ],
+  [
+   "Plus flottant au départ, plus négatif en profondeur",
+   "Plus flottant au départ et en profondeur",
+   "Moins flottant au départ, plus négatif en profondeur",
+   "Pareil au départ, plus négatif en profondeur"
+  ]
+ ]
+}

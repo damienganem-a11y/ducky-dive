@@ -1,0 +1,481 @@
+{
+ "title": "Rescate, reducción de riesgos y ED",
+ "tldr": "Rescate de síncope = SAFE (Surface = superficie, Airways = vías respiratorias, Facial Equipment = quitar equipo facial) y luego BTT (Blow, Tap, Talk = soplar, tocar, hablar) durante 10–15 s, luego hasta 5 insuflaciones, y si no respira hacia los ~30 s: pedir ayuda + RCP + servicios de emergencia. Intervalo en superficie ≥ 3× el tiempo de inmersión. Reglas de 12 h / 24 h con el buceo con botella. Nunca aceptes aire de un buceador con botella en profundidad.",
+ "src": "Manual cap. 7.9–7.11",
+ "numbers": [
+  [
+   "10–15 s",
+   "Duración máxima del ciclo BTT antes de las insuflaciones"
+  ],
+  [
+   "2",
+   "Insuflaciones al llegar a superficie si el síncope ocurrió bajo el agua"
+  ],
+  [
+   "Hasta 5",
+   "Insuflaciones tras el BTT"
+  ],
+  [
+   "~30 s",
+   "Sin respiración tras BTT + insuflaciones → ayuda, RCP, emergencias"
+  ],
+  [
+   "3×",
+   "Intervalo mínimo en superficie respecto al tiempo de inmersión (inmersiones < 30 m)"
+  ],
+  [
+   "12 h / 24 h",
+   "Apnea tras 1 inmersión con botella / tras varias o con descompresión"
+  ],
+  [
+   "12 h",
+   "Antes de bucear con botella después de la apnea"
+  ],
+  [
+   "20 m",
+   "Profundidad máxima para AIDA2 · lanyard muy recomendable a más de 20 m o con visibilidad < 10 m"
+  ],
+  [
+   "Últimos 10 m",
+   "Flotabilidad positiva en la subida"
+  ]
+ ],
+ "points": [
+  "<b>Rescate de una SM:</b> mantén las vías respiratorias fuera del agua → quita el equipo facial si hace falta + sopla en la cara → guía la respiración de recuperación → comprueba si hay lesiones → no más inmersiones hoy.",
+  "<b>Rescate de un síncope, SAFE:</b> <b>S</b>urface, superficie (acércate por detrás; si está a más de unos metros, suelta <b>los dos</b> cinturones de lastre; <b>agarre sándwich</b>: la mano dominante pinza la nariz y la palma sella la boca, la otra mano detrás de la cabeza; sube con calma) → <b>A</b>irways, vías respiratorias fuera del agua → quita el equipo facial (<b>F</b>acial <b>E</b>quipment).",
+  "¿Síncope bajo el agua? <b>2 insuflaciones</b> en cuanto llegues a la superficie.",
+  "<b>BTT:</b> <b>Blow</b>, sopla con fuerza en ojos y nariz (lo más eficaz, no en la mejilla) → <b>Tap</b>, toca suavemente las mejillas (lejos de las orejas) → <b>Talk</b>, habla: «¡Pedro, respira!». 10–15 s como máximo.",
+  "Luego <b>hasta 5 insuflaciones</b>: mejor boca-nariz (palma sobre la boca). Sin respiración tras ~30 s → <b>pide ayuda, RCP, servicios de emergencia</b>.",
+  "<b>Reducción de riesgos:</b> compañero · prudencia y progresión · relajación · respiración de recuperación en cada inmersión · técnica · <b>hidratación</b> (la inmersión quita la sed) · lastre correcto · <b>tubo fuera</b> · boya · lanyard · practicar rescates.",
+  "<b>Comprobar el lastre:</b> tras una espiración completa en superficie no deberías hundirte (la cabeza puede sumergirse un poco). Flotabilidad positiva en los últimos 10 m.",
+  "<b>Tubo fuera</b> antes de bajar: así el agua no tiene un camino directo a las vías respiratorias si sufres un síncope.",
+  "<b>ED</b> (enfermedad descompresiva, DCI en inglés; la EDC es un subtipo): los apneístas no son inmunes. El riesgo sube con la frecuencia, la profundidad y la duración de las inmersiones.",
+  "Ejemplo de intervalo en superficie: una inmersión de <b>1:20</b> → al menos <b>4:00</b> en superficie (3 × 80 s). Vale también antes de una inmersión de seguridad.",
+  "AIDA recomienda encarecidamente un <b>curso de primeros auxilios</b>. Los instructores deben renovarlo <b>al menos cada 2 años</b>.",
+  "<b>Nunca aceptes aire de un buceador con botella en profundidad</b>: riesgo de sobreexpansión pulmonar. «¡No, gracias!»"
+ ],
+ "traps": [
+  "«Dale una bofetada fuerte para despertarlo». No: toca suavemente. Soplar es la parte más eficaz.",
+  "«Tras una inmersión con botella puedes hacer apnea enseguida». No: 12 h (24 h tras varias inmersiones o con descompresión)."
+ ],
+ "qs": [
+  {
+   "q": "¿Qué significa SAFE en un rescate de síncope?",
+   "a": [
+    "Surface, Airways, Facial Equipment: subir, vías respiratorias fuera del agua, quitar el equipo facial",
+    "Stop, Assess, Float, Evacuate: parar, evaluar, flotar, evacuar",
+    "Secure, Alert, Free airways, Exhale: asegurar, alertar, liberar las vías, espirar",
+    "Surface, Assist, Flag, Emergency: subir, asistir, señalizar, emergencia"
+   ],
+   "e": "Después sigue con Blow–Tap–Talk."
+  },
+  {
+   "q": "¿Qué significa BTT?",
+   "a": [
+    "Blow, Tap, Talk: soplar, tocar, hablar",
+    "Breathe, Turn, Tow: respirar, girar, remolcar",
+    "Buoy, Tow, Talk: boya, remolcar, hablar",
+    "Blow, Tow, Tap: soplar, remolcar, tocar"
+   ],
+   "e": "Sopla en la cara, toca las mejillas y háblale por su nombre."
+  },
+  {
+   "q": "¿Qué parte del BTT es la más eficaz?",
+   "a": [
+    "Soplar en los ojos y la nariz",
+    "Tocar las mejillas",
+    "Hablar al apneísta",
+    "Todas son igual de eficaces"
+   ],
+   "e": "Por eso es importante quitar primero el equipo facial."
+  },
+  {
+   "q": "¿Dónde debes soplar durante el BTT?",
+   "a": [
+    "Con fuerza y directamente alrededor de los ojos y la nariz",
+    "De lado, en la mejilla",
+    "En el oído",
+    "En la nuca"
+   ],
+   "e": "Soplar en la mejilla apenas tiene efecto."
+  },
+  {
+   "q": "¿Cómo debes tocar durante el BTT?",
+   "a": [
+    "Suavemente en las dos mejillas, lejos de las orejas",
+    "Una bofetada fuerte en una mejilla",
+    "En la frente",
+    "En el pecho"
+   ],
+   "e": "Decidido pero suave. Cerca de las orejas puede desorientar, sobre todo con capucha."
+  },
+  {
+   "q": "¿Cuánto tiempo como máximo debes seguir con el ciclo BTT antes de las insuflaciones?",
+   "a": [
+    "10–15 segundos",
+    "1 minuto",
+    "2 minutos",
+    "5 segundos"
+   ],
+   "e": "Luego, hasta cinco insuflaciones."
+  },
+  {
+   "q": "El síncope ocurrió bajo el agua. Al llegar a superficie y quitar el equipo facial, deberías…",
+   "a": [
+    "Dar dos insuflaciones",
+    "Empezar la RCP de inmediato",
+    "Esperar 30 s observando",
+    "Quitarle el traje"
+   ],
+   "e": "Dos insuflaciones y luego BTT."
+  },
+  {
+   "q": "¿Qué método de insuflación suele ser más eficaz con apneístas hipóxicos?",
+   "a": [
+    "Boca-nariz (la palma sella la boca)",
+    "Boca a boca",
+    "Por el tubo",
+    "A través de la máscara"
+   ],
+   "e": "Es el preferido en los rescates de competición."
+  },
+  {
+   "q": "Sin respiración espontánea tras BTT + insuflaciones (~30 s). ¿Y ahora?",
+   "a": [
+    "Pedir ayuda, empezar la RCP, llamar a emergencias",
+    "Repetir el BTT 5 minutos más",
+    "Ponerlo en posición lateral de seguridad en el agua y esperar",
+    "Darle aire rico en oxígeno de una botella de buceo"
+   ],
+   "e": "Si puedes, manda a otra persona a llamar mientras atiendes al apneísta."
+  },
+  {
+   "q": "Al rescatar a un apneísta en síncope a varios metros de profundidad, primero debes…",
+   "a": [
+    "Acercarte por detrás, soltar los dos cinturones de lastre y asegurar las vías respiratorias (agarre sándwich)",
+    "Agarrarle de las aletas y tirar rápido hacia arriba",
+    "Quitarle la máscara en profundidad",
+    "Esperar a que suba solo"
+   ],
+   "e": "Soltar el lastre facilita la subida. Sube con calma: tú también estás en apnea."
+  },
+  {
+   "q": "En el agarre «sándwich», tu mano dominante…",
+   "a": [
+    "Pinza la nariz y sella la boca con la palma",
+    "Sujeta la parte de atrás de la cabeza",
+    "Sujeta el cinturón de lastre",
+    "Tira del cabo"
+   ],
+   "e": "La otra mano sujeta la parte de atrás de la cabeza. Inclinarla un poco hacia delante ayuda a sellar."
+  },
+  {
+   "q": "Rescate de una SM: ¿cuál NO es un paso correcto?",
+   "a": [
+    "Dejarle hacer otra inmersión fácil para recuperarse",
+    "Sujetarle para que las vías respiratorias sigan fuera del agua",
+    "Guiarle en la respiración de recuperación",
+    "Comprobar si hay lesiones"
+   ],
+   "e": "No más inmersiones ese día."
+  },
+  {
+   "q": "¿Qué profundidad máxima aconseja AIDA a un buceador con AIDA2?",
+   "a": [
+    "20 m",
+    "12 m",
+    "30 m",
+    "40 m"
+   ],
+   "e": "No bucees más allá de la profundidad de tu certificación."
+  },
+  {
+   "q": "¿Cuál es la regla básica del lastre en superficie?",
+   "a": [
+    "Tras una espiración completa no deberías hundirte (la cabeza puede sumergirse un poco)",
+    "Tras una inspiración completa deberías hundirte despacio",
+    "Deberías estar neutro a 1 m",
+    "Deberías hundirte con los pulmones a medias"
+   ],
+   "e": "Haz esta «prueba de espiración» antes de cada sesión."
+  },
+  {
+   "q": "En la subida, ¿durante al menos cuántos metros debes tener flotabilidad positiva?",
+   "a": [
+    "Los últimos 10 m",
+    "Los últimos 2 m",
+    "Los últimos 30 m",
+    "Solo en superficie"
+   ],
+   "e": "La última parte de la subida es la de más riesgo de síncope."
+  },
+  {
+   "q": "¿Por qué quitarte el tubo de la boca antes de bajar?",
+   "a": [
+    "Para que el agua no tenga un camino directo a tus vías respiratorias si sufres un síncope",
+    "Para compensar más fácilmente",
+    "Porque frena",
+    "Es solo una regla de competición"
+   ],
+   "e": "Además evita la costumbre de soplar fuerte el tubo en superficie, que aumenta el riesgo de síncope."
+  },
+  {
+   "q": "¿Por qué la hidratación necesita especial atención en apnea?",
+   "a": [
+    "La inmersión aumenta la pérdida de líquidos y quita la sed",
+    "El agua te hace más pesado",
+    "La sed provoca contracciones",
+    "La deshidratación mejora la compensación"
+   ],
+   "e": "Es la diuresis de inmersión. Bebe aunque no tengas sed."
+  },
+  {
+   "q": "¿Cuándo es muy recomendable el lanyard?",
+   "a": [
+    "A más de 20 m, con visibilidad inferior a 10 m o fuera de la vista de tu compañero",
+    "Solo en competición",
+    "Solo en piscina",
+    "Solo por debajo de 40 m"
+   ],
+   "e": "Recomendable en el cabo en general, y muy recomendable en esos casos."
+  },
+  {
+   "q": "¿Cuál es el intervalo mínimo en superficie para inmersiones tipo AIDA2 (a menos de 30 m)?",
+   "a": [
+    "Al menos 3× el tiempo de la inmersión anterior",
+    "Al menos 1× el tiempo de inmersión",
+    "Al menos 10 minutos en cualquier caso",
+    "Tantos minutos como metros"
+   ],
+   "e": "Inmersión de 1 minuto → al menos 3 minutos, incluso antes de una inmersión de seguridad poco profunda."
+  },
+  {
+   "q": "Tu última inmersión duró 1 min 20 s. ¿Tiempo mínimo en superficie antes de la siguiente?",
+   "a": [
+    "4 minutos",
+    "2 minutos",
+    "1 min 20 s",
+    "10 minutos"
+   ],
+   "e": "3 × 80 s = 240 s = 4 minutos."
+  },
+  {
+   "q": "¿Cuánto debes esperar para hacer apnea tras una sola inmersión con botella?",
+   "a": [
+    "Al menos 12 horas",
+    "Al menos 1 hora",
+    "Al menos 48 horas",
+    "No hace falta esperar"
+   ],
+   "e": "24 h tras varias inmersiones con botella o con descompresión. Y espera a que desaparezca cualquier aviso de no volar."
+  },
+  {
+   "q": "¿Cuánto debes esperar para hacer apnea tras varias inmersiones con botella o con descompresión?",
+   "a": [
+    "Al menos 24 horas",
+    "Al menos 12 horas",
+    "Al menos 6 horas",
+    "Al menos 72 horas"
+   ],
+   "e": "Es la regla prudente."
+  },
+  {
+   "q": "¿Cuánto debes esperar para bucear con botella después de hacer apnea?",
+   "a": [
+    "Al menos 12 horas",
+    "Nada",
+    "Al menos 1 hora",
+    "Al menos 48 horas"
+   ],
+   "e": "Tu ordenador de buceo no sabe nada del nitrógeno de tus apneas."
+  },
+  {
+   "q": "Un amigo que bucea con botella junto a tu boya te ofrece su regulador a 10 m. Tú…",
+   "a": [
+    "Lo rechazas: riesgo de sobreexpansión pulmonar",
+    "Haces dos respiraciones y sigues",
+    "Lo coges solo si te quedas sin aire",
+    "Aceptas, es seguro si espiras al subir"
+   ],
+   "e": "Nunca aceptes aire en profundidad mientras haces apnea. «¡No, gracias!»"
+  },
+  {
+   "q": "¿Cuáles son los principales factores de riesgo de ED en apnea?",
+   "a": [
+    "La frecuencia, la profundidad y la duración de las inmersiones",
+    "Solo la temperatura del agua",
+    "Usar monoaleta",
+    "Compensar demasiado a menudo"
+   ],
+   "e": "Los intervalos cortos y las inmersiones profundas y largas aumentan el riesgo."
+  },
+  {
+   "q": "¿Cada cuánto deben renovar los instructores AIDA su certificado de primeros auxilios?",
+   "a": [
+    "Al menos cada 2 años",
+    "Cada 5 años",
+    "Cada año",
+    "Nunca, basta con una vez"
+   ],
+   "e": "AIDA también recomienda encarecidamente a los alumnos un curso de primeros auxilios."
+  }
+ ],
+ "hard": [
+  [
+   "Surface, Airways, Facial Equipment: subir, vías respiratorias fuera del agua, quitar el equipo facial",
+   "Surface, Airways, Float, Evaluate: subir, vías respiratorias, flotar, evaluar",
+   "Support, Airways, Facial Equipment, Evaluate: sujetar, vías respiratorias, equipo facial, evaluar",
+   "Surface, Assess, Facial Equipment, Exhale: subir, evaluar, equipo facial, espirar"
+  ],
+  [
+   "Blow, Tap, Talk: soplar, tocar, hablar",
+   "Blow, Touch, Talk: soplar, palpar, hablar",
+   "Breathe, Tap, Talk: respirar, tocar, hablar",
+   "Blow, Tap, Tow: soplar, tocar, remolcar"
+  ],
+  [
+   "Soplar en los ojos y la nariz",
+   "Tocar las mejillas",
+   "Hablar al apneísta",
+   "Soplar en la boca"
+  ],
+  [
+   "Con fuerza y directamente alrededor de los ojos y la nariz",
+   "Con fuerza en la boca y la barbilla",
+   "Suavemente en la frente y las mejillas",
+   "Con fuerza en el lateral de la cara y las orejas"
+  ],
+  [
+   "Suavemente en las dos mejillas, lejos de las orejas",
+   "Suavemente en una mejilla, cerca de la oreja",
+   "Con fuerza en las dos mejillas para provocar un reflejo",
+   "Suavemente en la frente y la barbilla"
+  ],
+  [
+   "10–15 segundos",
+   "20–30 segundos",
+   "5–10 segundos",
+   "30–45 segundos"
+  ],
+  [
+   "Dar dos insuflaciones",
+   "Hacer BTT durante 10–15 segundos",
+   "Comprobar la respiración durante 10 segundos",
+   "Dar cinco insuflaciones"
+  ],
+  [
+   "Boca-nariz (la palma sella la boca)",
+   "Boca a boca (los dedos pinzan la nariz)",
+   "Boca a boca a través del tubo",
+   "Boca-nariz a través de la máscara"
+  ],
+  [
+   "Pedir ayuda, empezar la RCP, llamar a emergencias",
+   "Repetir dos insuflaciones y el BTT un minuto más",
+   "Remolcarlo a la orilla y luego empezar las insuflaciones",
+   "Ponerlo en posición lateral de seguridad y pedir ayuda"
+  ],
+  [
+   "Acercarte por detrás, soltar los dos cinturones de lastre y asegurar las vías respiratorias (agarre sándwich)",
+   "Acercarte por detrás, asegurar las vías respiratorias y luego soltar los dos cinturones",
+   "Acercarte por delante, soltar su cinturón y luego asegurar las vías respiratorias",
+   "Acercarte por detrás, quitarle la máscara y luego asegurar las vías respiratorias"
+  ],
+  [
+   "Pinza la nariz y sella la boca con la palma",
+   "Mantiene la barbilla alta y la boca cerrada",
+   "Sujeta la parte de atrás de la cabeza contra tu hombro",
+   "Pinza la nariz y mantiene la mandíbula abierta"
+  ],
+  [
+   "Dejarle hacer otra inmersión fácil para recuperarse",
+   "Sujetarle para que las vías respiratorias sigan fuera del agua",
+   "Guiarle en la respiración de recuperación",
+   "Comprobar si hay lesiones"
+  ],
+  [
+   "20 m",
+   "15 m",
+   "24 m",
+   "30 m"
+  ],
+  [
+   "Tras una espiración completa no deberías hundirte (la cabeza puede sumergirse un poco)",
+   "Tras una inspiración completa no deberías hundirte (la cabeza puede sumergirse un poco)",
+   "Tras una espiración completa deberías hundirte despacio",
+   "Tras una espiración normal deberías flotar con la cabeza fuera"
+  ],
+  [
+   "Los últimos 10 m",
+   "Los últimos 5 m",
+   "Los últimos 15 m",
+   "Los últimos 20 m"
+  ],
+  [
+   "Para que el agua no tenga un camino directo a tus vías respiratorias si sufres un síncope",
+   "Para no tragar agua al compensar en profundidad",
+   "Para que el tubo no tire de la tira de la máscara en profundidad",
+   "Para que tu compañero vea que vas a bajar"
+  ],
+  [
+   "La inmersión aumenta la pérdida de líquidos y quita la sed",
+   "La inmersión y el frío aumentan la sed",
+   "La deshidratación aumenta tu tolerancia al CO₂",
+   "La inmersión frena la pérdida de líquidos pero da sed"
+  ],
+  [
+   "A más de 20 m, con visibilidad inferior a 10 m o fuera de la vista de tu compañero",
+   "A más de 30 m, con visibilidad inferior a 5 m o de noche",
+   "A más de 20 m o con corriente, sea cual sea la visibilidad",
+   "A más de 10 m, con visibilidad inferior a 15 m o en agua fría"
+  ],
+  [
+   "Al menos 3× el tiempo de la inmersión anterior",
+   "Al menos 2× el tiempo de la inmersión anterior",
+   "Al menos 4× el tiempo de la inmersión anterior",
+   "Al menos 3 minutos, sea cual sea el tiempo de inmersión"
+  ],
+  [
+   "4 minutos",
+   "2 min 40 s",
+   "5 min 20 s",
+   "3 minutos"
+  ],
+  [
+   "Al menos 12 horas",
+   "Al menos 6 horas",
+   "Al menos 24 horas",
+   "Al menos 4 horas"
+  ],
+  [
+   "Al menos 24 horas",
+   "Al menos 12 horas",
+   "Al menos 48 horas",
+   "Al menos 18 horas"
+  ],
+  [
+   "Al menos 12 horas",
+   "Al menos 6 horas",
+   "Al menos 24 horas",
+   "No hace falta esperar"
+  ],
+  [
+   "Lo rechazas: riesgo de sobreexpansión pulmonar",
+   "Lo rechazas: riesgo de narcosis por nitrógeno",
+   "Aceptas si espiras durante toda la subida",
+   "Aceptas solo en superficie, nunca en profundidad"
+  ],
+  [
+   "La frecuencia, la profundidad y la duración de las inmersiones",
+   "Solo la profundidad, en inmersiones de más de 40 m",
+   "Compensar demasiado a menudo y las relajaciones largas",
+   "El agua fría y una comida copiosa antes de bucear"
+  ],
+  [
+   "Al menos cada 2 años",
+   "Al menos cada 3 años",
+   "Al menos cada año",
+   "Al menos cada 4 años"
+  ]
+ ]
+}

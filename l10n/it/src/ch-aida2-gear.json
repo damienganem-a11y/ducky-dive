@@ -1,0 +1,406 @@
+{
+ "title": "Attrezzatura",
+ "tldr": "Maschera a basso volume che copra il naso, lenti trasparenti, portata morbida. Inizia con pinne corte. Boccaglio fuori prima del tuffo. Cintura in gomma sui fianchi, piombi piccoli, sgancio rapido. Lanyard + boa + zavorra di fondo per allenarsi sul cavo. Sciacqua tutto in acqua dolce e tienilo all'ombra.",
+ "src": "Manuale cap. 8",
+ "numbers": [
+  [
+   "1–3 mm",
+   "Muta per acque tropicali"
+  ],
+  [
+   "5–7 mm",
+   "Muta per acque fredde / laghi"
+  ],
+  [
+   "8–12 mm",
+   "Diametro del cavo (statico, non elastico)"
+  ],
+  [
+   "4–5 mm",
+   "Cima galleggiante d'ancoraggio"
+  ],
+  [
+   "7–10 kg",
+   "Zavorra di fondo standard"
+  ],
+  [
+   "1,5–2 m",
+   "Fermo del lanyard sopra la zavorra di fondo"
+  ],
+  [
+   "2 anni",
+   "Sostituisci il lanyard al più tardi"
+  ]
+ ],
+ "points": [
+  "<b>Maschera:</b> deve <b>coprire il naso</b> (occhialini = rischio di lesioni agli occhi), buona aderenza (senza cinghiolo, inspira piano dal naso e resta su), <b>basso volume</b> (meno aria per compensarla), <b>lenti trasparenti</b> (contatto visivo con il compagno), facciale morbido. Portala <b>il più morbida possibile</b>. Antiappannante: bruciare la pellicola delle lenti nuove, dentifricio/detersivo per piatti, saliva.",
+  "<b>Pinne:</b> <b>corte per la tecnica</b>, lunghe per la prestazione. Scarpetta chiusa. Plastica = robusta, carbonio = efficiente ma fragile, vetroresina a metà. Conservale in orizzontale, tieni gli inserti di plastica, sacca imbottita.",
+  "<b>Monopinna:</b> una sola pala, colpo a delfino. La più efficiente, richiede una tecnica propria (corso AIDA Monofin).",
+  "<b>Boccaglio:</b> semplice, senza valvole, né troppo rigido né troppo morbido. <b>Toglilo prima del tuffo.</b> Meglio non fissato alla maschera; se lo è, dietro la testa.",
+  "<b>Cintura dei piombi:</b> gomma/silicone flessibile, sui <b>fianchi</b> (non in vita: libera la respirazione addominale e la capovolta), <b>tanti piombi piccoli</b>, fibbia a <b>sgancio rapido</b> (marsigliese), capo libero infilato perché non blocchi lo sgancio.",
+  "<b>Muta:</b> meglio intera, il cappuccio trattiene il calore, evita le cerniere. Le mute in cella aperta richiedono un lubrificante (acqua saponata/talco).",
+  "<b>Lanyard:</b> ti collega al cavo così resti vicino con corrente o scarsa visibilità e, come ultima risorsa, possono <b>tirarti su con il cavo</b>. Polsino in velcro + moschettone, sgancio rapido. Al polso = la soluzione più idrodinamica (il polso opposto al computer). Un lanyard in vita va <b>sotto</b> la cintura dei piombi.",
+  "<b>Boa:</b> colore vivace + bandiera perché <b>le barche ti vedano</b>, parte superiore piatta, anello a D, due moschettoni, maniglie. Resta in contatto con la boa o la sua cima tra un tuffo e l'altro.",
+  "Una <b>carrucola</b> permette di recuperare il cavo velocemente. La <b>piastra di fondo</b> regge i cartellini in gara."
+ ],
+ "traps": [
+  "«Stringi forte la maschera per evitare infiltrazioni.» No: il più morbida possibile pur restando sigillata.",
+  "«Cintura dei piombi in vita come con le bombole.» No: sui fianchi."
+ ],
+ "qs": [
+  {
+   "q": "Perché non puoi fare apnea con gli occhialini da nuoto?",
+   "a": [
+    "Non coprono il naso, quindi non puoi compensarli: rischio di lesioni agli occhi",
+    "Si appannano troppo",
+    "Non sono ammessi in piscina",
+    "Sono troppo pesanti"
+   ],
+   "e": "Una maschera da apnea deve coprire il naso."
+  },
+  {
+   "q": "Quali caratteristiche cercano gli apneisti in una maschera?",
+   "a": [
+    "Copre il naso, buona aderenza, basso volume, lenti trasparenti, facciale morbido",
+    "Grande volume, lenti a specchio, telaio rigido",
+    "Lenti colorate, valvola di spurgo, grande volume",
+    "Tipo occhialini, senza alloggio per il naso"
+   ],
+   "e": "Basso volume = meno aria per compensarla."
+  },
+  {
+   "q": "Perché le lenti a specchio o colorate non vanno bene?",
+   "a": [
+    "Il compagno deve vedere i tuoi occhi per la sicurezza",
+    "Falsano la profondità",
+    "Si appannano di più",
+    "Sono più pesanti"
+   ],
+   "e": "Il contatto visivo conta molto per accorgersi dei problemi."
+  },
+  {
+   "q": "Quanto stretta portare la maschera?",
+   "a": [
+    "Il più morbida possibile pur restando sigillata",
+    "Il più stretta possibile per evitare infiltrazioni",
+    "Stretta sulla fronte, morbida sul naso",
+    "Non importa"
+   ],
+   "e": "Stringerla troppo può persino causare infiltrazioni e rende più difficile compensarla."
+  },
+  {
+   "q": "Come provi in negozio se una maschera ti sta bene?",
+   "a": [
+    "Senza cinghiolo, appoggiala e inspira piano dal naso: deve restare su",
+    "Indossala strettissima e scuoti la testa",
+    "Guarda una luce attraverso",
+    "Soffia dal naso"
+   ],
+   "e": "Se un'inspirazione leggera la tiene su da sola, ti sta bene."
+  },
+  {
+   "q": "Perché gli apneisti preferiscono le maschere a basso volume?",
+   "a": [
+    "Serve meno aria per compensarle",
+    "Costano meno",
+    "Migliore visione periferica",
+    "Galleggiano"
+   ],
+   "e": "Di nuovo Boyle: nei primi 10 m il volume della maschera si dimezza, e la metà di un volume piccolo è meno aria da rimpiazzare."
+  },
+  {
+   "q": "Quali pinne sono migliori per un principiante che vuole imparare una buona tecnica?",
+   "a": [
+    "Pinne corte (es. da snorkeling)",
+    "Pinne lunghe in carbonio",
+    "Una monopinna",
+    "Pinne da sub con calzari"
+   ],
+   "e": "Passa alle pinne lunghe quando hai tecnica, forza e flessibilità."
+  },
+  {
+   "q": "Come si confrontano le pale in carbonio e in plastica?",
+   "a": [
+    "Il carbonio è più efficiente ma fragile; la plastica è robusta e va bene per uso ricreativo",
+    "La plastica è più efficiente ma fragile",
+    "Il carbonio è indistruttibile",
+    "Rendono allo stesso modo"
+   ],
+   "e": "La vetroresina sta a metà."
+  },
+  {
+   "q": "Come conservare le pinne?",
+   "a": [
+    "In orizzontale con gli inserti nelle scarpette, all'ombra",
+    "In piedi sulle punte",
+    "Buttate sul ponte della barca",
+    "Al sole per asciugarle in fretta"
+   ],
+   "e": "Evita che le pale si deformino e che qualcuno le calpesti."
+  },
+  {
+   "q": "Quando togliere il boccaglio dalla bocca?",
+   "a": [
+    "Prima di scendere, subito dopo il respiro completo",
+    "Sul fondo",
+    "Solo per tuffi oltre i 10 m",
+    "Mai, tienilo"
+   ],
+   "e": "Tienilo in mano, dallo al compagno o infilalo sotto la cintura."
+  },
+  {
+   "q": "Dove si indossa la cintura dei piombi in apnea?",
+   "a": [
+    "Sui fianchi",
+    "In vita",
+    "Sul petto",
+    "Alle caviglie"
+   ],
+   "e": "Non limita la respirazione addominale né la capovolta."
+  },
+  {
+   "q": "Quali caratteristiche rendono buona una cintura dei piombi da apnea?",
+   "a": [
+    "Gomma/silicone flessibile, fibbia a sgancio rapido, tanti piombi piccoli",
+    "Fettuccia di nylon, pochi piombi grandi, niente fibbia",
+    "Cuoio, sul petto",
+    "Chiusura in velcro, un solo piombo da 5 kg"
+   ],
+   "e": "Piombi piccoli = regolazione più fine e distribuzione uniforme."
+  },
+  {
+   "q": "Quale spessore di muta va bene per le acque tropicali?",
+   "a": [
+    "1–3 mm",
+    "5–7 mm",
+    "8–10 mm",
+    "Mai la muta"
+   ],
+   "e": "5–7 mm per l'acqua fredda, come la maggior parte dei laghi."
+  },
+  {
+   "q": "Come si indossa una muta da gara in cella aperta?",
+   "a": [
+    "Con un lubrificante come acqua saponata o talco",
+    "Asciutta, tirando forte",
+    "Prima al rovescio",
+    "Con olio per il corpo"
+   ],
+   "e": "Altrimenti può strapparsi all'istante."
+  },
+  {
+   "q": "A cosa serve un lanyard di sicurezza?",
+   "a": [
+    "Ti collega al cavo così resti vicino e puoi essere tirato su in caso di emergenza",
+    "Regge la cintura dei piombi",
+    "Attacca il boccaglio",
+    "Misura la profondità"
+   ],
+   "e": "È un'opzione di soccorso di ultima istanza e ti aiuta a orientarti con scarsa visibilità o corrente."
+  },
+  {
+   "q": "Se indossi cintura dei piombi e lanyard in vita, il lanyard va…",
+   "a": [
+    "Sotto la cintura dei piombi",
+    "Sopra la cintura dei piombi",
+    "Deve essere la cintura dei piombi stessa",
+    "Sulla stessa fibbia"
+   ],
+   "e": "Così puoi sganciare la cintura senza staccarti dal cavo."
+  },
+  {
+   "q": "Dov'è più idrodinamico indossare il lanyard?",
+   "a": [
+    "Al polso (quello senza computer subacqueo)",
+    "Al collo",
+    "Sulla cintura dei piombi",
+    "Sul cinghiolo della pinna"
+   ],
+   "e": "Alcuni usano la caviglia o la vita in certe discipline."
+  },
+  {
+   "q": "Qual è la zavorra di fondo standard di un cavo?",
+   "a": [
+    "7–10 kg",
+    "1–2 kg",
+    "20–25 kg",
+    "50 kg"
+   ],
+   "e": "Abbastanza pesante da tenere il cavo verticale, abbastanza leggera da recuperarla in fretta."
+  },
+  {
+   "q": "Dove si mette il fermo del lanyard?",
+   "a": [
+    "1,5–2 m sopra la zavorra di fondo",
+    "In superficie",
+    "Direttamente sulla piastra di fondo",
+    "10 m sopra il fondo"
+   ],
+   "e": "Così il moschettone si ferma su una superficie liscia, senza rischio di grovigli."
+  },
+  {
+   "q": "Che diametro ha un cavo da apnea tipico?",
+   "a": [
+    "8–12 mm",
+    "2–3 mm",
+    "20–25 mm",
+    "4–5 mm"
+   ],
+   "e": "Corda statica, non elastica. La cima galleggiante da 4–5 mm serve ad ancorare la boa."
+  },
+  {
+   "q": "Sostituisci il lanyard al più tardi ogni…",
+   "a": [
+    "2 anni",
+    "5 anni",
+    "6 mesi",
+    "Mai"
+   ],
+   "e": "O prima, al primo segno di usura o di ossidazione."
+  },
+  {
+   "q": "Perché una boa da apnea deve essere colorata e con bandiera?",
+   "a": [
+    "Per essere visibile alle barche",
+    "Per attirare i pesci",
+    "È decorativa",
+    "Per galleggiare meglio"
+   ],
+   "e": "In alcuni paesi la bandiera è obbligatoria e ci sono distanze da rispettare tra sub e barche."
+  }
+ ],
+ "hard": [
+  [
+   "Non coprono il naso, quindi non puoi compensarli: rischio di lesioni agli occhi",
+   "Non coprono il naso, quindi si appannano e perdi di vista il compagno",
+   "Aderiscono troppo agli occhi, quindi causano squeeze già a 3 m",
+   "Le lenti piccole limitano la vista del cavo e del compagno"
+  ],
+  [
+   "Copre il naso, buona aderenza, basso volume, lenti trasparenti, facciale morbido",
+   "Copre il naso, buona aderenza, grande volume, lenti colorate, facciale morbido",
+   "Copre il naso, cinghiolo stretto, basso volume, valvola di spurgo, facciale rigido",
+   "Copre il naso, aderenza larga, grande volume, lenti trasparenti, facciale duro"
+  ],
+  [
+   "Il compagno deve vedere i tuoi occhi per la sicurezza",
+   "Rendono più difficile valutare profondità e distanze",
+   "Si appannano di più perché trattengono il calore",
+   "Scuriscono troppo la vista oltre i 20 m"
+  ],
+  [
+   "Il più morbida possibile pur restando sigillata",
+   "Abbastanza da lasciare un leggero segno sul viso",
+   "Ferma sulla fronte, morbida sull'alloggio del naso",
+   "Aderente, così non si muove durante la capovolta"
+  ],
+  [
+   "Senza cinghiolo, appoggiala e inspira piano dal naso: deve restare su",
+   "Con il cinghiolo, appoggiala ed espira piano dal naso: non deve uscire aria",
+   "Senza cinghiolo, appoggiala, trattieni il respiro e inclina la testa: deve restare su",
+   "Con il cinghiolo, appoggiala e inspira forte dal naso: non deve schiacciarsi"
+  ],
+  [
+   "Serve meno aria per compensarle",
+   "Frenano meno in discesa",
+   "Danno un campo visivo più ampio",
+   "Rendono la maschera meno galleggiante in profondità"
+  ],
+  [
+   "Pinne corte (es. da snorkeling)",
+   "Pinne lunghe in plastica con pala morbida",
+   "Pinne lunghe in carbonio con pala morbida",
+   "Pinne di media lunghezza in vetroresina"
+  ],
+  [
+   "Il carbonio è più efficiente ma fragile; la plastica è robusta e va bene per uso ricreativo",
+   "Il carbonio è più robusto ma meno efficiente; la plastica è fragile e va bene per le gare",
+   "Carbonio e plastica sono ugualmente efficienti; il carbonio è solo più leggero",
+   "La plastica è più efficiente per i principianti; il carbonio serve solo per la monopinna"
+  ],
+  [
+   "In orizzontale con gli inserti nelle scarpette, all'ombra",
+   "In verticale sulle punte, all'ombra",
+   "In orizzontale senza inserti, al sole ad asciugare",
+   "Distese sul ponte della barca, con le pale incrociate"
+  ],
+  [
+   "Prima di scendere, subito dopo il respiro completo",
+   "In superficie, prima della fase di rilassamento",
+   "All'inizio della capovolta, quando la testa va giù",
+   "Prima di scendere, subito prima del respiro completo"
+  ],
+  [
+   "Sui fianchi",
+   "In vita, all'altezza dell'ombelico",
+   "Subito sotto le costole",
+   "Sulla parte bassa della schiena"
+  ],
+  [
+   "Gomma/silicone flessibile, fibbia a sgancio rapido, tanti piombi piccoli",
+   "Fettuccia di nylon flessibile, fibbia a sgancio rapido, un piombo grande",
+   "Gomma rigida, chiusura in velcro, tanti piombi piccoli",
+   "Gomma/silicone flessibile, fibbia metallica ad ardiglione, due piombi grandi"
+  ],
+  [
+   "1–3 mm",
+   "3–5 mm",
+   "5–7 mm",
+   "0,5 mm o meno"
+  ],
+  [
+   "Con un lubrificante come acqua saponata o talco",
+   "Con un po' di crema solare come lubrificante",
+   "Asciutta, ma rovesciando prima l'interno",
+   "Bagnata solo con acqua dolce"
+  ],
+  [
+   "Ti collega al cavo così resti vicino e puoi essere tirato su in caso di emergenza",
+   "Ti collega al cavo per tirarti giù più in fretta",
+   "Ti collega al compagno perché ti tiri su in caso di emergenza",
+   "Ti collega alla boa per non andare alla deriva in superficie"
+  ],
+  [
+   "Sotto la cintura dei piombi",
+   "Sopra la cintura dei piombi",
+   "Sulla stessa fibbia della cintura dei piombi",
+   "Indifferente, purché entrambi abbiano lo sgancio rapido"
+  ],
+  [
+   "Al polso (quello senza computer subacqueo)",
+   "Al polso (quello con il computer subacqueo)",
+   "Alla caviglia, dal lato opposto al cavo",
+   "In vita, sulla cintura dei piombi"
+  ],
+  [
+   "7–10 kg",
+   "3–5 kg",
+   "12–15 kg",
+   "15–20 kg"
+  ],
+  [
+   "1,5–2 m sopra la zavorra di fondo",
+   "0,5 m sopra la zavorra di fondo",
+   "5 m sopra la zavorra di fondo",
+   "3–4 m sopra la zavorra di fondo"
+  ],
+  [
+   "8–12 mm",
+   "5–7 mm",
+   "12–16 mm",
+   "3–5 mm"
+  ],
+  [
+   "2 anni",
+   "3 anni",
+   "1 anno",
+   "4 anni"
+  ],
+  [
+   "Per essere visibile alle barche",
+   "Per essere visibile al compagno sott'acqua",
+   "Per segnare la profondità del cavo",
+   "Per mostrare agli altri sub che il posto è occupato"
+  ]
+ ]
+}

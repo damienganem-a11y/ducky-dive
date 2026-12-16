@@ -1,0 +1,481 @@
+{
+ "title": "Compensación: pasar al Frenzel",
+ "tldr": "Inunda tus oídos externos, siente la presión pero nunca dolor, y pasa del Valsalva al Frenzel: garganta bloqueada, abdomen relajado, la lengua es la que empuja. Relaja todo lo que no necesites.",
+ "src": "Manual cap. 6",
+ "numbers": [
+  [
+   "8–10 m",
+   "Donde el Valsalva deja de funcionar en descensos cabeza abajo"
+  ],
+  [
+   "≈ 2,5 cm",
+   "Diámetro de los senos más grandes"
+  ],
+  [
+   "5–7",
+   "Respiraciones relajadas para mantener el estiramiento del cuello"
+  ]
+ ],
+ "points": [
+  "<b>Oído externo</b>: el conducto entre el tímpano y el exterior. Debe estar <b>completamente lleno de agua</b>: el aire atrapado dificulta la compensación o puede lesionarte.",
+  "Una <b>capucha</b> ajustada puede retener aire: sepárala un poco a la altura de las <b>sienes</b> antes de cada inmersión, o haz pequeños agujeros sobre las orejas.",
+  "<b>Tímpano</b>: flexible, muy sensible a los cambios de presión. <b>Sentir la presión es útil</b> para una buena técnica; <b>dolor = deja de descender de inmediato</b>.",
+  "<b>Oído medio</b>: el espacio de aire detrás del tímpano. Es lo que compensas.",
+  "Las <b>trompas de Eustaquio</b> unen el oído medio con la <b>nasofaringe</b>. Por esa conexión, los senos normalmente se compensan solos cuando compensas los oídos.",
+  "Los músculos que rodean las trompas las mantienen <b>cerradas por defecto</b> y las abren cuando <b>tragas</b> (escucha el pequeño clic). Tragar funciona, pero es lento y solo sirve para cambios pequeños. <b>Manos libres</b> = contraer esos músculos a propósito. Cuanto más relajados estén, más suave resulta.",
+  "<b>Oído interno (cóclea)</b>: órgano de la audición, en lo profundo del cráneo detrás de los ojos. Está <b>lleno de líquido</b>, así que no necesita compensación.",
+  "<b>Senos paranasales</b>: cavidades de aire conectadas en el cráneo, las más grandes de unos <b>2,5 cm</b>. Llenas de aire = compresibles. Aligeran el cráneo y dan resonancia a la voz.",
+  "Están recubiertos de <b>mucosa</b> cubierta de <b>moco</b>, que humedece el aire y atrapa irritantes. Cada seno drena por un <b>ostium</b> estrecho, sobre todo hacia la nariz. Una buena <b>ventilación</b> hace que el moco nuevo sustituya al viejo.",
+  "Mantén los senos despejados: suénate la nariz varias veces al día; las limpiezas yóguicas como <b>kapalabhati</b> y <b>neti</b> ayudan.",
+  "<b>No te laves los senos con agua de mar</b>: no es una solución salina limpia; contaminantes, microbios y patógenos suponen un riesgo real de <b>infección</b>. Pequeñas cantidades por accidente (como los surfistas) no pasa nada; hacerlo a propósito, no.",
+  "El <b>Valsalva</b> (empujar desde los pulmones) sirve para el buceo con botella y las inmersiones poco profundas de principiante, pero falla hacia los <b>8–10 m cabeza abajo</b>: el volumen pulmonar se reduce y la presión aumenta, y los músculos respiratorios no están hechos para eso. Desde AIDA3, <b>pasa al Frenzel</b>.",
+  "<b>Aprender el Frenzel:</b> respira tranquilo por la nariz · <b>cierra la garganta (glotis)</b> como para aguantar la respiración · pinza la nariz · di «<b>T</b>» o «<b>K</b>», empujando suavemente con la lengua y aumentando la presión poco a poco. También se llama <b>Marcante–Odaglia</b>.",
+  "Tensión abdominal = estás haciendo Valsalva (o una mezcla). Prueba: la <b>mano de un compañero en tu barriga</b>; cualquier movimiento significa que todavía no es Frenzel.",
+  "El Frenzel es <b>más relajante y eficaz</b> y funciona mucho más profundo, más o menos hasta donde los pulmones se acercan al VR. Más allá necesitas las herramientas de AIDA4.",
+  "Los músculos de las trompas están conectados con la <b>mandíbula</b> e indirectamente con el <b>cuello</b>, así que los estiramientos suaves ayudan: oreja al hombro con el peso del brazo, 5–7 respiraciones por lado · giros lentos de cabeza de la barbilla a la clavícula · <b>serie suave de mandíbula</b> (lengua fuera y atrás por el paladar, círculos de lengua sobre los labios, abrir/cerrar, de lado a lado, adelante/atrás, «<b>masticar de camello</b>»). La mandíbula es frágil: hazlo con suavidad.",
+  "<b>Lo principal con cualquier técnica:</b> usa solo los músculos necesarios y <b>relaja todos los demás</b>. Un cuello, una mandíbula o un abdomen tensos son causas habituales de fallo.",
+  "Con el Frenzel el <b>abdomen se queda completamente relajado</b>; la presión viene solo de la <b>lengua (o las mejillas)</b> con la garganta bloqueada.",
+  "Un ruido de la garganta en profundidad, la «<b>llamada del mero</b>», significa que estás tensando el abdomen. Concéntrate en relajar la barriga y vuelve a hacer Frenzel."
+ ],
+ "traps": [
+  "«Algo de dolor de oídos es normal en profundidad.» Falso. Presión sí, dolor nunca: deja de descender.",
+  "«El oído interno hay que compensarlo.» Falso. Está lleno de líquido. Compensas el oído medio.",
+  "«Lavarse los senos con agua de mar es natural y limpio.» Falso. Riesgo de infección."
+ ],
+ "qs": [
+  {
+   "q": "¿Qué debe llenar tu conducto auditivo externo en apnea?",
+   "a": [
+    "Agua, por completo",
+    "Aire",
+    "Tapones",
+    "Nada: la capucha debe sellarlo"
+   ],
+   "e": "El aire que queda en el oído externo dificulta la compensación o puede causar una lesión."
+  },
+  {
+   "q": "Tu capucha sella muy bien. ¿Cómo te aseguras de que tus oídos externos se llenen de agua?",
+   "a": [
+    "Separar un poco la capucha en las sienes antes de cada inmersión, o hacer pequeños agujeros sobre las orejas",
+    "Ponerte tapones",
+    "Compensar más fuerte",
+    "Arrancarte la capucha de golpe en profundidad"
+   ],
+   "e": "Deja salir el aire y entrar el agua antes de la inmersión. Los agujeritos sobre las orejas son una alternativa."
+  },
+  {
+   "q": "¿Cuál es la diferencia entre presión y dolor en el tímpano?",
+   "a": [
+    "La presión te ayuda a compensar bien; el dolor significa dejar de descender de inmediato",
+    "Las dos son normales",
+    "El dolor significa compensar más fuerte y seguir",
+    "No hay diferencia"
+   ],
+   "e": "Una presión suave guía tu técnica. El dolor siempre es una alarma."
+  },
+  {
+   "q": "¿Qué parte del oído compensas en realidad?",
+   "a": [
+    "El oído medio",
+    "El oído interno",
+    "El oído externo",
+    "La cóclea"
+   ],
+   "e": "El espacio de aire entre el tímpano y el oído interno."
+  },
+  {
+   "q": "¿Qué conectan las trompas de Eustaquio?",
+   "a": [
+    "El oído medio y la nasofaringe",
+    "El oído externo y la boca",
+    "El oído interno y el cerebro",
+    "Los senos y los pulmones"
+   ],
+   "e": "Por esa conexión los senos normalmente se compensan solos con los oídos."
+  },
+  {
+   "q": "¿Cuál es el estado por defecto de las trompas de Eustaquio?",
+   "a": [
+    "Cerradas, mantenidas así por los músculos de alrededor",
+    "Siempre abiertas",
+    "Llenas de agua",
+    "Llenas de moco"
+   ],
+   "e": "Los músculos las abren en ciertos momentos, como al tragar."
+  },
+  {
+   "q": "¿Por qué tragar no es ideal en apnea?",
+   "a": [
+    "Es lento y solo sirve para cambios de presión pequeños",
+    "Te hace perder aire",
+    "Provoca bloqueos inversos",
+    "No está permitido en competición"
+   ],
+   "e": "Sí abre las trompas (el pequeño clic), pero demasiado despacio para bucear."
+  },
+  {
+   "q": "¿Qué significa «compensación manos libres»?",
+   "a": [
+    "Contraer a propósito los músculos que abren las trompas de Eustaquio",
+    "Compensar con Valsalva sin pinzar la nariz",
+    "No compensar en absoluto",
+    "Dejar que el agua compense por ti"
+   ],
+   "e": "Control voluntario de los músculos de las trompas, sin necesidad de pinzar la nariz."
+  },
+  {
+   "q": "¿Por qué el oído interno no necesita compensación?",
+   "a": [
+    "Está lleno de líquido",
+    "Lo protege el cráneo",
+    "Está conectado a los pulmones",
+    "Se compensa a través de los ojos"
+   ],
+   "e": "Un líquido no se comprime como el aire."
+  },
+  {
+   "q": "¿Qué tamaño tienen los senos más grandes?",
+   "a": [
+    "Unos 2,5 cm de diámetro",
+    "Unos 10 cm",
+    "Alrededor de 1 mm",
+    "Unos 5 cm"
+   ],
+   "e": "Son un sistema de cavidades conectadas, las más grandes de unos 2,5 cm."
+  },
+  {
+   "q": "¿Qué es el ostium de un seno?",
+   "a": [
+    "La abertura estrecha por la que drena",
+    "El hueso que lo rodea",
+    "La capa de moco",
+    "El nervio del seno"
+   ],
+   "e": "El moco viejo drena por ahí, sobre todo hacia la nariz."
+  },
+  {
+   "q": "¿Para qué sirve el moco de los senos?",
+   "a": [
+    "Humedece el aire inspirado y atrapa irritantes",
+    "Almacena oxígeno",
+    "Compensa los oídos",
+    "No sirve para nada"
+   ],
+   "e": "Que el moco nuevo sustituya al viejo mantiene sanos los senos."
+  },
+  {
+   "q": "¿Qué prácticas ayudan a mantener bien ventilados los senos?",
+   "a": [
+    "Sonarse la nariz varias veces al día, kapalabhati, neti",
+    "Lavarlos con agua de mar",
+    "Hiperventilar",
+    "Bucear resfriado"
+   ],
+   "e": "Las técnicas de limpieza yóguicas se enseñan a menudo en los talleres AIDA."
+  },
+  {
+   "q": "¿Por qué no debes lavarte los senos con agua de mar?",
+   "a": [
+    "Contiene contaminantes y microbios: riesgo de infección",
+    "Está demasiado caliente",
+    "Seca el moco",
+    "No es lo bastante salada"
+   ],
+   "e": "El agua de mar está lejos de ser una solución salina estéril."
+  },
+  {
+   "q": "¿Hacia qué profundidad suele dejar de funcionar el Valsalva en un descenso cabeza abajo?",
+   "a": [
+    "8–10 m",
+    "2–3 m",
+    "20–25 m",
+    "40 m"
+   ],
+   "e": "Depende de la presión de los pulmones mientras su volumen se reduce y la presión aumenta."
+  },
+  {
+   "q": "¿Por qué el Valsalva pierde eficacia con la profundidad?",
+   "a": [
+    "Empuja aire de unos pulmones que se encogen contra una presión creciente; los músculos respiratorios no están hechos para eso",
+    "El agua se enfría",
+    "Las trompas de Eustaquio se alargan",
+    "Usa demasiado la lengua"
+   ],
+   "e": "Por eso los alumnos de AIDA3 pasan al Frenzel."
+  },
+  {
+   "q": "¿Cuál es el primer paso para encontrar la maniobra de Frenzel?",
+   "a": [
+    "Respirar tranquilo por la nariz y luego cerrar la garganta",
+    "Tomar una inspiración enorme y empujar con la barriga",
+    "Tragar tres veces",
+    "Soplar por la boca"
+   ],
+   "e": "Después pinza la nariz y di «T» o «K», empujando suavemente con la lengua."
+  },
+  {
+   "q": "En el Frenzel, ¿qué genera la presión?",
+   "a": [
+    "La lengua (o las mejillas), con la garganta bloqueada",
+    "El abdomen",
+    "El diafragma",
+    "Los pulmones"
+   ],
+   "e": "El abdomen se queda completamente relajado."
+  },
+  {
+   "q": "¿Qué sonido pronuncias al practicar el Frenzel?",
+   "a": [
+    "Una «T» o una «K»",
+    "Una «M»",
+    "Una «O»",
+    "Una «S»"
+   ],
+   "e": "Ayuda a apoyar la lengua contra su posición de bloqueo."
+  },
+  {
+   "q": "¿Qué otro nombre tiene la técnica de Frenzel?",
+   "a": [
+    "Marcante–Odaglia",
+    "Valsalva",
+    "Toynbee",
+    "Mouthfill"
+   ],
+   "e": "El Frenzel también se conoce como Marcante–Odaglia."
+  },
+  {
+   "q": "La mano de tu compañero en tu barriga nota movimiento cuando compensas. ¿Qué significa?",
+   "a": [
+    "Todavía no haces Frenzel: probablemente Valsalva o una mezcla",
+    "Frenzel perfecto",
+    "Necesitas más lastre",
+    "Estás hiperventilando"
+   ],
+   "e": "Cualquier movimiento abdominal significa que no es Frenzel puro."
+  },
+  {
+   "q": "¿Hasta qué profundidad te puede llevar el Frenzel?",
+   "a": [
+    "Progresivamente, más o menos hasta donde tus pulmones se acercan al VR",
+    "Solo hasta 10 m",
+    "Profundidad ilimitada",
+    "Solo hasta 5 m"
+   ],
+   "e": "Más allá, necesitas herramientas más finas que se enseñan en AIDA4."
+  },
+  {
+   "q": "¿Por qué los estiramientos de cuello y mandíbula ayudan a compensar?",
+   "a": [
+    "Los músculos de las trompas de Eustaquio están conectados con la mandíbula e indirectamente con el cuello",
+    "Calientan el oído interno",
+    "Bajan el CO₂",
+    "Reducen el VR"
+   ],
+   "e": "Una mandíbula y un cuello relajados hacen que la compensación sea más fluida."
+  },
+  {
+   "q": "¿Cuánto mantienes el estiramiento de oreja al hombro?",
+   "a": [
+    "5–7 respiraciones relajadas por lado",
+    "30 segundos sin respirar",
+    "2 minutos por lado",
+    "Una respiración"
+   ],
+   "e": "Deja que el peso del brazo añada un estiramiento suave; nunca tires."
+  },
+  {
+   "q": "¿Qué es el «masticar de camello»?",
+   "a": [
+    "Girar suavemente la mandíbula en círculos, en ambos sentidos",
+    "Mascar chicle antes de bucear",
+    "Un golpe rápido de lengua",
+    "Un tipo de mouthfill"
+   ],
+   "e": "Es la última parte de la serie suave de mandíbula. La mandíbula es frágil."
+  },
+  {
+   "q": "Sea cual sea tu técnica, ¿en qué debes centrarte sobre todo al compensar?",
+   "a": [
+    "Usar solo los músculos necesarios y relajar todos los demás",
+    "Empujar lo más fuerte posible",
+    "Compensar solo cada 5 m",
+    "Mantener el cuello tenso para tener control"
+   ],
+   "e": "Un cuello, una mandíbula o un abdomen tensos son causas habituales de fallo."
+  },
+  {
+   "q": "En profundidad oyes un ruido de tu garganta al hacer Frenzel (la «llamada del mero»). ¿Qué significa?",
+   "a": [
+    "Estás tensando el abdomen: relájalo y vuelve a compensar",
+    "Se te ha roto el tímpano",
+    "Técnica perfecta",
+    "Necesitas tragar"
+   ],
+   "e": "Lleva la atención a la barriga, suéltala por completo y vuelve a hacer Frenzel."
+  }
+ ],
+ "hard": [
+  [
+   "Agua, por completo",
+   "Aire, retenido por la capucha",
+   "Agua, pero solo hasta el tímpano",
+   "Aire al principio, y agua a partir de 10 m"
+  ],
+  [
+   "Separar un poco la capucha en las sienes antes de cada inmersión, o hacer pequeños agujeros sobre las orejas",
+   "Ajustar más la capucha alrededor de las orejas para que no quede aire atrapado dentro",
+   "Compensar más a menudo en los primeros metros, antes de que la capucha se comprima",
+   "Llevar tapones ventilados bajo la capucha para que el agua no entre en el conducto"
+  ],
+  [
+   "La presión te ayuda a compensar bien; el dolor significa dejar de descender de inmediato",
+   "La presión significa compensar antes; el dolor, compensar más fuerte",
+   "La presión significa dejar de descender; el dolor, subir de inmediato",
+   "Las dos significan dejar de descender de inmediato"
+  ],
+  [
+   "El oído medio",
+   "El oído externo",
+   "El oído interno",
+   "El oído medio y el interno"
+  ],
+  [
+   "El oído medio y la nasofaringe",
+   "El oído medio y los senos",
+   "El oído interno y la nasofaringe",
+   "El oído externo y la nasofaringe"
+  ],
+  [
+   "Cerradas, mantenidas así por los músculos de alrededor",
+   "Abiertas, y los músculos las cierran al tragar",
+   "Cerradas, y las abre la presión de la boca",
+   "Medio abiertas, en reposo"
+  ],
+  [
+   "Es lento y solo sirve para cambios de presión pequeños",
+   "Usa los pulmones y solo funciona por encima de 10 m",
+   "Empuja aire de los pulmones y gasta O₂",
+   "Tensa el abdomen y la garganta"
+  ],
+  [
+   "Contraer a propósito los músculos que abren las trompas de Eustaquio",
+   "Compensar tragando, sin pinzar la nariz para nada",
+   "Compensar con Frenzel, pero sin pinzar la nariz",
+   "Dejar que las trompas se abran solas mientras bajas relajado"
+  ],
+  [
+   "Está lleno de líquido",
+   "Está conectado al oído medio",
+   "Lo protege el tímpano",
+   "Se compensa por las trompas de Eustaquio"
+  ],
+  [
+   "Unos 2,5 cm de diámetro",
+   "Unos 5 cm de diámetro",
+   "Alrededor de 1 cm de diámetro",
+   "Unos 4 cm de diámetro"
+  ],
+  [
+   "La abertura estrecha por la que drena",
+   "La fina mucosa que recubre el seno",
+   "La pared ósea entre dos senos",
+   "El espacio de aire en la parte trasera de la nariz"
+  ],
+  [
+   "Humedece el aire inspirado y atrapa irritantes",
+   "Humedece el aire inspirado y compensa los senos",
+   "Calienta el aire inspirado y almacena O₂",
+   "Atrapa irritantes y lubrica las trompas de Eustaquio"
+  ],
+  [
+   "Sonarse la nariz varias veces al día, kapalabhati, neti",
+   "Sonarse fuerte antes de cada inmersión, Valsalva, neti",
+   "Spray nasal antes de cada inmersión, kapalabhati, neti",
+   "Kapalabhati, carpa, lavado con agua de mar"
+  ],
+  [
+   "Contiene contaminantes y microbios: riesgo de infección",
+   "Es demasiado salada y seca el moco",
+   "Está demasiado fría y estrecha los ostium",
+   "No es estéril, pero no pasa nada si luego enjuagas"
+  ],
+  [
+   "8–10 m",
+   "4–6 m",
+   "15–20 m",
+   "12–15 m"
+  ],
+  [
+   "Empuja aire de unos pulmones que se encogen contra una presión creciente; los músculos respiratorios no están hechos para eso",
+   "Empuja aire de unos pulmones que se encogen, pero la lengua no puede bloquear la garganta en profundidad",
+   "La posición cabeza abajo cierra las trompas de Eustaquio",
+   "El aire de la boca se comprime y ya no llega a los oídos"
+  ],
+  [
+   "Respirar tranquilo por la nariz y luego cerrar la garganta",
+   "Respirar tranquilo por la boca y luego cerrar la garganta",
+   "Cerrar la garganta y luego respirar tranquilo por la nariz",
+   "Pinzar la nariz y luego empujar suavemente con la barriga"
+  ],
+  [
+   "La lengua (o las mejillas), con la garganta bloqueada",
+   "La lengua, con la garganta abierta",
+   "El diafragma, con la garganta bloqueada",
+   "Las mejillas, con la nariz abierta"
+  ],
+  [
+   "Una «T» o una «K»",
+   "Una «P» o una «B»",
+   "Una «H» o una «G»",
+   "Una «N» o una «L»"
+  ],
+  [
+   "Marcante–Odaglia",
+   "Toynbee–Lowry",
+   "Valsalva–Edmonds",
+   "Lowry–Edmonds"
+  ],
+  [
+   "Todavía no haces Frenzel: probablemente Valsalva o una mezcla",
+   "Haces Frenzel con las mejillas en vez de la lengua",
+   "Haces Frenzel pero tienes la garganta abierta",
+   "Haces compensación manos libres"
+  ],
+  [
+   "Progresivamente, más o menos hasta donde tus pulmones se acercan al VR",
+   "Progresivamente, hasta unos 20 m para la mayoría",
+   "Hasta unos 10 m, como el Valsalva",
+   "Sin límite, mientras sigas relajado"
+  ],
+  [
+   "Los músculos de las trompas de Eustaquio están conectados con la mandíbula e indirectamente con el cuello",
+   "Los músculos de las trompas de Eustaquio están conectados con la lengua e indirectamente con el cuello",
+   "Aflojan los senos para que se abran los ostium",
+   "Relajan la garganta para que se bloquee más fácilmente"
+  ],
+  [
+   "5–7 respiraciones relajadas por lado",
+   "10–15 respiraciones relajadas por lado",
+   "2–3 respiraciones relajadas por lado",
+   "Una espiración larga por lado"
+  ],
+  [
+   "Girar suavemente la mandíbula en círculos, en ambos sentidos",
+   "Empujar suavemente la mandíbula hacia delante y hacia atrás",
+   "Masticar despacio con la boca cerrada",
+   "Mover la lengua en círculos dentro de la boca"
+  ],
+  [
+   "Usar solo los músculos necesarios y relajar todos los demás",
+   "Empujar lo bastante fuerte como para notar cada oído",
+   "Mantener la garganta bloqueada y el cuello firme",
+   "Empujar de forma constante, nunca a golpes"
+  ],
+  [
+   "Estás tensando el abdomen: relájalo y vuelve a compensar",
+   "Tu garganta no está bloqueada: bloquéala y vuelve a compensar",
+   "Tienes la lengua demasiado atrás: adelántala",
+   "Tu velo del paladar está cerrado: ábrelo y vuelve a compensar"
+  ]
+ ]
+}

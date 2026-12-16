@@ -1,0 +1,421 @@
+{
+ "title": "Équilibrage",
+ "tldr": "+1 bar tous les 10 m. Les espaces aériens rétrécissent (Boyle). Équilibre oreilles, sinus et masque tôt, souvent et doucement, jamais dans la douleur. La Valsalva plafonne vers 8–10 m, alors apprends la Frenzel. Poumons : relâche-toi et laisse-les se comprimer.",
+ "src": "Manuel ch. 5",
+ "numbers": [
+  [
+   "+1 bar / 10 m",
+   "Augmentation de la pression dans l'eau"
+  ],
+  [
+   "2 bar à 10 m",
+   "3 bar à 20 m, 4 bar à 30 m"
+  ],
+  [
+   "½ volume",
+   "Volume d'air à 10 m par rapport à la surface"
+  ],
+  [
+   "8–10 m",
+   "Limite pratique de la Valsalva"
+  ],
+  [
+   "24 h",
+   "Consulte un ORL dans les 24 h si quelque chose clochait dans les oreilles"
+  ]
+ ],
+ "points": [
+  "<b>Loi de Boyle :</b> à température constante, le volume d'un gaz est inversement proportionnel à la pression absolue.",
+  "<b>Équilibrer</b> = ajouter de l'air dans les espaces aériens (oreilles, sinus, masque) pour garder leur volume stable.",
+  "Exemple : un ballon de 6 L en surface → 3 L à 10 m (2 bar) → <b>2 L à 20 m</b> (3 bar).",
+  "Sensation de pression = équilibre. <b>Douleur = arrête</b>, ton tympan est trop tendu.",
+  "Une gêne au <b>front, aux joues ou autour du nez</b> = un sinus qui ne s'équilibre pas (cavités osseuses rigides). <b>Arrête la descente.</b>",
+  "<b>Masque :</b> souffle un peu d'air par le nez. <b>Oreilles et sinus</b> s'équilibrent normalement ensemble.",
+  "<b>Poumons :</b> pas d'équilibrage actif, garde poitrine et ventre relâchés et laisse-les rétrécir. Ne force jamais malgré une gêne thoracique.",
+  "À la <b>remontée</b>, normalement rien à faire : l'air s'évacue tout seul.",
+  "<b>Valsalva :</b> pince le nez, pousse avec les poumons (ventre/poitrine contractés). Bien en plongée bouteille, médiocre au-delà de ~8–10 m en apnée.",
+  "<b>Frenzel :</b> glotte fermée, <b>langue = piston</b>. Marche même poumons vides et ventre souple. Le « couteau suisse ».",
+  "<b>Sans les mains</b> = BTV (béance tubaire volontaire). Confortable mais moins fiable.",
+  "<b>Pour t'aider :</b> reste en bonne santé (ne plonge pas congestionné), pas de décongestionnant sans ordonnance, évite produits laitiers, alcool, caféine, sucre, plats gras ou épicés, nuque neutre (menton un peu levé OK), étire nuque et mâchoire, <b>remplis ta cagoule d'eau</b> (l'air piégé entre le tympan et une cagoule serrée bloque l'équilibrage et peut te blesser), ralentis, tiens le câble.",
+  "Congestionné ? Attends que l'équilibrage redevienne facile <b>à terre</b> avant de plonger.",
+  "<b>La relaxation est nécessaire mais pas suffisante.</b> Détendu et toujours bloqué ? C'est en général la technique (coordination musculaire) ou ta santé.",
+  "Ça ne passe pas ? Arrête, attends, réessaie. <b>Ne descends jamais plus profond sans un équilibrage réussi.</b>",
+  "Après : sèche tes oreilles, bonnet sur le bateau, <b>pas de coton-tige</b>."
+ ],
+ "traps": [
+  "« On équilibre quand ça commence à faire mal. » Non : dès le moindre signe de pression, voire avant.",
+  "« Il faut équilibrer ses poumons. » Non : tu les laisses se comprimer."
+ ],
+ "qs": [
+  {
+   "q": "Quelle est la pression absolue à 10 m de profondeur ?",
+   "a": [
+    "2 bar",
+    "1 bar",
+    "3 bar",
+    "10 bar"
+   ],
+   "e": "1 bar d'atmosphère + 1 bar d'eau tous les 10 m."
+  },
+  {
+   "q": "Quelle est la pression absolue à 20 m ?",
+   "a": [
+    "3 bar",
+    "2 bar",
+    "4 bar",
+    "20 bar"
+   ],
+   "e": "1 (surface) + 2 (20 m d'eau) = 3 bar."
+  },
+  {
+   "q": "La loi de Boyle dit qu'à température constante, le volume d'un gaz est…",
+   "a": [
+    "Inversement proportionnel à la pression absolue",
+    "Proportionnel à la pression absolue",
+    "Indépendant de la pression",
+    "Proportionnel au carré de la profondeur"
+   ],
+   "e": "La pression double → le volume est divisé par deux."
+  },
+  {
+   "q": "Un ballon contient 6 L en surface. Quel est son volume à 20 m ?",
+   "a": [
+    "2 L",
+    "3 L",
+    "4 L",
+    "1,5 L"
+   ],
+   "e": "3 bar à 20 m → 6 ÷ 3 = 2 L."
+  },
+  {
+   "q": "Par rapport à la surface, le volume d'air de tes poumons à 10 m est d'environ…",
+   "a": [
+    "La moitié",
+    "Le même",
+    "Le double",
+    "Un quart"
+   ],
+   "e": "2 bar → volume divisé par 2. Le plus grand changement relatif a lieu dans les 10 premiers mètres."
+  },
+  {
+   "q": "Que veut dire équilibrer ?",
+   "a": [
+    "Ajouter de l'air dans les espaces aériens pour garder leur volume stable quand la pression monte",
+    "Expirer pour réduire le volume des poumons",
+    "Caler ta vitesse de descente sur celle de ton binôme",
+    "Vider l'air du masque pour couler plus vite"
+   ],
+   "e": "Tu pousses un peu d'air en plus dans les oreilles, les sinus et le masque pour qu'ils ne soient pas écrasés."
+  },
+  {
+   "q": "Quand équilibrer tes oreilles ?",
+   "a": [
+    "Dès la première sensation de pression, voire avant",
+    "Quand tu sens une légère douleur",
+    "Tous les 5 m selon un rythme fixe uniquement",
+    "Seulement au fond"
+   ],
+   "e": "Tôt, souvent et doucement. La douleur veut dire que le tympan est déjà trop tendu."
+  },
+  {
+   "q": "Comment équilibrer tes poumons pendant la descente ?",
+   "a": [
+    "Tu ne le fais pas activement : tu relâches poitrine et ventre et tu les laisses se comprimer",
+    "Avec une manœuvre de Valsalva",
+    "En reprenant un peu d'air à 10 m",
+    "En expirant lentement"
+   ],
+   "e": "Les poumons « s'équilibrent » en rétrécissant. Évite tension, effort et mouvements forcés en profondeur."
+  },
+  {
+   "q": "Comment équilibrer ton masque ?",
+   "a": [
+    "En soufflant un peu d'air par le nez dans le masque",
+    "En soulevant la jupe pour laisser entrer l'eau",
+    "En pinçant le nez et en soufflant fort",
+    "En plaquant davantage le masque sur ton visage"
+   ],
+   "e": "Juste assez d'air pour garder son volume stable, sans laisser échapper de bulles."
+  },
+  {
+   "q": "La Valsalva est en général déconseillée en apnée au-delà d'environ…",
+   "a": [
+    "8–10 m",
+    "3 m",
+    "20 m",
+    "30 m"
+   ],
+   "e": "Très bien en plongée bouteille, à l'horizontale avec un bloc. La tête en bas sur une seule inspiration, elle peine. Apprends la Frenzel."
+  },
+  {
+   "q": "Dans la technique de Frenzel, la pression vient…",
+   "a": [
+    "De la langue, qui fait office de piston",
+    "Du diaphragme",
+    "Des abdominaux",
+    "De déglutitions répétées"
+   ],
+   "e": "Glotte fermée, nez pincé, la langue pousse l'air de la bouche vers la cavité nasale."
+  },
+  {
+   "q": "Comment savoir que tu fais une Frenzel et pas une Valsalva ?",
+   "a": [
+    "Tu peux équilibrer ventre souple, même après une expiration complète",
+    "Ta poitrine et ton ventre se contractent quand tu pousses",
+    "Tu dois souffler fort",
+    "Tu ne peux le faire que poumons pleins"
+   ],
+   "e": "La Valsalva utilise les muscles respiratoires (tu sens le ventre et la poitrine se tendre). La Frenzel non."
+  },
+  {
+   "q": "Quelle technique surnomme-t-on le « couteau suisse » de l'équilibrage en apnée ?",
+   "a": [
+    "La Frenzel",
+    "La Valsalva",
+    "Le sans-les-mains / BTV",
+    "Le mouthfill"
+   ],
+   "e": "Sûre, efficace, et sans la limite de profondeur de la Valsalva."
+  },
+  {
+   "q": "BTV / VTO désigne…",
+   "a": [
+    "L'équilibrage sans les mains (ouverture volontaire des trompes d'Eustache)",
+    "Un type de pince-nez",
+    "Une variante de la Valsalva",
+    "Une blessure de l'oreille"
+   ],
+   "e": "Béance tubaire volontaire / Voluntary Tubal Opening : des muscles ouvrent les trompes sans créer de pression."
+  },
+  {
+   "q": "À la remontée, que dois-tu faire en général pour tes oreilles ?",
+   "a": [
+    "Rien : l'air qui se dilate s'évacue tout seul",
+    "Équilibrer aussi souvent qu'à la descente",
+    "Une Valsalva tous les 5 m",
+    "Déglutir pour fermer les trompes"
+   ],
+   "e": "Dans des conditions normales, l'air trouve seul son chemin vers la sortie."
+  },
+  {
+   "q": "Tu sens une gêne au front ou aux joues en descendant. Tu dois…",
+   "a": [
+    "Arrêter la descente : un sinus ne s'équilibre peut-être pas",
+    "Équilibrer plus fort",
+    "Accélérer pour passer le cap",
+    "L'ignorer, c'est normal"
+   ],
+   "e": "Les sinus sont des cavités osseuses rigides. Forcer, c'est risquer le barotraumatisme."
+  },
+  {
+   "q": "Ton équilibrage ne passe pas à 8 m. Le meilleur choix ?",
+   "a": [
+    "T'arrêter, tenir le câble, te relâcher et réessayer ; si ça ne passe toujours pas, virer et remonter",
+    "Continuer, ça passera plus bas",
+    "Équilibrer aussi fort que possible",
+    "Passer à une Valsalva rapide et continuer"
+   ],
+   "e": "Ne descends jamais plus profond sans un équilibrage réussi. Plus bas, c'est encore plus dur."
+  },
+  {
+   "q": "Tu es congestionné par un rhume. Que faire ?",
+   "a": [
+    "Ne pas plonger ; attendre de pouvoir équilibrer facilement à terre",
+    "Prendre un décongestionnant et plonger",
+    "Plonger mais rester au-dessus de 10 m",
+    "Utiliser la Valsalva au lieu de la Frenzel"
+   ],
+   "e": "De l'air peut rester piégé et te blesser. Aucun médicament sans prescription de ton médecin."
+  },
+  {
+   "q": "Quels aliments le manuel conseille-t-il d'éviter avant de plonger pour faciliter l'équilibrage ?",
+   "a": [
+    "Produits laitiers, alcool, caféine, sucre, aliments très gras ou épicés",
+    "Fruits et légumes",
+    "Eau et électrolytes",
+    "Riz et pâtes"
+   ],
+   "e": "Ils peuvent augmenter le mucus et l'inflammation ou assécher tes voies respiratoires."
+  },
+  {
+   "q": "Meilleure position de la tête pour équilibrer pendant la descente ?",
+   "a": [
+    "Neutre, éventuellement menton un peu levé",
+    "Le regard vers le fond",
+    "Menton collé à la poitrine",
+    "Tête très basculée en arrière"
+   ],
+   "e": "Une légère extension de la nuque demande souvent moins de pression. Les apnéistes ne regardent pas là où ils vont."
+  },
+  {
+   "q": "Pourquoi remplir d'eau ta cagoule et ton oreille externe avant de descendre ?",
+   "a": [
+    "L'air piégé entre le tympan et une cagoule serrée rend l'équilibrage difficile et peut blesser",
+    "Ça garde les oreilles au chaud",
+    "Ça améliore l'hydrodynamisme",
+    "C'est nécessaire pour l'ordinateur de plongée"
+   ],
+   "e": "Laisse entrer l'eau autour des oreilles avant de descendre."
+  },
+  {
+   "q": "Quelque chose clochait dans ton oreille après une plongée (douleur, sifflement, sensation d'oreille pleine). Le manuel conseille…",
+   "a": [
+    "D'en parler à ton instructeur et d'envisager un ORL dans les 24 h",
+    "De replonger pour « réinitialiser » l'oreille",
+    "De la nettoyer avec un coton-tige",
+    "D'attendre une semaine avant de décider"
+   ],
+   "e": "Pour les blessures de l'oreille, le délai compte. Ne néglige pas une douleur, un acouphène ou une sensation d'oreille pleine."
+  },
+  {
+   "q": "Quelle affirmation sur la relaxation et l'équilibrage est vraie ?",
+   "a": [
+    "La relaxation est nécessaire mais pas suffisante : la technique compte aussi",
+    "La relaxation seule règle toujours l'équilibrage",
+    "La tension aide à équilibrer plus fort",
+    "Les deux n'ont aucun rapport"
+   ],
+   "e": "Si tu es détendu et que tu bloques encore, c'est en général la technique ou un souci de santé."
+  }
+ ],
+ "hard": [
+  [
+   "2 bar",
+   "1 bar",
+   "3 bar",
+   "1,5 bar"
+  ],
+  [
+   "3 bar",
+   "2 bar",
+   "4 bar",
+   "2,5 bar"
+  ],
+  [
+   "Inversement proportionnel à la pression absolue",
+   "Inversement proportionnel à la profondeur",
+   "Proportionnel à la pression absolue",
+   "Inversement proportionnel au carré de la pression"
+  ],
+  [
+   "2 L",
+   "3 L",
+   "1,5 L",
+   "4 L"
+  ],
+  [
+   "La moitié",
+   "Deux tiers",
+   "Un tiers",
+   "Un quart"
+  ],
+  [
+   "Ajouter de l'air dans les espaces aériens pour garder leur volume stable quand la pression monte",
+   "Laisser sortir l'air des espaces aériens pour que la pression reste égale à l'extérieur",
+   "Ajouter de l'air dans les poumons pour qu'ils gardent leur volume de surface",
+   "Garder la pression dans le masque plus basse qu'à l'extérieur"
+  ],
+  [
+   "Dès la première sensation de pression, voire avant",
+   "Dès la première légère douleur, puis à chaque mètre",
+   "Tous les 3–5 m selon un rythme fixe, quoi que tu ressentes",
+   "Dès que tu sens la première contraction"
+  ],
+  [
+   "Tu ne le fais pas activement : tu relâches poitrine et ventre et tu les laisses se comprimer",
+   "Avec une petite Valsalva douce tous les quelques mètres",
+   "En gardant la glotte ouverte pour que l'air aille vers les poumons",
+   "En soufflant un peu d'air dans le masque en descendant"
+  ],
+  [
+   "En soufflant un peu d'air par le nez dans le masque",
+   "En soufflant doucement nez pincé, comme pour les oreilles",
+   "En plaquant le masque sur le visage et en déglutissant",
+   "En expirant un peu par la bouche dans le masque"
+  ],
+  [
+   "8–10 m",
+   "5 m",
+   "15 m",
+   "20 m"
+  ],
+  [
+   "De la langue, qui fait office de piston",
+   "Du diaphragme, glotte fermée",
+   "Des joues, qui poussent l'air vers le nez",
+   "Des muscles de la gorge, en déglutissant"
+  ],
+  [
+   "Tu peux équilibrer ventre souple, même après une expiration complète",
+   "Tu peux équilibrer ventre ferme et poumons pleins",
+   "Tu sens ta poitrine se serrer un peu quand tu pousses",
+   "Tu ne peux équilibrer que bouche ouverte"
+  ],
+  [
+   "La Frenzel",
+   "La Valsalva",
+   "Le sans-les-mains / BTV",
+   "La Toynbee"
+  ],
+  [
+   "L'équilibrage sans les mains (ouverture volontaire des trompes d'Eustache)",
+   "L'équilibrage en déglutissant nez pincé (Toynbee)",
+   "Une variante de la Frenzel qui utilise le voile du palais au lieu de la langue",
+   "L'équilibrage avec la bouche pleine d'air (mouthfill)"
+  ],
+  [
+   "Rien : l'air qui se dilate s'évacue tout seul",
+   "Équilibrer doucement tous les quelques mètres",
+   "Déglutir une fois tous les quelques mètres",
+   "Expirer un peu par le nez en remontant"
+  ],
+  [
+   "Arrêter la descente : un sinus ne s'équilibre peut-être pas",
+   "Équilibrer les oreilles plus souvent : la douleur devrait passer",
+   "Lever les yeux pour ouvrir les sinus, puis continuer à descendre",
+   "Ralentir et continuer d'équilibrer jusqu'à ce que ça passe"
+  ],
+  [
+   "T'arrêter, tenir le câble, te relâcher et réessayer ; si ça ne passe toujours pas, virer et remonter",
+   "Remonter d'un ou deux mètres, réessayer une fois, puis redescendre",
+   "Passer à la Valsalva quelques mètres, puis revenir à la Frenzel",
+   "T'arrêter, réessayer plus fort jusqu'à ce que ça passe, puis continuer"
+  ],
+  [
+   "Ne pas plonger ; attendre de pouvoir équilibrer facilement à terre",
+   "Plonger seulement à faible profondeur, et arrêter au premier signe de difficulté",
+   "Utiliser un spray nasal, puis plonger doucement",
+   "Plonger, mais uniquement en équilibrant sans les mains"
+  ],
+  [
+   "Produits laitiers, alcool, caféine, sucre, aliments très gras ou épicés",
+   "Produits laitiers, viande rouge, gluten et boissons gazeuses",
+   "Seulement l'alcool et la caféine",
+   "Sucre, sel, crudités et agrumes"
+  ],
+  [
+   "Neutre, éventuellement menton un peu levé",
+   "Neutre, éventuellement menton un peu baissé",
+   "Menton collé à la poitrine",
+   "Le regard vers le fond"
+  ],
+  [
+   "L'air piégé entre le tympan et une cagoule serrée rend l'équilibrage difficile et peut blesser",
+   "L'eau dans la cagoule garde l'oreille externe au chaud, ce qui garde les trompes d'Eustache ouvertes",
+   "L'eau dans la cagoule l'empêche de glisser pendant la descente",
+   "L'air dans la cagoule ajoute de la flottabilité autour de la tête et te fait basculer en arrière"
+  ],
+  [
+   "D'en parler à ton instructeur et d'envisager un ORL dans les 24 h",
+   "De voir un ORL dans la semaine si ça n'est toujours pas passé",
+   "D'attendre 24 h et de replonger doucement si la sensation a disparu",
+   "De faire une Valsalva douce pour tester l'oreille, puis de décider"
+  ],
+  [
+   "La relaxation est nécessaire mais pas suffisante : la technique compte aussi",
+   "La relaxation est l'essentiel : la technique passe après",
+   "La technique est nécessaire mais la relaxation est facultative",
+   "La relaxation aide les oreilles mais pas les sinus"
+  ]
+ ]
+}

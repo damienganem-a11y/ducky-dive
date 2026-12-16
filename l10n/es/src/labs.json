@@ -1,0 +1,34 @@
+{
+ "boylei": {
+  "t": "Laboratorio de profundidad: lo que la presión hace a tu aire",
+  "c": "Arrastra la profundidad. Ejemplo: 6 L de aire en tus pulmones en superficie."
+ },
+ "holdsim": {
+  "t": "Dentro de una apnea",
+  "c": "Pulsa reproducir o arrastra la línea de tiempo. Luego pruébalo después de hiperventilar. Modelo ilustrativo, no una inmersión real."
+ },
+ "tablelab": {
+  "t": "Laboratorio de tablas: calentamiento, CO₂ u O₂",
+  "c": "Elige un tipo de tabla y fija tu estática máxima. Mira qué cambia: la apnea o el descanso."
+ },
+ "buoylab": {
+  "t": "Laboratorio de flotabilidad",
+  "c": "Fija tu flotabilidad neutra (tu lastre) y luego mueve al buceador. Flechas: empuje hacia arriba, peso hacia abajo."
+ },
+ "revblock": {
+  "t": "Problemas al subir: ¿qué haces?",
+  "c": "Elige lo que sientes y dónde estás. Mini entrenador de situaciones."
+ },
+ "mdrlab": {
+  "t": "Laboratorio de respuesta de inmersión",
+  "c": "Elige un buceador y el agua en la cara, y aguanta la respiración. Valores ilustrativos de los rangos del manual."
+ },
+ "recovery": {
+  "t": "Practica la respiración de recuperación",
+  "c": "Tres respiraciones de recuperación y luego la señal de OK. En tierra basta una vez: muchas seguidas se convierten en hiperventilación."
+ },
+ "safecheck": {
+  "t": "Comprobación de seguridad en estática, paso a paso",
+  "c": "Petición, respuesta, confirmación. Recorre los dos métodos."
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "title": "Matériel",
+ "tldr": "Masque à faible volume qui couvre le nez, verres clairs, porté lâche. Commence avec des palmes courtes. Tuba hors de la bouche avant de plonger. Ceinture en caoutchouc sur les hanches, petits plombs, largage rapide. Longe + bouée + lest de fond pour s'entraîner sur câble. Rince tout à l'eau douce, à l'abri du soleil.",
+ "src": "Manuel ch. 8",
+ "numbers": [
+  [
+   "1–3 mm",
+   "Combinaison pour les eaux tropicales"
+  ],
+  [
+   "5–7 mm",
+   "Combinaison pour les eaux froides / les lacs"
+  ],
+  [
+   "8–12 mm",
+   "Diamètre du câble de plongée (statique, non élastique)"
+  ],
+  [
+   "4–5 mm",
+   "Bout flottant d'attache"
+  ],
+  [
+   "7–10 kg",
+   "Lest de fond standard"
+  ],
+  [
+   "1,5–2 m",
+   "Butée de longe au-dessus du lest de fond"
+  ],
+  [
+   "2 ans",
+   "Remplace ta longe au plus tard"
+  ]
+ ],
+ "points": [
+  "<b>Masque :</b> doit <b>couvrir le nez</b> (lunettes de natation = risque de blessure aux yeux), bien ajusté (sans sangle, petite inspiration par le nez, il tient), <b>faible volume</b> (moins d'air pour l'équilibrer), <b>verres clairs</b> (contact visuel avec ton binôme), jupe souple. Porte-le <b>aussi lâche que possible</b>. Antibuée : brûler le film des verres neufs, dentifrice/liquide vaisselle, salive.",
+  "<b>Palmes :</b> <b>courtes pour la technique</b>, longues pour la performance. Chaussons fermés. Plastique = robuste, carbone = efficace mais fragile, fibre de verre entre les deux. Range-les à plat, garde les inserts en plastique, housse rembourrée.",
+  "<b>Monopalme :</b> une seule voilure, ondulation. La plus efficace, elle demande sa propre technique (cours AIDA Monofin).",
+  "<b>Tuba :</b> simple, sans valve, ni trop rigide ni trop mou. <b>À retirer avant de plonger.</b> De préférence pas fixé au masque ; si oui, à l'arrière de la tête.",
+  "<b>Ceinture de lest :</b> caoutchouc/silicone souple, portée sur les <b>hanches</b> (pas à la taille : ça libère la respiration abdominale et le canard), <b>plein de petits plombs</b>, boucle à <b>largage rapide</b> (marseillaise), bout libre rentré pour ne pas gêner le largage.",
+  "<b>Combinaison :</b> intégrale de préférence, cagoule pour garder la chaleur, éviter les fermetures éclair. Les refendues (néoprène à cellules ouvertes) demandent un lubrifiant (eau savonneuse/talc).",
+  "<b>Longe :</b> t'attache au câble pour rester proche par courant ou mauvaise visibilité, et en dernier recours on peut te <b>remonter avec le câble</b>. Bracelet velcro + mousqueton, largage rapide. Au poignet = le plus hydrodynamique (poignet opposé à ton ordinateur). Une longe à la taille se met <b>sous</b> la ceinture de lest.",
+  "<b>Bouée :</b> couleur vive + drapeau pour que <b>les bateaux te voient</b>, dessus plat, anneau en D, deux mousquetons, poignées. Garde le contact avec la bouée ou son bout entre les plongées.",
+  "Une <b>poulie</b> permet de remonter le câble vite. La <b>plaque de fond</b> porte les tags en compétition."
+ ],
+ "traps": [
+  "« Serre fort le masque pour éviter les fuites. » Non : aussi lâche que possible tout en restant étanche.",
+  "« Ceinture de lest à la taille comme en bouteille. » Non : sur les hanches."
+ ],
+ "qs": [
+  {
+   "q": "Pourquoi ne pas faire d'apnée avec des lunettes de natation ?",
+   "a": [
+    "Elles ne couvrent pas le nez, donc impossible de les équilibrer : risque de blessure aux yeux",
+    "Elles s'embuent trop",
+    "Elles sont interdites en piscine",
+    "Elles sont trop lourdes"
+   ],
+   "e": "Un masque d'apnée doit couvrir le nez."
+  },
+  {
+   "q": "Quelles caractéristiques les apnéistes recherchent-ils dans un masque ?",
+   "a": [
+    "Couvre le nez, bien ajusté, faible volume, verres clairs, jupe souple",
+    "Grand volume, verres miroir, cadre rigide",
+    "Verres teintés, valve de purge, grand volume",
+    "Style lunettes, sans poche nasale"
+   ],
+   "e": "Faible volume = moins d'air pour l'équilibrer."
+  },
+  {
+   "q": "Pourquoi les verres miroir ou teintés ne conviennent-ils pas ?",
+   "a": [
+    "Ton binôme doit voir tes yeux pour ta sécurité",
+    "Ils faussent la profondeur",
+    "Ils s'embuent davantage",
+    "Ils sont plus lourds"
+   ],
+   "e": "Le contact visuel compte beaucoup pour repérer un problème."
+  },
+  {
+   "q": "À quel point serrer ton masque ?",
+   "a": [
+    "Aussi lâche que possible tout en restant étanche",
+    "Le plus serré possible pour éviter les fuites",
+    "Serré sur le front, lâche sur le nez",
+    "Peu importe"
+   ],
+   "e": "Trop serrer peut même provoquer des fuites et rend l'équilibrage du masque plus difficile."
+  },
+  {
+   "q": "Comment tester l'ajustement d'un masque en magasin ?",
+   "a": [
+    "Sans la sangle, pose-le et inspire doucement par le nez : il doit tenir",
+    "Mets-le bien serré et secoue la tête",
+    "Regarde une lumière à travers",
+    "Souffle par le nez"
+   ],
+   "e": "Si une petite inspiration le maintient sans aide, il te va."
+  },
+  {
+   "q": "Pourquoi les apnéistes préfèrent-ils les masques à faible volume ?",
+   "a": [
+    "Il faut moins d'air pour les équilibrer",
+    "Ils sont moins chers",
+    "Meilleure vision périphérique",
+    "Ils flottent"
+   ],
+   "e": "Boyle encore : dans les 10 premiers mètres, le volume du masque est divisé par deux, et la moitié d'un petit volume, c'est moins d'air à remplacer."
+  },
+  {
+   "q": "Quelles palmes sont les meilleures pour qu'un débutant apprenne une bonne technique ?",
+   "a": [
+    "Des palmes courtes (par ex. de randonnée palmée)",
+    "De longues palmes en carbone",
+    "Une monopalme",
+    "Des palmes de plongée bouteille avec bottillons"
+   ],
+   "e": "Passe aux palmes longues une fois la technique, la force et la souplesse acquises."
+  },
+  {
+   "q": "Comment se comparent les voilures en carbone et en plastique ?",
+   "a": [
+    "Le carbone est plus efficace mais fragile ; le plastique est robuste et convient au loisir",
+    "Le plastique est plus efficace mais fragile",
+    "Le carbone est incassable",
+    "Elles ont les mêmes performances"
+   ],
+   "e": "La fibre de verre se situe entre les deux."
+  },
+  {
+   "q": "Comment ranger tes palmes ?",
+   "a": [
+    "À l'horizontale avec les inserts dans les chaussons, à l'abri du soleil",
+    "Debout sur la pointe",
+    "Par terre sur le pont du bateau",
+    "Au soleil pour qu'elles sèchent vite"
+   ],
+   "e": "Ça évite la déformation des voilures et qu'on marche dessus."
+  },
+  {
+   "q": "Quand retirer le tuba de la bouche ?",
+   "a": [
+    "Avant de descendre, juste après l'inspiration complète",
+    "Au fond",
+    "Seulement pour les plongées au-delà de 10 m",
+    "Jamais, on le garde"
+   ],
+   "e": "Tiens-le, donne-le à ton binôme ou glisse-le sous ta ceinture."
+  },
+  {
+   "q": "Où porter une ceinture de lest d'apnée ?",
+   "a": [
+    "Sur les hanches",
+    "À la taille",
+    "En travers de la poitrine",
+    "Aux chevilles"
+   ],
+   "e": "Elle ne gêne ni la respiration abdominale ni le canard."
+  },
+  {
+   "q": "Quelles caractéristiques font une bonne ceinture de lest d'apnée ?",
+   "a": [
+    "Caoutchouc/silicone souple, boucle à largage rapide, plusieurs petits plombs",
+    "Sangle en nylon, quelques gros plombs, pas de boucle",
+    "Cuir, portée sur la poitrine",
+    "Fermeture velcro, un seul plomb de 5 kg"
+   ],
+   "e": "Des petits plombs = un réglage plus fin et une répartition homogène."
+  },
+  {
+   "q": "Quelle épaisseur de combinaison convient aux eaux tropicales ?",
+   "a": [
+    "1–3 mm",
+    "5–7 mm",
+    "8–10 mm",
+    "Jamais de combinaison"
+   ],
+   "e": "5–7 mm pour l'eau froide, comme la plupart des lacs."
+  },
+  {
+   "q": "Comment enfiler une combinaison refendue (cellules ouvertes) de compétition ?",
+   "a": [
+    "Avec un lubrifiant comme de l'eau savonneuse ou du talc",
+    "À sec, en tirant fort",
+    "D'abord à l'envers",
+    "Avec de l'huile pour le corps"
+   ],
+   "e": "Sinon, elle peut se déchirer instantanément."
+  },
+  {
+   "q": "À quoi sert une longe de sécurité ?",
+   "a": [
+    "Elle te relie au câble pour rester proche et être remonté en cas d'urgence",
+    "Elle tient ta ceinture de lest",
+    "Elle attache ton tuba",
+    "Elle mesure la profondeur"
+   ],
+   "e": "C'est une option de sauvetage de dernier recours, et elle t'aide à garder tes repères par mauvaise visibilité ou courant."
+  },
+  {
+   "q": "Si tu portes une ceinture de lest et une longe à la taille, la longe se place…",
+   "a": [
+    "Sous la ceinture de lest",
+    "Au-dessus de la ceinture de lest",
+    "Ce doit être la ceinture de lest elle-même",
+    "Sur la même boucle"
+   ],
+   "e": "Pour pouvoir larguer la ceinture sans te détacher du câble."
+  },
+  {
+   "q": "Quel est l'endroit le plus hydrodynamique pour porter une longe ?",
+   "a": [
+    "Le poignet (celui sans ordinateur de plongée)",
+    "Le cou",
+    "La ceinture de lest",
+    "La sangle de palme"
+   ],
+   "e": "Certains utilisent la cheville ou la taille pour certaines disciplines."
+  },
+  {
+   "q": "Quel est le lest de fond standard d'un câble de plongée ?",
+   "a": [
+    "7–10 kg",
+    "1–2 kg",
+    "20–25 kg",
+    "50 kg"
+   ],
+   "e": "Assez lourd pour garder le câble vertical, assez léger pour le remonter vite."
+  },
+  {
+   "q": "Où se place la butée de longe ?",
+   "a": [
+    "1,5–2 m au-dessus du lest de fond",
+    "En surface",
+    "Directement sur la plaque de fond",
+    "10 m au-dessus du fond"
+   ],
+   "e": "Pour que le mousqueton s'arrête sur une surface lisse, sans risque d'emmêlement."
+  },
+  {
+   "q": "Quel est le diamètre typique d'un câble de plongée ?",
+   "a": [
+    "8–12 mm",
+    "2–3 mm",
+    "20–25 mm",
+    "4–5 mm"
+   ],
+   "e": "Une corde statique, non élastique. Le bout flottant de 4–5 mm sert à attacher la bouée."
+  },
+  {
+   "q": "Remplace ta longe au plus tard tous les…",
+   "a": [
+    "2 ans",
+    "5 ans",
+    "6 mois",
+    "Jamais"
+   ],
+   "e": "Ou plus tôt au moindre signe d'usure ou d'oxydation."
+  },
+  {
+   "q": "Pourquoi une bouée d'apnée doit-elle être de couleur vive avec un drapeau ?",
+   "a": [
+    "Pour être visible des bateaux",
+    "Pour attirer les poissons",
+    "C'est décoratif",
+    "Pour mieux flotter"
+   ],
+   "e": "Certains pays rendent le drapeau obligatoire et fixent des distances entre plongeurs et bateaux."
+  }
+ ],
+ "hard": [
+  [
+   "Elles ne couvrent pas le nez, donc impossible de les équilibrer : risque de blessure aux yeux",
+   "Elles ne couvrent pas le nez, donc elles s'embuent et tu perds ton binôme de vue",
+   "Elles plaquent trop sur les yeux, donc elles provoquent un placage dès 3 m",
+   "Leurs petits verres limitent la vue sur le câble et ton binôme"
+  ],
+  [
+   "Couvre le nez, bien ajusté, faible volume, verres clairs, jupe souple",
+   "Couvre le nez, bien ajusté, grand volume, verres teintés, jupe souple",
+   "Couvre le nez, sangle serrée, faible volume, valve de purge, jupe rigide",
+   "Couvre le nez, ajustement lâche, grand volume, verres clairs, jupe dure"
+  ],
+  [
+   "Ton binôme doit voir tes yeux pour ta sécurité",
+   "Ils rendent plus difficile l'estimation de la profondeur et des distances",
+   "Ils s'embuent davantage car ils retiennent la chaleur",
+   "Ils assombrissent trop la vue au-delà de 20 m"
+  ],
+  [
+   "Aussi lâche que possible tout en restant étanche",
+   "Assez serré pour laisser une légère marque sur le visage",
+   "Ferme sur le front, lâche sur la poche nasale",
+   "Ajusté, pour qu'il ne bouge pas pendant le canard"
+  ],
+  [
+   "Sans la sangle, pose-le et inspire doucement par le nez : il doit tenir",
+   "Avec la sangle, pose-le et expire doucement par le nez : aucun air ne doit sortir",
+   "Sans la sangle, pose-le, retiens ta respiration et penche la tête : il doit tenir",
+   "Avec la sangle, pose-le et inspire fort par le nez : il ne doit pas s'écraser"
+  ],
+  [
+   "Il faut moins d'air pour les équilibrer",
+   "Ils freinent moins à la descente",
+   "Ils offrent un champ de vision plus large",
+   "Ils rendent le masque moins flottant en profondeur"
+  ],
+  [
+   "Des palmes courtes (par ex. de randonnée palmée)",
+   "De longues palmes en plastique à voilure souple",
+   "De longues palmes en carbone à voilure souple",
+   "Des palmes mi-longues en fibre de verre"
+  ],
+  [
+   "Le carbone est plus efficace mais fragile ; le plastique est robuste et convient au loisir",
+   "Le carbone est plus robuste mais moins efficace ; le plastique est fragile et convient à la compétition",
+   "Carbone et plastique sont aussi efficaces ; le carbone est juste plus léger",
+   "Le plastique est plus efficace pour les débutants ; le carbone ne sert qu'en monopalme"
+  ],
+  [
+   "À l'horizontale avec les inserts dans les chaussons, à l'abri du soleil",
+   "À la verticale sur la pointe, à l'abri du soleil",
+   "À l'horizontale sans inserts, au soleil pour sécher",
+   "À plat sur le pont du bateau, voilures croisées"
+  ],
+  [
+   "Avant de descendre, juste après l'inspiration complète",
+   "En surface, avant la phase de relaxation",
+   "Au début du canard, quand la tête descend",
+   "Avant de descendre, juste avant l'inspiration complète"
+  ],
+  [
+   "Sur les hanches",
+   "À la taille, au niveau du nombril",
+   "Juste sous les côtes",
+   "En travers du bas du dos"
+  ],
+  [
+   "Caoutchouc/silicone souple, boucle à largage rapide, plusieurs petits plombs",
+   "Sangle en nylon souple, boucle à largage rapide, un gros plomb",
+   "Caoutchouc rigide, fermeture velcro, plusieurs petits plombs",
+   "Caoutchouc/silicone souple, boucle à ardillon en métal, deux gros plombs"
+  ],
+  [
+   "1–3 mm",
+   "3–5 mm",
+   "5–7 mm",
+   "0,5 mm ou moins"
+  ],
+  [
+   "Avec un lubrifiant comme de l'eau savonneuse ou du talc",
+   "Avec un peu de crème solaire comme lubrifiant",
+   "À sec, mais en retournant d'abord l'intérieur",
+   "Mouillée à l'eau douce seulement"
+  ],
+  [
+   "Elle te relie au câble pour rester proche et être remonté en cas d'urgence",
+   "Elle te relie au câble pour te tirer vers le bas plus vite",
+   "Elle te relie à ton binôme pour qu'il te remonte en cas d'urgence",
+   "Elle te relie à la bouée pour ne pas dériver en surface"
+  ],
+  [
+   "Sous la ceinture de lest",
+   "Au-dessus de la ceinture de lest",
+   "Sur la même boucle que la ceinture de lest",
+   "Peu importe, tant que les deux ont un largage rapide"
+  ],
+  [
+   "Le poignet (celui sans ordinateur de plongée)",
+   "Le poignet (celui avec l'ordinateur de plongée)",
+   "La cheville, du côté opposé au câble",
+   "La taille, sur la ceinture de lest"
+  ],
+  [
+   "7–10 kg",
+   "3–5 kg",
+   "12–15 kg",
+   "15–20 kg"
+  ],
+  [
+   "1,5–2 m au-dessus du lest de fond",
+   "0,5 m au-dessus du lest de fond",
+   "5 m au-dessus du lest de fond",
+   "3–4 m au-dessus du lest de fond"
+  ],
+  [
+   "8–12 mm",
+   "5–7 mm",
+   "12–16 mm",
+   "3–5 mm"
+  ],
+  [
+   "2 ans",
+   "3 ans",
+   "1 an",
+   "4 ans"
+  ],
+  [
+   "Pour être visible des bateaux",
+   "Pour être visible de ton binôme sous l'eau",
+   "Pour indiquer la profondeur du câble",
+   "Pour montrer aux autres plongeurs que le spot est pris"
+  ]
+ ]
+}

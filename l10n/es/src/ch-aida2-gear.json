@@ -1,0 +1,406 @@
+{
+ "title": "Equipo",
+ "tldr": "Máscara de bajo volumen que cubra la nariz, cristales transparentes, poco apretada. Empieza con aletas cortas. Tubo fuera antes de bucear. Cinturón de goma en la cadera, plomos pequeños, cierre rápido. Lanyard + boya + lastre de fondo para entrenar en el cabo. Aclara todo con agua dulce y guárdalo a la sombra.",
+ "src": "Manual cap. 8",
+ "numbers": [
+  [
+   "1–3 mm",
+   "Traje para aguas tropicales"
+  ],
+  [
+   "5–7 mm",
+   "Traje para aguas frías / lagos"
+  ],
+  [
+   "8–12 mm",
+   "Diámetro del cabo de inmersión (estático, no elástico)"
+  ],
+  [
+   "4–5 mm",
+   "Cabo flotante de amarre"
+  ],
+  [
+   "7–10 kg",
+   "Lastre de fondo estándar"
+  ],
+  [
+   "1,5–2 m",
+   "Tope del lanyard por encima del lastre de fondo"
+  ],
+  [
+   "2 años",
+   "Cambia tu lanyard como muy tarde"
+  ]
+ ],
+ "points": [
+  "<b>Máscara:</b> debe <b>cubrir la nariz</b> (gafas de natación = riesgo de lesión ocular), buen ajuste (sin tira, aspira suave por la nariz y se queda puesta), <b>bajo volumen</b> (menos aire para compensarla), <b>cristales transparentes</b> (contacto visual con tu compañero), faldón blando. Llévala <b>lo menos apretada posible</b>. Antivaho: quemar la película de los cristales nuevos, pasta de dientes/lavavajillas, saliva.",
+  "<b>Aletas:</b> <b>cortas para la técnica</b>, largas para el rendimiento. Calzante cerrado. Plástico = resistente, carbono = eficaz pero frágil, fibra de vidrio en medio. Guárdalas en horizontal, conserva los insertos de plástico, funda acolchada.",
+  "<b>Monoaleta:</b> una sola pala, patada de delfín. La más eficaz, necesita su propia técnica (curso AIDA Monofin).",
+  "<b>Tubo:</b> sencillo, sin válvulas, ni muy rígido ni muy blando. <b>Quítatelo antes de bucear.</b> Mejor sin sujetarlo a la máscara; si va sujeto, en la parte de atrás de la cabeza.",
+  "<b>Cinturón de lastre:</b> goma/silicona flexible, en la <b>cadera</b> (no en la cintura: libera la respiración abdominal y el golpe de riñón), <b>muchos plomos pequeños</b>, hebilla de <b>cierre rápido</b> (marsellesa), extremo suelto metido para que no bloquee la apertura.",
+  "<b>Traje:</b> mejor entero, la capucha conserva el calor, evita cremalleras. Los trajes de célula abierta necesitan lubricante (agua jabonosa/talco).",
+  "<b>Lanyard:</b> te une al cabo para que te quedes cerca con corriente o mala visibilidad y, como último recurso, puedan <b>subirte tirando del cabo</b>. Pulsera de velcro + mosquetón, cierre rápido. En la muñeca = lo más hidrodinámico (la contraria a tu ordenador). Un lanyard de cintura va <b>por debajo</b> del cinturón de lastre.",
+  "<b>Boya:</b> color llamativo + bandera para que <b>los barcos te vean</b>, parte superior plana, anilla en D, dos mosquetones, asas. Mantén el contacto con la boya o su cabo entre inmersiones.",
+  "Una <b>polea</b> permite subir el cabo rápido. La <b>placa de fondo</b> lleva las etiquetas en competición."
+ ],
+ "traps": [
+  "«Aprieta mucho la máscara para que no entre agua». No: lo menos apretada posible sin que pierda el sellado.",
+  "«Cinturón de lastre en la cintura como con botella». No: en la cadera."
+ ],
+ "qs": [
+  {
+   "q": "¿Por qué no puedes hacer apnea con gafas de natación?",
+   "a": [
+    "No cubren la nariz, así que no puedes compensarlas: riesgo de lesión ocular",
+    "Se empañan demasiado",
+    "No están permitidas en piscina",
+    "Pesan demasiado"
+   ],
+   "e": "Una máscara de apnea debe cubrir la nariz."
+  },
+  {
+   "q": "¿Qué características buscan los apneístas en una máscara?",
+   "a": [
+    "Cubre la nariz, buen ajuste, bajo volumen, cristales transparentes, faldón blando",
+    "Gran volumen, cristales espejados, marco rígido",
+    "Cristales tintados, válvula de purga, gran volumen",
+    "Tipo gafas, sin bolsa nasal"
+   ],
+   "e": "Bajo volumen = menos aire para compensarla."
+  },
+  {
+   "q": "¿Por qué no sirven los cristales espejados o tintados?",
+   "a": [
+    "Tu compañero necesita verte los ojos por seguridad",
+    "Distorsionan la profundidad",
+    "Se empañan más",
+    "Pesan más"
+   ],
+   "e": "El contacto visual es clave para detectar problemas."
+  },
+  {
+   "q": "¿Cuánto debes apretar la máscara?",
+   "a": [
+    "Lo menos posible sin que deje de sellar",
+    "Lo máximo posible para evitar fugas",
+    "Apretada en la frente, suelta en la nariz",
+    "Da igual"
+   ],
+   "e": "Apretarla demasiado puede incluso provocar fugas y dificulta compensarla."
+  },
+  {
+   "q": "¿Cómo pruebas el ajuste de una máscara en la tienda?",
+   "a": [
+    "Sin la tira, póntela y aspira suave por la nariz: debe quedarse puesta",
+    "Póntela muy apretada y sacude la cabeza",
+    "Mira una luz a través de ella",
+    "Sopla por la nariz"
+   ],
+   "e": "Si una aspiración suave la sujeta sin ayuda, te queda bien."
+  },
+  {
+   "q": "¿Por qué los apneístas prefieren las máscaras de bajo volumen?",
+   "a": [
+    "Hace falta menos aire para compensarlas",
+    "Son más baratas",
+    "Mejor visión periférica",
+    "Flotan"
+   ],
+   "e": "Otra vez Boyle: en los primeros 10 m el volumen de la máscara se reduce a la mitad, y la mitad de un volumen pequeño es menos aire que reponer."
+  },
+  {
+   "q": "¿Qué aletas son mejores para que un principiante aprenda buena técnica?",
+   "a": [
+    "Aletas cortas (p. ej., de snorkel)",
+    "Aletas largas de carbono",
+    "Una monoaleta",
+    "Aletas de buceo con escarpines"
+   ],
+   "e": "Pasa a aletas largas cuando tengas técnica, fuerza y flexibilidad."
+  },
+  {
+   "q": "¿Cómo se comparan las palas de carbono y de plástico?",
+   "a": [
+    "El carbono es más eficaz pero frágil; el plástico es resistente y vale para uso recreativo",
+    "El plástico es más eficaz pero frágil",
+    "El carbono es irrompible",
+    "Rinden igual"
+   ],
+   "e": "La fibra de vidrio queda en medio."
+  },
+  {
+   "q": "¿Cómo debes guardar las aletas?",
+   "a": [
+    "En horizontal con los insertos en el calzante, a la sombra",
+    "De pie sobre las puntas",
+    "Tiradas en la cubierta del barco",
+    "Al sol para que se sequen rápido"
+   ],
+   "e": "Así no se deforman las palas ni las pisa nadie."
+  },
+  {
+   "q": "¿Cuándo debes quitarte el tubo de la boca?",
+   "a": [
+    "Antes de bajar, justo después de la inspiración completa",
+    "En el fondo",
+    "Solo en inmersiones de más de 10 m",
+    "Nunca, déjalo puesto"
+   ],
+   "e": "Sujétalo, dáselo a tu compañero o mételo bajo el cinturón."
+  },
+  {
+   "q": "¿Dónde se lleva el cinturón de lastre de apnea?",
+   "a": [
+    "En la cadera",
+    "En la cintura",
+    "Cruzado en el pecho",
+    "En los tobillos"
+   ],
+   "e": "No limita la respiración abdominal ni el golpe de riñón."
+  },
+  {
+   "q": "¿Qué características hacen un buen cinturón de lastre de apnea?",
+   "a": [
+    "Goma/silicona flexible, hebilla de cierre rápido, varios plomos pequeños",
+    "Cinta de nailon, pocos plomos grandes, sin hebilla",
+    "Cuero, a la altura del pecho",
+    "Cierre de velcro, un solo plomo de 5 kg"
+   ],
+   "e": "Plomos pequeños = ajuste más fino y reparto uniforme."
+  },
+  {
+   "q": "¿Qué grosor de traje es adecuado para aguas tropicales?",
+   "a": [
+    "1–3 mm",
+    "5–7 mm",
+    "8–10 mm",
+    "Nunca traje"
+   ],
+   "e": "5–7 mm para agua fría, como la mayoría de los lagos."
+  },
+  {
+   "q": "¿Cómo te pones un traje de competición de célula abierta?",
+   "a": [
+    "Con un lubricante como agua jabonosa o talco",
+    "En seco, tirando fuerte",
+    "Primero del revés",
+    "Con aceite corporal"
+   ],
+   "e": "Si no, puede rasgarse al instante."
+  },
+  {
+   "q": "¿Para qué sirve un lanyard de seguridad?",
+   "a": [
+    "Te une al cabo para que te quedes cerca y puedan subirte en una emergencia",
+    "Sujeta el cinturón de lastre",
+    "Sujeta el tubo",
+    "Mide la profundidad"
+   ],
+   "e": "Es un recurso de rescate de último recurso y te ayuda a orientarte con mala visibilidad o corriente."
+  },
+  {
+   "q": "Si llevas cinturón de lastre y lanyard de cintura, el lanyard va…",
+   "a": [
+    "Por debajo del cinturón de lastre",
+    "Por encima del cinturón de lastre",
+    "Tiene que ser el propio cinturón de lastre",
+    "En la misma hebilla"
+   ],
+   "e": "Así puedes soltar el cinturón sin soltarte del cabo."
+  },
+  {
+   "q": "¿Dónde es más hidrodinámico llevar el lanyard?",
+   "a": [
+    "En la muñeca (la que no lleva el ordenador de buceo)",
+    "En el cuello",
+    "En el cinturón de lastre",
+    "En la tira de la aleta"
+   ],
+   "e": "Algunos lo llevan en el tobillo o la cintura en ciertas disciplinas."
+  },
+  {
+   "q": "¿Cuál es el lastre de fondo estándar de un cabo de inmersión?",
+   "a": [
+    "7–10 kg",
+    "1–2 kg",
+    "20–25 kg",
+    "50 kg"
+   ],
+   "e": "Lo bastante pesado para mantener el cabo vertical y lo bastante ligero para subirlo rápido."
+  },
+  {
+   "q": "¿Dónde se coloca el tope del lanyard?",
+   "a": [
+    "1,5–2 m por encima del lastre de fondo",
+    "En la superficie",
+    "Justo sobre la placa de fondo",
+    "10 m por encima del fondo"
+   ],
+   "e": "Para que el mosquetón se detenga en una superficie lisa, sin riesgo de enredos."
+  },
+  {
+   "q": "¿Qué diámetro tiene un cabo de inmersión típico?",
+   "a": [
+    "8–12 mm",
+    "2–3 mm",
+    "20–25 mm",
+    "4–5 mm"
+   ],
+   "e": "Cuerda estática, no elástica. El cabo flotante de 4–5 mm sirve para amarrar la boya."
+  },
+  {
+   "q": "Cambia tu lanyard como muy tarde cada…",
+   "a": [
+    "2 años",
+    "5 años",
+    "6 meses",
+    "Nunca"
+   ],
+   "e": "O antes, a la mínima señal de desgaste u oxidación."
+  },
+  {
+   "q": "¿Por qué una boya de apnea debe ser de color vivo y con bandera?",
+   "a": [
+    "Para que la vean los barcos",
+    "Para atraer peces",
+    "Es decorativa",
+    "Para flotar mejor"
+   ],
+   "e": "Algunos países obligan a llevar bandera y fijan distancias entre buceadores y barcos."
+  }
+ ],
+ "hard": [
+  [
+   "No cubren la nariz, así que no puedes compensarlas: riesgo de lesión ocular",
+   "No cubren la nariz, así que se empañan y pierdes de vista a tu compañero",
+   "Sellan demasiado sobre los ojos y causan squeeze desde los 3 m",
+   "Sus cristales pequeños limitan la vista del cabo y de tu compañero"
+  ],
+  [
+   "Cubre la nariz, buen ajuste, bajo volumen, cristales transparentes, faldón blando",
+   "Cubre la nariz, buen ajuste, gran volumen, cristales tintados, faldón blando",
+   "Cubre la nariz, tira apretada, bajo volumen, válvula de purga, faldón rígido",
+   "Cubre la nariz, ajuste holgado, gran volumen, cristales transparentes, faldón duro"
+  ],
+  [
+   "Tu compañero necesita verte los ojos por seguridad",
+   "Hacen más difícil calcular la profundidad y las distancias",
+   "Se empañan más porque retienen el calor",
+   "Oscurecen demasiado la vista por debajo de 20 m"
+  ],
+  [
+   "Lo menos posible sin que deje de sellar",
+   "Lo bastante como para dejar una ligera marca en la cara",
+   "Firme en la frente, suelta en la bolsa nasal",
+   "Ajustada, para que no se mueva en el golpe de riñón"
+  ],
+  [
+   "Sin la tira, póntela y aspira suave por la nariz: debe quedarse puesta",
+   "Con la tira, póntela y espira suave por la nariz: no debe salir aire",
+   "Sin la tira, póntela, aguanta la respiración e inclina la cabeza: debe quedarse puesta",
+   "Con la tira, póntela y aspira fuerte por la nariz: no debe aplastarse"
+  ],
+  [
+   "Hace falta menos aire para compensarlas",
+   "Frenan menos en el descenso",
+   "Dan un campo de visión más amplio",
+   "Hacen que la máscara flote menos en profundidad"
+  ],
+  [
+   "Aletas cortas (p. ej., de snorkel)",
+   "Aletas largas de plástico con pala blanda",
+   "Aletas largas de carbono con pala blanda",
+   "Aletas medianas de fibra de vidrio"
+  ],
+  [
+   "El carbono es más eficaz pero frágil; el plástico es resistente y vale para uso recreativo",
+   "El carbono es más resistente pero menos eficaz; el plástico es frágil y vale para competición",
+   "Carbono y plástico son igual de eficaces; el carbono solo pesa menos",
+   "El plástico es más eficaz para principiantes; el carbono solo sirve para monoaleta"
+  ],
+  [
+   "En horizontal con los insertos en el calzante, a la sombra",
+   "En vertical sobre las puntas, a la sombra",
+   "En horizontal sin insertos, al sol para que se sequen",
+   "Planas en la cubierta del barco, con las palas cruzadas"
+  ],
+  [
+   "Antes de bajar, justo después de la inspiración completa",
+   "En superficie, antes de la fase de relajación",
+   "Al empezar el golpe de riñón, cuando baja la cabeza",
+   "Antes de bajar, justo antes de la inspiración completa"
+  ],
+  [
+   "En la cadera",
+   "En la cintura, a la altura del ombligo",
+   "Justo debajo de las costillas",
+   "Cruzado en la zona lumbar"
+  ],
+  [
+   "Goma/silicona flexible, hebilla de cierre rápido, varios plomos pequeños",
+   "Cinta de nailon flexible, hebilla de cierre rápido, un plomo grande",
+   "Goma rígida, cierre de velcro, varios plomos pequeños",
+   "Goma/silicona flexible, hebilla metálica de pasador, dos plomos grandes"
+  ],
+  [
+   "1–3 mm",
+   "3–5 mm",
+   "5–7 mm",
+   "0,5 mm o menos"
+  ],
+  [
+   "Con un lubricante como agua jabonosa o talco",
+   "Con un poco de protector solar como lubricante",
+   "En seco, pero dándole antes la vuelta al interior",
+   "Mojado solo con agua dulce"
+  ],
+  [
+   "Te une al cabo para que te quedes cerca y puedan subirte en una emergencia",
+   "Te une al cabo para bajar más rápido tirando de él",
+   "Te une a tu compañero para que te suba en una emergencia",
+   "Te une a la boya para no derivar en superficie"
+  ],
+  [
+   "Por debajo del cinturón de lastre",
+   "Por encima del cinturón de lastre",
+   "En la misma hebilla que el cinturón de lastre",
+   "Da igual, mientras los dos tengan cierre rápido"
+  ],
+  [
+   "En la muñeca (la que no lleva el ordenador de buceo)",
+   "En la muñeca (la que lleva el ordenador de buceo)",
+   "En el tobillo, en el lado contrario al cabo",
+   "En la cintura, sobre el cinturón de lastre"
+  ],
+  [
+   "7–10 kg",
+   "3–5 kg",
+   "12–15 kg",
+   "15–20 kg"
+  ],
+  [
+   "1,5–2 m por encima del lastre de fondo",
+   "0,5 m por encima del lastre de fondo",
+   "5 m por encima del lastre de fondo",
+   "3–4 m por encima del lastre de fondo"
+  ],
+  [
+   "8–12 mm",
+   "5–7 mm",
+   "12–16 mm",
+   "3–5 mm"
+  ],
+  [
+   "2 años",
+   "3 años",
+   "1 año",
+   "4 años"
+  ],
+  [
+   "Para que la vean los barcos",
+   "Para que tu compañero la vea bajo el agua",
+   "Para marcar la profundidad del cabo",
+   "Para avisar a otros buceadores de que el sitio está ocupado"
+  ]
+ ]
+}
