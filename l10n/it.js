@@ -766,5 +766,6 @@ I18N.it={
 "French": "francese",
 "Spanish": "spagnolo",
 "Italian": "italiano",
-"Stop {a}/{b}": "Tappa {a}/{b}"
+"Stop {a}/{b}": "Tappa {a}/{b}",
+"Glossary": "Glossario"
 };
