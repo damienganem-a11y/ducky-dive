@@ -5,6 +5,7 @@ Run after adding images, figures or voice clips:  python3 scripts/gen-sw.py
 import os,re,glob
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));os.chdir(R)
 files=["./","index.html","manifest.json"]+sorted(f for f in glob.glob("*.js") if f!="sw.js")
+files+=sorted(glob.glob("l10n/*.js"))+sorted(glob.glob("l10n/*/content.js"))
 files+=sorted(glob.glob("icon-*.png"))
 for pat in ["img/**/*.webp","img/**/*.png","audio/fig/*.mp3","audio/voice/*.mp3"]:
     files+=sorted(glob.glob(pat,recursive=True))
