@@ -5,7 +5,7 @@
 //   go(view,arg), render(), course()->{k,name,CH}, addXP(n), haptic(ms)}
 (function(){
 const tr=window.t;
-let H=null, S=null, rec=null, listening=false, finalTxt="", busy=false;
+let H=null, S=null, rec=null, listening=false, finalTxt="", busy=false, ext=false; // ext: the mic is used by another screen (Written exam)
 const st=()=>{const t=H.store();t.ex=t.ex||{n:0,sum:0,best:0,url:"",lang:"",ch:"all",tts:true};return t.ex;};
 const DEFAULT_URL="https://ducky-feedback.damien-ganem.workers.dev";
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -17,6 +17,9 @@ const SKIP=/\bNOT\b|which of these|which list|true or false|roughly how much|abo
 function pool(){const c=H.course(), t=st();
   const all=[];c.CH.forEach(ch=>ch.qs.forEach(q=>{if(t.ch!=="all"&&ch.id!==t.ch)return;const ref=(q.ae||q.a)[0];
     const en=q.en||q.q,eref=q.ren||ref;if(OPEN.test(en)&&!SKIP.test(en)&&!/(…|\.\.\.|:)\s*$/.test(en)&&eref.length>=25)all.push(q);}));
+  /* exam-style list questions (open.js): "Name four signs of…" */
+  if(window.Open)Open.all(c.k).forEach(o=>{if(t.ch!=="all"&&o.ch!==t.ch)return;const ci=c.CH.findIndex(ch=>ch.id===o.ch);if(ci<0)return;
+    all.push({id:"o:"+o.id,q:o.q,a:[o.k.join(" · ")],k:o.k,n:o.n,o:o.o,ci,e:""});});
   return all;}
 function pick(){const P=pool();if(!P.length)return null;const recent=st().recent||[];
   let c=P.filter(q=>!recent.includes(q.id));if(!c.length)c=P;return c[Math.floor(Math.random()*c.length)];}
@@ -43,7 +46,7 @@ async function speak(text){if(!st().tts||!text)return;stopSpeak();const id=speak
   }catch(e){if(id===speakId)deviceSpeak(text);}}
 function base(){return (st().url||DEFAULT_URL).replace(/\/+$/,"");}
 
-function startNew(){stopRec(true);stopSpeak();const q=pick();S={q,said:"",fb:null,err:null,showRef:false};finalTxt="";
+function startNew(){ext=false;stopRec(true);stopSpeak();const q=pick();S={q,said:"",fb:null,err:null,showRef:false};finalTxt="";
   if(q){const t=st();t.recent=[q.id,...(t.recent||[])].slice(0,25);H.save();}
   H.go("explain");if(q)speak(q.q);}
 
@@ -62,7 +65,7 @@ async function startRec(){
   if(!canRec)return startBrowserRec();
   setSession("play-and-record"); // the podcast player sets "playback", which blocks the mic on iOS
   try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});}
-  catch(e){const ta=$("#vxt");if(ta)S.said=ta.value;S.err="mic:"+(e&&e.name||"Error");H.render();return;}
+  catch(e){setSession("playback");if(ext||!S){H.toast(tr("Microphone blocked: allow it in Settings, or type your answer"));return;}const ta=$("#vxt");if(ta)S.said=ta.value;S.err="mic:"+(e&&e.name||"Error");H.render();return;}
   const m=mime();chunks=[];
   try{mr=new MediaRecorder(stream,m?{mimeType:m}:undefined);}catch(e){mr=new MediaRecorder(stream);}
   mr.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
@@ -75,7 +78,7 @@ async function transcribe(blob){
   try{const r=await fetch(base()+"/stt?lang="+lang().slice(0,2),{method:"POST",headers:{"Content-Type":blob.type||"application/octet-stream"},body:blob});
     const j=await r.json().catch(()=>({}));
     if(!r.ok||j.error)H.toast(H.esc(j.error||tr("Couldn't transcribe, try again")));
-    else if(j.text){const ta=$("#vxt");const prev=ta?ta.value.trim():"";const v=(prev?prev+" ":"")+j.text;if(ta)ta.value=v;if(S)S.said=v;}
+    else if(j.text){const ta=$("#vxt");const prev=ta?ta.value.trim():"";const v=(prev?prev+" ":"")+j.text;if(ta){ta.value=v;ta.dispatchEvent(new Event("input"));}if(S&&!ext)S.said=v;}
     else H.toast(tr("I didn't catch that, try again"));
   }catch(e){H.toast(navigator.onLine===false?tr("You're offline: type your answer"):tr("Couldn't reach the server"));}
   transcribing=false;paintMic();}
@@ -85,13 +88,13 @@ function startBrowserRec(){
   const ta=$("#vxt");finalTxt=ta?ta.value.trim():"";if(finalTxt)finalTxt+=" ";
   rec=new SR();rec.lang=lang();rec.continuous=true;rec.interimResults=true;
   rec.onresult=e=>{let interim="";for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)finalTxt+=r[0].transcript+" ";else interim+=r[0].transcript;}
-    const t=$("#vxt");if(t)t.value=(finalTxt+interim).trimStart();};
+    const t=$("#vxt");if(t){t.value=(finalTxt+interim).trimStart();t.dispatchEvent(new Event("input"));}};
   rec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed")H.toast(tr("Microphone blocked: allow it in Settings, or type your answer"));};
   rec.onend=()=>{listening=false;rec=null;paintMic();};
   try{rec.start();listening=true;}catch(e){listening=false;}
   paintMic();}
 function paintMic(){const b=$("#vxmic");if(!b)return;b.classList.toggle("on",listening);b.classList.toggle("busy",transcribing);b.disabled=transcribing;
-  b.querySelector("b").textContent=transcribing?tr("Writing down what you said…"):listening?tr("Listening… tap to stop"):tr("Tap and explain out loud");}
+  b.querySelector("b").textContent=transcribing?tr("Writing down what you said…"):listening?tr("Listening… tap to stop"):(b.dataset.idle||tr("Tap and explain out loud"));}
 
 async function send(){
   if(listening)return H.toast(tr("Tap the mic to stop recording first"));if(transcribing)return H.toast(tr("Still writing down your answer…"));const ta=$("#vxt");const said=(ta?ta.value:"").trim();S.said=said;
@@ -99,7 +102,7 @@ async function send(){
   const t=st();const url=base();
   busy=true;S.err=null;H.render();
   const q=S.q;
-  try{const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q.q,ref:(q.ae||q.a)[0],e:q.e||"",said,lang:lang().slice(0,2)})});
+  try{const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({q:q.q,ref:(q.ae||q.a)[0],e:q.e||"",said,lang:lang().slice(0,2)},q.k?{pts:q.k,n:q.n,o:q.o?1:0}:{}))});
     const j=await r.json().catch(()=>({error:tr("Unreadable answer from the server")}));
     if(!r.ok||j.error){S.err=j.error||tr("Server error {n}",{n:r.status});}
     else{S.fb=j;t.n++;t.sum+=j.score|0;t.best=Math.max(t.best,j.score|0);H.save();H.addXP(j.score>=80?10:j.score>=50?6:3);
@@ -131,7 +134,8 @@ function view(){const t=st();
   const head=`<div class="fh"><button class="x g" data-vact="close" aria-label="${tr("Close")}">✕</button><span class="meta">🎙️ ${tr("Explain it")}${t.n?` · ${tr("avg {n}",{n:Math.round(t.sum/t.n)})}`:""}</span></div>`;
   if(!q)return head+`<div class="g res"><p class="sub">${tr("No open questions in this chapter. Pick another one.")}</p>${chs}</div>`;
   const ch=c.CH[q.ci]||{};
-  const ref=`<div class="g vxref"><h4>📘 ${tr("The manual says")}</h4><p><b>${H.esc((q.ae||q.a)[0])}</b></p>${q.e?`<p class="sub">${H.esc(q.e)}</p>`:""}</div>`;
+  const ref=q.k?`<div class="g vxref"><h4>📘 ${tr("Points that count")}</h4><ul class="vxpts">${q.k.map(x=>`<li>${H.esc(x)}</li>`).join("")}</ul></div>`
+    :`<div class="g vxref"><h4>📘 ${tr("The manual says")}</h4><p><b>${H.esc((q.ae||q.a)[0])}</b></p>${q.e?`<p class="sub">${H.esc(q.e)}</p>`:""}</div>`;
   let body;
   if(S.fb){const f=S.fb;body=`<div class="g vxfb">${ring(f.score|0)}<div class="vxv"><b>${VERD[f.verdict]||""}</b><small>${H.esc(S.said)}</small></div></div>
     ${list("ok","✓ "+tr("What you got right"),f.good)}${list("miss","＋ "+tr("What's missing"),f.missing)}${list("bad","✗ "+tr("Not correct"),f.wrong)}
@@ -146,7 +150,7 @@ function view(){const t=st();
   return head+`<div class="vxtop">${chs}<button class="vxlang" data-vact="lang" aria-label="${tr("Spoken language")}">${Lang.flags[lang().slice(0,2)]} ${lang().slice(0,2).toUpperCase()}</button><button class="vxlang" data-vact="tts" aria-label="${tr("Read questions aloud")}">${t.tts?"🔊":"🔇"}</button><button class="vxlang" data-vact="setup" aria-label="${tr("Feedback server")}">⚙️</button></div>
   <div class="cat">${H.esc(ch.title||"")}</div>
   <h1 class="vxq">${H.esc(q.q)} <button class="vxsay" data-vact="say" aria-label="${tr("Read the question")}">🔊</button></h1>
-  <p class="sub" style="margin:-4px 0 14px">${tr("Explain it in your own words, like you would to your buddy.")}</p>${body}`;}
+  <p class="sub" style="margin:-4px 0 14px">${q.k?tr("Give {n} points. Exam style: list them out loud, in your own words.",{n:q.n}):tr("Explain it in your own words, like you would to your buddy.")}</p>${body}`;}
 
 function act(a){const t=st();unlock();
   switch(a){
@@ -165,5 +169,8 @@ function act(a){const t=st();unlock();
 
 function bind(){const s=$("#vxch");if(s)s.onchange=()=>{st().ch=s.value;H.save();startNew();};}
 
-window.Voice={init:h=>{H=h;},view,act,bind,start:startNew,settings:()=>st(),stop:()=>{stopRec(true);stopSpeak();}};
+/* for other screens (Written exam): the same mic button (#vxmic) and text box (#vxt), the same server */
+const micOn=()=>{unlock();ext=true;if(transcribing)return;listening?stopRec():startRec();paintMic();};
+window.Voice={init:h=>{H=h;},view,act,bind,start:startNew,settings:()=>st(),stop:()=>{stopRec(true);stopSpeak();},
+  mic:micOn,paintMic,speak:x=>{unlock();speak(x);},base,lang:()=>lang().slice(0,2),busy:()=>listening||transcribing};
 })();

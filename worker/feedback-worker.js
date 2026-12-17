@@ -1,4 +1,5 @@
 // Ducky Dive "Explain it" feedback server (Cloudflare Worker).
+// Also grades the Written exam: list questions send pts (accepted points), n (points needed), o (order matters).
 //
 // The app sends a theory question, the manual's answer and what the learner said.
 // This worker asks Claude for short coaching feedback and returns it as JSON.
@@ -24,19 +25,28 @@ You get the question, the reference answer from the AIDA manual, and an explanat
 Judge only the freediving content against the reference. Do not add facts that are not in the reference or the explanation unless they are basic, uncontroversial safety facts.
 Be encouraging but honest: a vague or partly wrong answer is not "correct".
 Write the feedback in the language named in the request (the app's language). Keep every item short: one sentence.
-Never give medical advice beyond what the manual says.`;
+Never give medical advice beyond what the manual says.
+
+Some questions are LIST questions, like a written exam: "Name four signs of…". Then you also get the number of points required and the list of accepted points.
+For a list question:
+- Count each distinct point the student gave that matches an accepted point (same meaning in other words counts; a clearly correct fact from the reference that is not on the list counts too). Two words for the same idea count once.
+- score = round(100 × min(valid points, required) / required). Take off up to 20 for a wrong or unsafe statement. If ORDER MATTERS, take off up to 25 when the steps are in a clearly wrong order.
+- "good": the points they got (short). "missing": accepted points they could have added, up to the number still needed (at least 1 if the score is below 100). "wrong": incorrect or unsafe statements.
+- count: the number of valid points you counted.
+For other questions, count is 0.`;
 
 const SCHEMA = {
   type: "object",
   additionalProperties: false,
-  required: ["score", "verdict", "good", "missing", "wrong", "tip"],
+  required: ["score", "verdict", "good", "missing", "wrong", "tip", "count"],
   properties: {
     score: { type: "integer", description: "0 to 100: how complete and correct the explanation is" },
     verdict: { type: "string", enum: ["correct", "partly", "wrong", "off_topic"] },
     good: { type: "array", items: { type: "string" }, description: "What the student got right (0-3 items)" },
     missing: { type: "array", items: { type: "string" }, description: "Key points from the reference they left out (0-3 items)" },
     wrong: { type: "array", items: { type: "string" }, description: "Statements that are incorrect or unsafe (0-3 items)" },
-    tip: { type: "string", description: "One sentence to remember, phrased simply" }
+    tip: { type: "string", description: "One sentence to remember, phrased simply" },
+    count: { type: "integer", description: "List questions: number of valid distinct points given; otherwise 0" }
   }
 };
 
@@ -135,7 +145,9 @@ export default {
     const q = clip(b.q, 600), ref = clip(b.ref, 600), expl = clip(b.e, 1500), said = clip(b.said, 3000), lang = LANGS[String(b.lang || "").slice(0, 2)] || "";
     if (!q || !ref || said.trim().length < 3) return json({ error: "missing question or answer" }, 400, h);
 
-    const user = `QUESTION: ${q}\n\nREFERENCE ANSWER (AIDA manual): ${ref}\n\nEXPLANATION (AIDA manual): ${expl || "(none)"}\n\nSTUDENT'S SPOKEN ANSWER (transcript):\n"""${said}"""\n\nFEEDBACK LANGUAGE: ${lang || "the language the student used"}`;
+    const pts = Array.isArray(b.pts) ? b.pts.slice(0, 15).map(x => clip(x, 200)) : null, need = Math.max(1, Math.min(10, b.n | 0 || 1));
+    const list = pts && pts.length ? `\n\nLIST QUESTION: the student must give ${need} point(s).${b.o ? " ORDER MATTERS (these are steps)." : ""}\nACCEPTED POINTS:\n${pts.map(x => "- " + x).join("\n")}` : "";
+    const user = `QUESTION: ${q}${list}\n\nREFERENCE ANSWER (AIDA manual): ${ref}\n\nEXPLANATION (AIDA manual): ${expl || "(none)"}\n\nSTUDENT'S SPOKEN ANSWER (transcript):\n"""${said}"""\n\nFEEDBACK LANGUAGE: ${lang || "the language the student used"}`;
 
     const r = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",

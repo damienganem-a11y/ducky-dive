@@ -273,6 +273,17 @@ input.name:focus{border-color:var(--ice)}
 .vxref h4,.vxl h4{margin:0 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.04em;opacity:.75}.vxref p{margin:0 0 6px}.vxtip{font-weight:600}
 .vxfb{display:flex;gap:16px;align-items:center;padding:16px;border-radius:24px;margin-bottom:12px}.vxr{--p:calc(var(--v)*1%);width:84px;height:84px;border-radius:50%;flex:none;display:grid;place-content:center;text-align:center;background:radial-gradient(closest-side,#fff 78%,transparent 80%),conic-gradient(var(--c) var(--p),rgba(10,40,70,.12) 0)}.vxr b{font-size:26px;line-height:1;color:#0a2846}.vxr small{font-size:11px;opacity:.6;color:#0a2846}.vxv{display:flex;flex-direction:column;gap:4px;min-width:0}.vxv b{font-size:19px}.vxv small{font-size:13px;opacity:.75;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .vxl{padding:12px 16px;border-radius:20px;margin-bottom:10px;background:rgba(255,255,255,.9);color:#0a2846}.vxl ul{margin:0;padding-left:18px}.vxl li{margin:3px 0;line-height:1.4}.vxl.ok{border-left:5px solid #2fbf71}.vxl.miss{border-left:5px solid #f5a623}.vxl.bad{border-left:5px solid #ff6b5b}
+.vxpts{margin:0;padding-left:18px}.vxpts li{margin:3px 0;line-height:1.4}
+.wxdots{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px}.wxdots button{width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:inherit;font:inherit;font-size:13px;font-weight:700;cursor:pointer;padding:0}.wxdots button.done{background:rgba(61,220,151,.35);border-color:transparent}.wxdots button.on{background:var(--gold);color:#0a2846;border-color:transparent}
+.wxneed{margin:-4px 0 14px;font-weight:700}
+.wxnav{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin:4px 0 8px}.wxnav .btn{white-space:nowrap;padding-left:8px;padding-right:8px}
+.wxmark{display:flex;flex-direction:column;align-items:center;gap:10px;padding:34px 18px;border-radius:24px;margin-top:24px;text-align:center}.wxmark small{opacity:.75}.wxspin{width:44px;height:44px;border-radius:50%;border:4px solid rgba(255,255,255,.25);border-top-color:var(--gold);animation:wxs 1s linear infinite}@keyframes wxs{to{transform:rotate(360deg)}}
+.wxres{padding:14px;border-radius:22px;margin-bottom:12px}.wxrh{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}.wxrh b{flex:1;font-size:15.5px;line-height:1.35}.wxn{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;background:rgba(255,255,255,.18)}
+.wxsc{flex:none;min-width:40px;text-align:center;padding:3px 8px;border-radius:99px;font-weight:800;font-size:14px;color:#fff}.wxsc.hi{background:#2fbf71}.wxsc.mid{background:#f5a623}.wxsc.lo{background:#ff6b5b}
+.wxans{font-size:14px;line-height:1.45;opacity:.85;padding:8px 12px;border-left:3px solid rgba(255,255,255,.3);margin:0 0 10px;overflow-wrap:anywhere}
+.wxpts{font-size:14px;margin:4px 2px 0}.wxpts summary{cursor:pointer;opacity:.8}.wxpts ul{margin:6px 0 0;padding-left:18px}
+.wxself{display:grid;gap:6px;margin:6px 0 2px}.wxself label{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:14px;background:rgba(255,255,255,.9);color:#0a2846;font-size:14px;line-height:1.35;cursor:pointer}.wxself input{width:20px;height:20px;flex:none;margin:0}
+.wxerr{font-size:14px;margin:0 0 4px}.wxtot{margin-top:6px}
 .hsw{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:22px;margin-bottom:12px;color:inherit;font:inherit;border:0;cursor:pointer}.hsw .hi{font-size:24px;filter:grayscale(1);opacity:.6}.hsw.on .hi{filter:none;opacity:1}.hsw .ht{flex:1;display:flex;flex-direction:column}.hsw .ht small{opacity:.75;font-size:12.5px}.hsw .tg{width:44px;height:26px;border-radius:13px;background:rgba(10,40,70,.25);position:relative;flex:none;transition:background .2s}.hsw .tg::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}.hsw.on .tg{background:#ff7a3d}.hsw.on .tg::after{transform:translateX(18px)}.hchip{display:inline-block;background:#ff7a3d;color:#fff;font-weight:700;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:4px}
 .modebar{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:22px;margin-bottom:12px}
 .modebar .mi{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:rgba(255,255,255,.18);flex:none}
@@ -1134,7 +1145,7 @@ html,body{overscroll-behavior-y:none}
 <script src="hard.js"></script>
 <script src="course3.js"></script>
 <script src="figs.js"></script>
-<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="glossary.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="library.js"></script><script src="voice.js"></script>
+<script src="figs2.js"></script><script src="imgs.js"></script><script src="desc.js"></script><script src="glossary.js"></script><script>L10N.load()</script><script src="pod.js"></script><script src="train.js"></script><script src="library.js"></script><script src="voice.js"></script><script src="open.js"></script><script src="written.js"></script>
 <script>
 {
 "use strict";
@@ -1232,6 +1243,7 @@ load();
 const me=()=>mem.players[mem.cur];
 if(me()) useCourse(me().course);
 Voice.init({store:()=>{const p=me();p.tr=p.tr||{};return p.tr;},save:()=>save(),toast:t=>toast(t),esc:x=>esc(x),go:(v,a)=>go(v,a),render:()=>render(),course:()=>CUR,addXP:n=>addXP(n),haptic:m=>haptic(m)});
+Written.init({store:()=>me(),save:()=>save(),toast:t=>toast(t),esc:x=>esc(x),go:(v,a)=>go(v,a),render:()=>render(),course:()=>CUR,addXP:n=>addXP(n),haptic:m=>haptic(m)});
 Train.init({store:()=>{const p=me();p.tr=p.tr||{};return p.tr;},save:()=>save(),toast:t=>toast(t),haptic:m=>haptic(m),confetti:()=>confetti(),go:(v,a)=>go(v,a),esc:x=>esc(x)});
 function newPlayer(name){ const id="p"+Date.now().toString(36); const n=Object.keys(mem.players).length;
   mem.players[id]=fix({name:name.trim().slice(0,20),color:COLORS[n%COLORS.length],created:Date.now()}); mem.cur=id; save(); }
@@ -1312,8 +1324,8 @@ function go(name,arg){ if(name!=="explain"&&window.Voice)Voice.stop(); if(PEND.l
 function render(){
   const p=me(); document.documentElement.style.setProperty("--depth",(depthOf(p)/MAXD).toFixed(3));
   if(!p && view.name!=="who") view={name:"who"};
-  const V={dive,who,lesson,quiz,results,exam,blitz,sheet,meView,modes,part,courses,pods,train:()=>Train.home(),tsetup:a=>Train.setup(a),trun:()=>Train.runView(),tdone:()=>Train.doneView(),explain:()=>Voice.view(),lib:()=>Lib.list(),art:a=>Lib.view(a),unlock,diploma}[view.name]||dive;
-  const focus=["lesson","quiz","sheet","who","part","modes","courses","pods","tsetup","trun","tdone","explain","unlock","diploma","lib","art"].includes(view.name)||(view.name==="exam"&&E&&!E.done)||(view.name==="blitz"&&B&&!B.done)||!p;
+  const V={dive,who,lesson,quiz,results,exam,blitz,sheet,meView,modes,part,courses,pods,train:()=>Train.home(),tsetup:a=>Train.setup(a),trun:()=>Train.runView(),tdone:()=>Train.doneView(),explain:()=>Voice.view(),written:()=>Written.view(),lib:()=>Lib.list(),art:a=>Lib.view(a),unlock,diploma}[view.name]||dive;
+  const focus=["lesson","quiz","sheet","who","part","modes","courses","pods","tsetup","trun","tdone","explain","written","unlock","diploma","lib","art"].includes(view.name)||(view.name==="exam"&&E&&!E.done)||(view.name==="blitz"&&B&&!B.done)||!p;
   $("#app").innerHTML=V(view.arg)+(focus?"":tabs());document.body.classList.toggle("notabs",!!focus);
   bind();hlGloss($("#app"));if(["lesson","part","sheet"].includes(view.name))hlNums($("#app"));
   {const js=$("#ejs"),c=js&&js.querySelector(".c");if(c)js.scrollLeft=c.offsetLeft-js.clientWidth/2+c.offsetWidth/2;}
@@ -1588,6 +1600,8 @@ function exam(){
       <div class="grid4" style="margin:0"><div class="st g"><small>${tr("Questions")}</small><b>${EXAM_N}</b></div><div class="st g"><small>${tr("Time")}</small><b>${EXAM_MIN} min</b></div><div class="st g"><small>${tr("Pass mark")}</small><b>75%</b></div><div class="st g"><small>${tr("Your best")}</small><b>${be==null?"–":be+"%"}</b></div></div>
       <p class="sub" style="font-size:14px">${tr("Questions from every chapter. You can go back and change answers. Pass = +100 XP, plus +5 XP per correct answer.")}${CUR.k==="aida2"?` <b>${tr("Passing it is your AIDA2 graduation: you get your diploma and AIDA3 unlocks.")}</b>`:" "+tr("Passing it earns your AIDA3 diploma.")} ${tr("Once every stop is complete, passing makes you an 🔱 Ocean Master.")}</p>
       ${hardSw()}<button class="btn y" data-act="startexam">${tr("Start the exam")}${HARDON?" 🔥":""}</button></div>
+    <h2 class="sec">${tr("Written exam")}</h2>
+    <button class="vxgo g press" data-go="written"><span class="hi">✍️</span><span class="ht"><b>${tr("Open questions, like the real exam")}</b><small>${tr("Name the signs, the causes, the steps. Claude marks your paper.")}</small></span><span class="ch">›</span></button>
     <h2 class="sec">${tr("Oral exam")}</h2>
     <button class="vxgo g press" data-vact="next"><span class="hi">🎙️</span><span class="ht"><b>${tr("Explain it out loud")}</b><small>${tr("A question is read to you, you answer in your own words, Claude gives you feedback")}</small></span><span class="ch">›</span></button>
     ${p.exams.length?`<h2 class="sec">${tr("History")}</h2><div class="g brk">${p.exams.slice(-6).reverse().map(e=>{const v=Math.round(100*e.s/e.t);return `<div class="r"><span>${new Date(e.d).toLocaleDateString(LANG)}</span><b class="${v>=75?"pass":"fail"}">${v}%</b><div class="b"><i style="width:${v}%;background:${v>=75?"var(--green)":"var(--coral)"}"></i></div></div>`;}).join("")}</div>`:""}`;}
@@ -1817,6 +1831,8 @@ function bind(){
   document.querySelectorAll("[data-tact]").forEach(el=>el.onclick=()=>{haptic(8);Train.act(el.dataset.tact,el.dataset.arg);});
   document.querySelectorAll("[data-vact]").forEach(el=>el.onclick=()=>{haptic(8);Voice.act(el.dataset.vact);});
   if(view.name==="explain")Voice.bind();
+  document.querySelectorAll("[data-wact]").forEach(el=>el.onclick=()=>{haptic(8);Written.act(el.dataset.wact,el.dataset.arg);});
+  if(view.name==="written")Written.bind();
   document.querySelectorAll("[data-fig]").forEach(el=>el.onclick=()=>zoomFig(el.dataset.fig));
   document.querySelectorAll("[data-ifig]").forEach(el=>{const f=(window.IFIGS||{})[el.dataset.ifig];if(f)try{f.init(el.querySelector(".ifb"),CUR.k);}catch(e){console.error(e);}});
   const f=$("#nf"); if(f) f.onsubmit=e=>{e.preventDefault();const v=$("#nm").value.trim();if(!v)return toast(tr("Type a name first"));newPlayer(v);toast(tr("Welcome aboard, {n}",{n:esc(v)})+" 🤿");go("courses",{first:1});};
