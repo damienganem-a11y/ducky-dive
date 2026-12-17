@@ -10,7 +10,7 @@ def js_unescape(s): return json.loads('"' + s + '"')
 keys = {}
 def add(k, where):
     keys.setdefault(k, where)
-for f in ["index.html", "train.js", "voice.js", "figs2.js", "library.js"]:
+for f in ["index.html", "train.js", "voice.js", "figs2.js", "library.js", "written.js"]:
     s = open(os.path.join(ROOT, f), encoding="utf-8").read()
     for m in re.finditer(r'(?<![\w.$])(?:tr|t)\(' + LIT, s): add(js_unescape(m.group(1)), f)
     for m in re.finditer(r'(?<![\w.$])tp\([^,()]*(?:\([^()]*\))?[^,()]*,\s*' + LIT + r'\s*,\s*' + LIT, s):
