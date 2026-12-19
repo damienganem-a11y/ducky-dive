@@ -525,7 +525,16 @@ html,body{overscroll-behavior-x:none}
 .trate button span{font-size:24px;line-height:1}.trate button small{font-size:10px;hyphens:none;font-weight:700;color:var(--mute);line-height:1.15}
 .trate button.on{border-color:var(--cyan);background:rgba(31,176,207,.14)}
 .trate p{font-size:13px;color:var(--mute);margin:10px 0 0;line-height:1.4}
-.tgo{animation:tgo 1.4s ease-in-out infinite}@keyframes tgo{50%{transform:scale(1.04)}}
+.tgo{animation:tgo 1.4s ease-in-out infinite}
+.tmode{display:flex;gap:4px;padding:4px;border-radius:16px;margin-bottom:8px}
+.tmode button{flex:1;border:0;border-radius:12px;padding:10px 6px;font:inherit;font-size:14px;font-weight:800;background:none;color:var(--mute);cursor:pointer}
+.tmode button.on{background:var(--cyan);color:#fff}
+.tpbe{border:0;background:rgba(15,42,68,.07);color:var(--ice);border-radius:8px;font-size:12px;padding:1px 6px;margin-left:4px;cursor:pointer}
+.tpbf{padding:14px 16px;border-radius:20px;margin:0 0 10px}
+.tpbf b{display:block;font-size:15.5px;font-weight:800}.tpbf>span{display:block;font-size:12.5px;color:var(--mute);line-height:1.4;margin-top:2px}
+.tpbf>div{display:flex;align-items:center;gap:6px;margin-top:10px}
+.tpbf input{width:64px;font:inherit;font-size:20px;font-weight:800;text-align:center;color:var(--ink);background:rgba(15,42,68,.06);border:1px solid var(--line);border-radius:12px;padding:6px}
+.tpbf em{font-style:normal;font-weight:800;font-size:20px}.tpbf .btn{margin-left:auto;width:auto;padding:10px 18px}@keyframes tgo{50%{transform:scale(1.04)}}
 .tlight .tlegend{color:var(--mute)}.tlight .tn{color:var(--dim)}.ttab .tb i{min-width:0}
 .trun{display:flex;flex-direction:column;align-items:center;padding-top:10px}
 .tcirc{position:relative;width:min(300px,80vw);aspect-ratio:1}.tcirc svg{width:100%;height:100%;position:relative;z-index:1}
