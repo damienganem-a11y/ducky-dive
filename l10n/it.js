@@ -881,5 +881,17 @@ I18N.it={
 "hold {a} · breaths 8 → 1": "apnea {a} · respiri 8 → 1",
 "slow and relaxed, the coach counts": "lenti e rilassati, il coach conta",
 "{n} breath": "{n} respiro",
-"{n} breaths": "{n} respiri"
+"{n} breaths": "{n} respiri",
+"Already know your best dry static? Enter it and your tables are built from it. You can still re-test with a max test.": "Conosci già la tua migliore statica a secco? Inseriscila e le tabelle si basano su quella. Puoi sempre rifare un test massimale.",
+"By breath count": "A respiri",
+"By time": "A tempo",
+"Edit": "Modifica",
+"Enter a PB between 0:30 and 12:00": "Inserisci un record tra 0:30 e 12:00",
+"Holds are a share of your PB ({t}): a new PB makes every table longer.": "Le apnee sono una parte del tuo record ({t}): un nuovo record allunga tutte le tabelle.",
+"PB set to {t}: your tables follow it": "Record impostato a {t}: le tabelle lo seguono",
+"Re-test your max: a new PB makes every table longer.": "Rifai il test massimale: un nuovo record allunga tutte le tabelle.",
+"Your CO₂ holds are at 65% of your PB": "Le tue apnee CO₂ sono al 65% del tuo record",
+"Your static PB": "Il tuo record di statica",
+"hold {a} · breaths {b} → {c}": "apnea {a} · respiri {b} → {c}",
+"hold {a} · rests {b} → {c}": "apnea {a} · recuperi {b} → {c}"
 };
