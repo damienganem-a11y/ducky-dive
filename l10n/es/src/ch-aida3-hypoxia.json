@@ -56,7 +56,7 @@
   "Por eso los <b>últimos 10 m</b> del ascenso son los más críticos. AIDA: el <b>apneísta de seguridad sale a tu encuentro a 10 m como mínimo</b>; en inmersiones más profundas, más abajo, cubriendo más o menos el <b>último tercio</b> del ascenso. La mayoría de incidentes ocurren cerca de la superficie.",
   "La seguridad en competición se enseña en los cursos <b>AIDA Competition Safety Freediver</b>.",
   "La <b>ED</b> (enfermedad descompresiva) no es solo cosa del buceo con botella. Los apneístas también pueden sufrirla; la absorción de nitrógeno y la susceptibilidad varían mucho entre personas. La ED incluye la <b>EDC</b> y la <b>EGA</b> (se detallan en AIDA4).",
-  "Síntomas que notas: fatiga prolongada · dolor en brazos, piernas o tronco · mareo/vértigo · falta de aire o respiración dolorosa · entumecimiento, hormigueo, parálisis.",
+  "Síntomas que notas: fatiga extrema · dolor en articulaciones, brazos, piernas o tronco · debilidad muscular · entumecimiento, hormigueo, parálisis (incluso en un solo lado) · mareo/vértigo · náuseas · dolor de cabeza · confusión, dificultad para concentrarte · falta de aire o ardor en el pecho que empeora al inspirar.",
   "Signos que ve tu compañero: <b>erupción cutánea con manchas</b> · frotarse las articulaciones · tambalearse · ataques de tos · desplomarse · inconsciencia.",
   "Cualquiera de ellos: <b>deja la apnea</b>, busca ayuda médica y <b>respira oxígeno puro</b> por el camino si hay.",
   "<b>Intervalo en superficie, reglas prácticas:</b> hasta 30 m = <b>3× el tiempo de inmersión</b> (25 m en 1:10 → descanso 3:30) · 30–55 m = <b>6×</b> · más de 55 m = <b>una inmersión cada 24 h</b>. También cuentan el número de inmersiones, la forma física y la salud."
@@ -345,7 +345,7 @@
     "Una ligera presión en los oídos",
     "Piernas pesadas durante una tabla de CO₂"
    ],
-   "e": "También fatiga prolongada, mareo, respiración dolorosa, parálisis."
+   "e": "También fatiga extrema, debilidad muscular, parálisis en un lado, mareo, náuseas, confusión, ardor en el pecho al respirar."
   },
   {
    "q": "¿Qué signo podría ver un compañero en un buceador con ED?",
