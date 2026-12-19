@@ -494,6 +494,38 @@ html,body{overscroll-behavior-x:none}
 .tsafe{margin-left:20px;display:grid;gap:10px;font-size:15px;line-height:1.45}
 .tlv{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;margin-bottom:8px;text-align:center}.tlv>div{flex:1}.tlv small{font-size:11.5px;font-weight:800;color:var(--ice);letter-spacing:1px;text-transform:uppercase}.tlv b{display:block;font-size:22px;font-weight:800}.tlv span{font-size:12.5px;color:var(--mute)}
 .tlv .ibtn{width:48px;height:48px;font-size:22px;background:rgba(15,42,68,.07);color:var(--navy);border-radius:14px}
+/* programme, training time, effort rating (train.js) */
+.tprog{padding:14px 16px;border-radius:22px;margin-top:10px}
+.tprog .tph1 small{display:block;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--ice)}
+.tprog .tph1 b{display:block;font-size:17px;font-weight:800;margin-top:2px}
+.tprog .tph1 span{display:block;font-size:13px;color:var(--mute);line-height:1.35;margin-top:2px}
+.tchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tchips i{font-style:normal;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px;background:rgba(15,42,68,.06)}
+.tchips i.on{background:var(--green);color:#fff;font-weight:800;font-size:15px}
+.tstg{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:12px;font-weight:800}
+.tstg span{width:22px;height:22px;border-radius:99px;display:grid;place-items:center;background:rgba(15,42,68,.07);color:var(--mute)}
+.tstg span.ok{background:rgba(26,168,107,.18);color:var(--green)}.tstg span.on{background:var(--cyan);color:#fff}
+.tstg button{margin-left:auto;font:inherit;font-size:12px;font-weight:700;color:var(--mute);background:none;border:0;text-decoration:underline;cursor:pointer;padding:4px}
+.trem{padding:14px 16px;border-radius:22px;margin-top:10px}
+.trem .tr1{display:flex;align-items:center;gap:12px}.trem .e{font-size:26px}.trem .tx{flex:1;min-width:0}
+.trem .tx b{display:block;font-size:15.5px;font-weight:800}.trem .tx span{display:block;font-size:12.5px;color:var(--mute);line-height:1.35}
+.trem .tr2{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.trem input[type=time]{font:inherit;font-size:16px;font-weight:800;color:var(--ink);background:rgba(15,42,68,.06);border:1px solid var(--line);border-radius:12px;padding:6px 8px}
+.tdays{display:flex;gap:4px;flex:1 1 100%;min-width:0}
+.tdays button{flex:1;min-width:26px;height:34px;border-radius:10px;border:0;font:inherit;font-size:13px;font-weight:800;background:rgba(15,42,68,.06);color:var(--mute);cursor:pointer}
+.tdays button.on{background:var(--cyan);color:#fff}
+.tsw{flex:none;width:50px;height:30px;border-radius:99px;border:0;background:rgba(15,42,68,.18);position:relative;cursor:pointer}
+.tsw i{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:99px;background:#fff;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.tsw.on{background:var(--green)}.tsw.on i{transform:translateX(20px)}
+.tcal2{width:100%;margin-top:10px}
+.trate{padding:14px;border-radius:20px;margin-top:14px;text-align:center}
+.trate>b{font-size:16px;font-weight:800}
+.trate>div{display:flex;gap:4px;margin-top:10px}
+.trate button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0;border-radius:14px;border:2px solid transparent;background:rgba(15,42,68,.06);font:inherit;color:var(--ink);cursor:pointer}
+.trate button span{font-size:24px;line-height:1}.trate button small{font-size:10px;hyphens:none;font-weight:700;color:var(--mute);line-height:1.15}
+.trate button.on{border-color:var(--cyan);background:rgba(31,176,207,.14)}
+.trate p{font-size:13px;color:var(--mute);margin:10px 0 0;line-height:1.4}
+.tgo{animation:tgo 1.4s ease-in-out infinite}@keyframes tgo{50%{transform:scale(1.04)}}
 .tlight .tlegend{color:var(--mute)}.tlight .tn{color:var(--dim)}.ttab .tb i{min-width:0}
 .trun{display:flex;flex-direction:column;align-items:center;padding-top:10px}
 .tcirc{position:relative;width:min(300px,80vw);aspect-ratio:1}.tcirc svg{width:100%;height:100%;position:relative;z-index:1}
