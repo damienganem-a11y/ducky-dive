@@ -30,5 +30,9 @@
  "safecheck": {
   "t": "Comprobación de seguridad en estática, paso a paso",
   "c": "Petición, respuesta, confirmación. Recorre los dos métodos."
+ },
+ "lungvolx": {
+  "t": "Laboratorio de espirograma: todos los volúmenes pulmonares en un solo gráfico",
+  "c": "Toca un volumen o recórrelos uno a uno. Un volumen es una sola franja; una capacidad suma dos o más volúmenes. Valores ilustrativos para una mujer o un hombre promedio."
  }
 }
