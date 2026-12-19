@@ -11,6 +11,42 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ducky Dive"><meta name="application-name" content="Ducky Dive">
 <script src="i18n.js"></script>
+<style id="splcss">
+/* opening screen: shown once per app launch while the scripts load, at least ~2.4 s, then fades out (see the script at the end of the page) */
+#spl{position:fixed;inset:0;z-index:999;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#bff3fb 0%,#5cc9e6 30%,#1786b8 62%,#0b4f80 85%,#083a63 100%);font-family:Inter,-apple-system,system-ui,sans-serif;color:#fff;transition:opacity .55s ease,transform .55s ease}
+#spl.out{opacity:0;transform:scale(1.06);pointer-events:none}
+html.nospl #spl{display:none}
+#spl .sr{position:absolute;top:-10%;left:50%;width:160%;height:75%;transform:translateX(-50%);background:repeating-conic-gradient(from 168deg at 50% 0,rgba(255,255,255,.22) 0 3deg,transparent 3deg 9deg);
+  -webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%);animation:splsway 6s ease-in-out infinite alternate}
+#spl .ss{position:absolute;top:0;left:0;right:0;height:22%;background:radial-gradient(ellipse 60% 100% at 50% 0,rgba(255,255,255,.7),transparent 70%)}
+#spl .sbody{position:relative;display:flex;flex-direction:column;align-items:center;margin-top:-6vh}
+#spl .sorb{position:relative;width:min(62vw,62vh,300px);aspect-ratio:1;animation:splin .9s cubic-bezier(.2,1.3,.4,1) both}
+#spl .sorb>img.o{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 18px 30px rgba(4,30,60,.45))}
+#spl .sorb>img.d{position:absolute;left:17%;top:14%;width:66%;animation:splbob 2.6s ease-in-out infinite}
+#spl .sorb::after{content:"";position:absolute;left:22%;top:12%;width:24%;height:14%;border-radius:50%;background:radial-gradient(rgba(255,255,255,.9),transparent 70%);transform:rotate(-30deg)}
+#spl h1{margin:22px 0 4px;font-size:clamp(38px,11vw,56px);font-weight:800;letter-spacing:-1.5px;line-height:1;text-shadow:0 4px 18px rgba(4,30,60,.45);animation:splup .7s .25s ease-out both}
+#spl h1 span{color:#ffd84a}
+#spl p{margin:0;font-size:15px;font-weight:600;opacity:.88;letter-spacing:.2px;animation:splup .7s .4s ease-out both;text-align:center;padding:0 24px}
+#spl .sbar{width:150px;height:5px;border-radius:9px;background:rgba(255,255,255,.22);margin-top:22px;overflow:hidden;animation:splup .7s .5s ease-out both}
+#spl .sbar i{display:block;height:100%;width:100%;border-radius:9px;background:linear-gradient(90deg,#9ff3ff,#ffd84a);transform-origin:0 50%;animation:splbar 2.3s cubic-bezier(.4,.1,.3,1) both}
+#spl .sbed{position:absolute;left:0;right:0;bottom:0;width:100%;height:24vh;min-height:120px}
+#spl .sbed .kelp{transform-box:fill-box;transform-origin:50% 100%;animation:splkelp 3.2s ease-in-out infinite alternate}
+#spl .sbed .kelp.k2{animation-duration:2.6s;animation-delay:-1s}#spl .sbed .kelp.k3{animation-duration:3.8s;animation-delay:-2s}
+#spl .fish{position:absolute;font-size:22px;animation:splfish 7s linear infinite;opacity:.85}
+#spl .bub{position:absolute;bottom:-60px;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 8%,rgba(255,255,255,.25) 22%,rgba(255,255,255,.06) 60%,rgba(255,255,255,.35) 100%);
+  box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55);animation:splbub linear infinite}
+@keyframes splin{from{transform:translateY(-40px) scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes splbob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-7%) rotate(3deg)}}
+@keyframes splup{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+@keyframes splbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes splsway{from{transform:translateX(-52%) rotate(-2deg)}to{transform:translateX(-48%) rotate(2deg)}}
+@keyframes splkelp{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+@keyframes splfish{from{transform:translateX(-15vw)}to{transform:translateX(115vw)}}
+@keyframes splbub{0%{transform:translate(0,0) scale(.7);opacity:0}10%{opacity:1}50%{transform:translate(var(--dx,12px),-55vh) scale(1)}100%{transform:translate(0,-115vh) scale(1.1);opacity:.2}}
+@media (prefers-reduced-motion:reduce){#spl *{animation-duration:.01s!important;animation-iteration-count:1!important}}
+</style>
+<script>try{if(sessionStorage.getItem("dd.spl"))document.documentElement.classList.add("nospl");}catch(e){}</script>
 <link rel="manifest" href="manifest.json?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=2"><link rel="apple-touch-icon" href="icon-180.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=2">
@@ -58,6 +94,29 @@ svg.i{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke
 </style>
 </head>
 <body>
+<div id="spl" role="img" aria-label="Ducky Dive">
+ <div class="sr"></div><div class="ss"></div>
+ <svg class="sbed" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+  <path class="kelp" d="M40 120 C30 95 52 80 40 58 C30 40 48 28 42 10" stroke="#1fa37a" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path class="kelp k2" d="M62 120 C70 100 55 88 64 70 C72 55 60 46 66 34" stroke="#28c08f" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path class="kelp k3" d="M338 120 C328 100 348 86 338 66 C330 50 346 38 340 22" stroke="#1fa37a" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path class="kelp" d="M362 120 C370 104 356 92 364 76 C370 64 362 56 366 46" stroke="#28c08f" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M0 96 C60 80 110 104 170 94 C230 84 280 100 330 90 C360 85 385 90 400 88 V120 H0Z" fill="#e8c98a"/>
+  <path d="M0 106 C70 96 130 114 200 106 C270 98 330 112 400 102 V120 H0Z" fill="#d9b36d"/>
+  <circle cx="120" cy="98" r="7" fill="#ff8a7a"/><circle cx="128" cy="94" r="5" fill="#ff6b5b"/><path d="M250 99 l6 -14 l6 14z" fill="#f6ad2b"/><circle cx="290" cy="97" r="4" fill="#fff3d6"/>
+ </svg>
+ <span class="fish" style="top:58%;animation-delay:-2s">🐠</span><span class="fish" style="top:66%;animation-duration:9s;animation-delay:-6s;font-size:17px">🐟</span>
+ <div class="sbody">
+  <div class="sorb"><img class="o" src="img/hd/orb.webp" alt=""><img class="d" src="img/hd/duck.webp" alt=""></div>
+  <h1>Ducky <span>Dive</span></h1>
+  <p id="spltag">Freediving theory, one breath at a time</p>
+  <div class="sbar"><i></i></div>
+ </div>
+</div>
+<script>(function(){var d=document.getElementById("spl");if(!d||document.documentElement.classList.contains("nospl"))return;
+ var tg=document.getElementById("spltag");if(tg&&window.t)tg.textContent=t("Freediving theory, one breath at a time");
+ for(var i=0;i<16;i++){var b=document.createElement("i"),z=8+Math.random()*34;b.className="bub";b.style.cssText="left:"+(Math.random()*96)+"%;width:"+z+"px;height:"+z+"px;--dx:"+(Math.random()*40-20)+"px;animation-duration:"+(3+Math.random()*4)+"s;animation-delay:"+(-Math.random()*5)+"s";d.appendChild(b);}
+})();</script>
 <div class="sea"></div><div class="rays"></div><div class="bubbles" id="bubbles"></div>
 
 <style>
@@ -1995,6 +2054,11 @@ function act(a,arg){const p=me();switch(a){
   case "install":if(deferred){deferred.prompt();deferred.userChoice.finally(()=>{deferred=null;render();});}break;
 }}
 render(); remSoon();
+/* opening screen: stays at least 2.4 s from launch, leaves once the app has drawn and the page has loaded (6 s at most) */
+(function(){const d=$("#spl");if(!d)return;try{sessionStorage.setItem("dd.spl","1");}catch(e){}if(document.documentElement.classList.contains("nospl")){d.remove();return;}
+  let gone=false;const hide=()=>{if(gone)return;gone=true;d.classList.add("out");setTimeout(()=>{d.remove();const c=$("#splcss");if(c)c.remove();},600);};
+  const wait=()=>setTimeout(hide,Math.max(0,2400-performance.now()));
+  if(document.readyState==="complete")wait();else addEventListener("load",wait,{once:true});setTimeout(hide,6000);d.onclick=hide;})();
 try{if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude\.ai|claudeusercontent/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{});}catch(e){}
 }
 </script>

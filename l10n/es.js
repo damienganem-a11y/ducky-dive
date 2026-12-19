@@ -917,5 +917,6 @@ I18N.es={
 "Searches every lesson, key number, exam trap and quiz question, plus the glossary and the library.": "Busca en cada lección, número clave, trampa de examen y pregunta del quiz, además del glosario y la biblioteca.",
 "All courses": "Todos los cursos",
 "Not on this page": "No está en esta página",
-"Results": "Resultados"
+"Results": "Resultados",
+"Freediving theory, one breath at a time": "La teoría de la apnea, una respiración a la vez"
 };
