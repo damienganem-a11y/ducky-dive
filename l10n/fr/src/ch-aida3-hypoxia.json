@@ -56,7 +56,7 @@
   "Les <b>10 derniers mètres</b> de la remontée sont donc les plus critiques. AIDA : l'<b>apnéiste de sécurité vient te chercher à 10 m minimum</b> ; pour des plongées plus profondes, plus bas, en couvrant à peu près le <b>dernier tiers</b> de la remontée. La plupart des incidents ont lieu près de la surface.",
   "La sécurité en compétition s'apprend dans les cursus <b>AIDA Competition Safety Freediver</b>.",
   "L'<b>ADD</b> (accident de décompression) ne concerne pas que la plongée bouteille. Les apnéistes peuvent en faire aussi ; l'absorption d'azote et la sensibilité varient beaucoup d'une personne à l'autre. L'ADD regroupe la <b>MDD</b> (maladie de décompression) et l'<b>EGA</b> (détaillées en AIDA4).",
-  "Symptômes que tu ressens : fatigue prolongée · douleur dans les bras, les jambes ou le tronc · étourdissements/vertiges · essoufflement ou respiration douloureuse · engourdissement, fourmillements, paralysie.",
+  "Symptômes que tu ressens : fatigue extrême · douleur dans les articulations, les bras, les jambes ou le tronc · faiblesse musculaire · engourdissement, fourmillements, paralysie (même d'un seul côté) · étourdissements/vertiges · nausées · maux de tête · confusion, difficulté à se concentrer · essoufflement ou brûlure dans la poitrine qui augmente à l'inspiration.",
   "Signes que ton binôme voit : <b>éruption cutanée marbrée</b> · se frotter les articulations · tituber · quintes de toux · effondrement · perte de connaissance.",
   "N'importe lequel de ces signes : <b>arrête l'apnée</b>, fais appel aux secours, <b>respire de l'oxygène pur</b> pendant le trajet si possible.",
   "<b>Intervalles de surface, règles simples :</b> jusqu'à 30 m = <b>3× le temps de plongée</b> (25 m en 1:10 → repos 3:30) · 30–55 m = <b>6×</b> · au-delà de 55 m = <b>une plongée par 24 h</b>. Le nombre de plongées, la forme et la santé comptent aussi."
@@ -345,7 +345,7 @@
     "Une légère pression dans les oreilles",
     "Des jambes lourdes pendant une table CO₂"
    ],
-   "e": "Aussi : fatigue prolongée, vertiges, respiration douloureuse, paralysie."
+   "e": "Aussi : fatigue extrême, faiblesse musculaire, paralysie d'un côté, vertiges, nausées, confusion, brûlure dans la poitrine en respirant."
   },
   {
    "q": "Quel signe un binôme peut-il observer chez un plongeur qui fait un ADD ?",
