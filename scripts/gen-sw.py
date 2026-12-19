@@ -7,7 +7,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));os.chdir(R)
 files=["./","index.html","manifest.json"]+sorted(f for f in glob.glob("*.js") if f!="sw.js")
 files+=sorted(glob.glob("l10n/*.js"))+sorted(glob.glob("l10n/*/content.js"))+sorted(glob.glob("l10n/*/glossary.js"))+sorted(glob.glob("l10n/*/library.js"))+sorted(glob.glob("l10n/*/open.js"))
 files+=sorted(glob.glob("icon-*.png"))
-for pat in ["img/**/*.webp","img/**/*.png","audio/fig/*.mp3","audio/voice/*.mp3"]:
+for pat in ["img/**/*.webp","img/**/*.png","img/open/*.mp4","audio/fig/*.mp3","audio/voice/*.mp3"]:
     files+=sorted(glob.glob(pat,recursive=True))
 s=open("sw.js").read()
 s=re.sub(r"const FILES = \[.*?\];","const FILES = "+repr(files).replace("'",'"')+";",s,flags=re.S)
