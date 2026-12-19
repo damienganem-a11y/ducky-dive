@@ -166,7 +166,7 @@ function view(id){let a=BY[id];if(!a)return list();a=loc(a);const i=A.findIndex(
 document.addEventListener("click",ev=>{const a=ev.target.closest("[data-lref]");if(!a)return;ev.preventDefault();const el=document.getElementById("src-"+a.dataset.lref);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("hl");void el.offsetWidth;el.classList.add("hl");}});
 const forEx=ex=>A.find(a=>(a.tr||[]).some(r=>r[0]===ex));
 const link=ex=>{let a=forEx(ex);if(!a)return "";a=loc(a);return `<button class="llink g press" data-go="art" data-arg="${a.id}"><span class="e">📖</span><span><small>${t("LIBRARY")}</small><b>${esc(a.t)}</b></span><span class="go2">›</span></button>`;};
-window.Lib={articles:A,section,list,view,forEx,link,
+window.Lib={articles:A,section,list,view,forEx,link,get:id=>BY[id]&&loc(BY[id]),
   en:id=>enOf(BY[id]),hash:id=>hash(enOf(BY[id])),
   tr:(id,x)=>{TRL[id]=x;}};
 if(window.LANG&&LANG!=="en")document.write('<script src="l10n/'+LANG+'/library.js"><\/script>');
