@@ -254,22 +254,30 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a band, a n
   const ORD=["tv","irv","erv","vc","rv","frc","tlc"];
   let k="tv";
   if(!document.getElementById("lvfx-css")){const st=document.createElement("style");st.id="lvfx-css";st.textContent=`.ifig.lvfull{position:fixed!important;inset:0;z-index:95;margin:0!important;border-radius:0!important;overflow:auto;-webkit-overflow-scrolling:touch;padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 24px)!important}
-.ifig.lvfull .ifb{max-width:760px;margin:0 auto}.ifig.lvfull>figcaption,.ifig.lvfull>.itag{display:none}
-.ifig.lvfull .istage{aspect-ratio:auto!important;height:min(62vh,calc((100vw - 28px)*236/340))}
+.ifig.lvfull{display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 8px) 10px calc(env(safe-area-inset-bottom) + 10px)!important}
+.ifig.lvfull .ifb{flex:1 1 auto;min-height:0;width:100%;max-width:760px;margin:0 auto;display:flex;flex-direction:column}.ifig.lvfull>figcaption,.ifig.lvfull>.itag{display:none}
+.ifig.lvfull .istage{aspect-ratio:auto!important;flex:1 1 auto;min-height:240px;margin:0 0 6px}
+.ifig.lvfull .lvk{gap:5px;margin:0 0 6px}.ifig.lvfull .lvk .ichip{min-height:38px;padding:0 11px;font-size:15px}
+.ifig.lvfull .irow{margin:0}.ifig.lvfull .irow .ibtn{min-height:42px}
+.ifig.lvfull .ibox{flex:none;height:clamp(150px,25vh,250px);overflow:auto;margin-top:6px}
 .lvfs{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:12px;background:rgba(4,23,44,.7)!important;color:#fff;font-size:18px;font-weight:800;z-index:2}
-.lvtop{display:none;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.ifig.lvfull .lvtop{display:flex}.ifig .lvtop b{font-size:17px;color:#fff!important}
-@media (min-aspect-ratio:4/3){.ifig.lvfull .ifb{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:14px;max-width:1200px;align-content:start}
+.lvtop{display:none;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}.ifig.lvfull .lvtop{display:flex}.ifig .lvtop b{font-size:15px;line-height:1.25;color:#fff!important}
+@media (min-aspect-ratio:4/3){.ifig.lvfull .ifb{display:grid;flex:none;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:14px;max-width:1200px;align-content:start}
 .ifig.lvfull .lvtop{grid-column:1/-1}.ifig.lvfull .istage{grid-column:1;grid-row:2/6;height:calc(100vh - 90px - env(safe-area-inset-top) - env(safe-area-inset-bottom));margin:0}
-.ifig.lvfull .ictl,.ifig.lvfull .irow,.ifig.lvfull .ibox{grid-column:2}}
-.lvtop button{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16)!important;color:#fff;font-size:20px;flex:none}`;document.head.appendChild(st);}
+.ifig.lvfull .ictl,.ifig.lvfull .irow,.ifig.lvfull .ibox{grid-column:2}.ifig.lvfull .ibox{height:auto;overflow:visible}}
+.lvtop button{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.16)!important;color:#fff;font-size:20px;flex:none}`;document.head.appendChild(st);}
   el.innerHTML=`<div class="lvtop"><b></b><button type="button" class="lvx" aria-label="${s0.cl}">✕</button></div><div class="istage" style="aspect-ratio:340/236;background:#0b2a45;cursor:pointer"><svg viewBox="0 0 340 236" class="isvg" preserveAspectRatio="xMidYMid meet"></svg><button type="button" class="lvfs" aria-label="${s0.fs}" title="${s0.fs}">⤢</button></div><div class="ictl lvk">${ORD.map(x=>`<button type="button" class="ichip" data-k="${x}">${A[x]}</button>`).join("")}<button type="button" class="ichip" data-k="all">${s0.all}</button></div><div class="irow"><button type="button" class="ibtn gl prev">‹</button><button type="button" class="ibtn nx" style="flex:1">${s0.nx}</button></div><div class="ibox"></div>`;
   const fig=el.closest("figure")||el;el.querySelector(".lvtop b").textContent=I.lungvolx.t;
-  const full=on=>{fig.classList.toggle("lvfull",on);el.querySelector(".lvfs").style.display=on?"none":"";document.body.style.overflow=on?"hidden":"";};
+  const full=on=>{fig.classList.toggle("lvfull",on);el.querySelector(".lvfs").style.display=on?"none":"";document.body.style.overflow=on?"hidden":"";draw();};
+  addEventListener("resize",()=>{if(live(el)&&fig.classList.contains("lvfull"))draw();});
   el.querySelector(".lvfs").onclick=e=>{e.stopPropagation();full(true);};
   el.querySelector(".lvx").onclick=()=>full(false);
   const sv=el.querySelector("svg"), box=el.querySelector(".ibox");
   const draw=()=>{
-    const tot=v.irv+v.tv+v.erv+v.rv, top=16, bot=206, x0=14, x1=232;
+    // full screen: stretch the graph to the height it gets (width stays 340 units, so text keeps its size)
+    const st=el.querySelector(".istage"), rr=st.getBoundingClientRect(), H=fig.classList.contains("lvfull")&&rr.width>0?Math.max(236,Math.round(340*rr.height/rr.width)):236;
+    sv.setAttribute("viewBox","0 0 340 "+H);
+    const tot=v.irv+v.tv+v.erv+v.rv, top=16, bot=H-30, x0=14, x1=232;
     const Y=l=>bot-l/tot*(bot-top);
     const lv={rv:[0,v.rv],erv:[v.rv,v.rv+v.erv],tv:[v.rv+v.erv,v.rv+v.erv+v.tv],irv:[v.rv+v.erv+v.tv,tot]};
     const on=k==="all"?["irv","tv","erv","rv"]:PARTS[k];
