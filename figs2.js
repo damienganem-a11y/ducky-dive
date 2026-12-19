@@ -197,10 +197,10 @@ I.safecheck={t:"Static safety check, step by step",c:"Request, answer, confirmat
   bindSeg(el,".sc",m=>{mode=m;k=0;draw();});draw();}};
 
 /* ===== 9. Lung volumes on one spirogram (tap a volume, step through them) ===== */
-I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or step through them. A volume is one band; a capacity adds two or more volumes. Illustrative values for an average woman or man.",init(el){
+I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a band, a name or Next. A volume is one band; a capacity adds two or more volumes. Tap ⤢ for full screen.",init(el){
   const LG=(window.Lang&&window.Lang.cur)||"en";
   const S={
-   en:{ab:{tv:"TV",irv:"IRV",erv:"ERV",vc:"VC",rv:"RV",frc:"FRC",tlc:"TLC"},sex:[["f","Woman"],["m","Man"]],nx:"Next ›",all:"See all",vol:"volume",cap:"capacity",ill:"illustrative",lin:"max in",lout:"max out",time:"time →",
+   en:{ab:{tv:"TV",irv:"IRV",erv:"ERV",vc:"VC",rv:"RV",frc:"FRC",tlc:"TLC"},fs:"Full screen",cl:"Close",nx:"Next ›",all:"See all",vol:"volume",cap:"capacity",ill:"illustrative",lin:"max in",lout:"max out",time:"time →",
      n:{tv:"Tidal volume",irv:"Inspiratory reserve volume",erv:"Expiratory reserve volume",vc:"Vital capacity",rv:"Residual volume",frc:"Functional residual capacity",tlc:"Total lung capacity"},
      d:{tv:"The air you breathe in and out in one <b>relaxed</b> breath. Inhale with the diaphragm, let the exhale happen <b>passively</b>.",
         irv:"The <b>extra</b> air you can still breathe in <b>after a normal, relaxed inhale</b>.",
@@ -209,9 +209,9 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or
         rv:"The air that <b>stays</b> in your lungs and airways (trachea included) even after a <b>maximal</b> exhale. You can never blow it out, so it is only measured indirectly.",
         frc:"The air left in your lungs after a <b>relaxed, passive</b> exhale: where every calm breath starts. Feel it with a soft “haaa” sigh until the air stops.",
         tlc:"<b>All</b> the air your lungs can hold, after a maximal inhale."},
-     f:{tv:"≈ 0.5 L, 10–20 breaths a minute at rest.",irv:"The biggest volume: the top of a full breath.",erv:"Only reachable by actively blowing out.",vc:"On average about 3 L for women and 4.5 L for men (3–5 L).",rv:"≈ 25% of TLC in an untrained person. As your lungs shrink toward it at depth, instinctive equalization stops working.",frc:"≈ 50% of TLC: “FRC diving” (AIDA4) is not empty-lung diving.",tlc:"About 5–7 L in most adults."},
+     f:{tv:"≈ 0.5 L, 10–20 breaths a minute at rest.",irv:"The biggest volume: the top of a full breath.",erv:"Only reachable by actively blowing out.",vc:"On average about 3 L for women and 4.5 L for men (3–5 L).",rv:"≈ 25% of TLC in an untrained person, roughly 1–1.5 L. As your lungs shrink toward it at depth, instinctive equalization stops working.",frc:"≈ 50% of TLC: “FRC diving” (AIDA4) is not empty-lung diving.",tlc:"About 5–7 L in most adults."},
      sumt:"Volumes vs capacities",sum:"<b>4 volumes</b> stack without overlapping: IRV, TV, ERV, RV. <b>Capacities</b> add them up: VC = IRV + TV + ERV · FRC = ERV + RV · TLC = VC + RV."},
-   fr:{ab:{tv:"VC",irv:"VRI",erv:"VRE",vc:"CV",rv:"VR",frc:"CRF",tlc:"CPT"},sex:[["f","Femme"],["m","Homme"]],nx:"Suivant ›",all:"Tout voir",vol:"volume",cap:"capacité",ill:"illustratif",lin:"inspi max",lout:"expi max",time:"temps →",
+   fr:{ab:{tv:"VC",irv:"VRI",erv:"VRE",vc:"CV",rv:"VR",frc:"CRF",tlc:"CPT"},fs:"Plein écran",cl:"Fermer",nx:"Suivant ›",all:"Tout voir",vol:"volume",cap:"capacité",ill:"illustratif",lin:"inspi max",lout:"expi max",time:"temps →",
      n:{tv:"Volume courant",irv:"Volume de réserve inspiratoire",erv:"Volume de réserve expiratoire",vc:"Capacité vitale",rv:"Volume résiduel",frc:"Capacité résiduelle fonctionnelle",tlc:"Capacité pulmonaire totale"},
      d:{tv:"L'air que tu inspires et expires en une respiration <b>détendue</b>. Inspire avec le diaphragme, laisse l'expiration se faire <b>passivement</b>.",
         irv:"L'air <b>supplémentaire</b> que tu peux encore inspirer <b>après une inspiration normale et détendue</b>.",
@@ -220,9 +220,9 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or
         rv:"L'air qui <b>reste</b> dans tes poumons et tes voies aériennes (trachée comprise) même après une expiration <b>maximale</b>. Impossible à expirer, il ne se mesure qu'indirectement.",
         frc:"L'air qui reste dans tes poumons après une expiration <b>détendue et passive</b> : le point de départ de chaque respiration calme. Ressens-la avec un doux soupir « haaa » jusqu'à ce que l'air s'arrête.",
         tlc:"<b>Tout</b> l'air que tes poumons peuvent contenir, après une inspiration maximale."},
-     f:{tv:"≈ 0,5 L, 10–20 respirations par minute au repos.",irv:"Le plus grand volume : le haut d'une respiration complète.",erv:"Accessible seulement en soufflant activement.",vc:"En moyenne environ 3 L chez la femme et 4,5 L chez l'homme (3–5 L).",rv:"≈ 25 % de la CPT chez une personne non entraînée. Quand tes poumons s'en approchent en profondeur, la compensation instinctive ne marche plus.",frc:"≈ 50 % de la CPT : la « plongée à la CRF » (AIDA4) n'est pas une plongée poumons vides.",tlc:"Environ 5–7 L chez la plupart des adultes."},
+     f:{tv:"≈ 0,5 L, 10–20 respirations par minute au repos.",irv:"Le plus grand volume : le haut d'une respiration complète.",erv:"Accessible seulement en soufflant activement.",vc:"En moyenne environ 3 L chez la femme et 4,5 L chez l'homme (3–5 L).",rv:"≈ 25 % de la CPT chez une personne non entraînée, environ 1–1,5 L. Quand tes poumons s'en approchent en profondeur, la compensation instinctive ne marche plus.",frc:"≈ 50 % de la CPT : la « plongée à la CRF » (AIDA4) n'est pas une plongée poumons vides.",tlc:"Environ 5–7 L chez la plupart des adultes."},
      sumt:"Volumes ou capacités",sum:"<b>4 volumes</b> s'empilent sans se chevaucher : VRI, VC, VRE, VR. Les <b>capacités</b> les additionnent : CV = VRI + VC + VRE · CRF = VRE + VR · CPT = CV + VR. Attention : en français, VC = volume courant et CV = capacité vitale."},
-   es:{ab:{tv:"VC",irv:"VRI",erv:"VRE",vc:"CV",rv:"VR",frc:"CRF",tlc:"CPT"},sex:[["f","Mujer"],["m","Hombre"]],nx:"Siguiente ›",all:"Ver todo",vol:"volumen",cap:"capacidad",ill:"ilustrativo",lin:"insp. máx.",lout:"esp. máx.",time:"tiempo →",
+   es:{ab:{tv:"VC",irv:"VRI",erv:"VRE",vc:"CV",rv:"VR",frc:"CRF",tlc:"CPT"},fs:"Pantalla completa",cl:"Cerrar",nx:"Siguiente ›",all:"Ver todo",vol:"volumen",cap:"capacidad",ill:"ilustrativo",lin:"insp. máx.",lout:"esp. máx.",time:"tiempo →",
      n:{tv:"Volumen corriente",irv:"Volumen de reserva inspiratoria",erv:"Volumen de reserva espiratoria",vc:"Capacidad vital",rv:"Volumen residual",frc:"Capacidad residual funcional",tlc:"Capacidad pulmonar total"},
      d:{tv:"El aire que inspiras y espiras en una respiración <b>relajada</b>. Inspira con el diafragma y deja que la espiración sea <b>pasiva</b>.",
         irv:"El aire <b>extra</b> que aún puedes inspirar <b>tras una inspiración normal y relajada</b>.",
@@ -231,9 +231,9 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or
         rv:"El aire que <b>queda</b> en tus pulmones y vías respiratorias (tráquea incluida) incluso tras una espiración <b>máxima</b>. Nunca puedes expulsarlo, así que solo se mide de forma indirecta.",
         frc:"El aire que queda en tus pulmones tras una espiración <b>relajada y pasiva</b>: el punto de partida de cada respiración tranquila. Siéntela con un suave suspiro «haaa» hasta que el aire se detenga.",
         tlc:"<b>Todo</b> el aire que cabe en tus pulmones, tras una inspiración máxima."},
-     f:{tv:"≈ 0,5 L, 10–20 respiraciones por minuto en reposo.",irv:"El volumen más grande: la parte alta de una respiración completa.",erv:"Solo se alcanza soplando activamente.",vc:"De media unos 3 L en mujeres y 4,5 L en hombres (3–5 L).",rv:"≈ 25 % de la CPT en una persona no entrenada. Cuando en profundidad tus pulmones se acercan a él, la compensación instintiva deja de funcionar.",frc:"≈ 50 % de la CPT: el «buceo a CRF» (AIDA4) no es bucear con los pulmones vacíos.",tlc:"Unos 5–7 L en la mayoría de adultos."},
+     f:{tv:"≈ 0,5 L, 10–20 respiraciones por minuto en reposo.",irv:"El volumen más grande: la parte alta de una respiración completa.",erv:"Solo se alcanza soplando activamente.",vc:"De media unos 3 L en mujeres y 4,5 L en hombres (3–5 L).",rv:"≈ 25 % de la CPT en una persona no entrenada, aproximadamente 1–1,5 L. Cuando en profundidad tus pulmones se acercan a él, la compensación instintiva deja de funcionar.",frc:"≈ 50 % de la CPT: el «buceo a CRF» (AIDA4) no es bucear con los pulmones vacíos.",tlc:"Unos 5–7 L en la mayoría de adultos."},
      sumt:"Volúmenes y capacidades",sum:"<b>4 volúmenes</b> se apilan sin solaparse: VRI, VC, VRE, VR. Las <b>capacidades</b> los suman: CV = VRI + VC + VRE · CRF = VRE + VR · CPT = CV + VR. Ojo: VC = volumen corriente y CV = capacidad vital."},
-   it:{ab:{tv:"VC",irv:"VRI",erv:"VRE",vc:"CV",rv:"VR",frc:"CFR",tlc:"CPT"},sex:[["f","Donna"],["m","Uomo"]],nx:"Avanti ›",all:"Vedi tutto",vol:"volume",cap:"capacità",ill:"illustrativo",lin:"insp. max",lout:"esp. max",time:"tempo →",
+   it:{ab:{tv:"VC",irv:"VRI",erv:"VRE",vc:"CV",rv:"VR",frc:"CFR",tlc:"CPT"},fs:"Schermo intero",cl:"Chiudi",nx:"Avanti ›",all:"Vedi tutto",vol:"volume",cap:"capacità",ill:"illustrativo",lin:"insp. max",lout:"esp. max",time:"tempo →",
      n:{tv:"Volume corrente",irv:"Volume di riserva inspiratoria",erv:"Volume di riserva espiratoria",vc:"Capacità vitale",rv:"Volume residuo",frc:"Capacità funzionale residua",tlc:"Capacità polmonare totale"},
      d:{tv:"L'aria che inspiri ed espiri in un respiro <b>rilassato</b>. Inspira con il diaframma, lascia che l'espirazione avvenga <b>passivamente</b>.",
         irv:"L'aria <b>in più</b> che puoi ancora inspirare <b>dopo un'inspirazione normale e rilassata</b>.",
@@ -242,22 +242,34 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or
         rv:"L'aria che <b>resta</b> nei polmoni e nelle vie aeree (trachea compresa) anche dopo un'espirazione <b>massimale</b>. Non puoi mai espirarla, quindi si misura solo indirettamente.",
         frc:"L'aria che resta nei polmoni dopo un'espirazione <b>rilassata e passiva</b>: il punto di partenza di ogni respiro tranquillo. Sentila con un morbido sospiro «haaa» finché l'aria si ferma.",
         tlc:"<b>Tutta</b> l'aria che i tuoi polmoni possono contenere, dopo un'inspirazione massimale."},
-     f:{tv:"≈ 0,5 L, 10–20 respiri al minuto a riposo.",irv:"Il volume più grande: la parte alta di un respiro completo.",erv:"Raggiungibile solo soffiando attivamente.",vc:"In media circa 3 L per le donne e 4,5 L per gli uomini (3–5 L).",rv:"≈ 25 % della CPT in una persona non allenata. Quando in profondità i polmoni si avvicinano a questo volume, la compensazione istintiva smette di funzionare.",frc:"≈ 50 % della CPT: i «tuffi a CFR» (AIDA4) non sono tuffi a polmoni vuoti.",tlc:"Circa 5–7 L nella maggior parte degli adulti."},
+     f:{tv:"≈ 0,5 L, 10–20 respiri al minuto a riposo.",irv:"Il volume più grande: la parte alta di un respiro completo.",erv:"Raggiungibile solo soffiando attivamente.",vc:"In media circa 3 L per le donne e 4,5 L per gli uomini (3–5 L).",rv:"≈ 25 % della CPT in una persona non allenata, circa 1–1,5 L. Quando in profondità i polmoni si avvicinano a questo volume, la compensazione istintiva smette di funzionare.",frc:"≈ 50 % della CPT: i «tuffi a CFR» (AIDA4) non sono tuffi a polmoni vuoti.",tlc:"Circa 5–7 L nella maggior parte degli adulti."},
      sumt:"Volumi e capacità",sum:"<b>4 volumi</b> si impilano senza sovrapporsi: VRI, VC, VRE, VR. Le <b>capacità</b> li sommano: CV = VRI + VC + VRE · CFR = VRE + VR · CPT = CV + VR. Attenzione: VC = volume corrente e CV = capacità vitale."}
   };
   const s0=S[LG]||S.en, A=s0.ab;
-  // illustrative litres: VC 3 / 4.5 L (manual averages), RV ≈ 25% of TLC
-  const V={f:{irv:1.6,tv:.5,erv:.9,rv:1},m:{irv:2.8,tv:.5,erv:1.2,rv:1.5}};
+  // generic adult proportions (TV ≈ 0.5 L, RV ≈ 25% of TLC); no litre axis: the figures for women and men are in the text
+  const v={irv:2.2,tv:.5,erv:1,rv:1.25};
   const COL={irv:C.cy,tv:C.gr,erv:C.or,rv:C.pu};
   const PARTS={tv:["tv"],irv:["irv"],erv:["erv"],rv:["rv"],vc:["irv","tv","erv"],frc:["erv","rv"],tlc:["irv","tv","erv","rv"]};
   const FORM={vc:A.vc+" = "+A.irv+" + "+A.tv+" + "+A.erv,frc:A.frc+" = "+A.erv+" + "+A.rv,tlc:A.tlc+" = "+A.vc+" + "+A.rv};
   const ORD=["tv","irv","erv","vc","rv","frc","tlc"];
-  let sex="f", k="tv";
-  el.innerHTML=seg(s0.sex,"f","lvs")+`<div class="istage" style="aspect-ratio:340/236;background:#0b2a45"><svg viewBox="0 0 340 236" class="isvg"></svg></div><div class="ictl lvk">${ORD.map(x=>`<button type="button" class="ichip" data-k="${x}">${A[x]}</button>`).join("")}<button type="button" class="ichip" data-k="all">${s0.all}</button></div><div class="irow"><button type="button" class="ibtn gl prev">‹</button><button type="button" class="ibtn nx" style="flex:1">${s0.nx}</button></div><div class="ibox"></div>`;
+  let k="tv";
+  if(!document.getElementById("lvfx-css")){const st=document.createElement("style");st.id="lvfx-css";st.textContent=`.ifig.lvfull{position:fixed!important;inset:0;z-index:95;margin:0!important;border-radius:0!important;overflow:auto;-webkit-overflow-scrolling:touch;padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 24px)!important}
+.ifig.lvfull .ifb{max-width:760px;margin:0 auto}.ifig.lvfull>figcaption,.ifig.lvfull>.itag{display:none}
+.ifig.lvfull .istage{aspect-ratio:auto!important;height:min(62vh,calc((100vw - 28px)*236/340))}
+.lvfs{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:12px;background:rgba(4,23,44,.7)!important;color:#fff;font-size:18px;font-weight:800;z-index:2}
+.lvtop{display:none;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.ifig.lvfull .lvtop{display:flex}.ifig .lvtop b{font-size:17px;color:#fff!important}
+@media (min-aspect-ratio:4/3){.ifig.lvfull .ifb{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:14px;max-width:1200px;align-content:start}
+.ifig.lvfull .lvtop{grid-column:1/-1}.ifig.lvfull .istage{grid-column:1;grid-row:2/6;height:calc(100vh - 90px - env(safe-area-inset-top) - env(safe-area-inset-bottom));margin:0}
+.ifig.lvfull .ictl,.ifig.lvfull .irow,.ifig.lvfull .ibox{grid-column:2}}
+.lvtop button{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16)!important;color:#fff;font-size:20px;flex:none}`;document.head.appendChild(st);}
+  el.innerHTML=`<div class="lvtop"><b></b><button type="button" class="lvx" aria-label="${s0.cl}">✕</button></div><div class="istage" style="aspect-ratio:340/236;background:#0b2a45;cursor:pointer"><svg viewBox="0 0 340 236" class="isvg" preserveAspectRatio="xMidYMid meet"></svg><button type="button" class="lvfs" aria-label="${s0.fs}" title="${s0.fs}">⤢</button></div><div class="ictl lvk">${ORD.map(x=>`<button type="button" class="ichip" data-k="${x}">${A[x]}</button>`).join("")}<button type="button" class="ichip" data-k="all">${s0.all}</button></div><div class="irow"><button type="button" class="ibtn gl prev">‹</button><button type="button" class="ibtn nx" style="flex:1">${s0.nx}</button></div><div class="ibox"></div>`;
+  const fig=el.closest("figure")||el;el.querySelector(".lvtop b").textContent=I.lungvolx.t;
+  const full=on=>{fig.classList.toggle("lvfull",on);el.querySelector(".lvfs").style.display=on?"none":"";document.body.style.overflow=on?"hidden":"";};
+  el.querySelector(".lvfs").onclick=e=>{e.stopPropagation();full(true);};
+  el.querySelector(".lvx").onclick=()=>full(false);
   const sv=el.querySelector("svg"), box=el.querySelector(".ibox");
-  const fl=x=>(LG==="en"?x.toFixed(1):x.toFixed(1).replace(".",","))+" L";
   const draw=()=>{
-    const v=V[sex], tot=v.irv+v.tv+v.erv+v.rv, top=16, bot=206, x0=34, x1=232;
+    const tot=v.irv+v.tv+v.erv+v.rv, top=16, bot=206, x0=14, x1=232;
     const Y=l=>bot-l/tot*(bot-top);
     const lv={rv:[0,v.rv],erv:[v.rv,v.rv+v.erv],tv:[v.rv+v.erv,v.rv+v.erv+v.tv],irv:[v.rv+v.erv+v.tv,tot]};
     const on=k==="all"?["irv","tv","erv","rv"]:PARTS[k];
@@ -266,8 +278,7 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or
     Object.entries(lv).forEach(([b,[a,c]])=>{const hi=on.includes(b);s+=R(x0,Y(c),x1-x0,Y(a)-Y(c),{f:COL[b]+(hi?"40":"0d"),r:0});});
     // level lines + litre axis
     [0,v.rv,v.rv+v.erv,v.rv+v.erv+v.tv,tot].forEach(l=>s+=L(x0,Y(l),x1,Y(l),{st:"rgba(234,246,255,.3)",sw:.8,da:"3 3"}));
-    for(let l=0;l<=tot+.01;l+=1)s+=T(x0-5,Y(l)+3.5,String(l),{a:"end",s:9,f:C.mu});
-    s+=T(x0-5,top-5,"L",{a:"end",s:9,w:700,f:C.mu})+T(x1,bot+13,s0.time,{a:"end",s:9,f:C.mu});
+    s+=T(x1,bot+13,s0.time,{a:"end",s:9,f:C.mu});
     // trace: tidal breaths, max in, max out, back to tidal
     const fr=v.rv+v.erv, pts=[];
     const tidal=(xa,xb,n)=>{for(let i=0;i<=60;i++){const t=i/60;pts.push([xa+(xb-xa)*t,Y(fr+v.tv*(1-Math.cos(t*n*2*Math.PI))/2)]);}};
@@ -286,18 +297,20 @@ I.lungvolx={t:"Spirogram lab: every lung volume on one graph",c:"Tap a volume or
     const bx=248,bw=26;
     Object.entries(lv).forEach(([b,[a,c]])=>{const hi=on.includes(b);
       s+=R(bx,Y(c)+.5,bw,Y(a)-Y(c)-1,{f:COL[b]+(hi?"cc":"30"),r:3});
-      const h=Y(a)-Y(c);s+=T(bx+bw+5,(Y(a)+Y(c))/2+(h<14?3.5:-1),A[b],{s:10,w:800,f:hi?COL[b]:C.mu})+(h>=14?T(bx+bw+5,(Y(a)+Y(c))/2+10,fl(v[b]),{s:8.5,f:C.mu}):"");});
+      const h=Y(a)-Y(c);s+=T(bx+bw+5,(Y(a)+Y(c))/2+3.5,A[b],{s:10,w:800,f:hi?COL[b]:C.mu});});
     if(span&&on.length>1){const ya=Y(span[0]),yb=Y(span[1]);s+=P(`M${bx-4},${yb+1} l-4,0 l0,${ya-yb-2} l4,0`,{st:C.ye,sw:1.8});}
+    Object.entries(lv).forEach(([b,[a,c]])=>s+=`<rect data-k="${b}" x="${x0}" y="${Y(c)}" width="${336-x0}" height="${Y(a)-Y(c)}" fill="transparent" style="cursor:pointer"/>`);
     sv.innerHTML=fx(s);
     el.querySelectorAll(".lvk .ichip").forEach(b=>{const a=b.dataset.k===k;b.style.background=a?"#FFD23F":"";b.style.color=a?"#04172c":"";});
     if(k==="all"){box.innerHTML=msg("",s0.sumt,s0.sum);return;}
-    const litres=on.reduce((t,b)=>t+v[b],0), isCap=on.length>1;
+    const isCap=on.length>1;
     box.innerHTML=msg(isCap?"ok":"",`${A[k]} · ${s0.n[k]} <span style="font-weight:600;opacity:.75">(${isCap?s0.cap:s0.vol})</span>`,
-      s0.d[k]+(FORM[k]?`<br><b style="color:${C.ye}!important">${FORM[k]}</b>`:"")+`<br>${s0.f[k]} <span style="opacity:.75">${s0.sex.find(x=>x[0]===sex)[1]} · ≈ ${fl(litres)} (${s0.ill})</span>`);};
+      s0.d[k]+(FORM[k]?`<br><b style="color:${C.ye}!important">${FORM[k]}</b>`:"")+`<br>${s0.f[k]}`);};
   el.querySelectorAll(".lvk .ichip").forEach(b=>b.onclick=()=>{k=b.dataset.k;draw();});
   el.querySelector(".nx").onclick=()=>{const i=ORD.indexOf(k);k=ORD[(i+1)%ORD.length];draw();};
   el.querySelector(".prev").onclick=()=>{const i=ORD.indexOf(k);k=ORD[(i<0?0:i+ORD.length-1)%ORD.length];draw();};
-  bindSeg(el,".lvs",x=>{sex=x;draw();});draw();}};
+  sv.addEventListener("click",e=>{const r=e.target.closest&&e.target.closest("rect[data-k]");if(r){k=r.dataset.k;draw();}if(!fig.classList.contains("lvfull"))full(true);});
+  draw();}};
 
 window.IFIGS=I;
 

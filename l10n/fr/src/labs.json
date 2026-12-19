@@ -33,6 +33,6 @@
  },
  "lungvolx": {
   "t": "Labo spirogramme : tous les volumes pulmonaires sur un seul graphique",
-  "c": "Touche un volume ou parcours-les un par un. Un volume est une seule bande ; une capacité additionne deux volumes ou plus. Valeurs illustratives pour une femme ou un homme moyens."
+  "c": "Touche une bande, un nom ou Suivant. Un volume est une seule bande ; une capacité additionne deux volumes ou plus. Touche ⤢ pour le plein écran."
  }
 }
