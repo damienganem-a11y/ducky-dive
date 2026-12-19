@@ -199,7 +199,7 @@ window.CHAPTERS3 = [
   tldr: "Know your lung volumes. As you descend, lung air shrinks toward residual volume (RV): \"the elephant on your chest\". Go too deep too early and you risk lung squeeze, a serious injury. Dive relaxed, progress slowly, never more than 3 m past your PB.",
   numbers: [
     ["≈ 500 ml", "Tidal volume, 10–20 breaths per minute at rest"],
-    ["3–5 L", "Vital capacity (VC) of healthy adults"],
+    ["≈ 3 / 4.5 L", "Vital capacity (VC): average woman / man (3–5 L range)"],
     ["≈ 25%", "Residual volume (RV) as a share of TLC"],
     ["≈ 50%", "FRC as a share of TLC (\"FRC diving\" ≠ empty lungs)"],
     ["5–7 L", "Total lung capacity (TLC)"],
@@ -209,8 +209,8 @@ window.CHAPTERS3 = [
   points: [
     "<b>Tidal volume (TV):</b> relaxed breath, ≈ <b>500 ml</b>, <b>10–20 times a minute</b>. Inhale with the diaphragm; exhale passively, just by relaxing.",
     "<b>IRV:</b> extra air you can inhale after a relaxed inhale. <b>ERV:</b> extra air you can blow out after a passive exhale.",
-    "<b>VC = IRV + TV + ERV</b>: the most air you can move in one breath, <b>3–5 L</b>. It's not your total capacity.",
-    "<b>RV:</b> air left after a <b>forced</b> exhale, ≈ <b>25% of TLC</b>. It can only be measured <b>indirectly</b> (you can't fully empty your lungs). It sets how deep you can still <b>equalize instinctively</b>.",
+    "<b>VC = IRV + TV + ERV</b>: the most air you can move in one breath, about <b>3 L for women, 4.5 L for men</b> (3–5 L). It's not your total capacity. A <b>volume</b> is one layer of air; a <b>capacity</b> adds two or more volumes.",
+    "<b>RV:</b> air left in the lungs and airways after a <b>forced</b> exhale, ≈ <b>25% of TLC</b> (untrained person). It can only be measured <b>indirectly</b> (you can't fully empty your lungs). It sets how deep you can still <b>equalize instinctively</b>.",
     "<b>FRC = ERV + RV</b>: air left after a <b>relaxed</b> exhale. Feel it with a soft \"haaa\" sigh until air stops. ≈ <b>50% of TLC</b>, so \"FRC diving\" (AIDA4) is not empty-lung diving.",
     "<b>No RV/empty-lung dives</b> in the AIDA Education programme: too risky outside highly trained athletes.",
     "<b>TLC = VC + RV</b>, about <b>5–7 L</b>. A basic spirometer measures VC; RV and TLC need special tests (body plethysmography, gas dilution, nitrogen washout).",

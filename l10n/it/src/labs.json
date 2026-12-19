@@ -30,5 +30,9 @@
  "safecheck": {
   "t": "Controllo di sicurezza in statica, passo per passo",
   "c": "Richiesta, risposta, conferma. Prova entrambi i metodi."
+ },
+ "lungvolx": {
+  "t": "Laboratorio spirogramma: tutti i volumi polmonari in un solo grafico",
+  "c": "Tocca un volume o scorrili uno per uno. Un volume è una sola fascia; una capacità somma due o più volumi. Valori illustrativi per una donna o un uomo medi."
  }
 }
