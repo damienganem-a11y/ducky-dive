@@ -135,6 +135,7 @@ function suggest(adv){const t=S();if(adv&&progAdvance())H.save();
   if(adv&&left.length&&left[0][0]==="max"&&Date.now()-lastMax<7*864e5){p.done.push(left.shift()[1]);H.save();}
   let nx=left.length?left[0][0]:(STAGES[p.st+1]||STAGES[2]).s[0];
   if(nx==="co2")nx=co2Id();
+  if(EX[nx].table&&!tabOk()&&!ez)return[nx,tr("Unlock your tables"),tr("A short mini training first: how tables work, the do's and the don'ts.")];
   if(ez&&isHoldEx(nx)){const soft=left.find(([id])=>!isHoldEx(id));
     if(!soft)return[t.log.some(x=>x.k==="stretch"&&day(x.t)===today())?"calm":"stretch",ez,tr("One breath-hold session a day is enough. Stretch or relax instead.")];
     return[soft[0],ez,tr("{stage}: this session moves up, your next breath-hold session waits a day.",{stage:st.n})];}
@@ -187,7 +188,7 @@ function home(){const t=S(),sg=suggest(true),wk=holdSum(weekStart()),mo=holdSum(
   <button class="tsug g press" data-tact="open" data-arg="${sg[0]}"><span class="e">${EX[sg[0]].e}</span><span class="tx"><small>${tr("TODAY")}</small><b>${sg[1]}</b><span>${sg[2]}</span></span><span class="go2">${tr("Go")} ›</span></button>
   ${progCard()}${remCard()}
   ${window.Lib?Lib.section():""}
-  ${GROUPS.map(([g,n,d])=>`<h2 class="sec">${n}</h2><p class="tgd">${d}</p><div class="tex">${Object.entries(EX).filter(([,x])=>x.g===g&&!x.hide).map(([id,x])=>`<button class="tx1 g press" data-tact="open" data-arg="${id==="co2"?co2Id():id}"><span class="e">${x.e}</span><b>${x.n}</b><span>≈ ${minsOf(id)} min${hasLv(id)&&(t.pb||!x.table)?` · ${tr("level {n}",{n:lvOf(id)})}`:""}${x.buddy?" · "+tr("buddy"):""}</span></button>`).join("")}</div>`).join("")}
+  ${GROUPS.map(([g,n,d])=>`<h2 class="sec">${n}</h2><p class="tgd">${d}</p><div class="tex">${Object.entries(EX).filter(([,x])=>x.g===g&&!x.hide).map(([id,x])=>`<button class="tx1 g press" data-tact="open" data-arg="${id==="co2"?co2Id():id}"><span class="e">${x.e}</span><b>${x.n}</b><span>${x.table&&!tabOk()?"🔒 "+tr("mini training first"):`≈ ${minsOf(id)} min`}${hasLv(id)&&(t.pb||!x.table)&&(!x.table||tabOk())?` · ${tr("level {n}",{n:lvOf(id)})}`:""}${x.buddy?" · "+tr("buddy"):""}</span></button>`).join("")}</div>`).join("")}
   <h2 class="sec">${tr("This week")}</h2>
   <div class="g tweek">${bars.map((v,i)=>`<div class="tb1"><i style="height:${Math.max(3,v/bm*100)}%"></i><span>${tr("MTWTFSS")[i]}</span></div>`).join("")}</div>
   <h2 class="sec">${tr("Last 5 weeks")}</h2>
@@ -201,7 +202,8 @@ function home(){const t=S(),sg=suggest(true),wk=holdSum(weekStart()),mo=holdSum(
 function pbChart(h){const w=300,ht=90,mx=Math.max(...h.map(x=>x[1])),mn=Math.min(...h.map(x=>x[1]))*.9,x0=h[0][0],x1=Math.max(h[h.length-1][0],x0+1);
   const pts=h.map(([t,v])=>[(t-x0)/(x1-x0)*w,ht-(v-mn)/(mx-mn||1)*(ht-16)-6]);
   return `<h2 class="sec">${tr("PB progress")}</h2><div class="g" style="padding:14px"><svg viewBox="-6 -4 ${w+12} ${ht+8}" style="width:100%;height:auto;display:block"><path d="M${pts.map(p=>p.join(",")).join(" L")}" fill="none" stroke="var(--cyan)" stroke-width="2.5" stroke-linejoin="round"/>${pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="#fff" stroke="var(--cyan)" stroke-width="2"/>${i===pts.length-1?`<text x="${p[0]-4}" y="${p[1]-8}" text-anchor="end" font-size="11" font-weight="800" fill="var(--ink)">${fmt(h[i][1])}</text>`:""}`).join("")}</svg></div>`;}
-function setup(id){const t=S(),x=EX[id];
+function setup(id){if(String(id).startsWith("mrev:"))return mini(id.slice(5));const t=S(),x=EX[id];
+  if(x.table&&!tabOk())return mini(id);
   if(x.g==="hold"&&!t.safe)return safety(id);
   if(x.table&&!t.pb)return `${back()}<h1 class="h1">${x.e} ${x.n}</h1><div class="g tcard"><p>${tr("Your tables are built from your static PB. Do a max test first.")}</p><button class="btn y" data-tact="open" data-arg="max">⏱️ ${tr("Max test")}</button></div>${pbForm()}`;
   const ph=phasesOf(id),tot=totalOf(ph);
@@ -210,7 +212,7 @@ function setup(id){const t=S(),x=EX[id];
   const mode=lvKey(id)==="co2"?`<div class="tmode g">${[["co2","⏱️ "+tr("By time")],["co2b","🫁 "+tr("By breath count")]].map(([k,n])=>`<button class="${k===id?"on":""}" data-tact="co2mode" data-arg="${k}">${n}</button>`).join("")}</div>`:"";
   const lvl=hasLv(id)?`${mode}<div class="g tlv"><button class="ibtn gl" data-tact="lvl" data-arg="${id}:-1" ${L<=1?"disabled":""}>−</button><div><small>${tr("Level")}</small><b>${L} / ${lvMax(id)}</b><span>${x.lv?x.lv(L):id==="co2b"?tr("hold {a} · breaths {b} → {c}",{a:fmt(ph[2].d),b:cs[0].b,c:cs[cs.length-1].b}):id==="co2"?tr("hold {a} · rests {b} → {c}",{a:fmt(ph[1].d),b:fmt(rs[0].d),c:fmt(rs[rs.length-1].d)}):tr("holds {a} → {b} · rest 2:00",{a:fmt(ph[1].d),b:fmt(ph[ph.length-2].d)})}</span></div><button class="ibtn gl" data-tact="lvl" data-arg="${id}:1" ${L>=lvMax(id)?"disabled":""}>+</button></div><p class="tgd">${tr("Rate each session at the end: the level adjusts to how hard it felt.")}${x.table?" "+tr("Holds are a share of your PB ({t}): a new PB makes every table longer.",{t:fmt(t.pb)}):""}</p>`:"";
   return `${back()}<div class="lhd"><span class="lic">${x.e}</span><h1 class="h1">${id==="co2b"?EX.co2.n:x.n}</h1></div><p class="sub" style="margin:6px 0 14px">${x.d}</p>
-  ${window.Lib?Lib.link(id):""}${lvl}${x.table?`<div class="tlight"><div class="tlegend"><span><i style="background:#f6ad2b"></i>${tr("hold")}</span><span><i style="background:#4C9BFF"></i>${tr("breathe")}</span></div><div class="tbars ttab">${rows}</div></div>`:`<div class="g tcard"><b>${tp(ph.length,"{n} step","{n} steps")} · ${tot?fmt(tot):tr("open")}${ph.some(p=>!p.d)?" + "+tr("your holds"):""}</b><ol class="tsteps">${[...new Map(ph.map(p=>[p.t,p])).values()].slice(0,7).map(p=>`<li><b>${e(tl(p.t))}</b>${p.d?` · ${p.d}s`:" · "+tr("until you stop")}${p.s?`<span>${e(tr(p.s))}</span>`:""}</li>`).join("")}</ol></div>`}
+  ${window.Lib?Lib.link(id):""}${x.table?`<button class="mrev" data-tact="mreview" data-arg="${id}">🎓 ${tr("Mini training: tables")} ›</button>`:""}${lvl}${x.table?`<div class="tlight"><div class="tlegend"><span><i style="background:#f6ad2b"></i>${tr("hold")}</span><span><i style="background:#4C9BFF"></i>${tr("breathe")}</span></div><div class="tbars ttab">${rows}</div></div>`:`<div class="g tcard"><b>${tp(ph.length,"{n} step","{n} steps")} · ${tot?fmt(tot):tr("open")}${ph.some(p=>!p.d)?" + "+tr("your holds"):""}</b><ol class="tsteps">${[...new Map(ph.map(p=>[p.t,p])).values()].slice(0,7).map(p=>`<li><b>${e(tl(p.t))}</b>${p.d?` · ${p.d}s`:" · "+tr("until you stop")}${p.s?`<span>${e(tr(p.s))}</span>`:""}</li>`).join("")}</ol></div>`}
   ${x.max||x.table?`<div class="trap g"><small>⚠ ${tr("DRY ONLY")}</small>${tr("Lying down or seated, never in water, with someone nearby. Stop at any dizziness or tingling.")}</div>`:""}
   ${x.buddy?`<div class="trap g"><small>⚠ ${tr("BUDDY REQUIRED")}</small>${tr("Someone walks right beside you, ready to catch you. Soft ground only.")}</div>`:""}
   ${x.g==="hold"&&tableToday()&&!x.noApnea?`<div class="trap g"><small>⚠ ${tr("ALREADY DONE TODAY")}</small>${tr("You already did a breath-hold session today. Never do a CO₂ and an O₂ table on the same day.")}</div>`:""}
@@ -219,6 +221,38 @@ const back=()=>`<div class="ltop"><button class="x g" data-tab="train" aria-labe
 function safety(id){return `${back()}<div class="lhd"><span class="lic">🛟</span><h1 class="h1">${tr("Before your first hold")}</h1></div><p class="sub" style="margin:6px 0 14px">${tr("Breath-hold training is safe when you respect a few rules. Read them once.")}</p>
   <div class="g tcard"><ol class="tsafe">${SAFE.map(s=>`<li>${s}</li>`).join("")}</ol></div>
   <div class="endcta"><div><button class="btn y" data-tact="agree" data-arg="${id}">${tr("I understand · continue")}</button></div></div>`;}
+
+/* ---------- mini training: the CO₂/O₂ tables unlock once it's done (how a table works, do's and don'ts, a 4-question check) ---------- */
+const tabOk=()=>!!S().tmini;
+let MI={s:0,a:{}};
+const MDO=[tr("Train dry, lying down or seated, with someone nearby who knows what you're doing."),tr("Breathe up calmly: normal volume, slow and long exhales."),tr("Take a full final inhale without forcing it, then relax your face, jaw and shoulders."),tr("Do recovery breaths after every hold, even an easy one."),tr("Stick to one table a day, and rate it at the end: the app adjusts the next level."),tr("Stop early when it doesn't feel right. Stopping is part of training, not a failure.")];
+const MDONT=[tr("Never do a table in water: not in the bath, the pool or the sea. A blackout in water can kill."),tr("Don't hyperventilate before a hold. Fast deep breathing hides the warning signs and makes a blackout more likely."),tr("Don't push a table into a max attempt. Table holds should feel controlled from start to end."),tr("Don't do a CO₂ and an O₂ table on the same day, or two tables back to back."),tr("Don't train standing up, near hard edges, while driving or right after a big meal."),tr("Don't carry on after dizziness, tingling, blurred vision or confusion: recovery breaths, then end the session.")];
+const MQ=[
+ {q:tr("Where can you do a table?"),o:[tr("In the bath, to feel the water"),tr("Lying on a bed or a mat, dry, with someone nearby"),tr("Walking to work")],c:1,w:tr("Dry only, lying down or seated, with someone nearby. In water, a blackout can kill.")},
+ {q:tr("How do you breathe before a hold?"),o:[tr("Fast and deep for a minute, to load up on oxygen"),tr("Hold your breath a few times to warm up"),tr("Calmly, normal volume, with long exhales")],c:2,w:tr("Fast deep breathing is hyperventilation: it hides the urge to breathe and makes a blackout more likely.")},
+ {q:tr("What do you do right after every hold?"),o:[tr("Recovery breaths: passive exhale, quick full inhale, short hold"),tr("One big exhale, then straight into the next hold"),tr("Nothing special, the rest is optional")],c:0,w:tr("Recovery breaths after every hold bring oxygen back fast, when you need it most.")},
+ {q:tr("Halfway through a table you feel dizzy and your fingers tingle."),o:[tr("Push through, it's part of the training"),tr("Stop, do recovery breaths and end the session"),tr("Skip one rest to finish sooner")],c:1,w:tr("Dizziness or tingling are warning signs. Stop, recover and end the session.")}];
+function exBars(kind){const ph=table(kind,{pb:120,lvl:{co2:1,o2:1}});return `<div class="tbars ttab mbar">${ph.filter(p=>p.k==="hold").map((p,i)=>{const r=ph[ph.indexOf(p)+1];return `<div class="tr"><span class="tn">${i+1}</span><span class="tb"><i class="hd" style="flex:${p.d}"><em>${fmt(p.d)}</em></i>${r&&r.k==="breathe"?`<i class="rs" style="flex:${r.d}"><em>${fmt(r.d)}</em></i>`:""}</span></div>`;}).join("")}</div>`;}
+function mini(id){MI.id=id;const s=MI.s,N=5,ok=MQ.every((q,i)=>MI.a[i]===q.c);
+  const dots=`<div class="mdots">${Array.from({length:N},(_,i)=>`<i class="${i<s?"ok":i===s?"on":""}"></i>`).join("")}</div>`;
+  let body="";
+  if(s===0)body=`<h2 class="mh">${tr("What is a table?")}</h2><p class="mp">${tr("A table is 8 dry breath holds with breathing in between. It's built from your static PB, so it grows with you.")}</p>
+   <div class="g mcard"><b>🟡 ${tr("CO₂ table")}</b><span>${tr("The hold stays the same, the rest gets shorter. You learn to stay calm with the urge to breathe.")}</span>${exBars("co2")}</div>
+   <div class="g mcard"><b>🔵 ${tr("O₂ table")}</b><span>${tr("The rest stays at 2:00, the hold gets longer, never past 80% of your PB. Your body gets used to longer holds.")}</span>${exBars("o2")}</div>
+   <p class="tgd">${tr("Example for a PB of 2:00. Yellow: hold · blue: breathe.")}</p>`;
+  else if(s===1)body=`<h2 class="mh">${tr("One round, step by step")}</h2><div class="g mcard"><ol class="msteps">
+   <li><b>${tr("Breathe-up")}</b><span>${tr("Relaxed, normal volume, long slow exhales. The coach tells you when to hold.")}</span></li>
+   <li><b>${tr("Final inhale")}</b><span>${tr("Full but not forced: belly, ribs, chest.")}</span></li>
+   <li><b>${tr("Hold")}</b><span>${tr("Relax your face, jaw and shoulders. Contractions will come: observe them, don't fight them. Tap when the first one comes.")}</span></li>
+   <li><b>${tr("Recovery breaths")}</b><span>${tr("Passive exhale, quick full inhale, short hold. 2 or 3 times.")}</span></li>
+   <li><b>${tr("Breathe calmly")}</b><span>${tr("Until the next hold. The app counts the rest for you.")}</span></li></ol></div>
+   <p class="tgd">${tr("At the end, rate how hard it felt: that sets the level of your next table.")}</p>`;
+  else if(s===2)body=`<h2 class="mh">✅ ${tr("Do")}</h2><div class="g mcard mdo"><ul>${MDO.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  else if(s===3)body=`<h2 class="mh">⛔ ${tr("Don't")}</h2><div class="g mcard mdont"><ul>${MDONT.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  else body=`<h2 class="mh">${tr("Quick check")}</h2><p class="mp">${tr("Answer the 4 questions to unlock your tables.")}</p>${MQ.map((q,i)=>{const a=MI.a[i];return `<div class="g mcard mq"><b>${i+1}. ${q.q}</b>${q.o.map((o,k)=>`<button class="${a===k?(k===q.c?"ok":"no"):""}" data-tact="mans" data-arg="${i}:${k}" ${a===q.c?"disabled":""}>${o}</button>`).join("")}${a!=null&&a!==q.c?`<p class="mw">✗ ${q.w}</p>`:a===q.c?`<p class="mr">✓ ${q.w}</p>`:""}</div>`;}).join("")}`;
+  const nav=s<N-1?`<button class="btn y" data-tact="mstep" data-arg="${s+1}">${tr("Next")} ›</button>`:`<button class="btn y" data-tact="munlock" data-arg="${id}" ${ok?"":"disabled"}>🔓 ${tr("Unlock my tables")}</button>`;
+  return `${back()}<div class="lhd"><span class="lic">🎓</span><h1 class="h1">${tr("Mini training: tables")}</h1></div><p class="sub" style="margin:6px 0 10px">${tabOk()?tr("Read it again any time."):tr("5 short steps before your first CO₂ or O₂ table: how they work, the do's and the don'ts.")}</p>${dots}
+  ${body}<div class="endcta"><div>${s>0?`<button class="btn gl" data-tact="mstep" data-arg="${s-1}">‹ ${tr("Back")}</button>`:""}${tabOk()&&s===N-1?`<button class="btn y" data-tact="open" data-arg="${id}">${tr("Done")}</button>`:nav}</div></div>`;}
 
 /* ---------- runner ---------- */
 let R=null,tk=0,wl=null;
@@ -408,6 +442,10 @@ function doneView(){if(!R||!R.done)return home();const t=S(),x=EX[R.id],r=R.rec;
   <div class="endcta"><div><button class="btn y" data-tab="train">${tr("Back to training")}</button></div></div></div>`;}
 function act(a,arg){const t=S();switch(a){
   case "open":H.go("tsetup",arg);break;
+  case "mstep":MI.s=Math.max(0,Math.min(4,+arg));H.go("tsetup",S().tmini?"mrev:"+(MI.id||"co2"):MI.id||"co2");break;
+  case "mreview":MI={s:0,a:{},id:arg};H.go("tsetup","mrev:"+arg);break;
+  case "mans":{const [q,o]=arg.split(":").map(Number);MI.a[q]=o;const y=window.scrollY;H.haptic(o===MQ[q].c?[20,30,20]:60);H.go("tsetup",S().tmini?"mrev:"+(MI.id||"co2"):MI.id||"co2");window.scrollTo(0,y);break;}
+  case "munlock":if(!MQ.every((q,i)=>MI.a[i]===q.c))break;t.tmini=Date.now();t.safe=t.safe||Date.now();MI={s:0,a:{}};H.save();H.confetti();H.toast("🔓 "+tr("Tables unlocked"));H.go("tsetup",arg);break;
   case "agree":t.safe=Date.now();H.save();H.go("tsetup",arg);break;
   case "lvl":{const [id,d]=arg.split(":");setLv(id,lvOf(id)+(+d));H.save();H.go("tsetup",id);break;}
   case "co2mode":t.co2mode=arg==="co2b"?"breaths":"time";H.save();H.go("tsetup",arg);break;
