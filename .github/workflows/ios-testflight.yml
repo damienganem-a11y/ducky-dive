@@ -1,60 +1,109 @@
-# Builds the iOS app and uploads it to TestFlight on every push to main.
-# Off until you set the repository variable IOS_CI = on (Settings > Secrets and variables > Actions > Variables)
-# and add the 4 secrets listed in docs/IOS.md.
+# Builds the iPhone app on GitHub's Mac, with no Mac of our own. It runs when the commit message says so:
+#   [iphone build]     only checks that the app builds; needs no Apple key
+#   [check signing]    builds and signs with the Apple keys, but sends nothing
+#   [send to apple]    builds, signs and sends to App Store Connect (TestFlight). Only from main
+# Or by hand: Actions > iOS → TestFlight > Run workflow.
+#
+# The three keys are secrets of this repository, typed by the owner, never written in the code or in a chat (docs/IOS.md, step 3).
+# The Apple team ID is not a secret (it is readable in every published app and in the Xcode project).
 name: iOS → TestFlight
 on:
   push:
-    branches: [main]
-    paths-ignore: ["docs/**", "README.md"]
   workflow_dispatch:
-concurrency: { group: ios-testflight, cancel-in-progress: true }
+    inputs:
+      send:
+        description: "Send to TestFlight (off = only check the build)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+env:
+  APPLE_TEAM_ID: XU575CJ7S2
+  SEND: ${{ github.ref == 'refs/heads/main' && (inputs.send || contains(github.event.head_commit.message, '[send to apple]')) }}
+  SIGN: ${{ github.ref == 'refs/heads/main' && (inputs.send || contains(github.event.head_commit.message, '[send to apple]')) || contains(github.event.head_commit.message, '[check signing]') }}
+
 jobs:
-  testflight:
-    if: ${{ vars.IOS_CI == 'on' }}
-    runs-on: macos-latest
-    timeout-minutes: 40
+  # First, on a machine that is always free: are the keys there, and do they look right?
+  keys:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[iphone build]') || contains(github.event.head_commit.message, '[check signing]') || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[send to apple]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Are the Apple keys there?
+        if: env.SIGN == 'true'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY: ${{ secrets.ASC_KEY }}
+        run: |
+          bad=0
+          check() { # name, value, ok?, what it should be. Never shows a value.
+            if [ -z "$2" ]; then echo "::error::The secret $1 is missing (docs/IOS.md, step 3)"; bad=1
+            elif [ "$3" = ok ]; then echo "$1 looks right"
+            else echo "::error::$1 does not look right: it should be $4"; bad=1; fi; }
+          umask 077; printf '%s' "$ASC_KEY" > "$RUNNER_TEMP/key.p8"
+          check ASC_KEY_ID "$ASC_KEY_ID" "$([[ "$ASC_KEY_ID" =~ ^[A-Z0-9]{10}$ ]] && echo ok)" "10 capital letters and digits"
+          check ASC_ISSUER_ID "$ASC_ISSUER_ID" "$([[ "$ASC_ISSUER_ID" =~ ^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$ ]] && echo ok)" "a long code with four dashes"
+          check ASC_KEY "$ASC_KEY" "$(openssl pkey -in "$RUNNER_TEMP/key.p8" -noout 2>/dev/null && echo ok)" "the whole text of the .p8 file, with its BEGIN and END lines"
+          rm -f "$RUNNER_TEMP/key.p8"
+          exit "$bad"
+
+  iphone:
+    needs: keys
+    runs-on: macos-26 # Xcode 26, the version Tour Docs is sent with
+    timeout-minutes: 45
+    concurrency: { group: "ios-${{ github.ref }}", cancel-in-progress: false }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - name: Install and sync web files into the iOS project
+        with: { node-version: 24 # Capacitor needs 24 or later }
+      - name: Put the web app inside
         run: |
-          npm install --no-audit --no-fund
-          npm run build
-          npx cap sync ios
-      - name: App Store Connect API key
-        env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }
-        run: |
-          mkdir -p ~/.appstoreconnect
-          printf '%s' "$ASC_KEY_P8" > ~/.appstoreconnect/key.p8
-      - name: Build number = run number
-        run: sed -i '' -E "s/CURRENT_PROJECT_VERSION = [0-9]+;/CURRENT_PROJECT_VERSION = ${{ github.run_number }};/g" ios/App/App.xcodeproj/project.pbxproj
-      - name: Archive
+          npm ci --no-audit --no-fund
+          npm run sync
+      - name: Build
         working-directory: ios/App
         run: |
-          if [ -d App.xcworkspace ]; then SRC="-workspace App.xcworkspace"; else SRC="-project App.xcodeproj"; fi
-          xcodebuild $SRC -scheme App -configuration Release -destination 'generic/platform=iOS' \
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/App.xcarchive" archive \
-            DEVELOPMENT_TEAM="${{ secrets.APPLE_TEAM_ID }}" CODE_SIGN_STYLE=Automatic \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath ~/.appstoreconnect/key.p8 \
-            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
-            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
-      - name: Upload to TestFlight
+            CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" > "$RUNNER_TEMP/build.log" 2>&1 \
+            || { grep -E "error:|warning: .*(Info.plist|provision)" "$RUNNER_TEMP/build.log" | sort -u | head -40; tail -40 "$RUNNER_TEMP/build.log"; exit 1; }
+      - name: Is everything inside?
         run: |
-          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
+          app="$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app"
+          card="$app/PlugIns/DuckyLive.appex"
+          for f in public/index.html PrivacyInfo.xcprivacy Assets.car PlugIns/DuckyLive.appex/Info.plist; do
+            [ -e "$app/$f" ] || { echo "::error::$f is not in the app"; exit 1; }; done
+          for key in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion; do
+            echo "$key: app $(plutil -extract $key raw "$app/Info.plist"), timer card $(plutil -extract $key raw "$card/Info.plist")"; done
+          [ "$(plutil -extract CFBundleVersion raw "$app/Info.plist")" = "$(plutil -extract CFBundleVersion raw "$card/Info.plist")" ] || { echo "::error::The app and the timer card have different build numbers"; exit 1; }
+          du -sh "$app"
+      - name: Sign, and send to TestFlight
+        if: env.SIGN == 'true'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY: ${{ secrets.ASC_KEY }}
+        run: |
+          (umask 077; printf '%s' "$ASC_KEY" > "$RUNNER_TEMP/key.p8")
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict>
             <key>method</key><string>app-store-connect</string>
-            <key>destination</key><string>upload</string>
-            <key>teamID</key><string>${{ secrets.APPLE_TEAM_ID }}</string>
+            <key>destination</key><string>$([ "$SEND" = true ] && echo upload || echo export)</string>
             <key>signingStyle</key><string>automatic</string>
+            <key>teamID</key><string>$APPLE_TEAM_ID</string>
           </dict></plist>
           PLIST
-          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" \
-            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" -exportPath "$RUNNER_TEMP/export" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath ~/.appstoreconnect/key.p8 \
-            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
-            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportPath "$RUNNER_TEMP/out" \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/key.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          [ "$SEND" = true ] && echo "Sent to App Store Connect, build $GITHUB_RUN_NUMBER" || echo "Signed only: nothing was sent"
+      - name: Forget the key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/key.p8"
