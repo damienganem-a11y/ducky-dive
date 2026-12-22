@@ -33,22 +33,28 @@ Claude pushes changes to GitHub. On the Mac:
 git pull && npm run ios
 ```
 
-That is the only manual step until step 3 is on.
+Step 3 does it without a Mac.
 
-## 3. Automatic TestFlight builds (needs the Apple Developer Program)
+## 3. TestFlight, without a Mac
 
-After you join the Apple Developer Program:
+GitHub's own Mac builds the app, signs it and sends it (`.github/workflows/ios-testflight.yml`, same recipe as Tour Docs).
 
-1. **App Store Connect › Apps › +** › New app, bundle id `com.duckydive.app` (or yours), name Ducky Dive.
-2. **App Store Connect › Users and Access › Integrations › App Store Connect API** › Generate a key with the **App Manager** role. Download the `.p8` file (only once!) and note the **Key ID** and **Issuer ID**.
-3. Your **Team ID**: developer.apple.com › Account › Membership details.
-4. GitHub › ducky-dive › Settings › Secrets and variables › Actions:
-   - **Secrets**: `ASC_KEY_ID`, `ASC_ISSUER_ID`, `APPLE_TEAM_ID`, and `ASC_KEY_P8` (paste the whole content of the .p8 file, including the BEGIN/END lines).
-   - **Variables**: `IOS_CI` = `on`.
+**Once, by the owner:**
 
-From then on, every push to `main` builds the app on GitHub's Mac servers and sends it to TestFlight (about 15–20 min). You install it from the TestFlight app on your iPhone; publishing to the App Store stays a manual click in App Store Connect.
+1. **The app in App Store Connect**: Apps › + › New App. Platform iOS, name Ducky Dive, language English, bundle ID `com.duckydive.app`, SKU `duckydive`. If the bundle ID is not in the list, first add it on developer.apple.com › Identifiers.
+2. **The keys on GitHub**: ducky-dive › Settings › Secrets and variables › Actions › New repository secret. The key belongs to the whole Apple account, so the one made for Tour Docs works here too.
 
-Note: if the repo is private, GitHub's Mac minutes use the free quota much faster than Linux minutes.
+| Secret | Value |
+|---|---|
+| `ASC_KEY_ID` | The key's ID, 10 letters and digits |
+| `ASC_ISSUER_ID` | The Issuer ID, shown above the list of keys |
+| `ASC_KEY` | The whole text of the .p8 file, with its BEGIN and END lines |
+
+All three come from App Store Connect › Users and Access › Integrations › App Store Connect API. GitHub never shows a saved secret again and Apple lets you download the .p8 only once: if the file is lost, make a new key (Admin role).
+
+**Then, for each version:** put `[send to apple]` in the message of a commit on `main`, or press Actions › iOS → TestFlight › Run workflow. Other pushes send nothing. `[iphone build]` only checks that the app builds and `[check signing]` also signs, on any branch.
+
+The build number is the run number. To change the version people see (1.0), edit `MARKETING_VERSION` everywhere in the Xcode project. Texts for testers and for Apple: `docs/TESTFLIGHT.md`.
 
 ## 4. Native features (notifications, screen on, Live Activity)
 

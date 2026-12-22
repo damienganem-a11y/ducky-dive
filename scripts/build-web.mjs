@@ -1,7 +1,7 @@
 // Copies the web app (repo root) into www/ for Capacitor. No bundler needed.
 import { cpSync, rmSync, mkdirSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
-const SKIP = new Set(["www", "ios", "android", "node_modules", "docs", "scripts", ".git", ".github", "package.json", "package-lock.json", "capacitor.config.json", "README.md", ".gitignore"]);
+const SKIP = new Set(["www", "ios", "android", "node_modules", "docs", "design", "worker", "scripts", ".git", ".github", "package.json", "package-lock.json", "capacitor.config.json", "README.md", ".gitignore"]);
 rmSync("www", { recursive: true, force: true });
 mkdirSync("www");
 let n = 0;
