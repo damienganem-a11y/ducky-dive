@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 24 # Capacitor needs 24 or later }
+        with: { node-version: 24 } # Capacitor needs 24 or later
       - name: Put the web app inside
         run: |
           npm ci --no-audit --no-fund
