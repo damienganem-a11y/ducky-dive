@@ -170,7 +170,10 @@ document.addEventListener("change",ev=>{if(ev.target&&ev.target.id==="tremtime"&
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&H)setTimeout(remRefresh,1600);});
 
 /* ---------- views ---------- */
-const SAFE=[tr("Dry only. Never practise breath holds in water alone: not in the bath, the pool or the sea."),tr("Lie down or sit somewhere safe. Never standing near hard edges, and never while driving."),tr("No hyperventilation: normal volume, long relaxed exhales."),tr("Stop at any dizziness, tingling or unusual feeling. Blackouts can happen on land too."),tr("Tell someone nearby what you're doing. Apnea walks: only with a buddy at your side.")];
+const SAFE=[tr("Dry only. Never practise breath holds in water alone: not in the bath, the pool or the sea."),tr("Lie down or sit somewhere safe. Never standing near hard edges, and never while driving."),tr("No hyperventilation: normal volume, long relaxed exhales."),tr("Stop at any dizziness, tingling or unusual feeling. Blackouts can happen on land too."),tr("Tell someone nearby what you're doing. Apnea walks: only with a buddy at your side."),
+  tr("Ask a doctor first if you are pregnant, take regular medication, have ever fainted, or have a heart, lung, ear, sinus or neurological condition (epilepsy included), high blood pressure or diabetes."),tr("Under 18: only with the agreement of a parent and an instructor.")];
+/* asked again (safe2) since the medical line was added; the belly vacuum needs it too */
+const needSafe=id=>(EX[id].g==="hold"||id==="uddi")&&!S().safe2;
 let pbEd=false;
 function pbForm(){const t=S();return `<div class="g tpbf"><b>${tr("Your static PB")}</b><span>${tr("Already know your best dry static? Enter it and your tables are built from it. You can still re-test with a max test.")}</span>
   <div><input id="pbm" type="number" inputmode="numeric" min="0" max="12" value="${Math.floor((t.pb||0)/60)}" aria-label="min"><em>:</em><input id="pbs" type="number" inputmode="numeric" min="0" max="59" value="${(t.pb||0)%60}" aria-label="s"><button class="btn y" data-tact="pbsave">${tr("Save")}</button></div></div>`;}
@@ -195,7 +198,7 @@ function home(){const t=S(),sg=suggest(true),wk=holdSum(weekStart()),mo=holdSum(
   <div class="g tcal">${days.map(d=>{const v=per[day(d.getTime())]||0;return `<i class="${v?v>300?"l3":v>90?"l2":"l1":""} ${day(d.getTime())===today()?"td":""}" title="${day(d.getTime())}"></i>`;}).join("")}</div>
   ${t.pbHist.length>1?pbChart(t.pbHist):""}
   <h2 class="sec">${tr("Trophies")} · ${ng}/${TRO.length}</h2>
-  <div class="badges">${TRO.map(([id,n,d])=>`<div class="bd g ${t.tro[id]?"":"lock"}"><img class="bimg" src="${troImg(id)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'e',textContent:'🏅'}))"><b>${n}</b><span>${d}</span></div>`).join("")}</div>
+  <div class="badges">${TRO.map(([id,n,d])=>`<div class="bd g ${t.tro[id]?"":"lock"}"><img class="bimg" src="${troImg(id)}" alt="" loading="lazy" data-fb="e"><b>${n}</b><span>${d}</span></div>`).join("")}</div>
   <h2 class="sec">${tr("History")}</h2>
   ${t.log.length?`<div class="tlog">${t.log.slice(-12).reverse().map(x=>`<div class="g"><span class="e">${(EX[x.k]||{}).e||"•"}</span><span class="tx"><b>${e((EX[x.k]||{}).n||x.k)}${x.full===false?" · "+tr("stopped early"):""}</b><span>${new Date(x.t).toLocaleDateString(LANG,{weekday:"short",day:"numeric",month:"short"})} · ${fmt(x.dur||0)}${x.hold?` · ${tr("holds {t}",{t:fmt(x.hold)})}`:""}${x.max?` · ${tr("best {t}",{t:fmt(x.max)})}`:""}</span></span></div>`).join("")}</div>`:`<p class="tgd">${tr("Your sessions will show up here.")}</p>`}
   <p class="note">${tr("Training is saved on this device. Breath-hold training carries real risks: follow your instructor, never train in water alone.")}</p>`;}
@@ -204,7 +207,7 @@ function pbChart(h){const w=300,ht=90,mx=Math.max(...h.map(x=>x[1])),mn=Math.min
   return `<h2 class="sec">${tr("PB progress")}</h2><div class="g" style="padding:14px"><svg viewBox="-6 -4 ${w+12} ${ht+8}" style="width:100%;height:auto;display:block"><path d="M${pts.map(p=>p.join(",")).join(" L")}" fill="none" stroke="var(--cyan)" stroke-width="2.5" stroke-linejoin="round"/>${pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="#fff" stroke="var(--cyan)" stroke-width="2"/>${i===pts.length-1?`<text x="${p[0]-4}" y="${p[1]-8}" text-anchor="end" font-size="11" font-weight="800" fill="var(--ink)">${fmt(h[i][1])}</text>`:""}`).join("")}</svg></div>`;}
 function setup(id){if(String(id).startsWith("mrev:"))return mini(id.slice(5));const t=S(),x=EX[id];
   if(x.table&&!tabOk())return mini(id);
-  if(x.g==="hold"&&!t.safe)return safety(id);
+  if(needSafe(id))return safety(id);
   if(x.table&&!t.pb)return `${back()}<h1 class="h1">${x.e} ${x.n}</h1><div class="g tcard"><p>${tr("Your tables are built from your static PB. Do a max test first.")}</p><button class="btn y" data-tact="open" data-arg="max">⏱️ ${tr("Max test")}</button></div>${pbForm()}`;
   const ph=phasesOf(id),tot=totalOf(ph);
   const rows=x.table?ph.filter(p=>p.k==="hold").map((p,i)=>{const r=ph[ph.indexOf(p)+1],c=ph[ph.indexOf(p)-1];return `<div class="tr"><span class="tn">${i+1}</span><span class="tb">${c&&c.k==="count"?`<i class="rs" style="flex:${Math.max((c.b+4)*BR,p.d*.45)}"><em>${tp(c.b,"{n} breath","{n} breaths")}</em></i>`:""}<i class="hd" style="flex:${p.d}"><em>${fmt(p.d)}</em></i>${r&&r.k==="breathe"?`<i class="rs" style="flex:${r.d}"><em>${fmt(r.d)}</em></i>`:""}</span></div>`;}).join(""):"";
@@ -218,7 +221,7 @@ function setup(id){if(String(id).startsWith("mrev:"))return mini(id.slice(5));co
   ${x.g==="hold"&&tableToday()&&!x.noApnea?`<div class="trap g"><small>⚠ ${tr("ALREADY DONE TODAY")}</small>${tr("You already did a breath-hold session today. Never do a CO₂ and an O₂ table on the same day.")}</div>`:""}
   <div class="endcta"><div><button class="btn y" data-tact="start" data-arg="${id}">▶ ${tr("Start")} · ${tot?"≈ "+Math.ceil(tot/60)+" min":tr("open")}</button></div></div>`;}
 const back=()=>`<div class="ltop"><button class="x g" data-tab="train" aria-label="Back">‹</button><span class="t">${tr("Breath training")}</span></div>`;
-function safety(id){return `${back()}<div class="lhd"><span class="lic">🛟</span><h1 class="h1">${tr("Before your first hold")}</h1></div><p class="sub" style="margin:6px 0 14px">${tr("Breath-hold training is safe when you respect a few rules. Read them once.")}</p>
+function safety(id){return `${back()}<div class="lhd"><span class="lic">🛟</span><h1 class="h1">${tr("Before your first hold")}</h1></div><p class="sub" style="margin:6px 0 14px">${tr("Breath-hold training carries real risks. Read these rules before you start.")}</p>
   <div class="g tcard"><ol class="tsafe">${SAFE.map(s=>`<li>${s}</li>`).join("")}</ol></div>
   <div class="endcta"><div><button class="btn y" data-tact="agree" data-arg="${id}">${tr("I understand · continue")}</button></div></div>`;}
 
@@ -438,15 +441,15 @@ function doneView(){if(!R||!R.done)return home();const t=S(),x=EX[R.id],r=R.rec;
   <div class="g trate"><b>${tr("How hard did it feel?")}</b><div>${RATE.map(([em,lb],i)=>`<button class="${r.rpe===i+1?"on":""}" data-tact="rate" data-arg="${i+1}"><span>${em}</span><small>${lb}</small></button>`).join("")}</div>
   <p>${r.rpe?rateMsg(r,lvOf(R.id),R.id):r.lv?tr("Your answer sets the level of your next {x}.",{x:x.n}):tr("Your answer shapes what the programme suggests next.")}</p></div>
   ${r.pg>=0?(()=>{const p=t.prog,st=stg();return `<p class="tgd" style="margin-top:10px">📋 ${p.done.length>=st.s.length?(p.tough>=2?tr("{stage} complete. Two sessions felt too hard, so it runs once more before moving on.",{stage:st.n}):tr("{stage} complete! The next stage starts with your next session.",{stage:st.n})):tr("{stage}: {i} of {n} sessions done.",{stage:st.n,i:p.done.length,n:st.s.length})}</p>`;})():""}
-  ${R.got.length?`<h2 class="sec" style="text-align:left">${tr("New trophies")}</h2><div class="badges">${R.got.map(id=>{const z=TRO[TROI[id]];return `<div class="bd g"><img class="bimg" src="${troImg(id)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'e',textContent:'🏅'}))"><b>${z[1]}</b><span>${z[2]}</span></div>`;}).join("")}</div>`:""}
+  ${R.got.length?`<h2 class="sec" style="text-align:left">${tr("New trophies")}</h2><div class="badges">${R.got.map(id=>{const z=TRO[TROI[id]];return `<div class="bd g"><img class="bimg" src="${troImg(id)}" alt="" data-fb="e"><b>${z[1]}</b><span>${z[2]}</span></div>`;}).join("")}</div>`:""}
   <div class="endcta"><div><button class="btn y" data-tab="train">${tr("Back to training")}</button></div></div></div>`;}
 function act(a,arg){const t=S();switch(a){
   case "open":H.go("tsetup",arg);break;
   case "mstep":MI.s=Math.max(0,Math.min(4,+arg));H.go("tsetup",S().tmini?"mrev:"+(MI.id||"co2"):MI.id||"co2");break;
   case "mreview":MI={s:0,a:{},id:arg};H.go("tsetup","mrev:"+arg);break;
   case "mans":{const [q,o]=arg.split(":").map(Number);MI.a[q]=o;const y=window.scrollY;H.haptic(o===MQ[q].c?[20,30,20]:60);H.go("tsetup",S().tmini?"mrev:"+(MI.id||"co2"):MI.id||"co2");window.scrollTo(0,y);break;}
-  case "munlock":if(!MQ.every((q,i)=>MI.a[i]===q.c))break;t.tmini=Date.now();t.safe=t.safe||Date.now();MI={s:0,a:{}};H.save();H.confetti();H.toast("🔓 "+tr("Tables unlocked"));H.go("tsetup",arg);break;
-  case "agree":t.safe=Date.now();H.save();H.go("tsetup",arg);break;
+  case "munlock":if(!MQ.every((q,i)=>MI.a[i]===q.c))break;t.tmini=Date.now();MI={s:0,a:{}};H.save();H.confetti();H.toast("🔓 "+tr("Tables unlocked"));H.go("tsetup",arg);break;
+  case "agree":t.safe2=Date.now();H.save();H.go("tsetup",arg);break;
   case "lvl":{const [id,d]=arg.split(":");setLv(id,lvOf(id)+(+d));H.save();H.go("tsetup",id);break;}
   case "co2mode":t.co2mode=arg==="co2b"?"breaths":"time";H.save();H.go("tsetup",arg);break;
   case "pbedit":pbEd=!pbEd;H.go("train");break;
@@ -454,7 +457,7 @@ function act(a,arg){const t=S();switch(a){
     if(v<30||v>720){H.toast(tr("Enter a PB between 0:30 and 12:00"));break;}
     t.pb=v;t.pbHist.push([Date.now(),v]);t.pbSet=Date.now();pbEd=false;check();H.save();H.toast("⏱️ "+tr("PB set to {t}: your tables follow it",{t:fmt(v)}));H.go("train");break;}
   case "voice":t.voice=!t.voice;H.save();H.toast(t.voice?"🔊 "+tr("Voice coach on"):"🔇 "+tr("Voice coach off"));H.go("train");break;
-  case "start":start(arg);break;
+  case "start":if(EX[arg].table&&!tabOk()||needSafe(arg)){H.go("tsetup",arg);break;}start(arg);break;
   case "rate":rate(+arg);break;
   case "progreset":t.prog={st:0,done:[],tough:0,cyc:1};H.save();H.toast("📋 "+tr("Programme restarted"));H.go("train");break;
   case "remon":if(t.rem.on){t.rem.on=false;H.save();remRefresh();H.go("train");}

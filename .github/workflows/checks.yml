@@ -1,0 +1,22 @@
+# Quick safety checks at every push. No secrets here.
+name: Checks
+on: push
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: { node-version: 24 }
+      - name: The feedback server knows every question
+        run: node scripts/gen-bank.mjs --check
+      - name: Nothing the page's security policy would block
+        run: |
+          if grep -nE '<script>|<script [^>]*>[^<]' index.html; then echo "::error::Inline script in index.html: move it to a .js file"; exit 1; fi
+          if grep -nE '[ "]on(error|load|click|input|change|submit)="' *.js index.html; then echo "::error::Inline handler: use data-fb / data-ld (boot.js) or addEventListener"; exit 1; fi
+      - name: No known holes in the packages
+        run: npm audit --audit-level=high

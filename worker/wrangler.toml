@@ -5,7 +5,19 @@ main = "feedback-worker.js"
 compatibility_date = "2026-12-01"
 # Keep variables set in the Cloudflare dashboard (DAILY_LIMIT, ALLOWED_ORIGINS) on each deploy.
 keep_vars = true
+# Only the one public address: no extra preview addresses running older versions.
+workers_dev = true
+preview_urls = false
 
 # Workers AI: speech-to-text (Whisper) and a natural voice (Deepgram Aura) for the Explain-it mode.
 [ai]
 binding = "AI"
+
+# The counter behind the limits (class Limiter). SQLite storage is the kind the free plan includes.
+[[durable_objects.bindings]]
+name = "LIMITER"
+class_name = "Limiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limiter"]

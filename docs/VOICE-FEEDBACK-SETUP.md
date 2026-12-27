@@ -16,33 +16,31 @@ Cost: one feedback is a short request to Claude Opus 5.5. A practice session of 
 ## 2. The feedback server (Cloudflare Worker, free plan)
 
 1. Open https://dash.cloudflare.com and create a free account.
-2. Go to **Workers & Pages › Create › Create Worker** (start from "Hello World").
-3. Name it `ducky-feedback`, then **Deploy**.
-4. Click **Edit code**, delete everything, and paste the whole content of
-   https://github.com/damienganem-a11y/ducky-dive/blob/main/worker/feedback-worker.js
-   (open it, use the "Copy raw file" button). Click **Deploy**.
-5. Go back to the worker, then **Settings › Variables and Secrets › Add**:
+2. Go to **Workers & Pages › Create › Import a repository**, pick `ducky-dive`, root directory `worker`, name `ducky-feedback`, then **Deploy**.
+   (Pasting the code by hand no longer works: the server is now several files plus a counter, all described in `worker/wrangler.toml`.)
+3. Go back to the worker, then **Settings › Variables and Secrets › Add**:
    - Type **Secret**, name `ANTHROPIC_API_KEY`, value: paste your key. **Deploy**.
-6. Copy the worker address shown at the top, like `https://ducky-feedback.<your-name>.workers.dev`.
-   Opening it in the browser should show `{"ok":true,...,"key":true}`.
+4. Copy the worker address shown at the top, like `https://ducky-feedback.<your-name>.workers.dev`.
+   Opening it in the browser should show `{"ok":true,...}`.
 
 Optional settings in the same place (as plain text variables):
 - `DAILY_LIMIT`: maximum feedbacks per person per day (default 60).
+- `GLOBAL_DAILY_LIMIT`: maximum feedbacks per day for everyone together (default 500). This is the ceiling on the bill: raise it as the app grows.
 - `ALLOWED_ORIGINS`: which websites may use the server. The default already allows the GitHub Pages app and the iOS app.
 
 ## 3. Connect the app
 
-1. In Ducky Dive, on the Dive screen, tap **Explain it out loud**.
-2. Tap ⚙️, paste the worker address, **Save**.
-3. Tap the microphone, explain your answer, then **Get feedback**.
+The address is written in two places, which must match: `SERVER` in `voice.js` and `connect-src` in the security policy at the top of `index.html`. Learners can no longer change it.
 
-Voice typing uses the browser's speech recognition. If the microphone button says it isn't available
-(some iPhone home-screen apps), tap in the text box and use the 🎤 on the iPhone keyboard instead: it works the same way.
+**After changing any question, answer or translation:** run `node scripts/gen-bank.mjs` and commit `worker/bank.js`. The server refuses questions it doesn't know; GitHub's "Checks" turns red when this was forgotten.
+
 Tap 🇬🇧 EN / 🇫🇷 FR to choose the language you speak in; the feedback comes back in that language.
 
 ## If something goes wrong
 
 - "The API key is not valid": re-create the key and replace the secret in Cloudflare.
 - "The API credit is used up": add credit in the Anthropic console.
+- "Unknown question": `worker/bank.js` is out of date (see step 3), or the phone has a very old version of the app.
+- "Limit reached": the daily or per-minute limit, for this person or for everyone (`GLOBAL_DAILY_LIMIT`).
 - "origin not allowed": you opened the app from another address; add it to `ALLOWED_ORIGINS`.
 - To stop everything at once: delete the key in the Anthropic console.

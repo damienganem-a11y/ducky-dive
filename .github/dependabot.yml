@@ -1,0 +1,10 @@
+# GitHub opens a pull request when a package or an action has an update (security ones included).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups: { capacitor: { patterns: ["@capacitor/*"] } }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }

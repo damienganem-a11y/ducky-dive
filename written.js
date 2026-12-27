@@ -34,6 +34,7 @@ const total=()=>{const Q=qs();if(!Q.length)return 0;return Math.round(Q.reduce((
 async function markOne(q,k){
   const said=(W.ans[k]||"").trim();
   if(said.split(/\s+/).filter(Boolean).length<1){W.res[k]={blank:1};return;}
+  if(!Voice.allowed()){W.res[k]={err:tr("AI feedback is off.")};return;}
   try{const r=await fetch(Voice.base(),{method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({q:q.q,ref:q.k.join(" · "),e:"",said,lang:Voice.lang(),pts:q.k,n:q.n,o:q.o?1:0})});
     const j=await r.json().catch(()=>({error:tr("Unreadable answer from the server")}));
@@ -114,7 +115,7 @@ function act(a,arg){keep();
   case "say":{const q=qs()[W.i];if(q)Voice.speak(q.q);break;}
   case "handin":{Voice.stop();const left=W.ans.filter(x=>!x.trim()).length;
     if(left&&!W.warned){W.warned=1;H.toast(tr("{n} unanswered: tap again to hand in anyway",{n:left}));break;}
-    handIn();break;}
+    Voice.consent(handIn,handIn);break;}
   case "pause":Voice.stop();if(W)W.started=0;persist();W=null;H.go("written");break;
   case "close":Voice.stop();if(W&&W.phase==="done")st().cur=null;W=null;H.save();H.go("exam");break;
   case "none":break;
