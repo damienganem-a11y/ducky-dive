@@ -24,11 +24,11 @@ A fun, mobile-friendly trainer for the AIDA2 Freediver and AIDA3 Advanced Freedi
 - **Depth gauge**: every mastered question takes you deeper, the plate = everything mastered
 - **Buddy mode**: several players per device, plus challenge links that give your friend the exact same exam
 
-Progress is stored in your browser (localStorage). Nothing is sent anywhere.
+Progress is stored in your browser (localStorage) and never leaves it. The only thing sent is what you say or write in "Explain it" and the written exam, once you have agreed: the recording to our Cloudflare server (speech to text), the text to Claude (feedback). How this is protected: `docs/SECURITY.md`.
 
 ## Run it locally
 
-It's two static files. Open `index.html` in a browser, or:
+Static files, no build:
 
 ```bash
 python3 -m http.server

@@ -6,8 +6,9 @@
 (function(){
 const tr=window.t;
 let H=null, S=null, rec=null, listening=false, finalTxt="", busy=false, ext=false; // ext: the mic is used by another screen (Written exam)
-const st=()=>{const t=H.store();t.ex=t.ex||{n:0,sum:0,best:0,url:"",lang:"",ch:"all",tts:true};return t.ex;};
-const DEFAULT_URL="https://ducky-feedback.damien-ganem.workers.dev";
+const st=()=>{const t=H.store();t.ex=t.ex||{n:0,sum:0,best:0,lang:"",ch:"all",tts:true};return t.ex;};
+/* the only server the app talks to; the security policy in index.html (connect-src) must name the same one */
+const SERVER="https://ducky-feedback.damien-ganem.workers.dev";
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const canTTS="speechSynthesis" in window;
 const $=s=>document.querySelector(s);
@@ -37,14 +38,15 @@ function deviceSpeak(text){if(!canTTS)return;try{speechSynthesis.cancel();const 
   u.rate=.95;speechSynthesis.speak(u);}catch(e){}}
 /* the questions are in the app's language; Workers AI has natural voices for English and Spanish only, so French and Italian use the device voice */
 const qlang=()=>LANG;
-async function speak(text){if(!st().tts||!text)return;stopSpeak();const id=speakId,l=qlang();
+/* sig: the server only reads aloud its own questions, and tips it has just written (it signs them) */
+async function speak(text,sig){if(!st().tts||!text)return;stopSpeak();const id=speakId,l=qlang();
   if(l!=="en"&&l!=="es")return deviceSpeak(text);
   try{let url=ttsCache.get(l+text);
-    if(!url){const r=await fetch(base()+"/tts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,lang:l})});
+    if(!url){const r=await fetch(base()+"/tts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,lang:l,sig})});
       if(!r.ok)throw 0;const b=await r.blob();if(b.size<200)throw 0;url=URL.createObjectURL(b);ttsCache.set(l+text,url);}
     if(id!==speakId)return;player.src=url;await player.play();
   }catch(e){if(id===speakId)deviceSpeak(text);}}
-function base(){return (st().url||DEFAULT_URL).replace(/\/+$/,"");}
+function base(){return SERVER;}
 
 function startNew(){ext=false;stopRec(true);stopSpeak();const q=pick();S={q,said:"",fb:null,err:null,showRef:false};finalTxt="";
   if(q){const t=st();t.recent=[q.id,...(t.recent||[])].slice(0,25);H.save();}
@@ -106,7 +108,7 @@ async function send(){
     const j=await r.json().catch(()=>({error:tr("Unreadable answer from the server")}));
     if(!r.ok||j.error){S.err=j.error||tr("Server error {n}",{n:r.status});}
     else{S.fb=j;t.n++;t.sum+=j.score|0;t.best=Math.max(t.best,j.score|0);H.save();H.addXP(j.score>=80?10:j.score>=50?6:3);
-      if(j.tip&&lang().slice(0,2)===qlang())speak(j.tip);}
+      if(j.tip&&lang().slice(0,2)===qlang())speak(j.tip,j.tipSig);}
   }catch(e){S.err=navigator.onLine===false?tr("You're offline: feedback needs a connection."):tr("Couldn't reach the feedback server.");}
   busy=false;H.render();}
 
@@ -122,10 +124,17 @@ function micHelp(name){const home=navigator.standalone||matchMedia("(display-mod
   <li>${home?tr("Close Ducky Dive fully (swipe it away) and reopen it, then tap the mic and answer <b>Allow</b>."):tr("In Safari, tap <b>aA</b> in the address bar › <b>Website Settings</b> › <b>Microphone › Allow</b>, then reload.")}</li>
   </ol><p style="font-size:13px;opacity:.8">${tr("Meanwhile you can type your answer, or use the 🎤 on the keyboard.")}</p>
   <button class="btn gl" data-vact="mic">${tr("Try the mic again")}</button></div>`;}
-function setupCard(){const t=st();return `<div class="g vxset"><h3>🔌 ${tr("Connect the feedback server")}</h3>
-  <p>${tr("Claude's feedback runs on your own small server, so the API key never sits inside the app. Paste its address once (it looks like <code>https://ducky-feedback.yourname.workers.dev</code>).")}</p>
-  <input id="vxurl" type="url" inputmode="url" placeholder="https://…workers.dev" value="${H.esc(t.url||DEFAULT_URL)}" autocomplete="off" autocapitalize="off">
-  <div class="row"><button class="btn y" data-vact="saveurl">${tr("Save")}</button><button class="btn gl" data-vact="ref">${tr("Just show the manual answer")}</button></div></div>`;}
+/* ---- consent: nothing the learner says or writes leaves the phone before a yes ---- */
+const CONSENT=()=>`<ul class="vxcs"><li>${tr("Your voice recording goes to our server at Cloudflare, which turns it into text.")}</li><li>${tr("The text of your answer goes to Claude, an AI by Anthropic, which writes the feedback. Anthropic may keep it for about 30 days.")}</li><li>${tr("Our server keeps no recording and no answer. Your name and your progress stay on this phone.")}</li></ul>`;
+const allowed=()=>!!st().ok;
+let asking=false;
+/* runs yes() at once if already allowed, else asks; no() when refused */
+function consent(yes,no){if(allowed())return yes();if(asking)return;asking=true;
+  const d=document.createElement("div");d.className="psheet";
+  d.innerHTML=`<div class="pin g" role="dialog" aria-modal="true" aria-label="${tr("Send your answers to an AI?")}"><div class="ph"><b>${tr("Send your answers to an AI?")}</b></div>${CONSENT()}<p class="sub" style="font-size:13px;margin:0 0 12px">${tr("Don't say or write anything personal in your answers. You can change this any time in Me › Settings.")}</p><div style="display:grid;gap:8px"><button class="btn y" data-c="1">${tr("Allow")}</button><button class="btn gl" data-c="0">${tr("Not now")}</button></div></div>`;
+  d.onclick=e=>{const b=e.target.closest("[data-c]");if(!b&&e.target!==d)return;d.remove();asking=false;if(b&&b.dataset.c==="1"){st().ok=Date.now();H.save();yes();}else if(no)no();};
+  document.body.appendChild(d);const y=d.querySelector("[data-c]");if(y)y.focus();}
+function privacyCard(){return `<div class="g trem vxpriv"><div class="tr1"><span class="e">🔒</span><span class="tx"><b>${tr("Privacy")}</b><span>${allowed()?tr("AI feedback is on: your answers are sent"):tr("AI feedback is off: nothing is sent")}</span></span><button class="tsw ${allowed()?"on":""}" data-vact="priv" aria-label="${tr("AI feedback")}" aria-pressed="${allowed()}"><i></i></button></div><details><summary>${tr("What is sent, and where")}</summary>${CONSENT()}</details></div>`;}
 
 function view(){const t=st();
   if(!S)S={q:pick(),said:"",fb:null,err:null};
@@ -144,19 +153,19 @@ function view(){const t=st();
   else if(S.showRef){body=`<p class="sub" style="margin:6px 0 10px">${tr("Compare with what you said:")}</p><div class="g vxsaid">${H.esc(S.said||tr("(nothing yet)"))}</div>${ref}<div class="vxbtns"><button class="btn y" data-vact="next">${tr("Next question")} →</button></div>`;}
   else{body=`<button id="vxmic" class="vxmic press ${listening?"on":""}" data-vact="mic"><span class="dot">🎙️</span><b>${listening?tr("Listening… tap to stop"):tr("Tap and explain out loud")}</b></button>
     <textarea id="vxt" class="g vxt" rows="5" placeholder="${tr("Your explanation appears here. You can also type, or use the 🎤 on your keyboard.")}">${H.esc(S.said)}</textarea>
-    ${S.err==="nourl"?setupCard():String(S.err).startsWith("mic:")?micHelp(S.err.slice(4)):S.err?`<div class="g vxerr">⚠️ ${H.esc(S.err)}</div>`:""}
+    ${String(S.err).startsWith("mic:")?micHelp(S.err.slice(4)):S.err?`<div class="g vxerr">⚠️ ${H.esc(S.err)}</div>`:""}
     <div class="vxbtns"><button class="btn y" data-vact="send" ${busy?"disabled":""}>${busy?tr("Claude is listening to your answer…"):tr("Get feedback ✨")}</button><button class="btn gl" data-vact="ref">${tr("Show the answer")}</button></div>
     <button class="vxskip" data-vact="next">${tr("Skip this question")}</button>`;}
-  return head+`<div class="vxtop">${chs}<button class="vxlang" data-vact="lang" aria-label="${tr("Spoken language")}">${Lang.flags[lang().slice(0,2)]} ${lang().slice(0,2).toUpperCase()}</button><button class="vxlang" data-vact="tts" aria-label="${tr("Read questions aloud")}">${t.tts?"🔊":"🔇"}</button><button class="vxlang" data-vact="setup" aria-label="${tr("Feedback server")}">⚙️</button></div>
+  return head+`<div class="vxtop">${chs}<button class="vxlang" data-vact="lang" aria-label="${tr("Spoken language")}">${Lang.flags[lang().slice(0,2)]} ${lang().slice(0,2).toUpperCase()}</button><button class="vxlang" data-vact="tts" aria-label="${tr("Read questions aloud")}">${t.tts?"🔊":"🔇"}</button></div>
   <div class="cat">${H.esc(ch.title||"")}</div>
   <h1 class="vxq">${H.esc(q.q)} <button class="vxsay" data-vact="say" aria-label="${tr("Read the question")}">🔊</button></h1>
   <p class="sub" style="margin:-4px 0 14px">${q.k?tr("Give {n} points. Exam style: list them out loud, in your own words.",{n:q.n}):tr("Explain it in your own words, like you would to your buddy.")}</p>${body}`;}
 
 function act(a){const t=st();unlock();
   switch(a){
-  case "mic":if(transcribing)break;if(S&&String(S.err).startsWith("mic:")){const ta=$("#vxt");if(ta)S.said=ta.value;S.err=null;H.render();}listening?stopRec():startRec();paintMic();break;
-  case "send":send();break;
-  case "setup":{const ta=$("#vxt");if(ta)S.said=ta.value;S.fb=null;S.showRef=false;S.err="nourl";H.render();break;}
+  case "mic":if(transcribing)break;if(S&&String(S.err).startsWith("mic:")){const ta=$("#vxt");if(ta)S.said=ta.value;S.err=null;H.render();}listening?stopRec():consent(()=>{startRec();paintMic();});paintMic();break;
+  case "send":if(listening||transcribing){send();break;}consent(send);break;
+  case "priv":if(allowed()){st().ok=0;H.save();H.toast("🔒 "+tr("AI feedback is off: nothing is sent"));H.render();}else consent(()=>H.render());break;
   case "say":S&&S.q&&speak(S.q.q);break;
   case "next":startNew();break;
   case "retry":S.fb=null;S.err=null;H.render();break;
@@ -164,13 +173,12 @@ function act(a){const t=st();unlock();
   case "close":stopRec(true);stopSpeak();S=null;H.go("exam");break;
   case "lang":t.lang=lang()===ALT()?Lang.speech():ALT();H.save();H.toast(tr("Answer language: {l}",{l:tr(LNAME[t.lang.slice(0,2)])}));{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
   case "tts":t.tts=!t.tts;H.save();if(!t.tts)stopSpeak();{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;
-  case "saveurl":{const v=($("#vxurl")||{}).value||"";const u=v.trim().replace(/\/+$/,"");if(!/^https:\/\/[^\s]+$/.test(u))return H.toast(tr("That doesn't look like an https address"));t.url=u;H.save();S.err=null;H.toast(tr("Feedback server saved ✓"));{const ta=$("#vxt");if(ta)S.said=ta.value;}H.render();break;}
   }}
 
 function bind(){const s=$("#vxch");if(s)s.onchange=()=>{st().ch=s.value;H.save();startNew();};}
 
 /* for other screens (Written exam): the same mic button (#vxmic) and text box (#vxt), the same server */
-const micOn=()=>{unlock();ext=true;if(transcribing)return;listening?stopRec():startRec();paintMic();};
+const micOn=()=>{unlock();ext=true;if(transcribing)return;listening?stopRec():consent(()=>{startRec();paintMic();});paintMic();};
 window.Voice={init:h=>{H=h;},view,act,bind,start:startNew,settings:()=>st(),stop:()=>{stopRec(true);stopSpeak();},
-  mic:micOn,paintMic,speak:x=>{unlock();speak(x);},base,lang:()=>lang().slice(0,2),busy:()=>listening||transcribing};
+  mic:micOn,paintMic,consent,allowed,privacyCard,speak:x=>{unlock();speak(x);},base,lang:()=>lang().slice(0,2),busy:()=>listening||transcribing};
 })();

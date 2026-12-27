@@ -1,0 +1,29 @@
+name: tmp simulator check
+on: { push: { branches: ["claude/project-thread-dvtsfw"] } }
+permissions: { contents: read }
+jobs:
+  sim:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with: { node-version: 24 }
+      - run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          cat >> app.js <<'JS'
+          document.addEventListener("securitypolicyviolation",e=>console.log("DDTEST VIOLATION "+e.violatedDirective+" "+e.blockedURI));
+          setTimeout(()=>console.log("DDTEST origin="+location.origin+" native="+Native.ok+" fonts="+document.fonts.size+" text="+document.querySelector("#app").innerText.slice(0,200).replace(/\n/g," / ")),12000);
+          setTimeout(()=>Native.notifState(false).then(r=>console.log("DDTEST plugin answers "+r)),13000);
+          setTimeout(()=>fetch("https://ducky-feedback.damien-ganem.workers.dev/").then(r=>console.log("DDTEST server "+r.status)).catch(e=>console.log("DDTEST server error "+e)),13500);
+          JS
+          npm run sync
+      - run: |
+          cd ios/App
+          xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build > /tmp/b.log 2>&1 || { grep error: /tmp/b.log; tail -20 /tmp/b.log; exit 1; }
+          id=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k,v in d.items() if 'iOS' in k for x in v if 'iPhone' in x['name']][-1])")
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -1
+          xcrun simctl install "$id" /tmp/dd/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl launch --console-pty "$id" com.duckydive.app > /tmp/run.log 2>&1 &
+          sleep 60; grep -aiE "DDTEST|error|violat|refused" /tmp/run.log | head -40; grep -aq "DDTEST origin" /tmp/run.log

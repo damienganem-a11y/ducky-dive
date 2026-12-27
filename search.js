@@ -92,7 +92,7 @@ function run(P){const hits=[];scopeKeys().forEach(k=>index(k).forEach(e=>{if(mat
 
 /* ---------- view ---------- */
 const chOf=(k,cid)=>H.courses()[k].CH.find(c=>c.id===cid);
-const icon=(k,c)=>`<span class="sic"><img src="img/ch/${k}-${c.id}.webp" alt="" onerror="this.replaceWith(document.createTextNode(this.dataset.e))" data-e="${c.icon}"></span>`;
+const icon=(k,c)=>`<span class="sic"><img src="img/ch/${k}-${c.id}.webp" alt="" data-fb="" data-e="${c.icon}"></span>`;
 const multi=()=>scopeKeys().length>1;
 const where=(e,withPart)=>{const C=H.courses()[e.k],c=chOf(e.k,e.cid);const P=(C.CO[e.cid]||[])[e.pi];
   return `${multi()?C.icon+" ":""}${tr("Stop {n}",{n:e.ci+1})} · ${esc(c.title)}${withPart&&P?` · ${tr("Part")} ${e.pi+1}`:""}`;};
