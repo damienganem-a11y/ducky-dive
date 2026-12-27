@@ -1,0 +1,14 @@
+# The website on Cloudflare: https://ducky-dive.damien-ganem.workers.dev
+# Cloudflare deploys it at each push to main (Workers > Create > Import a repository, root directory: /).
+# The feedback server is a separate project: worker/wrangler.toml.
+name = "ducky-dive"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[build]
+command = "node scripts/build-web.mjs"
+
+# www/ holds only the app's own files (no docs, no scripts), plus _headers: the protections GitHub Pages can't send.
+[assets]
+directory = "www"

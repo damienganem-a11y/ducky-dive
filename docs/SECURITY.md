@@ -10,6 +10,7 @@ There are no accounts, no payments and no database of learners. Names, progress 
 | The AI key | Only in Cloudflare, as a secret. Never in the app or on GitHub | `worker/feedback-worker.js` |
 | The AI bill | The server only accepts the app's own questions, with limits per person and for everyone, per minute and per day | `worker/bank.js`, class `Limiter` |
 | Server storage | No recording and no answer. Only counters, under a scrambled code that changes every day | class `Limiter` |
+| Website | Served by Cloudflare with HTTPS only (HSTS), no display inside other sites, microphone only for our own page | `wrangler.toml`, `scripts/build-web.mjs` |
 | Fonts | Served by the app: no call to Google | `fonts/` |
 | Builds | GitHub Actions pinned to exact versions, packages may not run code at install, weekly update checks | `.github/` |
 

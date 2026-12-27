@@ -4,7 +4,7 @@
 
 A fun, mobile-friendly trainer for the AIDA2 Freediver and AIDA3 Advanced Freediver theory exams: short lessons, quick quizzes, a mock exam and a numbers blitz.
 
-👉 **Play:** https://damienganem-a11y.github.io/aida2-speedrun/
+👉 **Play:** https://ducky-dive.damien-ganem.workers.dev
 
 ## What's inside
 

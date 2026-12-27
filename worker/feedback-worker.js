@@ -24,7 +24,7 @@ import { DurableObject } from "cloudflare:workers";
 import { BANK } from "./bank.js";
 
 const MODEL = "claude-opus-5-5";
-const DEFAULT_ORIGINS = "https://damienganem-a11y.github.io,capacitor://localhost";
+const DEFAULT_ORIGINS = "https://ducky-dive.damien-ganem.workers.dev,https://damienganem-a11y.github.io,capacitor://localhost";
 
 const SYSTEM = `You are a friendly, precise AIDA freediving instructor coaching a student who is preparing the AIDA theory exam.
 The student was asked a question and answered OUT LOUD in their own words (the text is a speech-to-text transcript, so ignore filler words, small transcription errors and missing punctuation).
