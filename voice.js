@@ -130,7 +130,7 @@ const allowed=()=>!!st().ok;
 let asking=false;
 /* runs yes() at once if already allowed, else asks; no() when refused */
 function consent(yes,no){if(allowed())return yes();if(asking)return;asking=true;
-  const d=document.createElement("div");d.className="psheet";
+  const d=document.createElement("div");d.className="psheet gls";
   d.innerHTML=`<div class="pin g" role="dialog" aria-modal="true" aria-label="${tr("Send your answers to an AI?")}"><div class="ph"><b>${tr("Send your answers to an AI?")}</b></div>${CONSENT()}<p class="sub" style="font-size:13px;margin:0 0 12px">${tr("Don't say or write anything personal in your answers. You can change this any time in Me › Settings.")}</p><div style="display:grid;gap:8px"><button class="btn y" data-c="1">${tr("Allow")}</button><button class="btn gl" data-c="0">${tr("Not now")}</button></div></div>`;
   d.onclick=e=>{const b=e.target.closest("[data-c]");if(!b&&e.target!==d)return;d.remove();asking=false;if(b&&b.dataset.c==="1"){st().ok=Date.now();H.save();yes();}else if(no)no();};
   document.body.appendChild(d);const y=d.querySelector("[data-c]");if(y)y.focus();}
